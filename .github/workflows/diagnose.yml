@@ -1,0 +1,44 @@
+# Shows what GitHub's servers actually receive from some pages: status, size, title and the start of the text.
+# Useful when a page reads fine from home but gives nothing in the scrape.
+name: diagnose
+
+on:
+  workflow_dispatch:
+    inputs:
+      urls:
+        description: "Addresses to fetch, separated by spaces"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Fetch
+        env:
+          URLS: ${{ inputs.urls }}
+        run: |
+          python - <<'PY'
+          import os, re, requests
+          from bs4 import BeautifulSoup
+          from ukhe import engine as E
+          for u in os.environ["URLS"].split():
+              try:
+                  r = requests.get(u, headers={"User-Agent": E.USER_AGENT, "Accept-Language": "en-GB,en;q=0.9"}, timeout=25)
+                  s = BeautifulSoup(r.text, "lxml")
+                  title = (s.title.get_text(strip=True) if s.title else "")[:100]
+                  text = re.sub(r"\s+", " ", s.get_text(" "))[:300]
+                  print(f"== {u}\n   status {r.status_code}, {len(r.text)} chars, server={r.headers.get('server')}, title={title!r}")
+                  print(f"   jsonld events: {len(E.extract_jsonld(s, E.Source(Organisation='x'), u))}, ical links: {E.find_ical_links(s, u)}")
+                  print(f"   text: {text}")
+              except Exception as e:
+                  print(f"== {u}\n   failed: {e}")
+          PY
