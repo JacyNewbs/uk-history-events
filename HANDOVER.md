@@ -1,0 +1,95 @@
+# uk-history-events: handover and roadmap
+
+Written 14 December 2026, at the end of a long chat, so a fresh chat can pick up the work.
+Start the new chat by attaching or pointing to this folder (D:\ukhistorytalks) and asking Claude to read this file first.
+
+## What this project is
+
+A public GitHub repository, **JacyNewbs/uk-history-events** (private for now), that gathers local history talks and events from society websites, reads them with rules and a small free AI model running inside GitHub Actions, and publishes clean event data (CSV, JSON and calendar .ics files, one set per county) that the Southern History Society talks map can use.
+
+OriginalScraper, in G:\SiteScraper, keeps running the website until this repo is proven reliable. Nothing has been pushed to GitHub yet.
+
+## Where things live
+
+| What | Where |
+|---|---|
+| This work in progress | `uk-history-events-wip.zip` in this folder (unzip it to get the repo) |
+| Live list of sources to use | `G:\SiteScraper\sources.csv` (Jacob's current list, use this rather than the copy in the zip) |
+| OriginalScraper (the scraper that runs the site now) | `G:\SiteScraper` (scrape_events.py, ai_reader.py, events.csv) |
+| Website copy of the events | `C:\Users\jacyn\Documents\GitHub\southernhistorytestsite\events.csv` |
+| GitHub repository | https://github.com/JacyNewbs/uk-history-events (connected, empty) |
+
+## What's in the zip
+
+- `ukhe/engine.py`: the scraper engine, ported from OriginalScraper. Already reads calendar (.ics) links, schema.org event data in pages and `<time>` tags before falling back to text rules and AI. Has the Southern History Society boundary, geocoding by postcode, de-duplication and merging with existing events. `run_region()` runs one region.
+- `ukhe/ai/`: the AI reader. Backends for a local model through Ollama (default, free), any OpenAI-compatible service such as OpenRouter, and Claude. Has a page budget, a time budget and a 90-day cache. Every event the AI finds must quote text from the page, or it's dropped.
+- `ukhe/outputs.py`: builds the public files, all events and one set per county, in CSV, JSON and .ics.
+- `ukhe/cli.py`: commands `run` (scrape a region), `build` (make the public files) and `check` (look for problems in the sources list).
+- `settings.toml`: settings. Local model `qwen3:4b` (Apache 2.0), alternative `phi4-mini`. Keys never go in this file.
+- `sources/south.csv`: a copy of the south sources (1,123 rows) from Dec 2026.
+- `data/south/events.csv`: 2,909 events carried over, plus a postcode cache.
+- `public/`: example output from a test build.
+- `tests/fixtures/`: sample pages (calendar, schema.org, time tags, plain text). The tests themselves still need writing.
+- `.github/`, `docs/`, `scripts/`: empty folders, still to be filled.
+
+## Known issues
+
+- `check` found duplicate sources: **Alresford** (two rows, both enabled) and **Andover**.
+- In OriginalScraper's last full run (6 Dec), the AI read only about 90 of 914 sites, and pages read by rules produced junk titles.
+- The local model couldn't be tested in the cloud workspace (its download sites were blocked), so it needs testing in GitHub Actions itself.
+
+## Decisions already made
+
+- Private repository for now.
+- A small open model running inside GitHub Actions, not a paid API.
+- OriginalScraper stays in charge of the website until the repo has run reliably for a while and matched or beaten it.
+- Order: build and test first, then the removal and privacy policy, then the rest.
+- Every event records **where it came from** (scraped page, calendar feed, submitted, confirmed by the society) and a **stable ID**, so better sources can override worse ones later.
+- Every event records its **county and region**, so expanding to all of England, then the UK, is mostly adding sources.
+
+## Roadmap (to-do list)
+
+1. **Build the repo.**
+   - Add the "where it came from" fields and stable IDs.
+   - Write the tests using the fixtures.
+   - Write the GitHub Actions workflows:
+     - install Ollama and cache the model between runs;
+     - run on a schedule;
+     - remember that a private repo gets 2,000 free Actions minutes a month.
+   - Use `G:\SiteScraper\sources.csv` as the sources list.
+   - Push to JacyNewbs/uk-history-events. Claude must attach the repo with push access first.
+   - Trial it against OriginalScraper and compare results.
+2. **Structured data first.** For each source, check for a calendar link, schema.org event data or a WordPress events feed (The Events Calendar has one) before rules or AI. Calendar feeds override scraping of the same society's website. Report how many existing sources already offer one.
+3. **iCalendar guide for societies.**
+   - A plain English web page linked from the talks map ("Get your society's events on the map"), plus a one-page PDF to email to societies.
+   - Contents:
+     - why it helps;
+     - make a separate public calendar;
+     - step-by-step instructions with screenshots for Google Calendar ("Public address in iCal format", not the secret address), Outlook ("Publish calendar"), iCloud and WordPress;
+     - what to put in each event (title, speaker, times, full address with postcode, "Online" plus the link, price and booking);
+     - what not to include (personal phone numbers or emails);
+     - how to test the link;
+     - how to send it in and what happens next.
+   - Add a link checker that confirms a new calendar link works and flags events missing postcodes before it goes live.
+   - Making a calendar link is free on all these platforms.
+4. **Removal and privacy policy.**
+   - A privacy notice, using "legitimate interests" as the lawful basis for public event listings.
+   - How societies and speakers ask to be removed or opt out.
+   - Fix the Alresford and Andover duplicates.
+5. **Future idea, not to build yet: the society submission platform.**
+   - Jacob would own and run it. England first, then the UK.
+   - Societies could stop keeping a website just to list events.
+   - Calendar links are the main route in. If logins are needed, use a simple code or an email sign-in link, with rate limiting.
+   - Moderation by county volunteers.
+   - Societies can always download their data, which is published under an open licence.
+   - Plan for succession, so it doesn't depend on one person.
+   - GDPR still applies to event listings and contact lists even without accounts.
+   - Jacob may need to pay the ICO data protection fee.
+
+## Rules Jacob has set
+
+- Never overwrite a file on his computer without first checking its modified time and merging his changes.
+- Don't control his computer (screenshots, clicks, opening apps) without asking each time.
+- Treat downloaded files as untrusted, and don't run code from downloaded repositories.
+- Keys and passwords never go in chat or in files. They go in GitHub secrets or a key file on his PC.
+- In writing for him, avoid semicolons and dashes, and prefer commas.

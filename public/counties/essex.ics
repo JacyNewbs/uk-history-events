@@ -1,0 +1,745 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UK history events//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:History talks and events: Essex
+X-WR-TIMEZONE:Europe/London
+BEGIN:VTIMEZONE
+TZID:Europe/London
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0000
+TZOFFSETTO:+0100
+TZNAME:BST
+DTSTART:19700329T010000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0000
+TZNAME:GMT
+DTSTART:19701025T020000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ev-9f962f22af34@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Temporary Exhibition
+DESCRIPTION:West Essex Archaeological Group\nCheck details on the organiser
+ 's page before travelling.
+URL:http://www.weag.org.uk/events/whats-on-locally/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-92e923538ffb@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:I've 'eard diffrent': Sir William 'Wully' Robertson and the Great W
+ ar
+LOCATION:Online
+DESCRIPTION:Western Front Association (Southend branch)\nRobertson is remem
+ bered as the only man to have risen from the bottom rank of a private to a
+  Field Marshal\nCheck details on the organiser's page before travelling.
+URL:https://www.westernfrontassociation.com/branches/united-kingdom/staffs-
+ north-cheshire-south/events/2026/december/i-ve-eard-diffrent-sir-william-w
+ ully-robertson-and-the-great-war/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-0bc3e45d253a@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Tanks on the Somme
+LOCATION:Online
+DESCRIPTION:Western Front Association (Southend branch)\nChris is from the 
+ Tank Museum\, Dorset and makes a welcome return to talk about the Battle o
+ f the Somme\nCheck details on the organiser's page before travelling.
+URL:https://www.westernfrontassociation.com/events/2026/december/tanks-on-t
+ he-somme/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-42f7f1b42f19@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261214T200000
+DTEND;TZID=Europe/London:20261214T213000
+SUMMARY:Palestine and the Left (My Desert Island Discs)
+LOCATION:Fold Arts Centre\, Laindon Road\, Billericay\, CM12 9LD
+DESCRIPTION:Billericay Archaeological and Historical Society\nCheck details
+  on the organiser's page before travelling.
+URL:http://www.billericayarchandhistsociety.co.uk/talks.html
+GEO:51.62026;0.41528
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-4ddc0ad1adeb@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Dare all except dishonour" - Burnley Lads Club in the Great War
+LOCATION:Southend-on-Sea
+DESCRIPTION:Western Front Association (Southend branch)\nThe club lost over
+  a 100 of its members or old boys during the war. This is the story of the
+  some of the men\nCheck details on the organiser's page before travelling.
+URL:https://www.westernfrontassociation.com/branches/united-kingdom/lancash
+ ire-east/events/2026/december/dare-all-except-dishonour-burnley-lads-club-
+ in-the-great-war/
+GEO:51.54012;0.71137
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-9dd8b4feb6a0@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Christmas Meeting
+LOCATION:Southend-on-Sea
+DESCRIPTION:Western Front Association (Southend branch)\nCheck details on t
+ he organiser's page before travelling.
+URL:https://www.westernfrontassociation.com/branches/united-kingdom/london-
+ east/events/2026/december/christmas-meeting/
+GEO:51.54012;0.71137
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-1d2870756b8e@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:H M Munitions Factory Gretna – The Human and Social Side
+LOCATION:Southend-on-Sea
+DESCRIPTION:Western Front Association (Southend branch)\nCheck details on t
+ he organiser's page before travelling.
+URL:https://www.westernfrontassociation.com/branches/united-kingdom/thames-
+ valley/events/2026/december/h-m-munitions-factory-gretna-the-human-and-soc
+ ial-side/
+GEO:51.54012;0.71137
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e7cd94f5ab18@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Member's Meeting
+LOCATION:Southend-on-Sea
+DESCRIPTION:Western Front Association (Southend branch)\nBranch members own
+  research and interests\nCheck details on the organiser's page before trav
+ elling.
+URL:https://www.westernfrontassociation.com/branches/united-kingdom/birming
+ ham/events/2026/december/members-meeting/
+GEO:51.54012;0.71137
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-83675580d0ad@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:On Sticky Wickets – The Life of Hon. Lionel Hallam Tennyson
+LOCATION:Southend-on-Sea
+DESCRIPTION:Western Front Association (Southend branch)\nCricketer\, Soldie
+ r and Bon Viveur\, the life of Lionel Tennyson was once described as one l
+ ong Cavalry Charge\nCheck details on the organiser's page before travellin
+ g.
+URL:https://www.westernfrontassociation.com/branches/united-kingdom/leicest
+ ershire-rutland/events/2026/december/on-sticky-wickets-the-life-of-hon-lio
+ nel-hallam-tennyson/
+GEO:51.54012;0.71137
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-1c14a95b58e5@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Royal Naval Division Internment in Holland
+LOCATION:Southend-on-Sea
+DESCRIPTION:Western Front Association (Southend branch)\n17 North Shields m
+ en\, of the Royal Naval Division\, spent most of the WW1 as internees in H
+ olland\nCheck details on the organiser's page before travelling.
+URL:https://www.westernfrontassociation.com/branches/united-kingdom/tynesid
+ e/events/2026/december/royal-naval-division-internment-in-holland/
+GEO:51.54012;0.71137
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-1d41368ae30b@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Planning and building control
+LOCATION:Maldon
+DESCRIPTION:Maldon District Heritage Winter Talks\nCheck details on the org
+ aniser's page before travelling.
+URL:https://www.maldon.gov.uk/a_to_z/service/6213/heritage_winter_talks
+GEO:51.73145;0.67845
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-20282ec4ddd9@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270109T143000
+DTEND;TZID=Europe/London:20270109T160000
+SUMMARY:James II and the Glorious Revolution (Dr David Smith)
+LOCATION:Trinity Methodist Church\, Rainsford Road\, Chelmsford\, CM1 2XB
+DESCRIPTION:Essex Branch of the Historical Association\nCheck details on th
+ e organiser's page before travelling.
+URL:https://essexbranchha.com/our-2026-27-programme/
+GEO:51.73816;0.46339
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-9a040120392b@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Martello Towers in Essex (Peter JonesKevin)
+LOCATION:Oaklands Park\, Moulsham Street\, Chelmsford\, CM2 9AQ
+DESCRIPTION:Friends of Chelmsford Museums\nCheck details on the organiser's
+  page before travelling.
+URL:http://friendschelmsmuseums.org.uk/futureevents.html
+GEO:51.72263;0.46133
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-be3f2005b0be@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Hearth and home: historic fireplaces in the Maldon District (Tim Ho
+ wson)
+LOCATION:Friends Meeting House\, Butt Lane\, Maldon\, Maldon\, CM9 5HD
+DESCRIPTION:Maldon District Heritage Winter Talks\nCheck details on the org
+ aniser's page before travelling.
+URL:https://www.maldon.gov.uk/a_to_z/service/6213/heritage_winter_talks
+GEO:51.7315;0.68193
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d55c3ec5882d@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270112T103000
+DTEND;TZID=Europe/London:20270112T120000
+SUMMARY:ERO Presents: Magical ‘crime’ in Early Modern England (Alison R
+ owlands)
+LOCATION:ERO Presents: Magical ‘crime’ in Early Modern England\, ERO Pr
+ esents: Magical ‘crime’ in Early Modern England\, Chelmsford\, CM2 6YT
+DESCRIPTION:Essex Record Office\nJoin speaker: Alison Rowlands for this tal
+ k which analyses the two key pieces of legislation that made the English w
+ itch-trials of the 16th and 17th century possible\nCheck details on the or
+ ganiser's page before travelling.
+URL:https://www.explore-essex.com/whats-on/ero-presents-magical-crime-in-ea
+ rly-modern-england
+GEO:51.73016;0.4811
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-b09872e2d9b2@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Archaeology and Archaeologists in Thurrock (John Matthews)
+LOCATION:Victoria Avenue\, Grays\, RM16 2LP
+DESCRIPTION:Thurrock Local History Society\nCheck details on the organiser'
+ s page before travelling.
+URL:http://www.thurrock-history.org.uk/events.html
+GEO:51.50209;0.33714
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-a1e9866c4976@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:The Sas in Wartime Essex
+DESCRIPTION:Copped Hall Trust\nCheck details on the organiser's page before
+  travelling.
+URL:http://www.coppedhalltrust.org.uk/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-caf0ecc7e394@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270116T140000
+DTEND;TZID=Europe/London:20270116T153000
+SUMMARY:A Concise History of Parks
+LOCATION:Online
+DESCRIPTION:Essex Gardens Trust\nCheck details on the organiser's page befo
+ re travelling.
+URL:http://www.essexgardenstrust.org.uk/our-news-2
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-dfb20290df46@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Steps through time: a history of staircases in the Maldon District 
+ (Tim Howson)
+LOCATION:Friends Meeting House\, Butt Lane\, Maldon\, Maldon\, CM9 5HD
+DESCRIPTION:Maldon District Heritage Winter Talks\nCheck details on the org
+ aniser's page before travelling.
+URL:https://www.maldon.gov.uk/a_to_z/service/6213/heritage_winter_talks
+GEO:51.7315;0.68193
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-f8083974b331@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270203T201500
+DTEND;TZID=Europe/London:20270203T214500
+SUMMARY:Essex Windmills
+LOCATION:Hullbridge Road\, South Woodham Ferrers\, CM3 5LJ
+DESCRIPTION:South Woodham Ferrers Local History Society\nCheck details on t
+ he organiser's page before travelling.
+URL:https://southwoodhamhistory.org/calendar
+GEO:51.64729;0.60972
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-75b03fab03c8@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270207T090000
+DTEND;TZID=Europe/London:20270207T103000
+SUMMARY:World War 1 Living History Show
+LOCATION:Hackmans Lane\, Purleigh\, CM3 6RN
+DESCRIPTION:Stow Maries Great War Aerodrome\nCheck details on the organiser
+ 's page before travelling.
+URL:https://www.stowmaries.org.uk/events
+GEO:51.67554;0.63005
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-8302832598e0@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Night Mail (Roger Hance)
+LOCATION:Oaklands Park\, Moulsham Street\, Chelmsford\, CM2 9AQ
+DESCRIPTION:Friends of Chelmsford Museums\nCheck details on the organiser's
+  page before travelling.
+URL:http://friendschelmsmuseums.org.uk/futureevents.html
+GEO:51.72263;0.46133
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-7daa0e65d6d0@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270213T143000
+DTEND;TZID=Europe/London:20270213T160000
+SUMMARY:Taxing Death in the UK: Taxation that reflects its time in history 
+ (Peter Allen)
+LOCATION:Trinity Methodist Church\, Rainsford Road\, Chelmsford\, CM1 2XB
+DESCRIPTION:Essex Branch of the Historical Association\nCheck details on th
+ e organiser's page before travelling.
+URL:https://essexbranchha.com/our-2026-27-programme/
+GEO:51.73816;0.46339
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-74a94eae0909@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270220T140000
+DTEND;TZID=Europe/London:20270220T153000
+SUMMARY:Modern Garden Design – Innovation or Repetition
+DESCRIPTION:Essex Gardens Trust\nCheck details on the organiser's page befo
+ re travelling.
+URL:http://www.essexgardenstrust.org.uk/our-news-2
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-6895f2429bb5@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Mud and stud houss in Lincolnshire: Jennie Pape
+DESCRIPTION:Essex Historic Buildings Group\nCheck details on the organiser'
+ s page before travelling.
+URL:http://www.ehbg.co.uk/home.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-9e142bdeb308@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Anecdotes from the Aerodrome (Stephen Nunn)
+LOCATION:Friends Meeting House\, Butt Lane\, Maldon\, Maldon\, CM9 5HD
+DESCRIPTION:Maldon District Heritage Winter Talks\nCheck details on the org
+ aniser's page before travelling.
+URL:https://www.maldon.gov.uk/a_to_z/service/6213/heritage_winter_talks
+GEO:51.7315;0.68193
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-6f21435646d5@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270303T201500
+DTEND;TZID=Europe/London:20270303T214500
+SUMMARY:Pages from Burnham's Past
+LOCATION:Hullbridge Road\, South Woodham Ferrers\, CM3 5LJ
+DESCRIPTION:South Woodham Ferrers Local History Society\nCheck details on t
+ he organiser's page before travelling.
+URL:https://southwoodhamhistory.org/calendar
+GEO:51.64729;0.60972
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-60e3a4069092@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270310T200000
+DTEND;TZID=Europe/London:20270310T213000
+SUMMARY:On Galleywood Common (John Turkentine)
+LOCATION:Keene Hall\, Watchouse Road\, Galleywood\, CM2 8PT\, Galleywood\, 
+ CM2 8PT
+DESCRIPTION:Galleywood Historical Society\nCheck details on the organiser's
+  page before travelling.
+URL:https://e-voice.org.uk/ghs/meeting-dates
+GEO:51.69887;0.46884
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-f898bdb0572f@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270320T140000
+DTEND;TZID=Europe/London:20270320T153000
+SUMMARY:Ingatestone and Fryerning Community Centre
+DESCRIPTION:Essex Gardens Trust\nCheck details on the organiser's page befo
+ re travelling.
+URL:http://www.essexgardenstrust.org.uk/our-news-2
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-4172e84a1cb5@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270320T143000
+DTEND;TZID=Europe/London:20270320T160000
+SUMMARY:Debate: Should President Andrew Johnson be impeached? The House of 
+ Representatives decides (M. Frampton)
+LOCATION:Trinity Methodist Church\, Rainsford Road\, Chelmsford\, CM1 2XB
+DESCRIPTION:Essex Branch of the Historical Association\nCheck details on th
+ e organiser's page before travelling.
+URL:https://essexbranchha.com/our-2026-27-programme/
+GEO:51.73816;0.46339
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-758612e0d724@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270401T200000
+DTEND;TZID=Europe/London:20270401T213000
+SUMMARY:A 1291 building account for a Suffolk timber-framed building (Val D
+ udley)
+DESCRIPTION:Essex Historic Buildings Group\nCheck details on the organiser'
+ s page before travelling.
+URL:http://www.ehbg.co.uk/home.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d0f8d26cddc5@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270407T201500
+DTEND;TZID=Europe/London:20270407T214500
+SUMMARY:Poor Law Essex Workhouses
+LOCATION:Hullbridge Road\, South Woodham Ferrers\, CM3 5LJ
+DESCRIPTION:South Woodham Ferrers Local History Society\nCheck details on t
+ he organiser's page before travelling.
+URL:https://southwoodhamhistory.org/calendar
+GEO:51.64729;0.60972
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-a7f9bed69723@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:A dazzling new exhibition inspired by gold\, mystery and remarkable
+  discoveries
+LOCATION:Oaklands Park\, Moulsham Street\, Chelmsford\, CM2 9AQ
+DESCRIPTION:Chelmsford City Museum\nCheck details on the organiser's page b
+ efore travelling.
+URL:https://www.chelmsford.gov.uk/museums/whats-on/
+GEO:51.72263;0.46133
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-8e8d7c588141@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Excavations on Mayland Church by Burnham U3A: Sue Spiers
+DESCRIPTION:Essex Historic Buildings Group\nCheck details on the organiser'
+ s page before travelling.
+URL:http://www.ehbg.co.uk/home.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-346e6495f85c@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:Gary Butler - the Do's and Don'ts of Repairing Floors (as in Newsle
+ tter)
+DESCRIPTION:Essex Historic Buildings Group\nCheck details on the organiser'
+ s page before travelling.
+URL:http://www.ehbg.co.uk/home.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-af6569f00db7@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:Mark Rowland Tilbury Docks and Landing Stage in World War II: a dif
+ ferent perspective
+LOCATION:Victoria Avenue\, Grays\, RM16 2LP
+DESCRIPTION:Thurrock Local History Society\nCheck details on the organiser'
+ s page before travelling.
+URL:http://www.thurrock-history.org.uk/events.html
+GEO:51.50209;0.33714
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-36fc5566fad5@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270420T133000
+DTEND;TZID=Europe/London:20270420T150000
+SUMMARY:Details to follow
+DESCRIPTION:Essex Gardens Trust\nCheck details on the organiser's page befo
+ re travelling.
+URL:http://www.essexgardenstrust.org.uk/our-news-2
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-4eb61794745c@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270424T143000
+DTEND;TZID=Europe/London:20270424T160000
+SUMMARY:D.Day: The Army that never was & the Great Deception (Taylor Downin
+ g)
+LOCATION:Trinity Methodist Church\, Rainsford Road\, Chelmsford\, CM1 2XB
+DESCRIPTION:Essex Branch of the Historical Association\nCheck details on th
+ e organiser's page before travelling.
+URL:https://essexbranchha.com/our-2026-27-programme/
+GEO:51.73816;0.46339
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-6b31d1ec0efa@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270501T100000
+DTEND;TZID=Europe/London:20270501T113000
+SUMMARY:The Great War rocked the world to its foundations. It impacted ever
+ y part of Great Britain
+LOCATION:Hackmans Lane\, Purleigh\, CM3 6RN
+DESCRIPTION:Stow Maries Great War Aerodrome\nCheck details on the organiser
+ 's page before travelling.
+URL:https://www.stowmaries.org.uk/events
+GEO:51.67554;0.63005
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-b681770563a9@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270502T100000
+DTEND;TZID=Europe/London:20270502T113000
+SUMMARY:The Great War rocked the world to its foundations. It impacted ever
+ y part of Great Britain
+LOCATION:Hackmans Lane\, Purleigh\, CM3 6RN
+DESCRIPTION:Stow Maries Great War Aerodrome\nCheck details on the organiser
+ 's page before travelling.
+URL:https://www.stowmaries.org.uk/events
+GEO:51.67554;0.63005
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-280f1fba3831@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270505T201500
+DTEND;TZID=Europe/London:20270505T214500
+SUMMARY:The Origins of the D'Arcy Spice Apple
+LOCATION:Hullbridge Road\, South Woodham Ferrers\, CM3 5LJ
+DESCRIPTION:South Woodham Ferrers Local History Society\nCheck details on t
+ he organiser's page before travelling.
+URL:https://southwoodhamhistory.org/calendar
+GEO:51.64729;0.60972
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d78740141228@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270513T200000
+DTEND;TZID=Europe/London:20270513T213000
+SUMMARY:The Alma – Harwich (David Martin)
+DESCRIPTION:Essex Historic Buildings Group\nCheck details on the organiser'
+ s page before travelling.
+URL:http://www.ehbg.co.uk/home.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-85db5f1ac8f5@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:Philip Aitkens - The Development of the Peasant Farmhouse in High S
+ uffolk 1300-1550
+DESCRIPTION:Essex Historic Buildings Group\nCheck details on the organiser'
+ s page before travelling.
+URL:http://www.ehbg.co.uk/home.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-9c6ff5a74b9e@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:AGM: Venue to be advised
+DESCRIPTION:Essex Historic Buildings Group\nCheck details on the organiser'
+ s page before travelling.
+URL:http://www.ehbg.co.uk/home.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-020503d4e324@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270523T100000
+DTEND;TZID=Europe/London:20270523T113000
+SUMMARY:The ever-popular Wings and Wheels returns to Stow Maries Great War 
+ Aerodrome
+LOCATION:Hackmans Lane\, Purleigh\, CM3 6RN
+DESCRIPTION:Stow Maries Great War Aerodrome\nCheck details on the organiser
+ 's page before travelling.
+URL:https://www.stowmaries.org.uk/events
+GEO:51.67554;0.63005
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-9d47f3ea8a9b@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:Trip to Sutton Hoo on an historic bus
+LOCATION:Online
+DESCRIPTION:South Woodham Ferrers Local History Society\nCheck details on t
+ he organiser's page before travelling.
+URL:https://southwoodhamhistory.org/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e6e7538539f1@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:Edward Martin (Great Bricett)
+LOCATION:Online
+DESCRIPTION:Essex Historic Buildings Group\nCheck details on the organiser'
+ s page before travelling.
+URL:http://www.ehbg.co.uk/home.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-c20977994c46@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270619T130000
+DTEND;TZID=Europe/London:20270619T143000
+SUMMARY:Details to follow
+DESCRIPTION:Essex Gardens Trust\nCheck details on the organiser's page befo
+ re travelling.
+URL:http://www.essexgardenstrust.org.uk/our-news-2
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-b9a605b3c57a@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:Zodiac signs of Cancer (
+LOCATION:Pitsea Hall Lane\, Pitsea\, SS16 4UH
+DESCRIPTION:Basildon Heritage\nCheck details on the organiser's page before
+  travelling.
+URL:https://www.basildonheritage.org.uk/media/other/4247/Newsletter58-Septe
+ mber.pdf
+GEO:51.55713;0.50472
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-28300b7dc78a@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270629
+SUMMARY:Day School: Maldon Town Hall
+DESCRIPTION:Essex Historic Buildings Group\nCheck details on the organiser'
+ s page before travelling.
+URL:http://www.ehbg.co.uk/home.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-05605bdd6017@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:Bradgate House\, Leicestershire. Lady Jane Grey's childhood home: N
+ ick Hill
+DESCRIPTION:Essex Historic Buildings Group\nCheck details on the organiser'
+ s page before travelling.
+URL:http://www.ehbg.co.uk/home.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-7d7d5504cf42@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270724
+SUMMARY:The widest spans: an investigation of medieval roof structures (Nic
+ k Hill)
+DESCRIPTION:Essex Historic Buildings Group\nCheck details on the organiser'
+ s page before travelling.
+URL:http://www.ehbg.co.uk/home.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-1b79c9ccf78b@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270725T100000
+DTEND;TZID=Europe/London:20270725T113000
+SUMMARY:The Jaguar Drivers Club Car & Bike Show at Stow Maries Great War Ae
+ rodrome
+LOCATION:Hackmans Lane\, Purleigh\, CM3 6RN
+DESCRIPTION:Stow Maries Great War Aerodrome\nCheck details on the organiser
+ 's page before travelling.
+URL:https://www.stowmaries.org.uk/events
+GEO:51.67554;0.63005
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-eeb0577c04b9@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270822T200000
+DTEND;TZID=Europe/London:20270822T213000
+SUMMARY:• The rise and fall of Laindon High Road - £10 (Members Publicat
+ ions)
+LOCATION:Pitsea Hall Lane\, Pitsea\, SS16 4UH
+DESCRIPTION:Basildon Heritage\nCheck details on the organiser's page before
+  travelling.
+URL:https://www.basildonheritage.org.uk/media/other/4247/Newsletter58-Septe
+ mber.pdf
+GEO:51.55713;0.50472
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e07c2e23368b@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270907
+SUMMARY:An immersive exhibition on the history of Southend's tourism and en
+ tertainment heritage
+DESCRIPTION:Southend Museums\nCheck details on the organiser's page before 
+ travelling.
+URL:https://www.southendmuseums.co.uk/whats-on
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ea0a02a0170b@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:Recent research into the Sun Inn\, Saffron Walden: Tim Howson and D
+ ouglas Kent
+DESCRIPTION:Essex Historic Buildings Group\nCheck details on the organiser'
+ s page before travelling.
+URL:http://www.ehbg.co.uk/home.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-3d6e0e008390@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270919
+SUMMARY:Programme 2026/7 (Michelle Savage)
+LOCATION:Victoria Avenue\, Grays\, RM16 2LP
+DESCRIPTION:Thurrock Local History Society\nCheck details on the organiser'
+ s page before travelling.
+URL:http://www.thurrock-history.org.uk/events.html
+GEO:51.50209;0.33714
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-947f480e2dc6@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:62nd Essex Open Art Exhibition
+DESCRIPTION:Southend Museums\nCheck details on the organiser's page before 
+ travelling.
+URL:https://www.southendmuseums.co.uk/whats-on
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-982c41b83a60@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20271004T190000
+DTEND;TZID=Europe/London:20271004T203000
+SUMMARY:Joint SHBG/EHBG meeting
+DESCRIPTION:Essex Historic Buildings Group\nCheck details on the organiser'
+ s page before travelling.
+URL:http://www.ehbg.co.uk/home.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-bfcf9bedb3df@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20271203T200000
+DTEND;TZID=Europe/London:20271203T213000
+SUMMARY:Inscribed dates and building rituals - David Clark - Inscribed date
+ s and building riuals
+DESCRIPTION:Essex Historic Buildings Group\nCheck details on the organiser'
+ s page before travelling.
+URL:http://www.ehbg.co.uk/home.html
+END:VEVENT
+END:VCALENDAR

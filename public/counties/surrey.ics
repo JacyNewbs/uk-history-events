@@ -1,0 +1,2869 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UK history events//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:History talks and events: Surrey
+X-WR-TIMEZONE:Europe/London
+BEGIN:VTIMEZONE
+TZID:Europe/London
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0000
+TZOFFSETTO:+0100
+TZNAME:BST
+DTSTART:19700329T010000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0000
+TZNAME:GMT
+DTSTART:19701025T020000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ev-d995eb393a8d@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261010T100000
+DTEND;TZID=Europe/London:20261010T113000
+SUMMARY:Colour in Winter\, Mary Jane Alexqander
+LOCATION:Camberley
+DESCRIPTION:Surrey Heath Museum\nCheck details on the organiser's page befo
+ re travelling.
+URL:https://www.surreyheathmuseum.com/events-exhibitions-calendar/colour-in
+ -winter-mary-jane-alexqander?format=ical
+GEO:51.33936;-0.74377
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-36a7903773b8@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261103T100000
+DTEND;TZID=Europe/London:20261103T113000
+SUMMARY:Christmas Shop
+LOCATION:109a High Street\, Godalming\, Surrey\, United Kingdom\, Godalming
+DESCRIPTION:Friends of Godalming Museum\nCheck details on the organiser's p
+ age before travelling.
+URL:https://www.godalmingmuseum.co.uk/whatson/christmas-shop?format=ical
+GEO:51.18549;-0.61416
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-dc6b0e4a8d2f@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261221
+SUMMARY:Explore Advent through talks and conversation | Guildford Cathedral
+LOCATION:Guildford Cathedral\, Guildford
+DESCRIPTION:Guildford Museum\nAdvent is a time to pause\, reflect and prepa
+ re for Christmas. It is also an opportunity to explore some of the stories
+ \, symbols and traditions that\nCheck details on the organiser's page befo
+ re travelling.
+URL:https://www.visitsurrey.com/event/explore-advent-through-talks-and-conv
+ ersation-%7c-guildford-cathedral/300245101/
+GEO:51.23945;-0.57591
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-6d8419d5c0c5@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261214T200000
+DTEND;TZID=Europe/London:20261214T213000
+SUMMARY:Thames Delta Blues - talk by Gary Enstone
+LOCATION:Duke Street Church\, Richmond\, Richmond
+DESCRIPTION:Richmond Local History Society\nCheck details on the organiser'
+ s page before travelling.
+URL:https://www.richmondhistory.org.uk/wordpress/events/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-6fbd4b612790@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261215T180000
+DTEND;TZID=Europe/London:20261215T193000
+SUMMARY:Godalming Museum Carol Service 2026
+LOCATION:109a High Street\, Godalming\, Surrey\, United Kingdom\, Godalming
+DESCRIPTION:Friends of Godalming Museum\nCheck details on the organiser's p
+ age before travelling.
+URL:https://www.godalmingmuseum.co.uk/whatson/godalming-museum-carol-servic
+ e-2026?format=ical
+GEO:51.18549;-0.61416
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-21cc53c37cd7@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261215T200000
+DTEND;TZID=Europe/London:20261215T213000
+SUMMARY:When History Meets Story: Facts & Fiction (Andy Nairn)
+LOCATION:United Reformed Church\, Bluehouse Lane\, Oxted\, Oxted\, RH8 0AA
+DESCRIPTION:Oxted and District History Society\nFollowed by the Christmas P
+ arty\nCheck details on the organiser's page before travelling.
+URL:https://www.oxteddisthistorysociety.com/programme-membership/2026-27
+GEO:51.26036;-0.00423
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-def71b71cb4e@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261216T200000
+DTEND;TZID=Europe/London:20261216T213000
+SUMMARY:Open Meeting
+LOCATION:Cobham Village Hall\, Lushington Drive\, Cobham\, Surrey\, KT11 2L
+ U\, Cobham\, KT11 2LU
+DESCRIPTION:Cobham Conservation and Heritage Trust\nOpen Meeting of Cobham 
+ Heritage\, with updates on the Trust's work and local issues including pla
+ nning and heritage. Members and non-members welcome\nCheck details on the 
+ organiser's page before travelling.
+URL:https://www.cobhamheritage.org.uk/about-us/cobham-heritage-open-meeting
+ s
+GEO:51.331;-0.41284
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-1b029a006230@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261217T193000
+DTEND;TZID=Europe/London:20261217T210000
+SUMMARY:Members Christmas Quiz Night
+LOCATION:Hookwood Memorial Hall\, Withey Meadows\, Horley\, RH6 0AZ\, Charl
+ wood\, RH6 0AZ
+DESCRIPTION:Horley Local History Society\nAnnual HLHS Quiz night with nibbl
+ es. Members only\nCheck details on the organiser's page before travelling.
+URL:https://www.horleyhistory.org.uk/event/members-christmas-quiz-night/
+GEO:51.16653;-0.18487
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-b795116b16de@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261217T201500
+DTEND;TZID=Europe/London:20261217T214500
+SUMMARY:Byfleet Heritage meeting
+LOCATION:Byfleet
+DESCRIPTION:Byfleet Heritage Society\nCheck details on the organiser's page
+  before travelling.
+URL:https://www.byfleetheritage.org.uk/diary.htm
+GEO:51.3384;-0.47374
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-61fdc97b8e29@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Category: Events (Primary Sidebar)
+LOCATION:Weybridge
+DESCRIPTION:Weybridge Society\nCheck details on the organiser's page before
+  travelling.
+URL:https://www.weybridgesociety.org.uk/events/treble-clef-choir-christmas-
+ carol-concert/
+GEO:51.37244;-0.45915
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-61b626e1baaa@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261218T140000
+DTEND;TZID=Europe/London:20261218T153000
+SUMMARY:Tea & Talk At Two
+LOCATION:Chertsey
+DESCRIPTION:Chertsey Museum\nCheck details on the organiser's page before t
+ ravelling.
+URL:https://chertseymuseum.org/events.html
+GEO:51.39218;-0.50369
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-a2204edc65a7@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261219T110000
+DTEND;TZID=Europe/London:20261219T123000
+SUMMARY:Young Archaeologists' Club
+LOCATION:The Cedars\, 33 Windsor St\, Chertsey KT16 8AT\, UK\, The Cedars\,
+  33 Windsor St\, Chertsey KT16 8AT\, UK\, Chertsey\, KT16 8AT
+DESCRIPTION:Friends of Chertsey Museum\nHands-on history for 8-16 year-olds
+  Every 3rd Saturday of the month. Join us for a morning or afternoon of fu
+ n learning all about the past. Booking Essential - for bookings on the day
+  please call the museum on 01932 565 764 Young Archaeologists’ Club Dece
+ mber: Christmas Party- Myths\, Mysteries and…\nCheck details on the orga
+ niser's page before travelling.
+URL:https://www.zeffy.com/en-GB/ticketing/young-archaeologists-club
+GEO:51.3935;-0.5055
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-dc65505a25e1@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261219T110000
+DTEND;TZID=Europe/London:20261219T123000
+SUMMARY:Handmade in Farnham: Curator's Tour
+LOCATION:Farnham
+DESCRIPTION:Museum of Farnham\nCheck details on the organiser's page before
+  travelling.
+URL:https://farnhammaltings.com/museum/whats-on
+GEO:51.21498;-0.79895
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-cb7536237f1f@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270201
+SUMMARY:How we Lost America. A New Perspective on American Independence
+LOCATION:Surrey History Centre\, 130 Goldsworth Road\, Woking\, GU21 6ND\, 
+ Woking\, GU21 6ND
+DESCRIPTION:Surrey History Centre\nDisplay by Aurora Metro Arts and Media e
+ xploring American Independence through a British lens\, with Surrey connec
+ tions\nCheck details on the organiser's page before travelling.
+URL:https://www.surreycc.gov.uk/culture-and-leisure/history-centre/events
+GEO:51.31706;-0.56935
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-2054a54424c7@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Good Friday Walk
+LOCATION:Westcott
+DESCRIPTION:Westcott Local History Group\nCheck details on the organiser's 
+ page before travelling.
+URL:https://westcottvillage.com/westcott-history-group/events/
+GEO:51.22553;-0.36597
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-2db872956843@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Return to calendar Print
+LOCATION:Bramley
+DESCRIPTION:Bramley History Society\nCheck details on the organiser's page 
+ before travelling.
+URL:https://www.bramleyhistorysociety.org.uk?cid=mc-print-view&dy=1&href=ht
+ tps%3A%2F%2Fwww.bramleyhistorysociety.org.uk%2Fcalendar%2F&month=12&time=m
+ onth&yr=2026
+GEO:51.19263;-0.55722
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-72b2385b708b@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270104T200000
+DTEND;TZID=Europe/London:20270104T213000
+SUMMARY:Surrey in the Great War (David Rose)
+LOCATION:Online
+DESCRIPTION:Woking History Society\nCheck details on the organiser's page b
+ efore travelling.
+URL:https://wokinghistorysociety.weebly.com/talks.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-87b7be11ad91@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:The Religious Crisis of 1829 (Dr. Nicholas Dixon)
+LOCATION:Oxted
+DESCRIPTION:Oxted and District History Society\nCheck details on the organi
+ ser's page before travelling.
+URL:https://www.oxteddisthistorysociety.com/programme-membership/2026-27
+GEO:51.25805;-0.0038
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-80cc42122749@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Save the date for this fascinating talk by local historian and auth
+ or Stuart Hibberd
+LOCATION:Streatham\, SW16 1HS
+DESCRIPTION:Streatham Society\nCheck details on the organiser's page before
+  travelling.
+URL:https://www.streathamsociety.org.uk/news/crystal-palace-a-sporting-hist
+ ory
+GEO:51.42995;-0.13064
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-22da371db54e@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Orlando Pearson 0n Vivaldi
+LOCATION:Surbiton
+DESCRIPTION:Surbiton and District Historical Society\nCheck details on the 
+ organiser's page before travelling.
+URL:https://surbitonhistoricalsociety.org/programme-2027/
+GEO:51.3933;-0.2987
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-9b86953a5b6e@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270107T193000
+DTEND;TZID=Europe/London:20270107T210000
+SUMMARY:The Commonwealth War Graves Commission and local graves (Graham Gri
+ st)
+LOCATION:Fordbridge Centre\, Ashford\, Spelthorne
+DESCRIPTION:Spelthorne Museum\nTalk by Graham Grist at the Fordbridge Centr
+ e\, Ashford\nCheck details on the organiser's page before travelling.
+URL:https://www.spelthornemuseum.org/events-and-talks
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-2d0aebfad67c@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270108T143000
+DTEND;TZID=Europe/London:20270108T160000
+SUMMARY:Local History Workshop
+LOCATION:Wandle Industrial Museum\, next door to the Vestry Hall\, Mitcham\
+ , Merton
+DESCRIPTION:Merton Historical Society\nFriday afternoon session for members
+  and visitors to share current interests and research\, from 2.30pm to 4.3
+ 0pm\nCheck details on the organiser's page before travelling.
+URL:https://mertonhistoricalsociety.org.uk/about-us/our-activities/
+GEO:51.4139;-0.18365
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-84ff923ccc45@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270109T143000
+DTEND;TZID=Europe/London:20270109T160000
+SUMMARY:The Tooting Tragedy: Surrey Hall cholera outbreak 1849 (William Ell
+ is-Rees)
+LOCATION:SS Peter and Paul RC church hall\, Cranmer Road\, Mitcham\, Surrey
+ \, CR4 4LD\, Mitcham\, CR4 4LD
+DESCRIPTION:Merton Historical Society\nCheck details on the organiser's pag
+ e before travelling.
+URL:https://mertonhistoricalsociety.org.uk/about-us/our-activities/
+GEO:51.39847;-0.16408
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-fa664511bf6c@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Kill or Cure - Medicine in the 19th century (Lady Teviot)
+LOCATION:Lingfield
+DESCRIPTION:RH7 History Group\nCheck details on the organiser's page before
+  travelling.
+URL:https://www.rh7.org/events.htm
+GEO:51.17445;-0.01696
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-92b9a128c1e2@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270111T200000
+DTEND;TZID=Europe/London:20270111T213000
+SUMMARY:The Haverfields of Kew (gardeners to the Royals): talk by Diane Cle
+ ments
+LOCATION:Duke Street Church\, Richmond\, Richmond
+DESCRIPTION:Richmond Local History Society\nCheck details on the organiser'
+ s page before travelling.
+URL:https://www.richmondhistory.org.uk/wordpress/events/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-9382a8810871@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:When the Tube came to Tooting. Conservation matters. Break ground\,
+  break silence (Philip Bradley)
+LOCATION:2 Rookstone Road\, Mitcham\, SW17 9NQ
+DESCRIPTION:Tooting History Group\nCheck details on the organiser's page be
+ fore travelling.
+URL:https://tootinghistory.org.uk/thg_events/
+GEO:51.4248;-0.16548
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-04db069c127d@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270112T170000
+DTEND;TZID=Europe/London:20270112T183000
+SUMMARY:Moving up in Italian – Term 2 – GI 26 170
+LOCATION:The Guildford Institute\, Ward Street\, Guildford\, Surrey\, GU1 4
+ LH\, Guildford\, GU1 4LH
+DESCRIPTION:Guildford Institute\nThis course follows on from Italian for Im
+ provers. Participants will go beyond talking about personal events and bra
+ nch out to describing cultural events and entertainment. You will learn ho
+ w to understand the news and build vocabulary around film and book reviews
+ . You will also read short…\nCheck details on the organiser's page befor
+ e travelling.
+URL:https://www.guildford-institute.org.uk/event/moving-up-in-italian-term-
+ 2-gi-26-170/
+GEO:51.23739;-0.57215
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-2daccd76a284@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270113T190000
+DTEND;TZID=Europe/London:20270113T203000
+SUMMARY:Sir Joseph Bazalgette his story (Stephen Fielding)
+LOCATION:Online
+DESCRIPTION:Wimbledon Society Local History Group\nA Wimbledon Society Talk
+  by Stephen Fielding\, Heritage Projects Manager at Habitats & Heritage\, 
+ on Sir Joseph Bazalgette\, the Great Stink of 1858 and London's sewer syst
+ em\nCheck details on the organiser's page before travelling.
+URL:https://wimbledonsociety.org.uk/whats-on/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-6f71ec70594d@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270113T193000
+DTEND;TZID=Europe/London:20270113T210000
+SUMMARY:Pat Morris - Searching for Caves and Mines in Surrey (More Details)
+LOCATION:Ripley\, GU23 6AF
+DESCRIPTION:Send and Ripley History Society\nCheck details on the organiser
+ 's page before travelling.
+URL:https://www.sendandripleyhistorysociety.co.uk/events
+GEO:51.29928;-0.49411
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-5d758523303d@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270114T100000
+DTEND;TZID=Europe/London:20270114T113000
+SUMMARY:Two Masters Compared: Leonardo da Vinci and Michelangelo - GI 26 22
+ 0
+LOCATION:The Guildford Institute\, Ward Street\, Guildford\, Surrey\, GU1 4
+ LH\, Guildford\, GU1 4LH
+DESCRIPTION:Guildford Institute\nFew figures have shaped the history of art
+  as profoundly as Leonardo da Vinci and Michelangelo. Born in Tuscany duri
+ ng the flourishing culture of the Italian Renaissance\, both transformed t
+ he fields of painting\, sculpture and architecture. This course will explo
+ re their careers\, examine their…\nCheck details on the organiser's page
+  before travelling.
+URL:https://www.guildford-institute.org.uk/event/two-masters-compared-leona
+ rdo-da-vinci-and-michelangelo-gi-25-220/
+GEO:51.23739;-0.57215
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-af3d2455ad22@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270114T193000
+DTEND;TZID=Europe/London:20270114T210000
+SUMMARY:AGM at 7.30pm followed by The Reverend Robert Barbor Wolfe Part II 
+ (Michael Miller)
+LOCATION:Cranleigh Band Room\, Cranleigh
+DESCRIPTION:Cranleigh History Society\nCheck details on the organiser's pag
+ e before travelling.
+URL:https://www.cranleighhistorysociety.co.uk/programme
+GEO:51.14132;-0.49007
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-db997634ebbd@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270115T140000
+DTEND;TZID=Europe/London:20270115T153000
+SUMMARY:Tea & Talk At Two
+LOCATION:Chertsey Museum\, The Cedars\, 33 Windsor Street\, Chertsey\, Surr
+ ey\, KT16 8AT\, Chertsey\, KT16 8AT
+DESCRIPTION:Chertsey Museum\nA short talk over a cuppa about something from
+  the Borough's past. Free\, no booking needed\nCheck details on the organi
+ ser's page before travelling.
+URL:https://chertseymuseum.org/event/tea-talk-at-two-3/
+GEO:51.3935;-0.5055
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-fa2983f435c4@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270118T110000
+DTEND;TZID=Europe/London:20270118T123000
+SUMMARY:Behind the scenes tour at the National Theatre
+LOCATION:Richmond
+DESCRIPTION:Richmond Local History Society\nCheck details on the organiser'
+ s page before travelling.
+URL:https://www.richmondhistory.org.uk/wordpress/events/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-51b6b6435069@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270118T193000
+DTEND;TZID=Europe/London:20270118T210000
+SUMMARY:Heritage Of London Trust (More Details)
+LOCATION:Clapham
+DESCRIPTION:Clapham Society\nCheck details on the organiser's page before t
+ ravelling.
+URL:https://claphamsociety.com/
+GEO:51.4631;-0.13439
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-099d062967cb@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270118T193000
+DTEND;TZID=Europe/London:20270118T210000
+SUMMARY:How did they make those beautiful objects? The manufacture and deco
+ ration of Roman brooches - a joint RSG/Sussex Archaeology and History Zoom
+  talk by Justine Bayley
+LOCATION:Online
+DESCRIPTION:Surrey Archaeological Society\nCheck details on the organiser's
+  page before travelling.
+URL:https://www.surreyarchaeology.org.uk/content/how-did-they-make-those-be
+ autiful-objects-the-manufacture-and-decoration-of-roman-brooches-a
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-127f8845c3fa@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Brooklands – the birthplace of British motor racing (David Nichol
+ son)
+LOCATION:Online
+DESCRIPTION:Dorking Local History Group\nBefore 1909\, there were no purpos
+ e-built automobile racing tracks in the world. Hugh Fortesque Locke King b
+ uilt the first track on his estate at Brooklands\nCheck details on the org
+ aniser's page before travelling.
+URL:https://dlhg.org.uk/current-programme/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-bc25801f19cb@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270119T193000
+DTEND;TZID=Europe/London:20270119T210000
+SUMMARY:SIHG Talk: “Brooklands – the birthplace of British motor racing
+ ” by David Nicholson (Zoom)
+LOCATION:Online
+DESCRIPTION:Surrey Archaeological Society\nCheck details on the organiser's
+  page before travelling.
+URL:https://www.surreyarchaeology.org.uk/content/sihg-talk-%E2%80%9Cbrookla
+ nds-%E2%80%93-the-birthplace-of-british-motor-racing%E2%80%9D-by-david-nic
+ holson-zoom
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-f52e079b2f90@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270120T101500
+DTEND;TZID=Europe/London:20270120T114500
+SUMMARY:Archaeology: An Introduction - Part 2 - GI 26 214
+LOCATION:The Guildford Institute\, Ward Street\, Guildford\, Surrey\, GU1 4
+ LH\, Guildford\, GU1 4LH
+DESCRIPTION:Guildford Institute\n“Archaeology is rubbish.” It may sound
+  surprising\, but archaeology often begins with what people leave behind. 
+ From broken pottery and discarded tools to traces of ancient settlements\,
+  the “rubbish” of the past provides valuable insights into human histo
+ ry. Archaeology: An Introduction is a…\nCheck details on the organiser's
+  page before travelling.
+URL:https://www.guildford-institute.org.uk/event/archaeology-an-introductio
+ n-part-2-gi-26-214/
+GEO:51.23739;-0.57215
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-8bb85bed49d4@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270120T150000
+DTEND;TZID=Europe/London:20270120T163000
+SUMMARY:Debutantes and Taxi Drivers: The London Auxiliary Ambulance Service
+  in the Blitz - T414
+LOCATION:The Guildford Institute\, Ward Street\, Guildford\, Surrey\, GU1 4
+ LH\, Guildford\, GU1 4LH
+DESCRIPTION:Guildford Institute\nWhat was it like to drive an ambulance thr
+ ough the London Blitz? Who joined up and why? The volunteer ambulance serv
+ ice has been called ‘the forgotten service’. Naomi explores the reason
+ s for this and takes a look at the lives of some of the people who joined 
+ up. Naomi is a history writer with a…\nCheck details on the organiser's 
+ page before travelling.
+URL:https://www.guildford-institute.org.uk/event/debutantes-and-taxi-driver
+ s-the-london-auxiliary-ambulance-service-in-the-blitz-t414/
+GEO:51.23739;-0.57215
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-26f35889cd47@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270121T193000
+DTEND;TZID=Europe/London:20270121T210000
+SUMMARY:Three houses and their residents from Harold Road
+LOCATION:66 Westow Street\, Upper Norwood\, SE19 3AF
+DESCRIPTION:Norwood Society\nThe history of three Harold Road houses and th
+ eir residents. Booking £3 via Eventbrite\nCheck details on the organiser'
+ s page before travelling.
+URL:https://norwoodsociety.co.uk/walks-and-talks/harold-road
+GEO:51.41743;-0.08205
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-05bad9c8950d@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270121T200000
+DTEND;TZID=Europe/London:20270121T213000
+SUMMARY:Magical Unreality on the Thames: The Story of the Venetian Fêtes a
+ t Richmond (Andrew George)
+LOCATION:St Mary's Church\, Barnes\, Barnes
+DESCRIPTION:Barnes and Mortlake History Society\nCheck details on the organ
+ iser's page before travelling.
+URL:https://barnes-history.org.uk/lectures/
+GEO:51.47376;-0.24952
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-80cf1d4984e0@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270121T201500
+DTEND;TZID=Europe/London:20270121T214500
+SUMMARY:Byfleet Heritage meeting
+LOCATION:Byfleet
+DESCRIPTION:Byfleet Heritage Society\nCheck details on the organiser's page
+  before travelling.
+URL:https://www.byfleetheritage.org.uk/diary.htm
+GEO:51.3384;-0.47374
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-8b9816c5b3e2@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270122T100000
+DTEND;TZID=Europe/London:20270122T113000
+SUMMARY:The Art of Deception: Espionage in History (also online) - GI 26 17
+ 6 (Bletchley Park)
+LOCATION:The Guildford Institute\, Ward Street\, Guildford\, Surrey\, GU1 4
+ LH\, Guildford\, GU1 4LH
+DESCRIPTION:Guildford Institute\nExplore the hidden world of espionage and 
+ its powerful role in shaping history from antiquity to the Cold War. Uncov
+ ering the spies\, codebreakers\, double agents\, and intelligence networks
+  who influenced wars\, governments\, and global events from the shadows. W
+ e begin with the origins of espionage…\nCheck details on the organiser's
+  page before travelling.
+URL:https://www.guildford-institute.org.uk/event/the-art-of-deception-espio
+ nage-in-history-also-online-gi-26-176/
+GEO:51.23739;-0.57215
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-1a9dac6c5519@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270123T143000
+DTEND;TZID=Europe/London:20270123T160000
+SUMMARY:Great Tangley Manor (Anne Powell-Evans)
+LOCATION:Wonersh Memorial Hall\, Wonersh
+DESCRIPTION:Wonersh History Society\nMeetings will be held in Wonersh Memor
+ ial Hall and guests are welcome. Just turn up and pay at the door (normall
+ y £5)\nCheck details on the organiser's page before travelling.
+URL:https://www.wonershhistory.co.uk/calendar.htm
+GEO:51.19728;-0.54478
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-0fb9021d17ef@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270126T190000
+DTEND;TZID=Europe/London:20270126T203000
+SUMMARY:How Dorking Developed – A Talk (Kathy Atherton)
+LOCATION:Newdigate Village Hall\, Kingsland\, Newdigate\, Newdigate\, RH5 5
+ DA
+DESCRIPTION:Newdigate Local History Society\nCheck details on the organiser
+ 's page before travelling.
+URL:https://nlhs.org.uk/index.php/event/how-dorking-developed-a-talk-by-kat
+ hy-atherton/
+GEO:51.16629;-0.29263
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-5f117599f6c7@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Sanderstead in old postcards. Presented (Roger Packham)
+LOCATION:2 Harestone Valley Road\, Caterham\, CR3 6HY
+DESCRIPTION:Bourne Society\nCheck details on the organiser's page before tr
+ avelling.
+URL:https://bournesoc.org.uk/whats-on/
+GEO:51.28164;-0.07837
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-908ec53eda49@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270127T140000
+DTEND;TZID=Europe/London:20270127T153000
+SUMMARY:Sanderstead in Old Postcards
+LOCATION:All Saints Church Hall\, Sanderstead\, 2A Onslow Gardens\, South C
+ roydon\, England\, CR2 9AB\, United Kingdom\, Sanderstead\, CR2 9AB
+DESCRIPTION:Sanderstead Local History Group\nCheck details on the organiser
+ 's page before travelling.
+URL:https://www.sandersteadlhg.co.uk/meetings/sanderstead-postcards?format=
+ ical
+GEO:51.33544;-0.07457
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e75832e957e4@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270128T193000
+DTEND;TZID=Europe/London:20270128T210000
+SUMMARY:Return of the Skiffle Man!!! (Warren James)
+LOCATION:The United Church of Egham\, High St\, Egham\, Egham-by-Runnymede
+DESCRIPTION:Egham-by-Runnymede Historical Society\nTalk by Warren James in 
+ the society's 2027 talk programme\nCheck details on the organiser's page b
+ efore travelling.
+URL:https://ebrhistsoc.wordpress.com/wp-content/uploads/2026/02/membership-
+ leaflet-2026-2027.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-a2cf93b0afbc@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270128T193000
+DTEND;TZID=Europe/London:20270128T210000
+SUMMARY:The Origin of Surnames\, Placenames and Nicknames
+LOCATION:Hookwood Memorial Hall\, Withey Meadows\, Horley\, RH6 0AZ\, Charl
+ wood\, RH6 0AZ
+DESCRIPTION:Horley Local History Society\nJoin us to hear member Michael Os
+ borne get 2027 off to a flying start with a talk about the way in which fa
+ miliar names have evolved over time. You never know….maybe he will talk 
+ about your surname!\nCheck details on the organiser's page before travelli
+ ng.
+URL:https://www.horleyhistory.org.uk/event/the-origin-of-surnames-placename
+ s-and-nicknames/
+GEO:51.16653;-0.18487
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-a7264fada514@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270128T193000
+DTEND;TZID=Europe/London:20270128T210000
+SUMMARY:Anderton Boat Lift - and it's Belgian Equivalents (Alastair Clark)
+LOCATION:Online
+DESCRIPTION:Surrey Archaeological Society\nCheck details on the organiser's
+  page before travelling.
+URL:https://www.surreyarchaeology.org.uk/events/all/list
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-11347880fb81@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270130T153000
+DTEND;TZID=Europe/London:20270130T170000
+SUMMARY:Perhaps the Finest Street in Europe: the Strand and its heroes thro
+ ugh time (Geoffrey Browell)
+LOCATION:All Saints Church\, East Sheen\, Barnes
+DESCRIPTION:Barnes and Mortlake History Society\nCheck details on the organ
+ iser's page before travelling.
+URL:https://barnes-history.org.uk/lectures/
+GEO:51.47376;-0.24952
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-f76a4c0de14b@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270131T143000
+DTEND;TZID=Europe/London:20270131T160000
+SUMMARY:Meeting including a talk on Artists & Illustrators of Felbridge
+LOCATION:The Studio\, Oaklands\, Lake View Road\, Furnace Wood. RH19 2QE\, 
+ Crawley Down\, RH19 2QE
+DESCRIPTION:Felbridge and District History Group\nTalk on artists and illus
+ trators of Felbridge\nCheck details on the organiser's page before travell
+ ing.
+URL:https://www.felbridge.org.uk/index.php/diary/
+GEO:51.13946;-0.07209
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-7df5c12480c7@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270201T193000
+DTEND;TZID=Europe/London:20270201T210000
+SUMMARY:John Logie Baird and 100 years of Television Magic Lantern (Jon Wel
+ ler)
+LOCATION:Crossways Community Baptist Church\, Junction Rd\, RH4 3HB\, Dorki
+ ng\, RH4 3HB
+DESCRIPTION:Dorking Local History Group\nThere is a Dorking connection to t
+ his talk\nCheck details on the organiser's page before travelling.
+URL:https://dlhg.org.uk/current-programme/
+GEO:51.231;-0.33552
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-971b250343d1@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270201T200000
+DTEND;TZID=Europe/London:20270201T213000
+SUMMARY:Canaletto on the Thames (Nick Pollard)
+LOCATION:Online
+DESCRIPTION:Woking History Society\nCheck details on the organiser's page b
+ efore travelling.
+URL:https://wokinghistorysociety.weebly.com/talks.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-366ba1020535@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:The Maeldune Embrodiary (Clive Husselbury)
+LOCATION:Addlestone
+DESCRIPTION:Addlestone Historical Society\nCheck details on the organiser's
+  page before travelling.
+URL:https://addlestonehistory.org.uk/meetings/
+GEO:51.37068;-0.49292
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-6308e3e32bed@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:George Silver and Shakespeare\; The World of Elizabethan Swordsmans
+ hip (Matthew Bowman)
+LOCATION:Surbiton
+DESCRIPTION:Surbiton and District Historical Society\nCheck details on the 
+ organiser's page before travelling.
+URL:https://surbitonhistoricalsociety.org/programme-2027/
+GEO:51.3933;-0.2987
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e8dd084f9ed8@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270202T193000
+DTEND;TZID=Europe/London:20270202T210000
+SUMMARY:RSG Zoom talk by David Rudling on 'Roman Usurpers and their coins d
+ uring the third and fourth centuries
+LOCATION:Online
+DESCRIPTION:Surrey Archaeological Society\nCheck details on the organiser's
+  page before travelling.
+URL:https://www.surreyarchaeology.org.uk/content/rsg-zoom-talk-by-david-rud
+ ling-on-roman-usurpers-and-their-coins-during-the-third-and-fourth
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ed1a3a3df23f@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270202T200000
+DTEND;TZID=Europe/London:20270202T213000
+SUMMARY:Daniel Defoe's Tour of South East England (Dr. Geoffrey Mead)
+LOCATION:United Reformed Church\, Bluehouse Lane\, Oxted\, Oxted\, RH8 0AA
+DESCRIPTION:Oxted and District History Society\nCheck details on the organi
+ ser's page before travelling.
+URL:https://www.oxteddisthistorysociety.com/programme-membership/2026-27
+GEO:51.26036;-0.00423
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ca828b9e842b@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Landscape History Walks
+LOCATION:2 Harestone Valley Road\, Caterham\, CR3 6HY
+DESCRIPTION:Bourne Society\nCheck details on the organiser's page before tr
+ avelling.
+URL:https://bournesoc.org.uk/whats-on/
+GEO:51.28164;-0.07837
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-348e98b96786@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270203T200000
+DTEND;TZID=Europe/London:20270203T213000
+SUMMARY:Disputed territory: boundary disputes between Banstead and its nort
+ hern neighbours\, including Ewell\, in the 16th-18th Centuries (James Crou
+ ch)
+LOCATION:Ewell Hall\, London Road\, Ewell\, KT17 2AY\, Ewell\, KT17 2AY
+DESCRIPTION:Epsom and Ewell History and Archaeology Society\nCheck details 
+ on the organiser's page before travelling.
+URL:https://www.epsomewellhistory.org.uk/eehastalks
+GEO:51.35218;-0.24961
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-2c3e77d2d9e9@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270204T193000
+DTEND;TZID=Europe/London:20270204T210000
+SUMMARY:SIHG Talk: "WW1 - Fighters and their Aces" by Richard Rumble (Zoom)
+LOCATION:Online
+DESCRIPTION:Surrey Archaeological Society\nCheck details on the organiser's
+  page before travelling.
+URL:https://www.surreyarchaeology.org.uk/content/sihg-talk-ww1-fighters-and
+ -their-aces-by-richard-rumble-zoom
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-9727235dcc1f@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270205T140000
+DTEND;TZID=Europe/London:20270205T153000
+SUMMARY:Fun With Fabric 2027
+LOCATION:Chertsey Museum\, The Cedars\, 33 Windsor St\, Chertsey KT16 8AT\,
+  UK\, Chertsey Museum\, The Cedars\, 33 Windsor St\, Chertsey KT16 8AT\, U
+ K\, Chertsey\, KT16 8AT
+DESCRIPTION:Friends of Chertsey Museum\nIf you are crafty and want to learn
+  new skills\, or just brush up on your technique then come along to Fun wi
+ th Fabric!These tutor-led sessions offer a relaxed environment for adults 
+ to have fun with fabric in good company and with refreshments! Learn how t
+ o quilt or weave\, embroider or stencil –…\nCheck details on the organ
+ iser's page before travelling.
+URL:https://www.zeffy.com/en-GB/ticketing/fun-with-fabric--2027
+GEO:51.3935;-0.5055
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-10c3aa46988e@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:16th century playing (Steven White of MOLA)
+LOCATION:Carshalton
+DESCRIPTION:Carshalton and District History and Archaeology Society\nCheck 
+ details on the organiser's page before travelling.
+URL:https://www.cadhas.org.uk/app/download/5818296483/News+2026+Summer.pdf
+GEO:51.3655;-0.16004
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-460d6d93c933@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270206T143000
+DTEND;TZID=Europe/London:20270206T160000
+SUMMARY:The Carews of Beddington\, a failing Dynasty (John Phillips)
+LOCATION:Carshalton
+DESCRIPTION:Carshalton and District History and Archaeology Society\nA tale
+  of over ambition\, ill luck\, idleness and debauchery\nCheck details on t
+ he organiser's page before travelling.
+URL:https://www.cadhas.org.uk/app/download/5818419133/News+2026+Autumn+%282
+ %29.pdf
+GEO:51.3655;-0.16004
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-795b41f23e85@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Central London
+LOCATION:Richmond
+DESCRIPTION:Richmond Local History Society\nCheck details on the organiser'
+ s page before travelling.
+URL:https://www.richmondhistory.org.uk/wordpress/events/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-0c8c27472c81@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270208T110000
+DTEND;TZID=Europe/London:20270208T123000
+SUMMARY:Albury Park and Mansion
+LOCATION:Albury
+DESCRIPTION:Albury History Society\nCheck details on the organiser's page b
+ efore travelling.
+URL:https://alburyhistory.org.uk/
+GEO:51.21882;-0.49699
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-25f3ccc8e611@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270208T193000
+DTEND;TZID=Europe/London:20270208T210000
+SUMMARY:Sustainability in the Hospitality Sector
+LOCATION:Clapham
+DESCRIPTION:Clapham Society\nCheck details on the organiser's page before t
+ ravelling.
+URL:https://claphamsociety.com/events/
+GEO:51.4631;-0.13439
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-1c3238a60cda@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270208T200000
+DTEND;TZID=Europe/London:20270208T213000
+SUMMARY:The Nicholls family and the Gentleman's Magazine: talk by Julian Po
+ oley
+LOCATION:Duke Street Church\, Richmond\, Richmond
+DESCRIPTION:Richmond Local History Society\nCheck details on the organiser'
+ s page before travelling.
+URL:https://www.richmondhistory.org.uk/wordpress/events/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-83bca85a5723@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270210T193000
+DTEND;TZID=Europe/London:20270210T210000
+SUMMARY:Alice Naylor - Kenwood Appliances (More Details)
+LOCATION:Ripley\, GU23 6AF
+DESCRIPTION:Send and Ripley History Society\nCheck details on the organiser
+ 's page before travelling.
+URL:https://www.sendandripleyhistorysociety.co.uk/events
+GEO:51.29928;-0.49411
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-01a5fe974ce4@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270211T201500
+DTEND;TZID=Europe/London:20270211T214500
+SUMMARY:JOSEPH SPENCE - the Grand Tour and the five fine Surrey Gardens
+LOCATION:Byfleet
+DESCRIPTION:Byfleet Heritage Society\nCheck details on the organiser's page
+  before travelling.
+URL:https://www.byfleetheritage.org.uk/diary.htm
+GEO:51.3384;-0.47374
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-10bfdc1f154d@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270213T143000
+DTEND;TZID=Europe/London:20270213T160000
+SUMMARY:Ecological heritage of Mitcham Common (Roger Morris)
+LOCATION:SS Peter and Paul RC church hall\, Cranmer Road\, Mitcham\, Surrey
+ \, CR4 4LD\, Mitcham\, CR4 4LD
+DESCRIPTION:Merton Historical Society\nCheck details on the organiser's pag
+ e before travelling.
+URL:https://mertonhistoricalsociety.org.uk/about-us/our-activities/
+GEO:51.39847;-0.16408
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e2786a565087@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:The History of Tanners Hatch Youth Hostel (Nicole Lazarus)
+LOCATION:Online
+DESCRIPTION:Dorking Local History Group\nThe story of Tanners Hatch on Ranm
+ ore Common and the community enterprise planning its future\nCheck details
+  on the organiser's page before travelling.
+URL:https://dlhg.org.uk/current-programme/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-949ee83f089d@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270216T200000
+DTEND;TZID=Europe/London:20270216T213000
+SUMMARY:The British Way of War (Prof. Andrew Lambert)
+LOCATION:United Reformed Church\, Bluehouse Lane\, Oxted\, Oxted\, RH8 0AA
+DESCRIPTION:Oxted and District History Society\nCheck details on the organi
+ ser's page before travelling.
+URL:https://www.oxteddisthistorysociety.com/programme-membership/2026-27
+GEO:51.26036;-0.00423
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-907c153e7835@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270218T193000
+DTEND;TZID=Europe/London:20270218T210000
+SUMMARY:Writers in Whites (Dr Ollie Richards)
+LOCATION:66 Westow Street\, Upper Norwood\, SE19 3AF
+DESCRIPTION:Norwood Society\nNorwood's role in the story of cricket-playing
+  writers\, 1880s to 1960s. Booking £3 via Eventbrite\nCheck details on th
+ e organiser's page before travelling.
+URL:https://norwoodsociety.co.uk/walks-and-talks/writers-in-whites
+GEO:51.41743;-0.08205
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-c949624bfa40@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270218T193000
+DTEND;TZID=Europe/London:20270218T210000
+SUMMARY:SIHG Talk: "What is Industrial Archaeology?" by Jo Alexander Jones 
+ (Zoom)
+LOCATION:Online
+DESCRIPTION:Surrey Archaeological Society\nCheck details on the organiser's
+  page before travelling.
+URL:https://www.surreyarchaeology.org.uk/content/sihg-talk-what-is-industri
+ al-archaeology-by-jo-alexander-jones-zoom
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-1c60e0899e7e@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270218T200000
+DTEND;TZID=Europe/London:20270218T213000
+SUMMARY:The Folklore and Traditions of the Tidal Thames (Mark Lewis)
+LOCATION:St Mary's Church\, Barnes\, Barnes
+DESCRIPTION:Barnes and Mortlake History Society\nCheck details on the organ
+ iser's page before travelling.
+URL:https://barnes-history.org.uk/lectures/
+GEO:51.47376;-0.24952
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d2934a5d2bc6@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270218T201500
+DTEND;TZID=Europe/London:20270218T214500
+SUMMARY:Byfleet Heritage meeting
+LOCATION:Byfleet
+DESCRIPTION:Byfleet Heritage Society\nCheck details on the organiser's page
+  before travelling.
+URL:https://www.byfleetheritage.org.uk/diary.htm
+GEO:51.3384;-0.47374
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ee5dc7fdf48c@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270219T140000
+DTEND;TZID=Europe/London:20270219T153000
+SUMMARY:Tea & Talk At Two
+LOCATION:Chertsey
+DESCRIPTION:Chertsey Museum\nCheck details on the organiser's page before t
+ ravelling.
+URL:https://chertseymuseum.org/events.html
+GEO:51.39218;-0.50369
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-adb4f86113ee@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270220T110000
+DTEND;TZID=Europe/London:20270220T123000
+SUMMARY:Handmade in Farnham: Curator's Tour
+LOCATION:Farnham
+DESCRIPTION:Museum of Farnham\nCheck details on the organiser's page before
+  travelling.
+URL:https://farnhammaltings.com/museum/whats-on
+GEO:51.21498;-0.79895
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-0f44b0d78185@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270224T100000
+DTEND;TZID=Europe/London:20270224T113000
+SUMMARY:Coach Day Tours (Joyce Hoad)
+LOCATION:2 Harestone Valley Road\, Caterham\, CR3 6HY
+DESCRIPTION:Bourne Society\nCheck details on the organiser's page before tr
+ avelling.
+URL:https://bournesoc.org.uk/whats-on/
+GEO:51.28164;-0.07837
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ad47878f2b64@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270224T140000
+DTEND;TZID=Europe/London:20270224T153000
+SUMMARY:Sir Walter Raleighâ€™s Local Connections
+LOCATION:All Saints Church Hall\, Sanderstead\, 2A Onslow Gardens\, South C
+ roydon\, England\, CR2 9AB\, United Kingdom\, Sanderstead\, CR2 9AB
+DESCRIPTION:Sanderstead Local History Group\nCheck details on the organiser
+ 's page before travelling.
+URL:https://www.sandersteadlhg.co.uk/meetings/walter-raleigh?format=ical
+GEO:51.33544;-0.07457
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-9bc3ed76116b@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270224T173000
+DTEND;TZID=Europe/London:20270224T190000
+SUMMARY:Irregular communication with the boys"\, absconding and arson. Girl
+ s' voices in Surrey's nineteenth century educational institutions (Dr Cath
+ erine Freeman)
+LOCATION:Online
+DESCRIPTION:Surrey History Centre\nExplores girls' actions and voices in ni
+ neteenth-century Surrey institutions using Surrey History Centre and other
+  archives. Tickets £6\nCheck details on the organiser's page before trave
+ lling.
+URL:https://www.surreycc.gov.uk/culture-and-leisure/history-centre/events
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-c2944827a84e@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270225T193000
+DTEND;TZID=Europe/London:20270225T210000
+SUMMARY:The Thames Tunnel: Eighth Wonder of the World!!! (Robert Hulse FRSA
+ )
+LOCATION:The United Church of Egham\, High St\, Egham\, Egham\, TW20 9EX
+DESCRIPTION:Egham-by-Runnymede Historical Society\nTalk by Robert Hulse FRS
+ A in the society's 2027 talk programme\nCheck details on the organiser's p
+ age before travelling.
+URL:https://ebrhistsoc.wordpress.com/wp-content/uploads/2026/02/membership-
+ leaflet-2026-2027.pdf
+GEO:51.43215;-0.54686
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-93d306089082@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270225T193000
+DTEND;TZID=Europe/London:20270225T210000
+SUMMARY:A Box from Grandma's Attic Part 3 (Henry Pelham)
+LOCATION:Hookwood Memorial Hall\, Withey Meadows\, Horley\, RH6 0AZ\, Charl
+ wood\, RH6 0AZ
+DESCRIPTION:Horley Local History Society\nJoin us to hear our member\, Henr
+ y Pelham tell us more fascinating tales from family history\nCheck details
+  on the organiser's page before travelling.
+URL:https://www.horleyhistory.org.uk/event/a-box-from-grandmas-attic-part-3
+ /
+GEO:51.16653;-0.18487
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-465438bc20c3@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:2026 Talk Programme (Sir Richard Burbidge)
+LOCATION:High Street\, Egham\, TW20 9EX
+DESCRIPTION:Egham-by-Runnymede Historical Society\nCheck details on the org
+ aniser's page before travelling.
+URL:https://ebrhistsoc.wordpress.com/wp-content/uploads/2026/11/membership-
+ leaflet-2026-2027a.pdf
+GEO:51.43215;-0.54686
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-3fc6770be9a1@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270226T200000
+DTEND;TZID=Europe/London:20270226T213000
+SUMMARY:Merton Priory as a Centre of Learning
+LOCATION:Online
+DESCRIPTION:Wandsworth Historical Society\nOnline talk via Zoom. Request a 
+ link via the society's page\nCheck details on the organiser's page before 
+ travelling.
+URL:https://wandsworthhistory.org.uk/talks/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-0733a6ac2f8f@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270301T193000
+DTEND;TZID=Europe/London:20270301T210000
+SUMMARY:A Romany Lifestyle in Surrey (David Rose & Geoff Burch)
+LOCATION:Crossways Community Baptist Church\, Junction Rd\, RH4 3HB\, Dorki
+ ng\, RH4 3HB
+DESCRIPTION:Dorking Local History Group\nGypsies\, travellers and itinerant
+  workers in Surrey\, with vintage pictures from David's collection and fam
+ ily details from Geoff\nCheck details on the organiser's page before trave
+ lling.
+URL:https://dlhg.org.uk/current-programme/
+GEO:51.231;-0.33552
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-a2351147aa6e@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270301T200000
+DTEND;TZID=Europe/London:20270301T213000
+SUMMARY:Misdemeanours and Misdoings (Judy Hill)
+LOCATION:Online
+DESCRIPTION:Woking History Society\nCheck details on the organiser's page b
+ efore travelling.
+URL:https://wokinghistorysociety.weebly.com/talks.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-8f9a92d356b9@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:History of the Internet (Shash Patel)
+LOCATION:Addlestone
+DESCRIPTION:Addlestone Historical Society\nCheck details on the organiser's
+  page before travelling.
+URL:https://addlestonehistory.org.uk/meetings/
+GEO:51.37068;-0.49292
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-de36d6810d3c@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:AGM followed by a talk by Trevor Strong on P.L.U.T.O
+LOCATION:Surbiton
+DESCRIPTION:Surbiton and District Historical Society\nCheck details on the 
+ organiser's page before travelling.
+URL:https://surbitonhistoricalsociety.org/programme-2027/
+GEO:51.3933;-0.2987
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-bd4c397feb75@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270302T193000
+DTEND;TZID=Europe/London:20270302T210000
+SUMMARY:RSG Zoom talk by Dr. Jessica Venner on Roman gardens (title to be c
+ onfirmed)
+LOCATION:Online
+DESCRIPTION:Surrey Archaeological Society\nCheck details on the organiser's
+  page before travelling.
+URL:https://www.surreyarchaeology.org.uk/content/rsg-zoom-talk-by-dr-jessic
+ a-venner-on-roman-gardens-title-to-be-confirmed
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-99385f877af0@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270302T200000
+DTEND;TZID=Europe/London:20270302T213000
+SUMMARY:Medieval Wonders of Westminster Abbey (Dr. Maria Grasso)
+LOCATION:United Reformed Church\, Bluehouse Lane\, Oxted\, Oxted\, RH8 0AA
+DESCRIPTION:Oxted and District History Society\nCheck details on the organi
+ ser's page before travelling.
+URL:https://www.oxteddisthistorysociety.com/programme-membership/2026-27
+GEO:51.26036;-0.00423
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-c2c904c4808d@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270303T200000
+DTEND;TZID=Europe/London:20270303T213000
+SUMMARY:A Career in Ruins (Jon Cotton)
+LOCATION:Ewell Hall\, London Road\, Ewell\, KT17 2AY\, Ewell\, KT17 2AY
+DESCRIPTION:Epsom and Ewell History and Archaeology Society\nAGM and talk b
+ y EEHAS President\, Jon Cotton\, 'A Career in Ruins'\nCheck details on the
+  organiser's page before travelling.
+URL:https://www.epsomewellhistory.org.uk/eehastalks
+GEO:51.35218;-0.24961
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-23a24452da8c@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:A History of Cadiz. A talk (Brenda Allen)
+LOCATION:Carshalton
+DESCRIPTION:Carshalton and District History and Archaeology Society\nCheck 
+ details on the organiser's page before travelling.
+URL:https://www.cadhas.org.uk/app/download/5818296483/News+2026+Summer.pdf
+GEO:51.3655;-0.16004
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-13013e7da202@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Annual General Meeting together with a review of the Societies ac
+LOCATION:Carshalton
+DESCRIPTION:Carshalton and District History and Archaeology Society\nCheck 
+ details on the organiser's page before travelling.
+URL:https://www.cadhas.org.uk/app/download/5818419133/News+2026+Autumn+%282
+ %29.pdf
+GEO:51.3655;-0.16004
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-5ff0438d872f@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270306T140000
+DTEND;TZID=Europe/London:20270306T153000
+SUMMARY:Milk on the Rails (Matthew Pinto)
+LOCATION:Fareham\, South Western Circle
+DESCRIPTION:South Western Circle\nTalk on milk on the rails\, at the Fareha
+ m meeting of the South Western Circle\nCheck details on the organiser's pa
+ ge before travelling.
+URL:https://www.lswr.org/index.php/fareham
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ae5daae6c5a3@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270308T200000
+DTEND;TZID=Europe/London:20270308T213000
+SUMMARY:Queens at War - talk by Alison Weir
+LOCATION:Duke Street Church\, Richmond\, Richmond
+DESCRIPTION:Richmond Local History Society\nCheck details on the organiser'
+ s page before travelling.
+URL:https://www.richmondhistory.org.uk/wordpress/events/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-dcb984bf68c7@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Tooting pubs in the 20th century. Speaker (Karen Ellis-Rees)
+LOCATION:2 Rookstone Road\, Mitcham\, SW17 9NQ
+DESCRIPTION:Tooting History Group\nCheck details on the organiser's page be
+ fore travelling.
+URL:https://tootinghistory.org.uk/thg_events/
+GEO:51.4248;-0.16548
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-38eb55844225@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:E H Shepard
+LOCATION:Cranleigh
+DESCRIPTION:Cranleigh History Society\nCheck details on the organiser's pag
+ e before travelling.
+URL:https://www.cranleighhistorysociety.co.uk/programme
+GEO:51.14132;-0.49007
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-1a1956800593@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270311T140000
+DTEND;TZID=Europe/London:20270311T153000
+SUMMARY:SIHG Talk: "Energy in the United Kingdom from the Late 1800s to Tod
+ ay" (Leatherhead)
+DESCRIPTION:Surrey Archaeological Society\nCheck details on the organiser's
+  page before travelling.
+URL:https://www.surreyarchaeology.org.uk/content/sihg-talk-energy-in-the-un
+ ited-kingdom-from-the-late-1800s-to-today-leatherhead
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-f9ca072389c3@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270311T200000
+DTEND;TZID=Europe/London:20270311T213000
+SUMMARY:Homes under the Hammer - Blechingley 1835 (David Martin)
+LOCATION:Blechingley Village Hall\, behind Lawrences the antiques dealer\, 
+ in the High Street\, Bletchingley\, RH1 4PA
+DESCRIPTION:Bletchingley Conservation and Historical Society\nCheck details
+  on the organiser's page before travelling.
+URL:https://www.bletchingleyhistory.org.uk/Whats-On/
+GEO:51.24083;-0.10149
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-05d082a1c0b7@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270313T143000
+DTEND;TZID=Europe/London:20270313T160000
+SUMMARY:An audience with Florence Nightingale (John Drewry)
+LOCATION:SS Peter and Paul RC church hall\, Cranmer Road\, Mitcham\, Surrey
+ \, CR4 4LD\, Mitcham\, CR4 4LD
+DESCRIPTION:Merton Historical Society\nCheck details on the organiser's pag
+ e before travelling.
+URL:https://mertonhistoricalsociety.org.uk/about-us/our-activities/
+GEO:51.39847;-0.16408
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d5e927110690@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:A Romany Lifestyle in Surrey” by David Rose & Geoff Burch (Sue Fl
+ ipping)
+LOCATION:Dorking
+DESCRIPTION:Dorking Local History Group\nCheck details on the organiser's p
+ age before travelling.
+URL:https://dlhg.org.uk/current-programme/
+GEO:51.23284;-0.32986
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-f9e65e5797cb@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270316T200000
+DTEND;TZID=Europe/London:20270316T213000
+SUMMARY:AGM and Short Talk (to be announced)
+LOCATION:United Reformed Church\, Bluehouse Lane\, Oxted\, Oxted\, RH8 0AA
+DESCRIPTION:Oxted and District History Society\nCheck details on the organi
+ ser's page before travelling.
+URL:https://www.oxteddisthistorysociety.com/programme-membership/2026-27
+GEO:51.26036;-0.00423
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-1f2f7ff09ec5@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270318T193000
+DTEND;TZID=Europe/London:20270318T210000
+SUMMARY:AGM: The talk will be followed by the Norwood Society AGM
+LOCATION:66 Westow Street\, Upper Norwood\, SE19 3AF
+DESCRIPTION:Norwood Society\nCheck details on the organiser's page before t
+ ravelling.
+URL:https://norwoodsociety.co.uk/walks-and-talks
+GEO:51.41743;-0.08205
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-3e46581f8cc6@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270318T200000
+DTEND;TZID=Europe/London:20270318T213000
+SUMMARY:The History of St. Osmund's Church Barnes (Robert Murray)
+LOCATION:All Saints Church\, East Sheen\, Barnes
+DESCRIPTION:Barnes and Mortlake History Society\nCheck details on the organ
+ iser's page before travelling.
+URL:https://barnes-history.org.uk/lectures/
+GEO:51.47376;-0.24952
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-eae60e1783fa@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270319T140000
+DTEND;TZID=Europe/London:20270319T153000
+SUMMARY:Tea & Talk At Two
+LOCATION:Chertsey
+DESCRIPTION:Chertsey Museum\nCheck details on the organiser's page before t
+ ravelling.
+URL:https://chertseymuseum.org/events.html
+GEO:51.39218;-0.50369
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-5901451270bb@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Surrey Heritage Showcase
+LOCATION:Redhill Library\, Caterham
+DESCRIPTION:East Surrey Museum\nCheck details on the organiser's page befor
+ e travelling.
+URL:https://eastsurreymuseum.com/talks-and-events/
+GEO:51.28191;-0.07879
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-92c77a465b77@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270320T143000
+DTEND;TZID=Europe/London:20270320T160000
+SUMMARY:Alan Turing and Guildford (Paul Backhouse)
+LOCATION:Wonersh Memorial Hall\, Wonersh
+DESCRIPTION:Wonersh History Society\nMeetings will be held in Wonersh Memor
+ ial Hall and guests are welcome. Just turn up and pay at the door (normall
+ y £5)\nCheck details on the organiser's page before travelling.
+URL:https://www.wonershhistory.co.uk/calendar.htm
+GEO:51.19728;-0.54478
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-fa06f9daf07d@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270321T143000
+DTEND;TZID=Europe/London:20270321T160000
+SUMMARY:Meeting including a talk on 'The Guest House'\, Lingfield
+LOCATION:The Studio\, Oaklands\, Lake View Road\, Furnace Wood. RH19 2QE\, 
+ Crawley Down\, RH19 2QE
+DESCRIPTION:Felbridge and District History Group\nTalk on 'The Guest House'
+ \, Lingfield\nCheck details on the organiser's page before travelling.
+URL:https://www.felbridge.org.uk/index.php/diary/
+GEO:51.13946;-0.07209
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ea7e5df4e501@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270322T193000
+DTEND;TZID=Europe/London:20270322T210000
+SUMMARY:The space between\, reinterpreting relief-patterns on Roman daub an
+ d tiles (Han Li\, FSA (MOLA))
+LOCATION:Online
+DESCRIPTION:Surrey Archaeological Society\nA joint RSG/SA&H online lecture\
+ nCheck details on the organiser's page before travelling.
+URL:https://www.surreyarchaeology.org.uk/content/the-space-between-reinterp
+ reting-relief-patterns-on-roman-daub-and-tiles-han-li-fsa-mola-a
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-544338d7753e@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:Followed by the Egham-by-Runnymede Historical Society AGM for Membe
+ rs only
+LOCATION:High Street\, Egham\, TW20 9EX
+DESCRIPTION:Egham-by-Runnymede Historical Society\nCheck details on the org
+ aniser's page before travelling.
+URL:https://ebrhistsoc.wordpress.com/events/
+GEO:51.43215;-0.54686
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-78fea6bcc9c7@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:Molesey Local History Society Exhibition celebrating 15 years
+LOCATION:Molesey
+DESCRIPTION:Molesey Local History Society\nCheck details on the organiser's
+  page before travelling.
+URL:https://moleseyhistorysociety.org/mlhs/past-events/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e6760a2590d9@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270325T140000
+DTEND;TZID=Europe/London:20270325T153000
+SUMMARY:SIHG Talk: "The Wey and Arun Canal by Alan Johnson" (GUILDFORD)
+DESCRIPTION:Surrey Archaeological Society\nCheck details on the organiser's
+  page before travelling.
+URL:https://www.surreyarchaeology.org.uk/content/sihg-talk-the-wey-and-arun
+ -canal-by-alan-johnson-guildford
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-cc5a4d2fb5da@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270325T193000
+DTEND;TZID=Europe/London:20270325T210000
+SUMMARY:Gently Flows the River Thames (Margaret Harnden)
+LOCATION:The United Church of Egham\, High St\, Egham\, Egham-by-Runnymede
+DESCRIPTION:Egham-by-Runnymede Historical Society\n30 minute talk by Margar
+ et Harnden\, open to all\, followed by the AGM (members only)\nCheck detai
+ ls on the organiser's page before travelling.
+URL:https://ebrhistsoc.wordpress.com/wp-content/uploads/2026/02/membership-
+ leaflet-2026-2027.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e33f94ca087a@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270325T193000
+DTEND;TZID=Europe/London:20270325T210000
+SUMMARY:The History of VAD Nursing in WW1
+LOCATION:Hookwood Memorial Hall\, Withey Meadows\, Horley\, RH6 0AZ\, Charl
+ wood\, RH6 0AZ
+DESCRIPTION:Horley Local History Society\nJoin us for an evening which will
+  be a first for HLHS. John Drewry will narate a dramatised presentation of
+  the challenges of front line nursing during the horrors of the trenches i
+ n WW1. This evening will conclude with a cash collection on behalf of the 
+ Nursing Memorial Appeal at the Naval and…\nCheck details on the organise
+ r's page before travelling.
+URL:https://www.horleyhistory.org.uk/event/the-history-of-vad-nursing-in-ww
+ 1/
+GEO:51.16653;-0.18487
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-f333736622e4@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:History of Tea (30 minute (Emma Warren)
+LOCATION:High Street\, Egham\, TW20 9EX
+DESCRIPTION:Egham-by-Runnymede Historical Society\nCheck details on the org
+ aniser's page before travelling.
+URL:https://ebrhistsoc.wordpress.com/wp-content/uploads/2026/11/membership-
+ leaflet-2026-2027a.pdf
+GEO:51.43215;-0.54686
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-eabf3385aafe@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270331T130000
+DTEND;TZID=Europe/London:20270331T143000
+SUMMARY:Hamsey Green Airfield
+LOCATION:All Saints Church Hall\, Sanderstead\, 2A Onslow Gardens\, South C
+ roydon\, England\, CR2 9AB\, United Kingdom\, Sanderstead\, CR2 9AB
+DESCRIPTION:Sanderstead Local History Group\nCheck details on the organiser
+ 's page before travelling.
+URL:https://www.sandersteadlhg.co.uk/meetings/hga-gardner?format=ical
+GEO:51.33544;-0.07457
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-c62100d6e4f3@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Complete this form (clear print\, please)
+LOCATION:Thorpe\, TW20 8UD
+DESCRIPTION:Egham-by-Runnymede Historical Society\nCheck details on the org
+ aniser's page before travelling.
+URL:https://ebrhistsoc.wordpress.com/wp-content/uploads/2026/11/membership-
+ leaflet-2026-2027a.pdf
+GEO:51.40731;-0.53535
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-1e70a8f53afb@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Yours sincerely\, Richard Williams on behalf of the EbRHS Committee
+LOCATION:High Street\, Egham\, TW20 9EX
+DESCRIPTION:Egham-by-Runnymede Historical Society\nCheck details on the org
+ aniser's page before travelling.
+URL:https://ebrhistsoc.wordpress.com/
+GEO:51.43215;-0.54686
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-fc804c234e0c@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270402T143000
+DTEND;TZID=Europe/London:20270402T160000
+SUMMARY:Reports of our Workshops appear in our quarterly Bulletins
+LOCATION:Merton
+DESCRIPTION:Merton Historical Society\nCheck details on the organiser's pag
+ e before travelling.
+URL:https://mertonhistoricalsociety.org.uk/about-us/our-activities/
+GEO:51.4139;-0.18365
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-59e4525eadd7@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270403T143000
+DTEND;TZID=Europe/London:20270403T160000
+SUMMARY:A History of Cadiz (Brenda Allen)
+LOCATION:Carshalton
+DESCRIPTION:Carshalton and District History and Archaeology Society\nA hist
+ ory of Cadiz\, the oldest continuously occupied city in the Iberian penins
+ ula\, from Phoenician foundation to its role as a Spanish port\nCheck deta
+ ils on the organiser's page before travelling.
+URL:https://www.cadhas.org.uk/app/download/5818419133/News+2026+Autumn+%282
+ %29.pdf
+GEO:51.3655;-0.16004
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-a8aff40e1507@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:More details to follow (Lorraine Spindler)
+LOCATION:Dorking
+DESCRIPTION:Dorking Local History Group\nCheck details on the organiser's p
+ age before travelling.
+URL:https://dlhg.org.uk/current-programme/
+GEO:51.23284;-0.32986
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-f2c8512a1b5e@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270405T200000
+DTEND;TZID=Europe/London:20270405T213000
+SUMMARY:A disappearing landscape: the heathlands of the Surrey\, Berkshire 
+ and Hampshire Borders 1800-1914 (Alan Crosby)
+LOCATION:St Mary of Bethany Church\, Woking\, GU22 7UH\, Mount Hermon\, GU2
+ 2 7UH
+DESCRIPTION:Woking History Society\nCheck details on the organiser's page b
+ efore travelling.
+URL:https://wokinghistorysociety.weebly.com/talks.html
+GEO:51.31139;-0.56752
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-bba366f98f66@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:Short Talks by Society Members (Various Speakers)
+LOCATION:Addlestone
+DESCRIPTION:Addlestone Historical Society\nCheck details on the organiser's
+  page before travelling.
+URL:https://addlestonehistory.org.uk/meetings/
+GEO:51.37068;-0.49292
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-2140cb5e7d2e@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270407T140000
+DTEND;TZID=Europe/London:20270407T153000
+SUMMARY:2PM TBC (Graham Dixon)
+LOCATION:Dorking
+DESCRIPTION:Dorking Local History Group\nCheck details on the organiser's p
+ age before travelling.
+URL:https://dlhg.org.uk/current-programme/
+GEO:51.23284;-0.32986
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-77c5bed065e2@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270407T200000
+DTEND;TZID=Europe/London:20270407T213000
+SUMMARY:A Taste for Tea (Michael Dunk)
+LOCATION:Ewell Hall\, London Road\, Ewell\, KT17 2AY\, Ewell\, KT17 2AY
+DESCRIPTION:Epsom and Ewell History and Archaeology Society\nCheck details 
+ on the organiser's page before travelling.
+URL:https://www.epsomewellhistory.org.uk/eehastalks
+GEO:51.35218;-0.24961
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-f31a69d507ab@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:H G Wells
+LOCATION:Cranleigh
+DESCRIPTION:Cranleigh History Society\nCheck details on the organiser's pag
+ e before travelling.
+URL:https://www.cranleighhistorysociety.co.uk/programme
+GEO:51.14132;-0.49007
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-3ec141c466b5@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270408T140000
+DTEND;TZID=Europe/London:20270408T153000
+SUMMARY:SIHG Event: "The Life and Works of Humphry Davy" by Michelle Howes 
+ (Leatherhead)
+DESCRIPTION:Surrey Archaeological Society\nCheck details on the organiser's
+  page before travelling.
+URL:https://www.surreyarchaeology.org.uk/content/sihg-event-the-life-and-wo
+ rks-of-humphry-davy-by-michelle-howes-leatherhead
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-7fcf78111d9a@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270408T200000
+DTEND;TZID=Europe/London:20270408T213000
+SUMMARY:Mudlarking on the Thames (Alan Robson)
+LOCATION:Blechingley Village Hall\, behind Lawrences the antiques dealer\, 
+ in the High Street\, Bletchingley\, RH1 4PA
+DESCRIPTION:Bletchingley Conservation and Historical Society\nCheck details
+  on the organiser's page before travelling.
+URL:https://www.bletchingleyhistory.org.uk/Whats-On/
+GEO:51.24083;-0.10149
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-3a20b0640e57@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270408T201500
+DTEND;TZID=Europe/London:20270408T214500
+SUMMARY:The story of Woking Palace and the recent achaeological digs that
+LOCATION:Byfleet
+DESCRIPTION:Byfleet Heritage Society\nCheck details on the organiser's page
+  before travelling.
+URL:https://www.byfleetheritage.org.uk/diary.htm
+GEO:51.3384;-0.47374
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-9848c4aa0b50@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270410T143000
+DTEND;TZID=Europe/London:20270410T160000
+SUMMARY:Researching for Novels on Dorcas Lackington\, of Spring House\, Mer
+ ton (Jane Davis)
+LOCATION:SS Peter and Paul RC church hall\, Cranmer Road\, Mitcham\, Surrey
+ \, CR4 4LD\, Mitcham\, CR4 4LD
+DESCRIPTION:Merton Historical Society\nCheck details on the organiser's pag
+ e before travelling.
+URL:https://mertonhistoricalsociety.org.uk/about-us/our-activities/
+GEO:51.39847;-0.16408
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-0934c6e94705@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270412T200000
+DTEND;TZID=Europe/London:20270412T213000
+SUMMARY:England's Bears: The blood and glory of the House of Warwick and th
+ eir links to Richmond. Talk by Aaron Manning
+LOCATION:Duke Street Church\, Richmond\, Richmond
+DESCRIPTION:Richmond Local History Society\nCheck details on the organiser'
+ s page before travelling.
+URL:https://www.richmondhistory.org.uk/wordpress/events/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-12e40d284ba9@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270413T193000
+DTEND;TZID=Europe/London:20270413T210000
+SUMMARY:The legacy of the London County Council in Tooting. Speaker (Dr Ros
+ amund West)
+LOCATION:Mitcham\, SW17 9NQ
+DESCRIPTION:Tooting History Group\nCheck details on the organiser's page be
+ fore travelling.
+URL:https://tootinghistory.org.uk/thg_events/
+GEO:51.4248;-0.16548
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-a2bf12ceb02a@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270415T200000
+DTEND;TZID=Europe/London:20270415T213000
+SUMMARY:Pamela Barton and other Trailblazing Women (Gary Enstone)
+LOCATION:St Mary's Church\, Barnes\, Barnes
+DESCRIPTION:Barnes and Mortlake History Society\nCheck details on the organ
+ iser's page before travelling.
+URL:https://barnes-history.org.uk/lectures/
+GEO:51.47376;-0.24952
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-7da9fbbee63b@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Glimpse behind the curtain in a brand-new exhibition exploring Guil
+ dford's rich theatre heritage (Festive Opening Hours)
+LOCATION:Guildford
+DESCRIPTION:Guildford Museum\nCheck details on the organiser's page before 
+ travelling.
+URL:https://www.guildford.gov.uk/museum
+GEO:51.23945;-0.57591
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ce85886e55bd@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270417T073000
+DTEND;TZID=Europe/London:20270417T090000
+SUMMARY:Young Archaeologists' Club Trip – Reading Museum
+LOCATION:Reading Museum\, Blagrave St\, Reading RG1 1QH\, UK\, Reading Muse
+ um\, Blagrave St\, Reading RG1 1QH\, UK\, Reading\, RG1 1QH
+DESCRIPTION:Friends of Chertsey Museum\nYour YAC trip this year is to see t
+ he Bayeux tapestry\, but in Reading Museum! We’re avoiding the crowds lo
+ oking at their full sized copy of the Bayeux tapestry. We’ll be enjoying
+  a led session all about the tapestry at the museum in the morning\, befor
+ e exploring some of the other galleries after…\nCheck details on the org
+ aniser's page before travelling.
+URL:https://www.zeffy.com/en-GB/ticketing/young-archaeologists-club-trip-re
+ ading-museum
+GEO:51.45712;-0.96986
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-2834e51bb684@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
+SUMMARY:NEW DONATION! We were delighted to be given
+LOCATION:Byfleet
+DESCRIPTION:Byfleet Heritage Society\nCheck details on the organiser's page
+  before travelling.
+URL:https://www.byfleetheritage.org.uk/Newslet%2050.pdf
+GEO:51.3384;-0.47374
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-570768f1021a@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270419T193000
+DTEND;TZID=Europe/London:20270419T210000
+SUMMARY:The Iron Industry in the Weald from the Iron Age to the Medieval Pe
+ riod - a SAH invitation Zoom talk
+LOCATION:Online
+DESCRIPTION:Surrey Archaeological Society\nCheck details on the organiser's
+  page before travelling.
+URL:https://www.surreyarchaeology.org.uk/content/the-iron-industry-in-the-w
+ eald-from-the-iron-age-to-the-medieval-period-a-sah-invitation
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-0a9041ea251c@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270422T193000
+DTEND;TZID=Europe/London:20270422T210000
+SUMMARY:Memories of Horley - a Group Chat Event
+LOCATION:Hookwood Memorial Hall\, Withey Meadows\, Horley\, RH6 0AZ\, Charl
+ wood\, RH6 0AZ
+DESCRIPTION:Horley Local History Society\nJoin us to hear some of Horley’
+ s older residents recount their stories of life in Horley through the 40
+ ’s and 50’s. Come and join in to a lively discussion about memories of
+  Horley in the good old days\nCheck details on the organiser's page before
+  travelling.
+URL:https://www.horleyhistory.org.uk/event/memories-of-horley-a-group-chat-
+ event/
+GEO:51.16653;-0.18487
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-6e91dc3cec82@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270422T201500
+DTEND;TZID=Europe/London:20270422T214500
+SUMMARY:Mary Alexander from Guildford Museum on The History of Guildford
+LOCATION:Byfleet
+DESCRIPTION:Byfleet Heritage Society\nCheck details on the organiser's page
+  before travelling.
+URL:https://www.byfleetheritage.org.uk/diary.htm
+GEO:51.3384;-0.47374
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-4bcf740c5997@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270423T200000
+DTEND;TZID=Europe/London:20270423T213000
+SUMMARY:Followed by a talk (Annual General Meeting)
+LOCATION:Nutfield
+DESCRIPTION:Nutfield History Group\nCheck details on the organiser's page b
+ efore travelling.
+URL:https://nutfieldhistorygroup.org.uk/2026-programme/
+GEO:51.23976;-0.12517
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-c7b087ced390@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
+SUMMARY:Kew and Other Bridges Act everyone using the bridges paid a toll (N
+ ick Pollard)
+LOCATION:Molesey
+DESCRIPTION:Molesey Local History Society\nCheck details on the organiser's
+  page before travelling.
+URL:https://moleseyhistorysociety.org/mlhs/past-events/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-4bc7a91d7731@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Brooklands in 100 Objects (Nigel
+LOCATION:High Street\, Egham\, TW20 9EX
+DESCRIPTION:Egham-by-Runnymede Historical Society\nCheck details on the org
+ aniser's page before travelling.
+URL:https://ebrhistsoc.wordpress.com/wp-content/uploads/2026/11/membership-
+ leaflet-2026-2027a.pdf
+GEO:51.43215;-0.54686
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-01e009694971@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270430T200000
+DTEND;TZID=Europe/London:20270430T213000
+SUMMARY:London’s pre-1920 Street Name Plates
+LOCATION:Venue to be confirmed\, Wandsworth
+DESCRIPTION:Wandsworth Historical Society\nVenue to be confirmed\nCheck det
+ ails on the organiser's page before travelling.
+URL:https://wandsworthhistory.org.uk/talks/
+GEO:51.45677;-0.19274
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-2f3bba9e5a08@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270501T140000
+DTEND;TZID=Europe/London:20270501T153000
+SUMMARY:LSWR posters at Bishop's Waltham/The Alan Cooper Collection
+LOCATION:Salisbury\, South Western Circle
+DESCRIPTION:South Western Circle\nIllustrated talk on LSWR posters at Bisho
+ p's Waltham and the Alan Cooper Collection\nCheck details on the organiser
+ 's page before travelling.
+URL:https://www.lswr.org/index.php/salisbury
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-fa1f96a799ac@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:Aviation in Kingston before the arrival of Thomas Sopwith (Julian M
+ cCarthy)
+LOCATION:Surbiton
+DESCRIPTION:Surbiton and District Historical Society\nCheck details on the 
+ organiser's page before travelling.
+URL:https://surbitonhistoricalsociety.org/programme-2027/
+GEO:51.3933;-0.2987
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-acd3964de2aa@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:Secrets of the Bayeux Tapestry (Matthew Bowman)
+LOCATION:Epsom
+DESCRIPTION:Epsom and Ewell History and Archaeology Society\nCheck details 
+ on the organiser's page before travelling.
+URL:https://www.epsomewellhistory.org.uk/eehastalks
+GEO:51.33317;-0.26699
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-167d1b501200@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:East Molesey Old Village Area and with these fresh in our minds Mar
+ y Osborne
+LOCATION:Molesey
+DESCRIPTION:Molesey Local History Society\nCheck details on the organiser's
+  page before travelling.
+URL:https://moleseyhistorysociety.org/mlhs/past-events/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-691f554ef48a@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270508T093000
+DTEND;TZID=Europe/London:20270508T110000
+SUMMARY:A joint RSG and SAH conference 'Roman Sanctuaries and votive deposi
+ ts in SE England and Northern Gaul
+DESCRIPTION:Surrey Archaeological Society\nCheck details on the organiser's
+  page before travelling.
+URL:https://www.surreyarchaeology.org.uk/content/a-joint-rsg-and-sah-confer
+ ence-roman-sanctuaries-and-votive-deposits-in-se-england-and
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-1c5cc9fe124c@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+SUMMARY:The Womens' Land Army (Ian Everest)
+LOCATION:Lingfield
+DESCRIPTION:RH7 History Group\nCheck details on the organiser's page before
+  travelling.
+URL:https://www.rh7.org/events.htm
+GEO:51.17445;-0.01696
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d0ef6aaaa5da@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270510T193000
+DTEND;TZID=Europe/London:20270510T210000
+SUMMARY:Chilworth Mills (Colin Rumary)
+LOCATION:Crossways Community Baptist Church\, Junction Rd\, RH4 3HB\, Dorki
+ ng\, RH4 3HB
+DESCRIPTION:Dorking Local History Group\nHistory of the gunpowder mills at 
+ Chilworth from 1626 to closure in 1920\nCheck details on the organiser's p
+ age before travelling.
+URL:https://dlhg.org.uk/current-programme/
+GEO:51.231;-0.33552
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-04e8d3a42dff@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270510T200000
+DTEND;TZID=Europe/London:20270510T213000
+SUMMARY:Tommy Sopwith - aviation pioneer\, sportsman and entrepreneur (Davi
+ d Hassard)
+LOCATION:St Mary of Bethany Church\, Woking\, GU22 7UH\, Mount Hermon\, GU2
+ 2 7UH
+DESCRIPTION:Woking History Society\nCheck details on the organiser's page b
+ efore travelling.
+URL:https://wokinghistorysociety.weebly.com/talks.html
+GEO:51.31139;-0.56752
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ff67bc870695@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270513T193000
+DTEND;TZID=Europe/London:20270513T210000
+SUMMARY:AGM plus short talk
+LOCATION:Staines Methodist Church\, Spelthorne
+DESCRIPTION:Spelthorne Museum\nAnnual General Meeting (for Members only) pl
+ us a short talk\nCheck details on the organiser's page before travelling.
+URL:https://www.spelthornemuseum.org/events-and-talks
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-7fcfd7700fe1@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270513T200000
+DTEND;TZID=Europe/London:20270513T213000
+SUMMARY:The Limpsfield Air Raid Shelters (Rob Davey)
+LOCATION:Blechingley Village Hall\, behind Lawrences the antiques dealer\, 
+ in the High Street\, Bletchingley\, RH1 4PA
+DESCRIPTION:Bletchingley Conservation and Historical Society\nCheck details
+  on the organiser's page before travelling.
+URL:https://www.bletchingleyhistory.org.uk/Whats-On/
+GEO:51.24083;-0.10149
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-76ed10419fce@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270513T200000
+DTEND;TZID=Europe/London:20270513T213000
+SUMMARY:Ewhurst between the Wars (Janet Balchin)
+LOCATION:Cranleigh Band Room\, Cranleigh
+DESCRIPTION:Cranleigh History Society\nCheck details on the organiser's pag
+ e before travelling.
+URL:https://www.cranleighhistorysociety.co.uk/programme
+GEO:51.14132;-0.49007
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-19c2cacbbb9c@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:Recent Archaeology at Albury (Ann Sassin)
+LOCATION:Online
+DESCRIPTION:Dorking Local History Group\nCheck details on the organiser's p
+ age before travelling.
+URL:https://dlhg.org.uk/current-programme/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-9bec3402d211@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270517T200000
+DTEND;TZID=Europe/London:20270517T213000
+SUMMARY:Annual General Meeting & Three short research papers (TBA) (Events 
+ Manager)
+LOCATION:Duke Street Church\, Richmond\, Richmond
+DESCRIPTION:Richmond Local History Society\nCheck details on the organiser'
+ s page before travelling.
+URL:https://www.richmondhistory.org.uk/wordpress/events/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-8c151415178d@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:Spring Friends' Meeting
+LOCATION:Village Hall\, Grayshott\, Grayshott
+DESCRIPTION:Grayshott Heritage\nSpring Friends' Meeting in the Village Hall
+ \nCheck details on the organiser's page before travelling.
+URL:https://grayshottheritage.com/wp-content/uploads/2026/08/2026-july-news
+ letter-for-website.pdf
+GEO:51.1106;-0.75427
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-851a92f645e4@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270520T193000
+DTEND;TZID=Europe/London:20270520T210000
+SUMMARY:AGM followed by 'The Lost Railways of Surrey (Bill O’Brien)
+LOCATION:Wonersh
+DESCRIPTION:Wonersh History Society\nAGM followed by 'The Lost Railways of 
+ Surrey' by Bill O’Brien\nCheck details on the organiser's page before tr
+ avelling.
+URL:https://www.wonershhistory.co.uk/calendar.htm
+GEO:51.19728;-0.54478
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-c9a918d1daf8@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270520T201500
+DTEND;TZID=Europe/London:20270520T214500
+SUMMARY:From Brooklands to Africa\, the search for the Locke Kings
+LOCATION:Byfleet
+DESCRIPTION:Byfleet Heritage Society\nCheck details on the organiser's page
+  before travelling.
+URL:https://www.byfleetheritage.org.uk/diary.htm
+GEO:51.3384;-0.47374
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-77f32d262672@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:The Great Cockrow Railway
+LOCATION:High Street\, Egham\, TW20 9EX
+DESCRIPTION:Egham-by-Runnymede Historical Society\nCheck details on the org
+ aniser's page before travelling.
+URL:https://ebrhistsoc.wordpress.com/wp-content/uploads/2026/11/membership-
+ leaflet-2026-2027a.pdf
+GEO:51.43215;-0.54686
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-baa87d84f631@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:AGM & Guest Speaker
+LOCATION:Addlestone
+DESCRIPTION:Addlestone Historical Society\nCheck details on the organiser's
+  page before travelling.
+URL:https://addlestonehistory.org.uk/meetings/
+GEO:51.37068;-0.49292
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-46e13db6dd7f@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:One Hundred Years on the High Street\, with archive objects and pho
+ tos
+LOCATION:Haslemere
+DESCRIPTION:Haslemere Educational Museum\nCheck details on the organiser's 
+ page before travelling.
+URL:https://www.haslemeremuseum.co.uk/100/index.html
+GEO:51.08766;-0.70959
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-8f432114ace0@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270602T200000
+DTEND;TZID=Europe/London:20270602T213000
+SUMMARY:The Human Bone at NESCOT (Ellen Green)
+LOCATION:Ewell Hall\, London Road\, Ewell\, Ewell\, KT17 2AY
+DESCRIPTION:Epsom and Ewell History and Archaeology Society\nCheck details 
+ on the organiser's page before travelling.
+URL:https://www.epsomewellhistory.org.uk/eehastalks
+GEO:51.35218;-0.24961
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-8b4d661f8b57@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270607T193000
+DTEND;TZID=Europe/London:20270607T210000
+SUMMARY:Albury Park and Mansion (Trevor Brook)
+LOCATION:Crossways Community Baptist Church\, Junction Rd\, RH4 3HB\, Dorki
+ ng\, RH4 3HB
+DESCRIPTION:Dorking Local History Group\nA talk on the history of Albury Pa
+ rk and Mansion\nCheck details on the organiser's page before travelling.
+URL:https://dlhg.org.uk/current-programme/
+GEO:51.231;-0.33552
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-1e736ccd81e0@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270607T200000
+DTEND;TZID=Europe/London:20270607T213000
+SUMMARY:Commonwealth War Graves Commission (Peter Jones)
+LOCATION:St Mary of Bethany Church\, Woking\, GU22 7UH\, Mount Hermon\, GU2
+ 2 7UH
+DESCRIPTION:Woking History Society\nCheck details on the organiser's page b
+ efore travelling.
+URL:https://wokinghistorysociety.weebly.com/talks.html
+GEO:51.31139;-0.56752
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ae5451ab9b91@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:Visit to the Priest's House\, West Hoathly
+LOCATION:Priest's House\, West Hoathly\, Bletchingley
+DESCRIPTION:Bletchingley Conservation and Historical Society\nVisit to the 
+ Priest's House\, West Hoathly\, open to members\nCheck details on the orga
+ niser's page before travelling.
+URL:https://www.bletchingleyhistory.org.uk/Whats-On/
+GEO:51.24064;-0.09931
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-fa0b929a646a@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:Outing to Ewhurst
+LOCATION:Cranleigh
+DESCRIPTION:Cranleigh History Society\nCheck details on the organiser's pag
+ e before travelling.
+URL:https://www.cranleighhistorysociety.co.uk/programme
+GEO:51.14132;-0.49007
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e6cac1e571f8@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270611T200000
+DTEND;TZID=Europe/London:20270611T213000
+SUMMARY:Merstham High Street
+LOCATION:Nutfield
+DESCRIPTION:Nutfield History Group\nCheck details on the organiser's page b
+ efore travelling.
+URL:https://nutfieldhistorygroup.org.uk/2026-programme/
+GEO:51.23976;-0.12517
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-9adc2b4c147c@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270617T193000
+DTEND;TZID=Europe/London:20270617T210000
+SUMMARY:AGM\, followed by a talk by James
+LOCATION:Byfleet
+DESCRIPTION:Byfleet Heritage Society\nCheck details on the organiser's page
+  before travelling.
+URL:https://www.byfleetheritage.org.uk/diary.htm
+GEO:51.3384;-0.47374
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-8c55d7b457fd@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270619T143000
+DTEND;TZID=Europe/London:20270619T160000
+SUMMARY:Howard Cook Memorial Plaque unveiling
+LOCATION:Byfleet
+DESCRIPTION:Byfleet Heritage Society\nCheck details on the organiser's page
+  before travelling.
+URL:https://www.byfleetheritage.org.uk/diary.htm
+GEO:51.3384;-0.47374
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-627bd9c11a4f@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270623T193000
+DTEND;TZID=Europe/London:20270623T210000
+SUMMARY:Talk by Bernard Novell on Cylinder Musical Boxes
+LOCATION:Caterham Soper Hall\, Caterham
+DESCRIPTION:East Surrey Museum\nCheck details on the organiser's page befor
+ e travelling.
+URL:https://eastsurreymuseum.com/talks-and-events/
+GEO:51.28191;-0.07879
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-fe442e88947f@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:The Meads at Runnymede\, a presentation by The National Trust
+LOCATION:High Street\, Egham\, TW20 9EX
+DESCRIPTION:Egham-by-Runnymede Historical Society\nCheck details on the org
+ aniser's page before travelling.
+URL:https://ebrhistsoc.wordpress.com/events/
+GEO:51.43215;-0.54686
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-995e650b0675@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+SUMMARY:History of Paper Making
+LOCATION:High Street\, Egham\, TW20 9EX
+DESCRIPTION:Egham-by-Runnymede Historical Society\nCheck details on the org
+ aniser's page before travelling.
+URL:https://ebrhistsoc.wordpress.com/wp-content/uploads/2026/11/membership-
+ leaflet-2026-2027a.pdf
+GEO:51.43215;-0.54686
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-f6be976f69ba@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Family Exhibition
+LOCATION:Haslemere
+DESCRIPTION:Haslemere Educational Museum\nCheck details on the organiser's 
+ page before travelling.
+URL:https://www.haslemeremuseum.co.uk/100/index.html
+GEO:51.08766;-0.70959
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-7afefd10097a@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270705T190000
+DTEND;TZID=Europe/London:20270705T203000
+SUMMARY:Tour of Brookwood Military Cemetery (Megan Maltby)
+LOCATION:Woking
+DESCRIPTION:Woking History Society\nOuting with a tour of Brookwood Militar
+ y Cemetery\, starting at 7pm\nCheck details on the organiser's page before
+  travelling.
+URL:https://wokinghistorysociety.weebly.com/talks.html
+GEO:51.31835;-0.55813
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d0eefaccf793@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270707
+SUMMARY:Jack the Ripper (Lindsay Siviter)
+LOCATION:Surbiton
+DESCRIPTION:Surbiton and District Historical Society\nCheck details on the 
+ organiser's page before travelling.
+URL:https://surbitonhistoricalsociety.org/programme-2027/
+GEO:51.3933;-0.2987
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-1c16dc941973@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270707T090000
+DTEND;TZID=Europe/London:20270707T103000
+SUMMARY:Visit to Belmont House\, Faversham
+LOCATION:Village Hall\, Nutfield
+DESCRIPTION:Nutfield History Group\nCheck details on the organiser's page b
+ efore travelling.
+URL:https://nutfieldhistorygroup.org.uk/2026-programme/
+GEO:51.23976;-0.12517
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-42238a0e7388@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270708T200000
+DTEND;TZID=Europe/London:20270708T213000
+SUMMARY:History of Sport in Blechingley
+LOCATION:Blechingley Village Hall\, behind Lawrences the antiques dealer\, 
+ in the High Street\, Bletchingley\, RH1 4PA
+DESCRIPTION:Bletchingley Conservation and Historical Society\nCheck details
+  on the organiser's page before travelling.
+URL:https://www.bletchingleyhistory.org.uk/Whats-On/
+GEO:51.24083;-0.10149
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-55ee5097c3ff@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270709T201500
+DTEND;TZID=Europe/London:20270709T214500
+SUMMARY:Iain Wakeford is conducting one of his excellent Heritage Walks
+LOCATION:Byfleet
+DESCRIPTION:Byfleet Heritage Society\nCheck details on the organiser's page
+  before travelling.
+URL:https://www.byfleetheritage.org.uk/diary.htm
+GEO:51.3384;-0.47374
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-3b8075733c26@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270713
+SUMMARY:Guided Walk through Kingston (Summer Stroll)
+LOCATION:Molesey
+DESCRIPTION:Molesey Local History Society\nCheck details on the organiser's
+  page before travelling.
+URL:https://moleseyhistorysociety.org/mlhs/past-events/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-6dd66f016933@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270715T190000
+DTEND;TZID=Europe/London:20270715T203000
+SUMMARY:A Lieutenant described the attack
+LOCATION:Grayshott
+DESCRIPTION:Grayshott Heritage\nCheck details on the organiser's page befor
+ e travelling.
+URL:https://grayshottheritage.com/wp-content/uploads/2026/08/grayshotts-war
+ time-memories-vol-2-dps.pdf
+GEO:51.1106;-0.75427
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e94525f618cf@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270718
+SUMMARY:PARISH DAY. The Heritage Society (Byfleet Rec)
+LOCATION:Byfleet
+DESCRIPTION:Byfleet Heritage Society\nCheck details on the organiser's page
+  before travelling.
+URL:https://www.byfleetheritage.org.uk/diary.htm
+GEO:51.3384;-0.47374
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-5508f4e5feca@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270722T140000
+DTEND;TZID=Europe/London:20270722T153000
+SUMMARY:Iain Wakeford’s Heritage Walk around Pyrford. A gentle walk (Pyrf
+ ord Lock)
+LOCATION:Byfleet
+DESCRIPTION:Byfleet Heritage Society\nCheck details on the organiser's page
+  before travelling.
+URL:https://www.byfleetheritage.org.uk/diary.htm
+GEO:51.3384;-0.47374
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d1ff84034ffc@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270722T180000
+DTEND;TZID=Europe/London:20270722T193000
+SUMMARY:A visit to Loseley. Cost £8. Own
+LOCATION:Byfleet
+DESCRIPTION:Byfleet Heritage Society\nCheck details on the organiser's page
+  before travelling.
+URL:https://www.byfleetheritage.org.uk/diary.htm
+GEO:51.3384;-0.47374
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-6749473ebd3c@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
+SUMMARY:ESM AGM and Talk by Ann Sassin (Surrey Archaeological Society) at t
+ he Caterham Soper Hall
+LOCATION:Caterham
+DESCRIPTION:East Surrey Museum\nCheck details on the organiser's page befor
+ e travelling.
+URL:https://eastsurreymuseum.com/talks-and-events/
+GEO:51.28191;-0.07879
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-662c08efaec1@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+SUMMARY:The Great Escape
+LOCATION:High Street\, Egham\, TW20 9EX
+DESCRIPTION:Egham-by-Runnymede Historical Society\nCheck details on the org
+ aniser's page before travelling.
+URL:https://ebrhistsoc.wordpress.com/wp-content/uploads/2026/11/membership-
+ leaflet-2026-2027a.pdf
+GEO:51.43215;-0.54686
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-91a2c888b45a@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270804
+SUMMARY:France\, and Britain declared war on the 4th. By the end
+LOCATION:Online
+DESCRIPTION:Grayshott Heritage\nCheck details on the organiser's page befor
+ e travelling.
+URL:https://grayshottheritage.com/wp-content/uploads/2026/08/grayshotts-war
+ time-memories-vol-2-dps.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ee6a4269d489@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270823
+DTEND;VALUE=DATE:20270824
+SUMMARY:The British Army’s first serious scrap with the Germans
+LOCATION:Grayshott
+DESCRIPTION:Grayshott Heritage\nCheck details on the organiser's page befor
+ e travelling.
+URL:https://grayshottheritage.com/wp-content/uploads/2026/08/grayshotts-war
+ time-memories-vol-2-dps.pdf
+GEO:51.1106;-0.75427
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-40b490f5ed2f@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270901T093000
+DTEND;TZID=Europe/London:20270901T110000
+SUMMARY:SIHG - Possible Talks for 2027-28 (Past Events)
+DESCRIPTION:Surrey Archaeological Society\nCheck details on the organiser's
+  page before travelling.
+URL:https://www.surreyarchaeology.org.uk/content/sihg-possible-talks-for-20
+ 27-28
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-805435d8db21@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270903T103000
+DTEND;TZID=Europe/London:20270903T120000
+SUMMARY:Visit to Charterhouse
+LOCATION:Nutfield
+DESCRIPTION:Nutfield History Group\nCheck details on the organiser's page b
+ efore travelling.
+URL:https://nutfieldhistorygroup.org.uk/2026-programme/
+GEO:51.23976;-0.12517
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e931d5c09aee@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270907
+SUMMARY:TBC” by TBC
+LOCATION:Dorking
+DESCRIPTION:Dorking Local History Group\nCheck details on the organiser's p
+ age before travelling.
+URL:https://dlhg.org.uk/current-programme/
+GEO:51.23284;-0.32986
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e7616a3a8d94@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270906T200000
+DTEND;TZID=Europe/London:20270906T213000
+SUMMARY:Turnpikes in South West Surrey
+LOCATION:St Mary of Bethany Church\, Woking\, GU22 7UH\, Mount Hermon\, GU2
+ 2 7UH
+DESCRIPTION:Woking History Society\nCheck details on the organiser's page b
+ efore travelling.
+URL:https://wokinghistorysociety.weebly.com/talks.html
+GEO:51.31139;-0.56752
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-2b54f48785d2@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270908
+SUMMARY:600 years of Crime\, Debts\, Courts\, Prisons and Punishment in Kin
+ gston (David Kennedy)
+LOCATION:Surbiton
+DESCRIPTION:Surbiton and District Historical Society\nCheck details on the 
+ organiser's page before travelling.
+URL:https://surbitonhistoricalsociety.org/programme-2027/
+GEO:51.3933;-0.2987
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-f676cc2c4664@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270910
+SUMMARY:Roger Packham The Bourne Society (Vera Lynn)
+LOCATION:Bletchingley
+DESCRIPTION:Bletchingley Conservation and Historical Society\nCheck details
+  on the organiser's page before travelling.
+URL:https://www.bletchingleyhistory.org.uk/Whats-On/
+GEO:51.24064;-0.09931
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-256968caf7bf@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270909T201500
+DTEND;TZID=Europe/London:20270909T214500
+SUMMARY:Memories of Byfleet in the 1950's
+LOCATION:Byfleet
+DESCRIPTION:Byfleet Heritage Society\nCheck details on the organiser's page
+  before travelling.
+URL:https://www.byfleetheritage.org.uk/diary.htm
+GEO:51.3384;-0.47374
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-31413dfef0b6@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270911
+SUMMARY:Wind Tunnels & Slide
+LOCATION:High Street\, Egham\, TW20 9EX
+DESCRIPTION:Egham-by-Runnymede Historical Society\nCheck details on the org
+ aniser's page before travelling.
+URL:https://ebrhistsoc.wordpress.com/wp-content/uploads/2026/11/membership-
+ leaflet-2026-2027a.pdf
+GEO:51.43215;-0.54686
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e865c3dab466@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:HERITAGE OPEN DAYS (Byfleet Fire)
+LOCATION:Byfleet
+DESCRIPTION:Byfleet Heritage Society\nCheck details on the organiser's page
+  before travelling.
+URL:https://www.byfleetheritage.org.uk/diary.htm
+GEO:51.3384;-0.47374
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-3c9c5ecfaec5@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270911T140000
+DTEND;TZID=Europe/London:20270911T153000
+SUMMARY:LSWR posters at Bishop’s Waltham/The Alan Cooper Collection
+LOCATION:South Western Circle
+DESCRIPTION:South Western Circle\nCheck details on the organiser's page bef
+ ore travelling.
+URL:https://www.lswr.org/index.php/meetings-list
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-37a178cc2d0f@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270922
+SUMMARY:TBC” by TBC
+LOCATION:Online
+DESCRIPTION:Dorking Local History Group\nCheck details on the organiser's p
+ age before travelling.
+URL:https://dlhg.org.uk/current-programme/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-94b1bfcaafdc@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20271002T103000
+DTEND;TZID=Europe/London:20271002T120000
+SUMMARY:NO Byfleet Heritage meeting
+LOCATION:Byfleet
+DESCRIPTION:Byfleet Heritage Society\nCheck details on the organiser's page
+  before travelling.
+URL:https://www.byfleetheritage.org.uk/diary.htm
+GEO:51.3384;-0.47374
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-70fe6d869295@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+SUMMARY:Then and Now
+LOCATION:Molesey
+DESCRIPTION:Molesey Local History Society\nCheck details on the organiser's
+  page before travelling.
+URL:https://moleseyhistorysociety.org/mlhs/past-events/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e1b159dcf1e3@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20271004
+DTEND;VALUE=DATE:20271005
+SUMMARY:TBC” by TBC
+LOCATION:Dorking
+DESCRIPTION:Dorking Local History Group\nCheck details on the organiser's p
+ age before travelling.
+URL:https://dlhg.org.uk/current-programme/
+GEO:51.23284;-0.32986
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-c709d4fc8c4a@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20271004T200000
+DTEND;TZID=Europe/London:20271004T213000
+SUMMARY:Community and Recreation in late Victorian and Edwardian Woking (Br
+ ian Urwin)
+LOCATION:St Mary of Bethany Church\, Woking\, GU22 7UH\, Mount Hermon\, GU2
+ 2 7UH
+DESCRIPTION:Woking History Society\nCheck details on the organiser's page b
+ efore travelling.
+URL:https://wokinghistorysociety.weebly.com/talks.html
+GEO:51.31139;-0.56752
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-409a60dcd3b7@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20271007T201500
+DTEND;TZID=Europe/London:20271007T214500
+SUMMARY:Local Agriculture. Well known local vet\, Carl Boyde\, will talk
+LOCATION:Byfleet
+DESCRIPTION:Byfleet Heritage Society\nCheck details on the organiser's page
+  before travelling.
+URL:https://www.byfleetheritage.org.uk/diary.htm
+GEO:51.3384;-0.47374
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d4ee496c84c5@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20271008T200000
+DTEND;TZID=Europe/London:20271008T213000
+SUMMARY:The Convivium – a feast for Roman senses
+LOCATION:Nutfield
+DESCRIPTION:Nutfield History Group\nCheck details on the organiser's page b
+ efore travelling.
+URL:https://nutfieldhistorygroup.org.uk/2026-programme/
+GEO:51.23976;-0.12517
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-5af2be126126@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:The Heritage craft and Autumn Fair
+LOCATION:The Reeds Road\, Tilford\, GU10 2DL
+DESCRIPTION:Rural Life Centre\nCheck details on the organiser's page before
+  travelling.
+URL:https://rural-life.org.uk/whats-on
+GEO:51.18323;-0.77223
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-bb05eec6a06b@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20271011T120000
+DTEND;TZID=Europe/London:20271011T133000
+SUMMARY:Annual General Meeting (Our Programme)
+LOCATION:Venue to be announced\, Bletchingley
+DESCRIPTION:Bletchingley Conservation and Historical Society\nSubscriptions
+  are due. Venue to be announced\nCheck details on the organiser's page bef
+ ore travelling.
+URL:https://www.bletchingleyhistory.org.uk/Whats-On/
+GEO:51.24064;-0.09931
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-36c02c015b50@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271013
+SUMMARY:Autumn Friends' Meeting
+LOCATION:Village Hall\, Grayshott\, Grayshott
+DESCRIPTION:Grayshott Heritage\nAutumn Friends' Meeting in the Village Hall
+ \nCheck details on the organiser's page before travelling.
+URL:https://grayshottheritage.com/wp-content/uploads/2026/08/2026-july-news
+ letter-for-website.pdf
+GEO:51.1106;-0.75427
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-0bfc131f3f44@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271020
+SUMMARY:Quebec House (Julia Hickey)
+LOCATION:Online
+DESCRIPTION:Dorking Local History Group\nCheck details on the organiser's p
+ age before travelling.
+URL:https://dlhg.org.uk/current-programme/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-987a3d68f974@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:Underground Tunnels and Holes in Surrey (Future Possibilities)
+LOCATION:Dorking
+DESCRIPTION:Dorking Local History Group\nCheck details on the organiser's p
+ age before travelling.
+URL:https://dlhg.org.uk/current-programme/
+GEO:51.23284;-0.32986
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-16d6249fa8b6@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20271101T200000
+DTEND;TZID=Europe/London:20271101T213000
+SUMMARY:Clandon and the Onslow (Martin Ellis)
+LOCATION:Online
+DESCRIPTION:Woking History Society\nCheck details on the organiser's page b
+ efore travelling.
+URL:https://wokinghistorysociety.weebly.com/talks.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-f6cc0459aab4@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20271104T201500
+DTEND;TZID=Europe/London:20271104T214500
+SUMMARY:A look at some Byfleet houses of times past (Jeff Sechiari)
+LOCATION:Byfleet
+DESCRIPTION:Byfleet Heritage Society\nCheck details on the organiser's page
+  before travelling.
+URL:https://www.byfleetheritage.org.uk/diary.htm
+GEO:51.3384;-0.47374
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-93d9c9ae193a@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20271117T100000
+DTEND;TZID=Europe/London:20271117T113000
+SUMMARY:Search for a subject\, place\, person or event (Trevor Brook)
+LOCATION:Arbuthnot Hall\, Albury
+DESCRIPTION:Albury History Society\nCheck details on the organiser's page b
+ efore travelling.
+URL:https://alburyhistory.org.uk/
+GEO:51.21882;-0.49699
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-2ec5a400d12b@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20271118T201500
+DTEND;TZID=Europe/London:20271118T214500
+SUMMARY:Byfleet Heritage meeting
+LOCATION:Byfleet
+DESCRIPTION:Byfleet Heritage Society\nCheck details on the organiser's page
+  before travelling.
+URL:https://www.byfleetheritage.org.uk/diary.htm
+GEO:51.3384;-0.47374
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-8717ad17258e@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271121
+SUMMARY:Byfleet Christmas Fair. The Heritage
+LOCATION:Byfleet
+DESCRIPTION:Byfleet Heritage Society\nCheck details on the organiser's page
+  before travelling.
+URL:https://www.byfleetheritage.org.uk/diary.htm
+GEO:51.3384;-0.47374
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-075000646945@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20271121T143000
+DTEND;TZID=Europe/London:20271121T160000
+SUMMARY:The Lost Shops and Trades of Albury
+LOCATION:Albury
+DESCRIPTION:Albury History Society\nCheck details on the organiser's page b
+ efore travelling.
+URL:https://alburyhistory.org.uk/
+GEO:51.21882;-0.49699
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e837212600b7@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20271204T103000
+DTEND;TZID=Europe/London:20271204T120000
+SUMMARY:Members' evening - Reminiscing
+LOCATION:Byfleet
+DESCRIPTION:Byfleet Heritage Society\nCheck details on the organiser's page
+  before travelling.
+URL:https://www.byfleetheritage.org.uk/diary.htm
+GEO:51.3384;-0.47374
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-8fb9f3b24bde@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20271206T200000
+DTEND;TZID=Europe/London:20271206T213000
+SUMMARY:AGM + The origins and early years of banking in London (Phil Winter
+ bottom)
+LOCATION:Online
+DESCRIPTION:Woking History Society\nAnnual general meeting followed by a ta
+ lk on the origins and early years of banking in London\nCheck details on t
+ he organiser's page before travelling.
+URL:https://wokinghistorysociety.weebly.com/talks.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-cfc7fa8c2484@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
+SUMMARY:Members Christmas Social Evening
+LOCATION:Addlestone
+DESCRIPTION:Addlestone Historical Society\nCheck details on the organiser's
+  page before travelling.
+URL:https://addlestonehistory.org.uk/meetings/
+GEO:51.37068;-0.49292
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-7794918673a7@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20271207T193000
+DTEND;TZID=Europe/London:20271207T210000
+SUMMARY:Twelve Plants for Christmas (Sue Rhodes)
+LOCATION:Tolworth\, KT6 7SB
+DESCRIPTION:Surbiton and District Historical Society\nCheck details on the 
+ organiser's page before travelling.
+URL:https://surbitonhistoricalsociety.org/programme-2027/
+GEO:51.38088;-0.29403
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-989860858ac9@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20280115T140000
+DTEND;TZID=Europe/London:20280115T153000
+SUMMARY:Nine Elms – Then and Now (Peter Clift)
+LOCATION:West Byfleet\, South Western Circle
+DESCRIPTION:South Western Circle\nTalk on Nine Elms\, then and now\nCheck d
+ etails on the organiser's page before travelling.
+URL:https://www.lswr.org/index.php/meetings-list
+END:VEVENT
+END:VCALENDAR

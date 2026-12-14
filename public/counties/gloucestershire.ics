@@ -1,0 +1,2587 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UK history events//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:History talks and events: Gloucestershire
+X-WR-TIMEZONE:Europe/London
+BEGIN:VTIMEZONE
+TZID:Europe/London
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0000
+TZOFFSETTO:+0100
+TZNAME:BST
+DTSTART:19700329T010000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0000
+TZNAME:GMT
+DTSTART:19701025T020000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ev-c2f865ceb05d@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20260523
+DTEND;VALUE=DATE:20270530
+SUMMARY:Exhibition: From Pittville to Hollywood: Gustav’s Film Star Broth
+ er
+LOCATION:Holst Victorian House\, 4 Clarence Road\, Cheltenham\, Gloucesters
+ hire\, GL52 2AY\, Cheltenham\, GL52 2AY
+DESCRIPTION:Holst Victorian House\nDiscover the fascinating story of Ernest
+  Cossart\, born Emil von Holst in 1876 at 4 Pittville Terrace\, now the Ho
+ lst Victorian House\, in this 150th Birthday exhibition. Younger brother t
+ o Gustav\, Ernest left Cheltenham for America at the beginning of the 20th
+  century\, becoming a Broadway actor and…\nCheck details on the organise
+ r's page before travelling.
+URL:https://holstvictorianhouse.org.uk/whats-on/events/exhibition-from-pitv
+ ille-to-hollywood-gustavs-film-star-brother-20260523/?occurrence=2026-05-2
+ 3
+GEO:51.90404;-2.07075
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e68f77e2a2bc@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20270531
+SUMMARY:Exhibition: Theodor von Holst: From Frankenstein to the Pre-Raphael
+ ites
+LOCATION:Holst Victorian House\, 4 Clarence Road\, Cheltenham\, Gloucesters
+ hire\, GL52 2AY\, Cheltenham\, GL52 2AY
+DESCRIPTION:Holst Victorian House\nDiscover the remarkable art of Theodor v
+ on Holst (1810-1844)\, Gustav Holst's great-uncle and one of Britain's mos
+ t overlooked Romantic artists. Best known as the first illustrator of Mary
+  Shelley's Frankenstein\, Theodor also created striking paintings that hel
+ ped pave the way for the…\nCheck details on the organiser's page before 
+ travelling.
+URL:https://holstvictorianhouse.org.uk/whats-on/events/exhibition-theodor-v
+ on-holst-from-frankenstein-to-the-pre-raphaelites/?occurrence=2026-10-10
+GEO:51.90404;-2.07075
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-7b10ffd5815f@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Outdoor Events & Visits
+LOCATION:Nailsworth
+DESCRIPTION:Nailsworth Society Local History Research Group\nCheck details 
+ on the organiser's page before travelling.
+URL:https://www.thenailsworthsociety.co.uk/wp-content/uploads/2026/01/Yearb
+ ook-2026.pdf
+GEO:51.69386;-2.22022
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-0a04496665fd@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261214T193000
+DTEND;TZID=Europe/London:20261214T210000
+SUMMARY:Spice!! not to mention Christmas puddings
+LOCATION:The Exmouth Arms\, 167 Bath Road\, Cheltenham\, GL53 7LX\, Chelten
+ ham\, GL53 7LX
+DESCRIPTION:Tewkesbury Historical Society\nCheck details on the organiser's
+  page before travelling.
+URL:https://tewkesburyhistory.org/Meetings
+GEO:51.88946;-2.07932
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-77c5ecb83122@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Excavating Milestone Ground\, Broadway - up to 8\,000 years of land
+  use (Jaime Wilkins)
+LOCATION:Winchcombe
+DESCRIPTION:Winchcombe History Group\nArchaeological Project Officer\, Worc
+ estershire Archive and Archaeology Services\nCheck details on the organise
+ r's page before travelling.
+URL:https://www.winchcombehistorygroup.com/programme
+GEO:51.95356;-1.9639
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ba42f203f206@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Christmas Party (members only) (Tony Pawley)
+LOCATION:Gotherington
+DESCRIPTION:Gotherington and District Local History Society\nCheck details 
+ on the organiser's page before travelling.
+URL:https://gotherington.org.uk/wp-content/uploads/2026/11/topics.pdf
+GEO:51.96454;-2.05311
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-1aa599bed4db@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:The Battle of Tewkesbury 1471 (Dr Simon Opher MP MBE)
+LOCATION:Uley
+DESCRIPTION:Uley Society\nCheck details on the organiser's page before trav
+ elling.
+URL:http://theuleysociety.co.uk/get-involved/talks-events
+GEO:51.68402;-2.30567
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-164792ad62d4@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Uncovering our Past Together (Geophysics Training)
+LOCATION:Montpellier Street\, Cheltenham\, GL50 1SP
+DESCRIPTION:Gloucestershire Archaeology\nCheck details on the organiser's p
+ age before travelling.
+URL:https://glosarch.org.uk/
+GEO:51.89665;-2.08149
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-0edcb72b0e9f@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Term 2
+LOCATION:Olveston
+DESCRIPTION:Olveston Parish Historical Society\nCheck details on the organi
+ ser's page before travelling.
+URL:https://www.olveston.com/index.php/events
+GEO:51.58274;-2.57702
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-8e59e58cd57b@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261218T193000
+DTEND;TZID=Europe/London:20261218T210000
+SUMMARY:A Gloucestershire Christmas (John Putley)
+LOCATION:Chipping Clubroom\, Wotton-under-Edge
+DESCRIPTION:Wotton-under-Edge Historical Society\nA talk by John Putley on 
+ a Gloucestershire Christmas\nCheck details on the organiser's page before 
+ travelling.
+URL:https://www.wottonheritage.com/a-gloucestershire-christmas-e137
+GEO:51.63769;-2.35164
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-914600561b8c@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Outdoor Events & Visits
+LOCATION:Nailsworth
+DESCRIPTION:Nailsworth Society Local History Research Group\nCheck details 
+ on the organiser's page before travelling.
+URL:https://www.thenailsworthsociety.co.uk/wp-content/uploads/2026/01/Yearb
+ ook-2026.pdf
+GEO:51.69386;-2.22022
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ecd397b61fe7@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261229T193000
+DTEND;TZID=Europe/London:20261229T210000
+SUMMARY:Ferro-Concrete Vessels built at Hempsted (Paul Barnett)
+LOCATION:Online
+DESCRIPTION:Gloucestershire Society for Industrial Archaeology\nPaul Barnet
+ t discusses the company based at Hempsted that produced ferro-concrete shi
+ ps during World War I\, and the six ships known to have been produced in G
+ loucester\nCheck details on the organiser's page before travelling.
+URL:https://gsia.org.uk/winter-lectures/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-12f0d4ac1ae3@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:1926 General Strike Centenary
+LOCATION:Bristol
+DESCRIPTION:Bristol Radical History Group\nCheck details on the organiser's
+  page before travelling.
+URL:https://www.brh.org.uk/site/event-series/1926-general-strike-centenary/
+GEO:51.45313;-2.60098
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-4ccabe0bd947@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270102T140000
+DTEND;TZID=Europe/London:20270102T153000
+SUMMARY:Mark and Liz\, Gotherington Nurseries
+LOCATION:Gotherington
+DESCRIPTION:Gotherington and District Local History Society\nCheck details 
+ on the organiser's page before travelling.
+URL:https://gotherington.org.uk/wp-content/uploads/2026/11/topics.pdf
+GEO:51.96454;-2.05311
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-30eab28cd4d1@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Term 3
+LOCATION:Olveston
+DESCRIPTION:Olveston Parish Historical Society\nCheck details on the organi
+ ser's page before travelling.
+URL:https://www.olveston.com/index.php/events
+GEO:51.58274;-2.57702
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-dd2977ae14a6@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270104T193000
+DTEND;TZID=Europe/London:20270104T210000
+SUMMARY:King Æthelstan & the events of 927 (Tim Porter)
+LOCATION:Farmers Arms\, Guiting Power
+DESCRIPTION:Upper Windrush Local History Society\nCheck details on the orga
+ niser's page before travelling.
+URL:https://www.uwlhs.uk/evt_hdr.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-10722e11c0b5@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270106T193000
+DTEND;TZID=Europe/London:20270106T210000
+SUMMARY:Talk 1 – Iron Mining and Smelting in South Gloucestershire (David
+  Hardwick)
+LOCATION:The Miners Institute\, Coalpit Heath\, Westerleigh\, BS36 2QB
+DESCRIPTION:South Gloucestershire Mines Research Group\nCheck details on th
+ e organiser's page before travelling.
+URL:https://sgmrg.co.uk/diary-of-events/
+GEO:51.52644;-2.46827
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-c2f8a3ce3dff@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270107T193000
+DTEND;TZID=Europe/London:20270107T210000
+SUMMARY:AGM and 'TB\, Fun & Romance': Life at the Sanatorium in Cranham (Ja
+ n Whitton)
+LOCATION:Cranham
+DESCRIPTION:Cranham Local History Society\nAGM at 7.30 followed at 8.15 by 
+ an illustrated talk\, 'TB\, Fun & Romance' Life at the Sanatorium in Cranh
+ am\, by Jan Whitton\nCheck details on the organiser's page before travelli
+ ng.
+URL:http://www.cranhamlhs.org.uk/events
+GEO:51.81212;-2.15461
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-562cbb2e41e6@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270108T110000
+DTEND;TZID=Europe/London:20270108T123000
+SUMMARY:Film on Friday: Cheltenham and the Glorious Cotswolds
+LOCATION:Heritage Hub\, Clarence Row\, Alvin Street\, Gloucester GL1 3DW\, 
+ Kingsholm\, GL1 3DW
+DESCRIPTION:Gloucestershire Archives\nFilm from c.1920s\, black and white/m
+ ute\, runtime approximately 38 minutes. Tea\, coffee and cake\; donations 
+ welcome. No booking required\nCheck details on the organiser's page before
+  travelling.
+URL:https://www.heritagehub.org.uk/events/film-on-friday-cheltenham-and-the
+ -glorious-cotswolds/
+GEO:51.86829;-2.24076
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-84cd47397d44@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270109T100000
+DTEND;TZID=Europe/London:20270109T113000
+SUMMARY:From Carting Boy to Area Manager
+LOCATION:Keynsham Masonic Hall\, 99 Bath Road\, Keynsham\, Keynsham\, BS31 
+ 1SR
+DESCRIPTION:Bristol Industrial Archaeological Society\nWith BRYN HAWKINS\, 
+ Trustee of the Somerset Miners\\' Welfare Trust. This talk tells the story
+  of Bryn\\'s uncle Cecil Weeks who at an early age in the 1920s managed to
+ … Read More »From Carting Boy to Area Manager\nCheck details on the org
+ aniser's page before travelling.
+URL:https://b-i-a-s.org.uk/event/from-carting-boy-to-area-manager/
+GEO:51.41256;-2.48515
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-7a0e4666c0eb@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270109T150000
+DTEND;TZID=Europe/London:20270109T163000
+SUMMARY:Open to all members and prospective members for tea/coffee and cake
+ !
+LOCATION:Nailsworth\, GL6 0BP
+DESCRIPTION:Nailsworth Society Local History Research Group\nCheck details 
+ on the organiser's page before travelling.
+URL:http://www.thenailsworthsociety.co.uk/
+GEO:51.69455;-2.21767
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-39b538af46fe@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270111T235900
+DTEND;TZID=Europe/London:20270112T012900
+SUMMARY:Bristol Archives\, BS1 6XN
+LOCATION:Hotwells\, BS1 6XN
+DESCRIPTION:Bristol Radical History Group\nCheck details on the organiser's
+  page before travelling.
+URL:https://www.brh.org.uk/site/venues/bristol-records-office/
+GEO:51.4471;-2.62229
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-8cda6286d85e@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270112T143000
+DTEND;TZID=Europe/London:20270112T160000
+SUMMARY:The history of the Ladies Mile Loo (Kerris Harrop)
+LOCATION:Redcatch Community Centre\, Redcatch Road\, Knowle\, BS4 2EP
+DESCRIPTION:Knowle & Totterdown Local History Society\nCheck details on the
+  organiser's page before travelling.
+URL:https://www.knowleandtotterdownhistory.org.uk/events
+GEO:51.43503;-2.56853
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e74459665b7d@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270112T193000
+DTEND;TZID=Europe/London:20270112T210000
+SUMMARY:Die Hard in Spain: Hector Maclaine (Ben Mallett)
+LOCATION:St Mary’s Church Hall\, Eastbury Road\, Thornbury\, Thornbury
+DESCRIPTION:Thornbury Local History and Archaeology Society\nCheck details 
+ on the organiser's page before travelling.
+URL:https://thornburyhistory.org.uk/
+GEO:51.60942;-2.52596
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-b15346c3f3a4@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270113T193000
+DTEND;TZID=Europe/London:20270113T210000
+SUMMARY:Glorious Gloucestershire (Mark Cummings)
+LOCATION:Park Junior School Hall\, Stonehouse\, Stonehouse
+DESCRIPTION:Stonehouse History Group\nCheck details on the organiser's page
+  before travelling.
+URL:https://stonehousehistorygroup.org.uk/whats-on
+GEO:51.74592;-2.28244
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-36c79941a923@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270114T193000
+DTEND;TZID=Europe/London:20270114T210000
+SUMMARY:Museum Winter Lecture: Great Auk – An Extraordinary Bird (Tim Bir
+ khead)
+LOCATION:M Shed Studio\, Prince's Wharf\, Bristol
+DESCRIPTION:Friends of Bristol Museums\, Galleries and Archives\nTalk on th
+ e life and afterlife of the extinct Great Auk\, shaped by The Great Auk: I
+ t's Extraordinary Life\, Hideous Death and Mysterious Afterlife. Available
+  in person or online via Zoom\nCheck details on the organiser's page befor
+ e travelling.
+URL:https://friendsofbmga.org.uk/events/museum-winter-lecture-great-auk-an-
+ extraordinary-bird/
+GEO:51.45313;-2.60098
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-50ab9a0f2d15@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270115T110000
+DTEND;TZID=Europe/London:20270115T123000
+SUMMARY:Film on Friday: Peter Scott – ‘A Passion for Nature
+LOCATION:Heritage Hub\, Clarence Row\, Alvin Street\, Gloucester GL1 3DW\, 
+ Kingsholm\, GL1 3DW
+DESCRIPTION:Gloucestershire Archives\nA film by David Parker about Peter Sc
+ ott\, approximately 30 minutes\, followed by tea\, coffee and cake. Free\,
+  no booking required\nCheck details on the organiser's page before travell
+ ing.
+URL:https://www.heritagehub.org.uk/events/film-on-friday-peter-scott-a-pass
+ ion-for-nature/
+GEO:51.86829;-2.24076
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-b066c1553c59@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270115T143000
+DTEND;TZID=Europe/London:20270115T160000
+SUMMARY:The Glosters at Waterloo - a talk by Andy Meller
+LOCATION:Upper Rissington Village Hall\, Wellington Road\, Upper Rissington
+ \, GL54 2QW\, Bourton on the Water\, GL54 2QW
+DESCRIPTION:Rissingtons Local History Society\nThe Glosters took part in th
+ e 100 days campaign which ended the Napoleonic Wars and were the only Engl
+ ish line regiment mentioned in the Waterloo Despatch by Wellington\nCheck 
+ details on the organiser's page before travelling.
+URL:https://www.rissingtonslocalhistorysociety.com/upcoming-events
+GEO:51.87469;-1.70087
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-42a530c22bd2@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270118T193000
+DTEND;TZID=Europe/London:20270118T210000
+SUMMARY:Appalachia and the Hillbilly in the American Imagination
+LOCATION:Online
+DESCRIPTION:Tewkesbury Historical Society\nCheck details on the organiser's
+  page before travelling.
+URL:https://tewkesburyhistory.org/Meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-303b4f6d4495@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270119T193000
+DTEND;TZID=Europe/London:20270119T210000
+SUMMARY:Meeting – topic to be announced
+LOCATION:The Croft School\, Painswick
+DESCRIPTION:Painswick Local History Society\nCheck details on the organiser
+ 's page before travelling.
+URL:https://painswicklocalhistorysociety.org.uk/index.php/events
+GEO:51.78604;-2.19501
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-bfb1c34bf541@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270120T140000
+DTEND;TZID=Europe/London:20270120T153000
+SUMMARY:AGM\, conclusion of Farms Talk & Trivia Quiz (Roger & Doug)
+LOCATION:Wessex Room\, Hanham Community Centre\, Hanham\, BS15 3EJ
+DESCRIPTION:Hanham Local History Society\nAll meetings are held in the Wess
+ ex Room\, Hanham Community Centre 2pm prompt. £3.00 per member or guest w
+ hich includes Tea/Coffee & Biscuit\nCheck details on the organiser's page 
+ before travelling.
+URL:https://hanhamhistory.blogspot.com
+GEO:51.44848;-2.51516
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-3ec5ff2011ab@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270120T193000
+DTEND;TZID=Europe/London:20270120T210000
+SUMMARY:Schools of Chalford Parish 1939 onwards
+LOCATION:France Lynch Church Rooms\, Chalford
+DESCRIPTION:Chalford Parish Local History Group\nPart 2 of the members' pre
+ sentation on the Schools of the Parish\, covering Bussage\, Chalford Hill 
+ and Christ Church Chalford from 1939\nCheck details on the organiser's pag
+ e before travelling.
+URL:https://www.chalfordparishlocalhistorygroup.org.uk/meetings/current/
+GEO:51.72605;-2.15052
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-8f95f225272b@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270120T193000
+DTEND;TZID=Europe/London:20270120T210000
+SUMMARY:Wassail Wassail\, with Steve Rowley
+LOCATION:St Luke's Hall\, St Luke's Place\, Cheltenham GL53 7HP\, Cheltenha
+ m\, GL53 7HP
+DESCRIPTION:Cheltenham Local History Society\nDoors open at 7pm\; talks sta
+ rt at 7:30pm and last about 1 hour followed by Q&A. £2 for members and no
+ n-members\nCheck details on the organiser's page before travelling.
+URL:https://cheltlocalhistory.org.uk/events/talk-wassail-wassail/
+GEO:51.89579;-2.07261
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e251ca5a76b6@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270121T190000
+DTEND;TZID=Europe/London:20270121T203000
+SUMMARY:Coal Mining in the Bristol area (Steve Grudgings)
+LOCATION:Bitton
+DESCRIPTION:Bitton Parish History Group\nCheck details on the organiser's p
+ age before travelling.
+URL:https://www.bittonhistory.org.uk/meetings/
+GEO:51.42469;-2.45736
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-57a67b318824@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270121T193000
+DTEND;TZID=Europe/London:20270121T210000
+SUMMARY:An A-Z of the Forest of Dean - all about this new book (David Elder
+ )
+LOCATION:English Bicknor Village Hall\, Ross Road\, English Bicknor\, Colef
+ ord\, English Bicknor\, GL16 7PD
+DESCRIPTION:English Bicknor History Group\nEntry £4 incl. refreshments (fr
+ ee for EBLHG members – membership £15 / year)\nCheck details on the org
+ aniser's page before travelling.
+URL:https://www.englishbicknorlhg.co.uk/programme
+GEO:51.83714;-2.61141
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-2ed7f1015d9b@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270121T193000
+DTEND;TZID=Europe/London:20270121T210000
+SUMMARY:Furthest South (Amanda and Tim Voss)
+LOCATION:Uley Village Hall\, Uley
+DESCRIPTION:Uley Society\nAmanda and Tim's Antarctic Adventures\nCheck deta
+ ils on the organiser's page before travelling.
+URL:http://theuleysociety.co.uk/get-involved/talks-events
+GEO:51.68402;-2.30567
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-5f59d15d0f90@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Who do you think you are? (Howard Beard)
+LOCATION:Minchinhampton
+DESCRIPTION:Minchinhampton Local History Group\nCheck details on the organi
+ ser's page before travelling.
+URL:https://www.minchinhamptonlocalhistorygroup.org.uk/
+GEO:51.70538;-2.18614
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-455b2a29168e@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270122T110000
+DTEND;TZID=Europe/London:20270122T123000
+SUMMARY:Film on Friday: Three short films
+LOCATION:Heritage Hub\, Clarence Row\, Alvin Street\, Gloucester GL1 3DW\, 
+ Kingsholm\, GL1 3DW
+DESCRIPTION:Gloucestershire Archives\nScreening of three short films from t
+ he archive collection: Hoffman's "Gala Day"\, Stonehouse "Welcome Home" Fe
+ te\, and Gloucester Prohibition of Through Goods Vehicles Order. Tea\, cof
+ fee and cake\; donations welcome. No booking required\nCheck details on th
+ e organiser's page before travelling.
+URL:https://www.heritagehub.org.uk/events/film-on-friday-three-short-films/
+GEO:51.86829;-2.24076
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-2c15a85e0364@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270126T193000
+DTEND;TZID=Europe/London:20270126T210000
+SUMMARY:Ten Transport Pioneers Who Changed the World (Anthony Burton)
+LOCATION:Online
+DESCRIPTION:Gloucestershire Society for Industrial Archaeology\nStroud base
+ d historian Anthony Burton talks about his latest book on ten defining mom
+ ents in the history of transport\, spanning five centuries\nCheck details 
+ on the organiser's page before travelling.
+URL:https://gsia.org.uk/winter-lectures/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-c3a4efda16e7@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270126T193000
+DTEND;TZID=Europe/London:20270126T210000
+SUMMARY:Leckhampton Stalwarts: Bringing their Story to Life (David Elder)
+LOCATION:St. Peter's Church\, Church Road\, GL53 0QJ\, Leckhampton\, GL53 0
+ QJ
+DESCRIPTION:Leckhampton Local History Society\nTalk by David Elder. Meeting
+ s start at 7.30pm in St. Peter's Church\nCheck details on the organiser's 
+ page before travelling.
+URL:http://leckhamptonlhs.weebly.com/uploads/5/8/8/7/5887234/llhs_programme
+ _v3.1.pdf
+GEO:51.87297;-2.08701
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-55e753399a49@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270127T193000
+DTEND;TZID=Europe/London:20270127T210000
+SUMMARY:What is geoarchaeology?
+LOCATION:Ashcroft Church\, Ashcroft Road\, Cirencester GL7 1RA\, Cirenceste
+ r\, GL7 1RA
+DESCRIPTION:Cirencester Archaeological and Historical Society\nA joint meet
+ ing with Cirencester Science and Technology Society on the scientific back
+ ground to geoarchaeology and how it reconstructs past environments. Talk b
+ y an experienced commercial geoarchaeologist\nCheck details on the organis
+ er's page before travelling.
+URL:https://cirenhistory.org.uk/talks-where-and-when/
+GEO:51.71507;-1.96781
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-178666af0864@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270128T190000
+DTEND;TZID=Europe/London:20270128T203000
+SUMMARY:Votes for Women! (Lucienne Boyce)
+LOCATION:Bitton
+DESCRIPTION:Bitton Parish History Group\nCheck details on the organiser's p
+ age before travelling.
+URL:https://www.bittonhistory.org.uk/meetings/
+GEO:51.42469;-2.45736
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-199f0b97c5bf@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270128T194500
+DTEND;TZID=Europe/London:20270128T211500
+SUMMARY:THS - Social for Members and their Guests [Quiz]
+LOCATION:Trinity Church\, Tewkesbury
+DESCRIPTION:Tewkesbury Historical Society\nSocial evening for members and t
+ heir guests with a quiz\nCheck details on the organiser's page before trav
+ elling.
+URL:https://tewkesburyhistory.org/Meetings
+GEO:51.99245;-2.15758
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-76bacb0753d8@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:A Cabinet of Curiosities - a talk by Malcolm J Watkins (Full Detail
+ s)
+LOCATION:Wotton-under-Edge
+DESCRIPTION:Wotton-under-Edge Historical Society\nCheck details on the orga
+ niser's page before travelling.
+URL:https://www.wottonheritage.com/lectures
+GEO:51.63769;-2.35164
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-a7ee452f43b8@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270201T184500
+DTEND;TZID=Europe/London:20270201T201500
+SUMMARY:Jack the Ripper\, the True Story of a Monster (Gareth Howell)
+LOCATION:Farmers Arms\, Guiting Power
+DESCRIPTION:Upper Windrush Local History Society\nAnnual General Meeting at
+  6:45pm\, followed at 7:30pm by the talk Jack the Ripper\, the True Story 
+ of a Monster\nCheck details on the organiser's page before travelling.
+URL:https://www.uwlhs.uk/evt_hdr.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-9969c2aee573@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270202T103000
+DTEND;TZID=Europe/London:20270202T120000
+SUMMARY:Pillow Talk: The archaeology of rabbits\, with Melanie Barge
+LOCATION:St Luke's Hall\, St Luke's Place\, Cheltenham GL53 7HP\, Cheltenha
+ m\, GL53 7HP
+DESCRIPTION:Cheltenham Local History Society\nMorning meeting\; doors open 
+ 10am\, talks start 10:30am and last about 1 hour followed by Q&A. £3 for 
+ members and non-members\nCheck details on the organiser's page before trav
+ elling.
+URL:https://cheltlocalhistory.org.uk/events/talk-pillow-talk-the-archaeolog
+ y-of-rabbits/
+GEO:51.89579;-2.07261
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-afa956512d7a@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270202T190000
+DTEND;TZID=Europe/London:20270202T203000
+SUMMARY:The Gloucester & Berkeley Canal’s 200 year fight to survive (Tony
+  Conder)
+LOCATION:Dunrossil Centre\, Gloucestershire Archives (aka the Heritage Hub)
+ \, Clarence Row\, Gloucester\, Kingsholm\, GL1 3DW
+DESCRIPTION:Gloucester Local History Society\nTalk on the history of the Gl
+ oucester & Berkeley Canal. Meetings open 6.30pm\, talk begins 7pm\nCheck d
+ etails on the organiser's page before travelling.
+URL:https://www.gloucesterlocalhistory.co.uk/
+GEO:51.86829;-2.24076
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-da702dc9985f@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270203T140000
+DTEND;TZID=Europe/London:20270203T153000
+SUMMARY:Bristol Blue Plaques (Gordon Young)
+LOCATION:Wessex Room\, Hanham Community Centre\, Hanham\, BS15 3EJ
+DESCRIPTION:Hanham Local History Society\nCheck details on the organiser's 
+ page before travelling.
+URL:https://hanhamhistory.blogspot.com
+GEO:51.44848;-2.51516
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-090dbcf03720@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270205T193000
+DTEND;TZID=Europe/London:20270205T210000
+SUMMARY:A little known Cotswold industry: underground stone quarrying at Wi
+ ndrush (Jonathan Maisey & Joe Duxbury)
+LOCATION:St. Edward's Hall\, Stow Town Square\, Stow-on-the-Wold\, GL54 1AF
+DESCRIPTION:Stow and District Civic Society\nMembers of the Gloucester Spel
+ eological Society describe the history of underground building stone quarr
+ ying at Windrush\nCheck details on the organiser's page before travelling.
+URL:https://stowcivicsociety.co.uk/s/Stow-Civic-Soc-programme-2026-27.pdf
+GEO:51.93042;-1.72245
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-57a5df0faa7b@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:The history of the Ladies Mile Loo with Kerris Harrop (Steve Osman)
+LOCATION:Knowle
+DESCRIPTION:Knowle & Totterdown Local History Society\nCheck details on the
+  organiser's page before travelling.
+URL:https://www.knowleandtotterdownhistory.org.uk/events
+GEO:51.43816;-2.57523
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-c0c2eef975d2@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270209T193000
+DTEND;TZID=Europe/London:20270209T210000
+SUMMARY:Woodchester Mansion – an unfinished masterpiece (Liz Davenport)
+LOCATION:St Mary’s Church Hall\, Eastbury Road\, Thornbury\, Thornbury
+DESCRIPTION:Thornbury Local History and Archaeology Society\nCheck details 
+ on the organiser's page before travelling.
+URL:https://thornburyhistory.org.uk/
+GEO:51.60942;-2.52596
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-85ddf7cbf576@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270210T193000
+DTEND;TZID=Europe/London:20270210T210000
+SUMMARY:Mileposts and other roadside furniture (Mike Cooke and Graham Curti
+ s)
+LOCATION:Park Junior School Hall\, Stonehouse\, Stonehouse
+DESCRIPTION:Stonehouse History Group\nCheck details on the organiser's page
+  before travelling.
+URL:https://stonehousehistorygroup.org.uk/whats-on
+GEO:51.74592;-2.28244
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-6d62fe73e859@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270211T193000
+DTEND;TZID=Europe/London:20270211T210000
+SUMMARY:Museum Winter Lecture: Why are the Brits crazy about the Bayeux Tap
+ estry? (Michael Lewis and Dave Musgrove)
+LOCATION:M Shed Studio\, Prince's Wharf\, Bristol
+DESCRIPTION:Friends of Bristol Museums\, Galleries and Archives\nAn introdu
+ ction to the Bayeux Tapestry and why it fascinates British people\, given 
+ by Michael Lewis and Dave Musgrove. Available in person or online via Zoom
+ \nCheck details on the organiser's page before travelling.
+URL:https://friendsofbmga.org.uk/events/museum-winter-lecture-why-are-the-b
+ rits-crazy-about-the-bayeux-tapestry/
+GEO:51.45313;-2.60098
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-9951a5afa970@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270212T200000
+DTEND;TZID=Europe/London:20270212T213000
+SUMMARY:Term 3
+LOCATION:Olveston
+DESCRIPTION:Olveston Parish Historical Society\nCheck details on the organi
+ ser's page before travelling.
+URL:https://www.olveston.com/index.php/events
+GEO:51.58274;-2.57702
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-94843bc366d1@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270213T100000
+DTEND;TZID=Europe/London:20270213T113000
+SUMMARY:The Women Who Built Bath
+LOCATION:Keynsham Masonic Hall\, 99 Bath Road\, Keynsham\, Keynsham\, BS31 
+ 1SR
+DESCRIPTION:Bristol Industrial Archaeological Society\nJANE DUFFUS\, author
+  and local historian\, joins us with previously untold stories of 200 incr
+ edible women from Bath’s history.by the author of the popular The Women 
+ Who Built Bristol series.… Read More »The Women Who Built Bath\nCheck d
+ etails on the organiser's page before travelling.
+URL:https://b-i-a-s.org.uk/event/the-women-who-built-bath/
+GEO:51.41256;-2.48515
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-6ac1d53fe7d7@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270215T193000
+DTEND;TZID=Europe/London:20270215T210000
+SUMMARY:Global Politics of Welsh Patagonia
+LOCATION:Online
+DESCRIPTION:Tewkesbury Historical Society\nCheck details on the organiser's
+  page before travelling.
+URL:https://tewkesburyhistory.org/Meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-a494359bfb97@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270215T194500
+DTEND;TZID=Europe/London:20270215T211500
+SUMMARY:Maps of Blockley and the North Cotswolds: Utility\, Power and Beaut
+ y (David Artingstall)
+LOCATION:Blockley Heritage Centre\, Blockley
+DESCRIPTION:Blockley Heritage Society\nCheck details on the organiser's pag
+ e before travelling.
+URL:https://www.blockley-heritage-society.co.uk/forthcoming-events
+GEO:52.01151;-1.76346
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-be9bcacec064@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270216T193000
+DTEND;TZID=Europe/London:20270216T210000
+SUMMARY:Meeting – topic to be announced
+LOCATION:The Croft School\, Painswick
+DESCRIPTION:Painswick Local History Society\nCheck details on the organiser
+ 's page before travelling.
+URL:https://painswicklocalhistorysociety.org.uk/index.php/events
+GEO:51.78604;-2.19501
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-14898c2a4252@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270217T193000
+DTEND;TZID=Europe/London:20270217T210000
+SUMMARY:The Chalford Railcar (Mike Fenton)
+LOCATION:France Lynch Church Rooms\, Chalford
+DESCRIPTION:Chalford Parish Local History Group\nCheck details on the organ
+ iser's page before travelling.
+URL:https://www.chalfordparishlocalhistorygroup.org.uk/meetings/current/
+GEO:51.72605;-2.15052
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-5285d9a43be7@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270217T193000
+DTEND;TZID=Europe/London:20270217T210000
+SUMMARY:Flax: Ancient and Modern in the Maritime Environment (Simon and Ann
+ e Cooper)
+LOCATION:St Luke's Church Hall\, St Luke's Place\, Cheltenham GL53 7HP\, Ch
+ eltenham\, GL53 7HP
+DESCRIPTION:Cheltenham Local History Society\nDoors open at 7pm\; talks sta
+ rt at 7:30pm and last about 1 hour followed by Q&A. £2 for members and no
+ n-members\nCheck details on the organiser's page before travelling.
+URL:https://cheltlocalhistory.org.uk/wp-content/uploads/2026/05/CLHS-progra
+ mme-2026-2027.pdf
+GEO:51.89579;-2.07261
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d0ba70b173d6@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270218T193000
+DTEND;TZID=Europe/London:20270218T210000
+SUMMARY:Katherine Parr\, Gloucestershire's Queen (Mike Bottomley)
+LOCATION:Uley Village Hall\, Uley
+DESCRIPTION:Uley Society\nCheck details on the organiser's page before trav
+ elling.
+URL:http://theuleysociety.co.uk/get-involved/talks-events
+GEO:51.68402;-2.30567
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-5cad8288d7cd@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270218T194500
+DTEND;TZID=Europe/London:20270218T211500
+SUMMARY:Throw Away The Key' History of Prisons and Prisoners in Gloucesters
+ hire (John Putley)
+LOCATION:Tewkesbury Methodist Church\, The Cross\, Church Street\, Tewkesbu
+ ry\, GL20 5PA\, Tewkesbury\, GL20 5PA
+DESCRIPTION:Tewkesbury Historical Society\nCheck details on the organiser's
+  page before travelling.
+URL:https://tewkesburyhistory.org/Meetings
+GEO:51.99213;-2.1577
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-b5262f949a04@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Medieval Medicine (Gareth Howell)
+LOCATION:The Market House\, Minchinhampton\, Minchinhampton
+DESCRIPTION:Minchinhampton Local History Group\nCheck details on the organi
+ ser's page before travelling.
+URL:https://www.minchinhamptonlocalhistorygroup.org.uk/
+GEO:51.70538;-2.18614
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-422666b3196c@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270219T143000
+DTEND;TZID=Europe/London:20270219T160000
+SUMMARY:Treasures of the Burford Tolsey Museum - a talk by Peter Martin
+LOCATION:Upper Rissington Village Hall\, Wellington Road\, Upper Rissington
+ \, GL54 2QW\, Bourton on the Water\, GL54 2QW
+DESCRIPTION:Rissingtons Local History Society\nExamining selected highlight
+ s from the unique collection in the Museum\, housed in a 16th-Century High
+  Street building\, formerly used for the payment of market tolls\nCheck de
+ tails on the organiser's page before travelling.
+URL:https://www.rissingtonslocalhistorysociety.com/upcoming-events
+GEO:51.87469;-1.70087
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-de339475db64@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Get Orff My Land
+LOCATION:High Street\, Bream\, GL15 6JW
+DESCRIPTION:Forest of Dean Local History Society\nCheck details on the orga
+ niser's page before travelling.
+URL:https://forestofdeanhistory.org.uk/assets/PDF/Newsletters/FODLHS-NL-May
+ -2026-for-download.pdf
+GEO:51.75108;-2.57376
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e2ea8eddcbd5@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:Ten Transport Pioneers Who Changed the World (By Zoom)
+LOCATION:Clarence Row\, Alvin Street\, Gloucester\, GL1 3DW
+DESCRIPTION:Gloucestershire Society for Industrial Archaeology\nCheck detai
+ ls on the organiser's page before travelling.
+URL:https://gsia.org.uk/winter-lectures/
+GEO:51.86829;-2.24076
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-90866928266d@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:Stories from the Victorian era’ - Tony Conder (talk rescheduled f
+ rom October 2026) (Gloucester Docks)
+LOCATION:Leckhampton
+DESCRIPTION:Leckhampton Local History Society\nCheck details on the organis
+ er's page before travelling.
+URL:http://leckhamptonlhs.weebly.com/uploads/5/8/8/7/5887234/llhs_programme
+ _v3.1.pdf
+GEO:51.87925;-2.07892
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-027050ccabdf@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270223T193000
+DTEND;TZID=Europe/London:20270223T210000
+SUMMARY:The history of chocolate in the UK and locally
+LOCATION:Dunrossil Room\, Heritage Hub\, Gloucestershire Archives\, Clarenc
+ e Row\, Alvin Street\, Gloucester GL1 3DW\, Kingsholm\, GL1 3DW
+DESCRIPTION:Gloucestershire Society for Industrial Archaeology\nA short his
+ tory of how chocolate arrived in the UK\, a brief history of the Cadbury c
+ ompany and details of Cadbury's Frampton factory. Chocolate samples will b
+ e available to try\nCheck details on the organiser's page before travellin
+ g.
+URL:https://gsia.org.uk/winter-lectures/
+GEO:51.86829;-2.24076
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-705c9e8ddcac@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:Our Growing City Region
+LOCATION:Online
+DESCRIPTION:Bristol Civic Society\nCheck details on the organiser's page be
+ fore travelling.
+URL:https://www.bristolcivicsociety.org.uk/events/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-123c0aa2459a@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Thornbury Castle 1508-1545 Construction and Capital Punishments - a
+  talk (Philip Ashford)
+LOCATION:Wotton-under-Edge
+DESCRIPTION:Wotton-under-Edge Historical Society\nCheck details on the orga
+ niser's page before travelling.
+URL:https://www.wottonheritage.com/lectures
+GEO:51.63769;-2.35164
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-bfc40a98cd2a@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Members joining
+LOCATION:Montpellier Street\, Cheltenham\, GL50 1SP
+DESCRIPTION:Gloucestershire Archaeology\nCheck details on the organiser's p
+ age before travelling.
+URL:https://glosarch.org.uk/wp-content/uploads/2026/09/GlosArch-Newsletter-
+ 158.pdf
+GEO:51.89665;-2.08149
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-30ce10db0f61@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270301T190000
+DTEND;TZID=Europe/London:20270301T203000
+SUMMARY:Talk: The Women Who Built Bristol (Jane Duffus)
+LOCATION:Winterbourne Medieval Barn\, Church Lane\, Winterbourne\, South Gl
+ oucestershire BS36 1SE\, Winterbourne\, BS36 1SE
+DESCRIPTION:Winterbourne Medieval Barn Trust\nAuthor Jane Duffus celebrates
+  some of Bristol's hidden heroes from her book\nCheck details on the organ
+ iser's page before travelling.
+URL:https://winterbournebarn.org.uk/event/talk-the-women-who-built-bristol/
+GEO:51.52638;-2.51815
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-051afff2fc14@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270301T193000
+DTEND;TZID=Europe/London:20270301T210000
+SUMMARY:Anglo-Saxon & Norman Winchcombe (Dr Steven Bassett)
+LOCATION:Farmers Arms\, Guiting Power
+DESCRIPTION:Upper Windrush Local History Society\nCheck details on the orga
+ niser's page before travelling.
+URL:https://www.uwlhs.uk/evt_hdr.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-5e0843ddebac@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270302T190000
+DTEND;TZID=Europe/London:20270302T203000
+SUMMARY:Members evening with talks by Steve Hawksworth and Susan Collier
+LOCATION:Dunrossil Centre\, Gloucestershire Archives (aka the Heritage Hub)
+ \, Clarence Row\, Gloucester\, Kingsholm\, GL1 3DW
+DESCRIPTION:Gloucester Local History Society\nMembers evening with two talk
+ s. Meetings open 6.30pm\, talks begin 7pm\nCheck details on the organiser'
+ s page before travelling.
+URL:https://www.gloucesterlocalhistory.co.uk/
+GEO:51.86829;-2.24076
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-4f2273d11b2b@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270303T140000
+DTEND;TZID=Europe/London:20270303T153000
+SUMMARY:Behind the Curtain at the Bristol Hippodrome (Katie Bell)
+LOCATION:Wessex Room\, Hanham Community Centre\, Hanham\, BS15 3EJ
+DESCRIPTION:Hanham Local History Society\nCheck details on the organiser's 
+ page before travelling.
+URL:https://hanhamhistory.blogspot.com
+GEO:51.44848;-2.51516
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-b86163f9e65e@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:The Civil War and its tangled legacy in Gloucestershire: a talk (Ri
+ chard Graham)
+LOCATION:Gloucester Cathedral\, 12 College Green\, Gloucester\, Gloucester\
+ , GL1 2LX
+DESCRIPTION:Gloucester Cathedral\nRichard Graham CMG draws on almost 60 yea
+ rs of research to explore why Gloucestershire\nCheck details on the organi
+ ser's page before travelling.
+URL:https://gloucestercathedral.org.uk/support/friends/the-civil-war-and-it
+ s-tangled-legacy-in-gloucestershire-a-talk-by-richard-graham
+GEO:51.86747;-2.24844
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-c0506cd48742@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Local Toll Gates and Turnpikes - a talk by Steve Osman (Mike Gates)
+LOCATION:Knowle
+DESCRIPTION:Knowle & Totterdown Local History Society\nCheck details on the
+  organiser's page before travelling.
+URL:https://www.knowleandtotterdownhistory.org.uk/events
+GEO:51.43816;-2.57523
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d893f2dbb15b@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270309T193000
+DTEND;TZID=Europe/London:20270309T210000
+SUMMARY:Update on the Alveston Archaeological dig and other local discoveri
+ es (Aaron Girdlestone)
+LOCATION:St Mary’s Church Hall\, Eastbury Road\, Thornbury\, Thornbury
+DESCRIPTION:Thornbury Local History and Archaeology Society\nCheck details 
+ on the organiser's page before travelling.
+URL:https://thornburyhistory.org.uk/
+GEO:51.60942;-2.52596
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-f4ffee2d1c8f@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270310T190000
+DTEND;TZID=Europe/London:20270310T203000
+SUMMARY:7:00 for 7:30pm. H T Ellacombe (Lester Yeo)
+LOCATION:Bitton
+DESCRIPTION:Bitton Parish History Group\nCheck details on the organiser's p
+ age before travelling.
+URL:https://www.bittonhistory.org.uk/meetings/
+GEO:51.42469;-2.45736
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-3209e6ffe66c@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270310T193000
+DTEND;TZID=Europe/London:20270310T210000
+SUMMARY:AGM\, followed by History of Gloucestershire County Cricket Club (T
+ im Brain)
+LOCATION:Women's Institute Hall\, New Road\, Moreton-in-Marsh\, Moreton-in-
+ Marsh
+DESCRIPTION:Moreton-in-Marsh & District Local History Society\nHistory of G
+ loucestershire County Cricket Club by Tim Brain\, following the AGM\nCheck
+  details on the organiser's page before travelling.
+URL:http://www.moretonhistory.co.uk/Meetings.htm
+GEO:51.98997;-1.70324
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-9bbc6e3eeb88@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270310T193000
+DTEND;TZID=Europe/London:20270310T210000
+SUMMARY:Researching old maps (Roger Carnt)
+LOCATION:Park Junior School Hall\, Stonehouse\, Stonehouse
+DESCRIPTION:Stonehouse History Group\nCheck details on the organiser's page
+  before travelling.
+URL:https://stonehousehistorygroup.org.uk/whats-on
+GEO:51.74592;-2.28244
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ab987ba3b960@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:Christmas Social and Quiz
+LOCATION:Gloucester
+DESCRIPTION:Friends of Gloucestershire Archives\nCheck details on the organ
+ iser's page before travelling.
+URL:https://www.foga.online/events
+GEO:51.86455;-2.24693
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-1dd78d03be5a@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270311T193000
+DTEND;TZID=Europe/London:20270311T210000
+SUMMARY:Battlefield County - 2000 years of riots and rebellions (Tony Conde
+ r)
+LOCATION:English Bicknor Village Hall\, Ross Road\, English Bicknor\, Colef
+ ord\, English Bicknor\, GL16 7PD
+DESCRIPTION:English Bicknor History Group\nEntry £4 incl. refreshments (fr
+ ee for EBLHG members – membership £15 / year)\nCheck details on the org
+ aniser's page before travelling.
+URL:https://www.englishbicknorlhg.co.uk/programme
+GEO:51.83714;-2.61141
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d3d3d1e67cf1@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270311T193000
+DTEND;TZID=Europe/London:20270311T210000
+SUMMARY:Museum Winter Lecture: Uncovering the evolutionary secrets of fossi
+ l mammals (Professor Emily Rayfield)
+LOCATION:M Shed Studio\, Prince's Wharf\, Bristol
+DESCRIPTION:Friends of Bristol Museums\, Galleries and Archives\nProfessor 
+ Emily Rayfield explores how palaeontologists reconstruct the behaviour of 
+ extinct animals. Available in person or online via Zoom\nCheck details on 
+ the organiser's page before travelling.
+URL:https://friendsofbmga.org.uk/events/museum-winter-lecture-uncovering-th
+ e-evolutionary-secrets-of-fossil-mammals/
+GEO:51.45313;-2.60098
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-1cb40b8afdff@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270313T100000
+DTEND;TZID=Europe/London:20270313T113000
+SUMMARY:The GWR South Wales & Bristol Direct Railway (Little Somerford)
+LOCATION:Keynsham Masonic Hall\, 99 Bath Road\, Keynsham\, Bristol\, BS31 1
+ SR\, United Kingdom\, Keynsham\, BS31 1SR
+DESCRIPTION:Bristol Industrial Archaeological Society\nMIKE BEALE presents 
+ the history of the railway between Wootton Bassett and Bristol Parkway\, o
+ pened in 1903 to provide a quicker route from London to South Wales avoidi
+ ng congestion in the Bristol area and now carrying 125mph electric trains.
+  Until 1961 it served stations at Brinkworth\, Little…\nCheck details on
+  the organiser's page before travelling.
+URL:https://b-i-a-s.org.uk/event/the-gwr-south-wales-bristol-direct-railway
+ /
+GEO:51.41256;-2.48515
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-277027f440f0@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270315T194500
+DTEND;TZID=Europe/London:20270315T211500
+SUMMARY:Mr Gayden’s Smock (Maggie Wood)
+LOCATION:Blockley Heritage Centre\, Blockley
+DESCRIPTION:Blockley Heritage Society\nCheck details on the organiser's pag
+ e before travelling.
+URL:https://www.blockley-heritage-society.co.uk/forthcoming-events
+GEO:52.01151;-1.76346
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-abb9d9527910@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270316T193000
+DTEND;TZID=Europe/London:20270316T210000
+SUMMARY:Meeting – topic to be announced
+LOCATION:The Croft School\, Painswick
+DESCRIPTION:Painswick Local History Society\nCheck details on the organiser
+ 's page before travelling.
+URL:https://painswicklocalhistorysociety.org.uk/index.php/events
+GEO:51.78604;-2.19501
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-91a0a21bfdaa@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270317T193000
+DTEND;TZID=Europe/London:20270317T210000
+SUMMARY:Exploring the Chalford Baptist Graveyard
+LOCATION:France Lynch Church Rooms\, Chalford
+DESCRIPTION:Chalford Parish Local History Group\nCheck details on the organ
+ iser's page before travelling.
+URL:https://www.chalfordparishlocalhistorygroup.org.uk/meetings/current/
+GEO:51.72605;-2.15052
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-346a59908685@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270318T190000
+DTEND;TZID=Europe/London:20270318T203000
+SUMMARY:Gloucestershire and the birth of the modern prison (Jim Heavens)
+LOCATION:Bitton
+DESCRIPTION:Bitton Parish History Group\nCheck details on the organiser's p
+ age before travelling.
+URL:https://www.bittonhistory.org.uk/meetings/
+GEO:51.42469;-2.45736
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ffa51102a0bc@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270318T193000
+DTEND;TZID=Europe/London:20270318T210000
+SUMMARY:Brimscombe Mill 1086-2025 – A history in pictures (Sharon Mansell
+ )
+LOCATION:Shambles Hall\, Stroud GL5 1JL\, Stroud\, GL5 1JL
+DESCRIPTION:Stroud Local History Society\nThe history of Brimscombe Mill fr
+ om a medieval fulling mill to a centre of textile production\, and its dec
+ line and partial survival\nCheck details on the organiser's page before tr
+ avelling.
+URL:https://www.stroudlocalhistorysociety.org.uk/about/meetings/
+GEO:51.74617;-2.21501
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-972582429909@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270318T193000
+DTEND;TZID=Europe/London:20270318T210000
+SUMMARY:Uley But Not As You Know It
+LOCATION:Uley Village Hall\, Uley
+DESCRIPTION:Uley Society\nHouses lost and plans that never happened\nCheck 
+ details on the organiser's page before travelling.
+URL:http://theuleysociety.co.uk/get-involved/talks-events
+GEO:51.68402;-2.30567
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-6546de936ab6@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270318T194500
+DTEND;TZID=Europe/London:20270318T211500
+SUMMARY:Tewkesbury Politics in 1916: 'Battles of the Ballot (John Leston)
+LOCATION:Tewkesbury Methodist Church\, The Cross\, Church Street\, Tewkesbu
+ ry\, GL20 5PA\, Tewkesbury\, GL20 5PA
+DESCRIPTION:Tewkesbury Historical Society\nCheck details on the organiser's
+  page before travelling.
+URL:https://tewkesburyhistory.org/Meetings
+GEO:51.99213;-2.1577
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-f98f1885032b@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Professor Richard Coates on Surnames and our AGM
+LOCATION:Bitton
+DESCRIPTION:Bitton Parish History Group\nCheck details on the organiser's p
+ age before travelling.
+URL:https://www.bittonhistory.org.uk/meetings/
+GEO:51.42469;-2.45736
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-90227e250cb1@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:The History of Aviation in Gloucestershire (Barry Simon)
+LOCATION:The Market House\, Minchinhampton\, Minchinhampton
+DESCRIPTION:Minchinhampton Local History Group\nCheck details on the organi
+ ser's page before travelling.
+URL:https://www.minchinhamptonlocalhistorygroup.org.uk/
+GEO:51.70538;-2.18614
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-4b9af18b7333@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Treasures of the Burford Tolsey Museum - a talk by Peter Martin (Jo
+ hn Reid)
+LOCATION:Wellington Road\, Upper Rissington\, GL54 2QW
+DESCRIPTION:Rissingtons Local History Society\nCheck details on the organis
+ er's page before travelling.
+URL:https://www.rissingtonslocalhistorysociety.com/upcoming-events
+GEO:51.87469;-1.70087
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-cd68cbd3184c@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270320T100000
+DTEND;TZID=Europe/London:20270320T113000
+SUMMARY:An opportunity to enjoy coffee/tea and cake
+LOCATION:Gotherington
+DESCRIPTION:Gotherington and District Local History Society\nCheck details 
+ on the organiser's page before travelling.
+URL:https://gotherington.org.uk/wp-content/uploads/2026/11/topics.pdf
+GEO:51.96454;-2.05311
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-0e8c85b2b044@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270320T193000
+DTEND;TZID=Europe/London:20270320T210000
+SUMMARY:7 for 7.30pm
+LOCATION:Montpellier Street\, Cheltenham\, GL50 1SP
+DESCRIPTION:Gloucestershire Archaeology\nCheck details on the organiser's p
+ age before travelling.
+URL:https://glosarch.org.uk/
+GEO:51.89665;-2.08149
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-6f07afb181e8@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:Contributions for Topics should be emailed to the Editor at gotheri
+ ngton.topics@gmail.com (Name Role Phone Email)
+LOCATION:Gotherington
+DESCRIPTION:Gotherington and District Local History Society\nCheck details 
+ on the organiser's page before travelling.
+URL:https://gotherington.org.uk/wp-content/uploads/2026/11/topics.pdf
+GEO:51.96454;-2.05311
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-113b96c14262@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:The history of chocolate in the UK and locally (Developing Concorde
+ )
+LOCATION:Clarence Row\, Alvin Street\, Gloucester\, GL1 3DW
+DESCRIPTION:Gloucestershire Society for Industrial Archaeology\nCheck detai
+ ls on the organiser's page before travelling.
+URL:https://gsia.org.uk/winter-lectures/
+GEO:51.86829;-2.24076
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-197e9a51394d@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270323T193000
+DTEND;TZID=Europe/London:20270323T210000
+SUMMARY:The Magic of Glass\, from Developing Concorde\, Big Jets to Flat Sc
+ reen TV
+LOCATION:Dunrossil Room\, Heritage Hub\, Gloucestershire Archives\, Clarenc
+ e Row\, Alvin Street\, Gloucester GL1 3DW\, Kingsholm\, GL1 3DW
+DESCRIPTION:Gloucestershire Society for Industrial Archaeology\nIllustrated
+  talk covering Bob's time as a Project Manager on Concorde\, the implement
+ ation of the technology on Boeing aircraft\, and flat screen TV developmen
+ t\nCheck details on the organiser's page before travelling.
+URL:https://gsia.org.uk/winter-lectures/
+GEO:51.86829;-2.24076
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-cb278f197278@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:Famine and Plague in Early Modern England (Professor Ronald Hutton)
+LOCATION:Bitton
+DESCRIPTION:Bitton Parish History Group\nCheck details on the organiser's p
+ age before travelling.
+URL:https://www.bittonhistory.org.uk/meetings/
+GEO:51.42469;-2.45736
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-9c1814062386@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:AGM & Talk 2 (Derek Hore)
+LOCATION:214 Badminton Road\, Coalpit Heath\, BS36 2QB
+DESCRIPTION:South Gloucestershire Mines Research Group\nCheck details on th
+ e organiser's page before travelling.
+URL:https://sgmrg.co.uk/diary-of-events/
+GEO:51.52644;-2.46827
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ebe6fa136744@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270324T193000
+DTEND;TZID=Europe/London:20270324T210000
+SUMMARY:A History of Leckhampton Court (Becky Dine)
+LOCATION:St Luke's Hall\, St Luke's Place\, Cheltenham GL53 7HP\, Cheltenha
+ m\, GL53 7HP
+DESCRIPTION:Cheltenham Local History Society\nDoors open at 7pm\; talks sta
+ rt at 7:30pm and last about 1 hour followed by Q&A. £2 for members and no
+ n-members\nCheck details on the organiser's page before travelling.
+URL:https://cheltlocalhistory.org.uk/events/talk-a-history-of-leckhampton-c
+ ourt/
+GEO:51.89579;-2.07261
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-a9e9cadce3d0@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270324T193000
+DTEND;TZID=Europe/London:20270324T210000
+SUMMARY:Principles of Field Archaeology and the Poole Project (Phil Trim)
+LOCATION:Ashcroft Church\, Ashcroft Road\, Cirencester GL7 1RA\, Cirenceste
+ r\, GL7 1RA
+DESCRIPTION:Cirencester Archaeological and Historical Society\nDetails the 
+ excavation into the ancient wetland environment at Arne\, Dorset\, Roman-B
+ ritish pottery production\, a Bronze Age find\, and experimental archaeolo
+ gy of Black Burnished Ware kilns\nCheck details on the organiser's page be
+ fore travelling.
+URL:https://cirenhistory.org.uk/talks-where-and-when/
+GEO:51.71507;-1.96781
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-2813f7ddfb02@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270330T193000
+DTEND;TZID=Europe/London:20270330T210000
+SUMMARY:Antiquities of Gloucestershire (Becky Dine)
+LOCATION:St. Peter's Church\, Church Road\, GL53 0QJ\, Leckhampton\, GL53 0
+ QJ
+DESCRIPTION:Leckhampton Local History Society\nBecky Dine speaks on Samuel 
+ Lyson's 'Antiquities of Gloucestershire'. Meetings start at 7.30pm in St. 
+ Peter's Church\nCheck details on the organiser's page before travelling.
+URL:http://leckhamptonlhs.weebly.com/uploads/5/8/8/7/5887234/llhs_programme
+ _v3.1.pdf
+GEO:51.87297;-2.08701
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-a2e54a04ba03@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:The Winscombe Project\, Investigating a Landscape of Dispersed Sett
+ lement
+LOCATION:Harptrees
+DESCRIPTION:Harptrees History Society\nCheck details on the organiser's pag
+ e before travelling.
+URL:https://harptreeshistorysociety.org/wp-content/uploads/2021/08/HARPTREE
+ S-HISTORY-SOCIETY-NEWSLETTER-No-2.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-5a040b270389@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:April Meeting of Prestbury Local History Society
+LOCATION:Prestbury
+DESCRIPTION:Prestbury Local History Society\nCheck details on the organiser
+ 's page before travelling.
+URL:https://prestburyhistory.com/news-blog/
+GEO:51.91355;-2.04448
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-41ed9eb15db9@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270402T193000
+DTEND;TZID=Europe/London:20270402T210000
+SUMMARY:Mappa Mundi: the most extraordinary mediaeval map ever” – Howar
+ d Robinson
+LOCATION:St. Edward's Hall\, Stow Town Square\, Stow-on-the-Wold\, GL54 1AF
+DESCRIPTION:Stow and District Civic Society\nAn illustrated talk on the Map
+ pa Mundi at Hereford Cathedral\, the medieval map of the world\nCheck deta
+ ils on the organiser's page before travelling.
+URL:https://stowcivicsociety.co.uk/s/Stow-Civic-Soc-programme-2026-27.pdf
+GEO:51.93042;-1.72245
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d38a08a7ebf7@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:The GLHA committee meets four or five times per year
+DESCRIPTION:Gloucestershire Local History Association\nCheck details on the
+  organiser's page before travelling.
+URL:https://gloshistory.org.uk/events/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-5f2a1893ed8b@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270405T193000
+DTEND;TZID=Europe/London:20270405T210000
+SUMMARY:Titanic Effort - Story of RMS Carpathia & her dash to the rescue (A
+ dam Wood)
+LOCATION:The Nuttery Notgrove
+DESCRIPTION:Upper Windrush Local History Society\nCheck details on the orga
+ niser's page before travelling.
+URL:https://www.uwlhs.uk/evt_hdr.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-cfb489a7070f@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270406T103000
+DTEND;TZID=Europe/London:20270406T120000
+SUMMARY:Founders Flags & Fields – Americans in Glos & Glocestarians in Am
+ erica\, 1650-1950\, with Neela Mann
+LOCATION:St Luke's Hall\, St Luke's Place\, Cheltenham GL53 7HP\, Cheltenha
+ m\, GL53 7HP
+DESCRIPTION:Cheltenham Local History Society\nMorning meeting\; doors open 
+ 10am\, talks start 10:30am and last about 1 hour followed by Q&A. £3 for 
+ members and non-members\nCheck details on the organiser's page before trav
+ elling.
+URL:https://cheltlocalhistory.org.uk/events/talk-founders-flags-fields-amer
+ icans-in-glos/
+GEO:51.89579;-2.07261
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-a6186cd8e47a@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270406T190000
+DTEND;TZID=Europe/London:20270406T203000
+SUMMARY:The Sula Lightship (Colin Brooks)
+LOCATION:Dunrossil Centre\, Gloucestershire Archives (aka the Heritage Hub)
+ \, Clarence Row\, Gloucester\, Kingsholm\, GL1 3DW
+DESCRIPTION:Gloucester Local History Society\nTalk on the Sula Lightship. M
+ eetings open 6.30pm\, talk begins 7pm\nCheck details on the organiser's pa
+ ge before travelling.
+URL:https://www.gloucesterlocalhistory.co.uk/
+GEO:51.86829;-2.24076
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-c055d636caf0@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270406T193000
+DTEND;TZID=Europe/London:20270406T210000
+SUMMARY:Founders\, Flags and Fields (Neela Mann)
+LOCATION:Cheltenham\, GL53 7HP
+DESCRIPTION:Cheltenham Local History Society\nCheck details on the organise
+ r's page before travelling.
+URL:https://cheltlocalhistory.org.uk/wp-content/uploads/2026/05/CLHS-progra
+ mme-2026-2027.pdf
+GEO:51.89579;-2.07261
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e83e50093a5a@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270407T140000
+DTEND;TZID=Europe/London:20270407T153000
+SUMMARY:100 Years of the Ypres (Menin Gate) Memorial (Helen Stock)
+LOCATION:Wessex Room\, Hanham Community Centre\, Hanham\, BS15 3EJ
+DESCRIPTION:Hanham Local History Society\nCheck details on the organiser's 
+ page before travelling.
+URL:https://hanhamhistory.blogspot.com
+GEO:51.44848;-2.51516
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-25c2935bd0e8@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:Felt Hat Making in the Bristol Area - a talk (Mike Gates)
+LOCATION:Knowle
+DESCRIPTION:Knowle & Totterdown Local History Society\nCheck details on the
+  organiser's page before travelling.
+URL:https://www.knowleandtotterdownhistory.org.uk/events
+GEO:51.43816;-2.57523
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-f71d510b0a24@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270413T193000
+DTEND;TZID=Europe/London:20270413T210000
+SUMMARY:The Cotswold Canal Trust (Louise Nicholson)
+LOCATION:St Mary’s Church Hall\, Eastbury Road\, Thornbury\, Thornbury
+DESCRIPTION:Thornbury Local History and Archaeology Society\nCheck details 
+ on the organiser's page before travelling.
+URL:https://thornburyhistory.org.uk/
+GEO:51.60942;-2.52596
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d5ba7e54774a@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270414T193000
+DTEND;TZID=Europe/London:20270414T210000
+SUMMARY:A Walk Down Memory Lane” via Steam\, Tram and Horse (Ian Boskett)
+LOCATION:Park Junior School Hall\, Stonehouse\, Stonehouse
+DESCRIPTION:Stonehouse History Group\nCheck details on the organiser's page
+  before travelling.
+URL:https://stonehousehistorygroup.org.uk/whats-on
+GEO:51.74592;-2.28244
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-9d707fc0af66@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270415T193000
+DTEND;TZID=Europe/London:20270415T210000
+SUMMARY:Photographs of Stroud in 1960s and 1990s (John Rogers)
+LOCATION:Shambles Hall\, Stroud GL5 1JL\, Stroud\, GL5 1JL
+DESCRIPTION:Stroud Local History Society\nNorman Andrews took photos of Str
+ oud in the 1960s and John took the same views in the 1990s\nCheck details 
+ on the organiser's page before travelling.
+URL:https://www.stroudlocalhistorysociety.org.uk/about/meetings/
+GEO:51.74617;-2.21501
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-fb9205ff7336@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:A visit to the Museum in the Park (Stroud)
+LOCATION:Wellington Road\, Upper Rissington\, GL54 2QW
+DESCRIPTION:Rissingtons Local History Society\nA tour viewing many objects 
+ on display and in collections\, telling the story of the people and landsc
+ ape of the Stroud District and the Cotswolds\nCheck details on the organis
+ er's page before travelling.
+URL:https://www.rissingtonslocalhistorysociety.com/upcoming-events
+GEO:51.87469;-1.70087
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-07e2362cb9df@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:A letter of dissatisfaction with the street lighting and water supp
+ ly on the Bath Road
+LOCATION:Remembering Rodborough
+DESCRIPTION:Remembering Rodborough\nCheck details on the organiser's page b
+ efore travelling.
+URL:https://www.rememberingrodborough.org.uk/news-events/news-from-old-news
+ papers/1903-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-0ccd43b894dd@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:Obviously the imposing castle took centre stage. It was originally
+LOCATION:High Street\, Bream\, GL15 6JW
+DESCRIPTION:Forest of Dean Local History Society\nCheck details on the orga
+ niser's page before travelling.
+URL:https://forestofdeanhistory.org.uk/assets/PDF/Newsletters/FODLHS-NL-May
+ -2026-for-download.pdf
+GEO:51.75108;-2.57376
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-78b23fc9d5c8@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270419T194500
+DTEND;TZID=Europe/London:20270419T211500
+SUMMARY:The Willersey Hoard: The Tale of Two Swords (Peter Busby)
+LOCATION:Blockley Heritage Centre\, Blockley
+DESCRIPTION:Blockley Heritage Society\nCheck details on the organiser's pag
+ e before travelling.
+URL:https://www.blockley-heritage-society.co.uk/forthcoming-events
+GEO:52.01151;-1.76346
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-05c2f8558897@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270420T190000
+DTEND;TZID=Europe/London:20270420T203000
+SUMMARY:Talk: The Bristol Merlin: From Treasure to Waste and Back Again
+LOCATION:Winterbourne Medieval Barn\, Church Lane\, Winterbourne\, South Gl
+ oucestershire BS36 1SE\, Winterbourne\, BS36 1SE
+DESCRIPTION:Winterbourne Medieval Barn Trust\nDiscovered in Bristol Central
+  Library\, seven 13th-century Old French manuscript fragments hold rare\, 
+ fascinatingly distinct tales of King Arthur and the Round Gawain\nCheck de
+ tails on the organiser's page before travelling.
+URL:https://winterbournebarn.org.uk/event/talk-the-bristol-merlin-from-trea
+ sure-to-waste-and-back-again/
+GEO:51.52638;-2.51815
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-7560c9a35012@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270420T193000
+DTEND;TZID=Europe/London:20270420T210000
+SUMMARY:Meeting – topic to be announced
+LOCATION:The Croft School\, Painswick
+DESCRIPTION:Painswick Local History Society\nCheck details on the organiser
+ 's page before travelling.
+URL:https://painswicklocalhistorysociety.org.uk/index.php/events
+GEO:51.78604;-2.19501
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-2f09581d2387@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270421T193000
+DTEND;TZID=Europe/London:20270421T210000
+SUMMARY:The History of Brimscombe Mill (Sharon Mansell)
+LOCATION:France Lynch Church Rooms\, Chalford
+DESCRIPTION:Chalford Parish Local History Group\nCheck details on the organ
+ iser's page before travelling.
+URL:https://www.chalfordparishlocalhistorygroup.org.uk/meetings/current/
+GEO:51.72605;-2.15052
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-24668aa7b0b3@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270421T193000
+DTEND;TZID=Europe/London:20270421T210000
+SUMMARY:The Glosters at Waterloo (Andrew Mellwer)
+LOCATION:St Luke's Church Hall\, St Luke's Place\, Cheltenham GL53 7HP\, Ch
+ eltenham\, GL53 7HP
+DESCRIPTION:Cheltenham Local History Society\nDoors open at 7pm\; talks sta
+ rt at 7:30pm and last about 1 hour followed by Q&A. £2 for members and no
+ n-members\nCheck details on the organiser's page before travelling.
+URL:https://cheltlocalhistory.org.uk/wp-content/uploads/2026/05/CLHS-progra
+ mme-2026-2027.pdf
+GEO:51.89579;-2.07261
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-437dde856a4b@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:Alveston Local History Society Talk
+LOCATION:Alveston
+DESCRIPTION:Alveston Local History Society\nCheck details on the organiser'
+ s page before travelling.
+URL:https://mythornbury.uk/thornbury/e/53181/alveston-local-history-society
+GEO:51.58964;-2.53188
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-3c6e5f18324c@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270422T194500
+DTEND;TZID=Europe/London:20270422T211500
+SUMMARY:Anglo-Indian Independence and Partition - Fact & Fiction (Jane Gill
+ )
+LOCATION:Tewkesbury Methodist Church\, The Cross\, Church Street\, Tewkesbu
+ ry\, GL20 5PA\, Tewkesbury\, GL20 5PA
+DESCRIPTION:Tewkesbury Historical Society\nCheck details on the organiser's
+  page before travelling.
+URL:https://tewkesburyhistory.org/Meetings
+GEO:51.99213;-2.1577
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-f02bbad1522e@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270426
+SUMMARY:Spring History Festival
+LOCATION:Gloucester
+DESCRIPTION:Gloucester Local History Society\nCheck details on the organise
+ r's page before travelling.
+URL:https://www.gloucesterlocalhistory.co.uk/
+GEO:51.86455;-2.24693
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-2ff1a5df1970@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:Society’s Social Evening
+LOCATION:The Square\, Stow-on-the-Wold\, GL54 1AF
+DESCRIPTION:Stow and District Civic Society\nCheck details on the organiser
+ 's page before travelling.
+URL:https://stowcivicsociety.co.uk/s/Stow-Civic-Soc-programme-2026-27.pdf
+GEO:51.93042;-1.72245
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-2e1aa53b5e69@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270423T190000
+DTEND;TZID=Europe/London:20270423T203000
+SUMMARY:7:00 for 7:30pm. Brigstowe Village Band
+LOCATION:Bitton
+DESCRIPTION:Bitton Parish History Group\nCheck details on the organiser's p
+ age before travelling.
+URL:https://www.bittonhistory.org.uk/meetings/
+GEO:51.42469;-2.45736
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-3d940523ac35@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Avon Wharf and Dramway (Dr Jim Pimpernel)
+LOCATION:Bitton\, BS30 9QN
+DESCRIPTION:Bitton Parish History Group\nCheck details on the organiser's p
+ age before travelling.
+URL:https://www.bittonhistory.org.uk/meetings/
+GEO:51.43946;-2.47083
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d0a1381d0386@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270427T193000
+DTEND;TZID=Europe/London:20270427T210000
+SUMMARY:Stone Quarries in the Stroud Area (Arthur Price)
+LOCATION:Dunrossil Room\, Heritage Hub\, Gloucestershire Archives\, Clarenc
+ e Row\, Alvin Street\, Gloucester GL1 3DW\, Kingsholm\, GL1 3DW
+DESCRIPTION:Gloucestershire Society for Industrial Archaeology\nArthur Pric
+ e\, a farmer and building stone archaeologist\, will talk about the indust
+ ry of Cotswold stone mines and quarries in the Stroud Valleys\nCheck detai
+ ls on the organiser's page before travelling.
+URL:https://gsia.org.uk/winter-lectures/
+GEO:51.86829;-2.24076
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-44a1942b4a19@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270427T193000
+DTEND;TZID=Europe/London:20270427T210000
+SUMMARY:Tolkien in the Cotswolds (Andy Meller)
+LOCATION:St. Peter's Church\, Church Road\, GL53 0QJ\, Leckhampton\, GL53 0
+ QJ
+DESCRIPTION:Leckhampton Local History Society\nTalk by Andy Meller. Meeting
+ s start at 7.30pm in St. Peter's Church\nCheck details on the organiser's 
+ page before travelling.
+URL:http://leckhamptonlhs.weebly.com/uploads/5/8/8/7/5887234/llhs_programme
+ _v3.1.pdf
+GEO:51.87297;-2.08701
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-f8cc284ba0e1@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:Teresa Hall\, ‘The Winscombe Project\, Investigating a Landscape 
+ of Dispersed Settlement (Gina Merrett Smith)
+LOCATION:Harptrees
+DESCRIPTION:Harptrees History Society\nCheck details on the organiser's pag
+ e before travelling.
+URL:https://harptreeshistorysociety.org/wp-content/uploads/2021/08/HARPTREE
+ S-HISTORY-SOCIETY-NEWSLETTER-No-2.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-a7723919045b@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270503T193000
+DTEND;TZID=Europe/London:20270503T210000
+SUMMARY:Gloucestershire Constabulary History (Sue Webb)
+LOCATION:Guiting Power Village Hall
+DESCRIPTION:Upper Windrush Local History Society\nCheck details on the orga
+ niser's page before travelling.
+URL:https://www.uwlhs.uk/evt_hdr.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-a39e9a485858@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270504T190000
+DTEND;TZID=Europe/London:20270504T203000
+SUMMARY:Tales from the Mayor’s Chair (Lorraine Campbell)
+LOCATION:Dunrossil Centre\, Gloucestershire Archives (aka the Heritage Hub)
+ \, Clarence Row\, Gloucester\, Kingsholm\, GL1 3DW
+DESCRIPTION:Gloucester Local History Society\nTalk on tales from the Mayor'
+ s Chair. Meetings open 6.30pm\, talk begins 7pm\nCheck details on the orga
+ niser's page before travelling.
+URL:https://www.gloucesterlocalhistory.co.uk/
+GEO:51.86829;-2.24076
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-00626a90b1ac@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270507T140000
+DTEND;TZID=Europe/London:20270507T153000
+SUMMARY:External Visit to Stanton Drew with Bridget Hetzel as guide
+LOCATION:Bitton
+DESCRIPTION:Bitton Parish History Group\nCheck details on the organiser's p
+ age before travelling.
+URL:https://www.bittonhistory.org.uk/meetings/
+GEO:51.42469;-2.45736
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-c9616496a18e@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270508T100000
+DTEND;TZID=Europe/London:20270508T113000
+SUMMARY:The Museum making project: The Museum of Bath at Work (Provisional 
+ title)
+LOCATION:Keynsham Masonic Hall\, 99 Bath Road\, Keynsham\, Keynsham\, BS31 
+ 1SR
+DESCRIPTION:Bristol Industrial Archaeological Society\nStuart Burroughs\, D
+ irector\, the Museum of Bath at Work\, presents the “Museum Making” pr
+ oject\, in which the museum expands its focus to tell the bigger story of 
+ Bath. MOBAW is… Read More »The Museum making project: The Museum of Bat
+ h at Wo\nCheck details on the organiser's page before travelling.
+URL:https://b-i-a-s.org.uk/event/the-museum-making-project-the-museum-of-ba
+ th-at-work-provisional-title/
+GEO:51.41256;-2.48515
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-21225b07ee89@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270511T193000
+DTEND;TZID=Europe/London:20270511T210000
+SUMMARY:A Blue Plaque tour of Gloucestershire (Andy Mellor)
+LOCATION:St Mary’s Church Hall\, Eastbury Road\, Thornbury\, Thornbury
+DESCRIPTION:Thornbury Local History and Archaeology Society\nCheck details 
+ on the organiser's page before travelling.
+URL:https://thornburyhistory.org.uk/
+GEO:51.60942;-2.52596
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-3c5a650770ce@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+SUMMARY:AGM followed (Vicki Walker)
+LOCATION:Stonehouse
+DESCRIPTION:Stonehouse History Group\nCheck details on the organiser's page
+  before travelling.
+URL:https://stonehousehistorygroup.org.uk/whats-on
+GEO:51.74592;-2.28244
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-027a7c611e72@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270512T193000
+DTEND;TZID=Europe/London:20270512T210000
+SUMMARY:Hidden Symbols in Tudor Art (Kirstie Bingham)
+LOCATION:Women's Institute Hall\, New Road\, Moreton-in-Marsh\, Moreton-in-
+ Marsh
+DESCRIPTION:Moreton-in-Marsh & District Local History Society\nCheck detail
+ s on the organiser's page before travelling.
+URL:http://www.moretonhistory.co.uk/Meetings.htm
+GEO:51.98997;-1.70324
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-07bf46e9b35a@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:The wedding of Henry Shipway and Alice Cole at Rodborough Tabernacl
+ e
+LOCATION:Remembering Rodborough
+DESCRIPTION:Remembering Rodborough\nCheck details on the organiser's page b
+ efore travelling.
+URL:https://www.rememberingrodborough.org.uk/news-events/news-from-old-news
+ papers/1903-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-96402fc729fc@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270517T193000
+DTEND;TZID=Europe/London:20270517T210000
+SUMMARY:General Maczek's Polish First Armoured Division in WW2 and their po
+ st-war fates (Martin Silarski & Krzysztof Laskiewicz)
+LOCATION:Heritage Hub\, Gloucester\, GL13DW\, Kingsholm\, GL1 3DW
+DESCRIPTION:Tewkesbury Historical Society\nCheck details on the organiser's
+  page before travelling.
+URL:https://tewkesburyhistory.org/Meetings
+GEO:51.86829;-2.24076
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-7fce5e2b4641@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270517T194500
+DTEND;TZID=Europe/London:20270517T211500
+SUMMARY:Charles Wade – the Man and his Manor (Robin Neal)
+LOCATION:Blockley Heritage Centre\, Blockley
+DESCRIPTION:Blockley Heritage Society\nCheck details on the organiser's pag
+ e before travelling.
+URL:https://www.blockley-heritage-society.co.uk/forthcoming-events
+GEO:52.01151;-1.76346
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-5979fd0b42ca@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:Annual outing
+LOCATION:Painswick
+DESCRIPTION:Painswick Local History Society\nCheck details on the organiser
+ 's page before travelling.
+URL:https://painswicklocalhistorysociety.org.uk/index.php/events
+GEO:51.78604;-2.19501
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-9481c682d5d5@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270519T190000
+DTEND;TZID=Europe/London:20270519T203000
+SUMMARY:AGM followed by talk on “Pittville Zoo” – Cheltenham’s Zoo 
+ Wars of the 1830s
+LOCATION:St Luke's Hall\, St Luke's Place\, Cheltenham GL53 7HP\, Cheltenha
+ m\, GL53 7HP
+DESCRIPTION:Cheltenham Local History Society\nAGM followed by a talk on Pit
+ tville Zoo\, Cheltenham's Zoo Wars of the 1830s\nCheck details on the orga
+ niser's page before travelling.
+URL:https://cheltlocalhistory.org.uk/events/agm-pittville-zoo/
+GEO:51.89579;-2.07261
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-42af9a452499@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270519T193000
+DTEND;TZID=Europe/London:20270519T210000
+SUMMARY:Sapperton\, 'A quiet corner of Gloucestershire (Alan Pilbeam)
+LOCATION:France Lynch Church Rooms\, Chalford
+DESCRIPTION:Chalford Parish Local History Group\nCheck details on the organ
+ iser's page before travelling.
+URL:https://www.chalfordparishlocalhistorygroup.org.uk/meetings/current/
+GEO:51.72605;-2.15052
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-f4c87e718d49@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270520T194500
+DTEND;TZID=Europe/London:20270520T211500
+SUMMARY:The Strange Origins & Remarkable Histories of Hats & Bags (Sally Fe
+ rrers)
+LOCATION:Tewkesbury Methodist Church\, The Cross\, Church Street\, Tewkesbu
+ ry\, GL20 5PA\, Tewkesbury\, GL20 5PA
+DESCRIPTION:Tewkesbury Historical Society\nCheck details on the organiser's
+  page before travelling.
+URL:https://tewkesburyhistory.org/Meetings
+GEO:51.99213;-2.1577
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-fa43bb345d88@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:The Market House
+LOCATION:Minchinhampton
+DESCRIPTION:Minchinhampton Local History Group\nCheck details on the organi
+ ser's page before travelling.
+URL:https://www.minchinhamptonlocalhistorygroup.org.uk/
+GEO:51.70538;-2.18614
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e5dfa6a056a4@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270521T193000
+DTEND;TZID=Europe/London:20270521T210000
+SUMMARY:A Medieval Mystery: The Fishpool Hoard - a talk by Gareth Howell
+LOCATION:Upper Rissington Village Hall\, Wellington Road\, Upper Rissington
+ \, GL54 2QW\, Bourton on the Water\, GL54 2QW
+DESCRIPTION:Rissingtons Local History Society\nFound in 1966\, this is the 
+ largest hoard of medieval coins found in the UK - why were they buried and
+  where did they come from? They shed light on the Wars of the Roses\nCheck
+  details on the organiser's page before travelling.
+URL:https://www.rissingtonslocalhistorysociety.com/upcoming-events
+GEO:51.87469;-1.70087
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-a3e59e6f450d@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Photo Bill Blair\, Creative Commons Attribution-ShareAlike 2.0 lice
+ nse (Professor Richard Coates)
+LOCATION:Bitton
+DESCRIPTION:Bitton Parish History Group\nCheck details on the organiser's p
+ age before travelling.
+URL:https://www.bittonhistory.org.uk/meetings/
+GEO:51.42469;-2.45736
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-67f3a7e73fa9@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270525T193000
+DTEND;TZID=Europe/London:20270525T210000
+SUMMARY:LLHS AGM
+LOCATION:St. Peter's Church\, Church Road\, GL53 0QJ\, Leckhampton\, GL53 0
+ QJ
+DESCRIPTION:Leckhampton Local History Society\nFollowed by talk: 'Wesleyan 
+ Methodist School at Bethesda Church' - Margaret Davies\nCheck details on t
+ he organiser's page before travelling.
+URL:http://leckhamptonlhs.weebly.com/uploads/5/8/8/7/5887234/llhs_programme
+ _v3.1.pdf
+GEO:51.87297;-2.08701
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-5549345fc2a2@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270526T193000
+DTEND;TZID=Europe/London:20270526T210000
+SUMMARY:Tolkien and the Cotswolds – the shaping of Middle Earth (Andy Mel
+ ler)
+LOCATION:Ashcroft Church\, Ashcroft Road\, Cirencester GL7 1RA\, Cirenceste
+ r\, GL7 1RA
+DESCRIPTION:Cirencester Archaeological and Historical Society\nExamines the
+  lives of Ronald and Edith Tolkien and how Gloucestershire and the Cotswol
+ ds shaped their lives and Tolkien's characters. Preceded by the AGM\nCheck
+  details on the organiser's page before travelling.
+URL:https://cirenhistory.org.uk/talks-where-and-when/
+GEO:51.71507;-1.96781
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-391364700951@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:Brigstowe Village Band
+LOCATION:Alveston\, BS35 3RA
+DESCRIPTION:Alveston Local History Society\nCheck details on the organiser'
+ s page before travelling.
+URL:https://mythornbury.uk/thornbury/e/53181/alveston-local-history-society
+GEO:51.58778;-2.53368
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ce2a4ab82c66@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:West Street\, Near Court Road (Roger Fowler)
+LOCATION:Bitton
+DESCRIPTION:Bitton Parish History Group\nCheck details on the organiser's p
+ age before travelling.
+URL:https://www.bittonhistory.org.uk/meetings/
+GEO:51.42469;-2.45736
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d4f0e84dde78@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:Rodborough Fort\, described as Rodborough Castle\, for sale
+LOCATION:Remembering Rodborough
+DESCRIPTION:Remembering Rodborough\nCheck details on the organiser's page b
+ efore travelling.
+URL:https://www.rememberingrodborough.org.uk/news-events/news-from-old-news
+ papers/1903-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-9dc12e4d4242@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270602T140000
+DTEND;TZID=Europe/London:20270602T153000
+SUMMARY:Lost Bristol – The Bristol You remember and the Bristol that’s 
+ gone (Chris Bigg)
+LOCATION:Wessex Room\, Hanham Community Centre\, Hanham\, BS15 3EJ
+DESCRIPTION:Hanham Local History Society\nCheck details on the organiser's 
+ page before travelling.
+URL:https://hanhamhistory.blogspot.com
+GEO:51.44848;-2.51516
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-05a19957d0d2@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270604T193000
+DTEND;TZID=Europe/London:20270604T210000
+SUMMARY:A.G.M. followed by “A History of the USA through paintings\, phot
+ ography\, sculpture and architecture” – Philip Bowen
+LOCATION:St. Edward's Hall\, Stow Town Square\, Stow-on-the-Wold\, GL54 1AF
+DESCRIPTION:Stow and District Civic Society\nThe AGM starting at 7.30 p.m.\
+ , followed by a talk tracing the history of the USA through paintings\, ph
+ otography\, sculpture and architecture\nCheck details on the organiser's p
+ age before travelling.
+URL:https://stowcivicsociety.co.uk/s/Stow-Civic-Soc-programme-2026-27.pdf
+GEO:51.93042;-1.72245
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-3363b2050775@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270607T193000
+DTEND;TZID=Europe/London:20270607T210000
+SUMMARY:Condicote - an ancient Heritage Revealed (Greg Smith)
+LOCATION:Condicote Village Hall
+DESCRIPTION:Upper Windrush Local History Society\nCheck details on the orga
+ niser's page before travelling.
+URL:https://www.uwlhs.uk/evt_hdr.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-2854fcee803d@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
+SUMMARY:Yanks in Bristol - a talk from Oliver Davey
+LOCATION:Knowle
+DESCRIPTION:Knowle & Totterdown Local History Society\nCheck details on the
+  organiser's page before travelling.
+URL:https://www.knowleandtotterdownhistory.org.uk/events
+GEO:51.43816;-2.57523
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-88b9aa6e3a21@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270612T100000
+DTEND;TZID=Europe/London:20270612T113000
+SUMMARY:A World of Welsh Copper (Professor Louise Miskell)
+LOCATION:Keynsham Masonic Hall\, 99 Bath Road\, Keynsham\, Keynsham\, BS31 
+ 1SR
+DESCRIPTION:Bristol Industrial Archaeological Society\nWith Professor Louis
+ e Miskell\, Professor Emeritus (Humanities and Social Sciences) at the Uni
+ versity of Swansea. The Lower Swansea Valley was at the heart of the globa
+ l copper trade for over… Read More »A World of Welsh Copper\nCheck deta
+ ils on the organiser's page before travelling.
+URL:https://b-i-a-s.org.uk/event/a-world-of-welsh-copper/
+GEO:51.41256;-2.48515
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-216cdaff3293@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270615T193000
+DTEND;TZID=Europe/London:20270615T210000
+SUMMARY:AGM
+LOCATION:The Croft School\, Painswick
+DESCRIPTION:Painswick Local History Society\nCheck details on the organiser
+ 's page before travelling.
+URL:https://painswicklocalhistorysociety.org.uk/index.php/events
+GEO:51.78604;-2.19501
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-3c3fc721c6ba@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270616T140000
+DTEND;TZID=Europe/London:20270616T153000
+SUMMARY:40 Years of Hanham History
+LOCATION:Wessex Room\, Hanham Community Centre\, Hanham\, BS15 3EJ
+DESCRIPTION:Hanham Local History Society\nCheck details on the organiser's 
+ page before travelling.
+URL:https://hanhamhistory.blogspot.com
+GEO:51.44848;-2.51516
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-4ceddeb1026d@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270616T193000
+DTEND;TZID=Europe/London:20270616T210000
+SUMMARY:Stroud Industries and WWI (Ray Wilson)
+LOCATION:France Lynch Church Rooms\, Chalford
+DESCRIPTION:Chalford Parish Local History Group\nCheck details on the organ
+ iser's page before travelling.
+URL:https://www.chalfordparishlocalhistorygroup.org.uk/meetings/current/
+GEO:51.72605;-2.15052
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-64a1ddc75e0e@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270621T194500
+DTEND;TZID=Europe/London:20270621T211500
+SUMMARY:William Tyndale’s Gloucestershire (Alan Pilbeam)
+LOCATION:Blockley Heritage Centre\, Blockley
+DESCRIPTION:Blockley Heritage Society\nCheck details on the organiser's pag
+ e before travelling.
+URL:https://www.blockley-heritage-society.co.uk/forthcoming-events
+GEO:52.01151;-1.76346
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-54d325fc7d52@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270626T193000
+DTEND;TZID=Europe/London:20270626T210000
+SUMMARY:Contact Sally for more information
+LOCATION:Gotherington
+DESCRIPTION:Gotherington and District Local History Society\nCheck details 
+ on the organiser's page before travelling.
+URL:https://gotherington.org.uk/wp-content/uploads/2026/11/topics.pdf
+GEO:51.96454;-2.05311
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-a50450488a4f@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270629T193000
+DTEND;TZID=Europe/London:20270629T210000
+SUMMARY:Research and Display evening
+LOCATION:St. Peter's Church\, Church Road\, GL53 0QJ\, Leckhampton\, GL53 0
+ QJ
+DESCRIPTION:Leckhampton Local History Society\nResearch and Display evening
+  (rescheduled from February 2027)\nCheck details on the organiser's page b
+ efore travelling.
+URL:http://leckhamptonlhs.weebly.com/uploads/5/8/8/7/5887234/llhs_programme
+ _v3.1.pdf
+GEO:51.87297;-2.08701
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-a3f3159943ed@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Centre at the Fire Service College open to the public\, 1977
+LOCATION:Moreton-in-Marsh
+DESCRIPTION:Moreton-in-Marsh & District Local History Society\nCheck detail
+ s on the organiser's page before travelling.
+URL:http://www.moretonhistory.co.uk/Outings.htm
+GEO:51.98997;-1.70324
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-759cc4b0eb9b@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270701T190000
+DTEND;TZID=Europe/London:20270701T203000
+SUMMARY:Jane Duffus on Bristol Women (Previous Meetings)
+LOCATION:Bitton
+DESCRIPTION:Bitton Parish History Group\nCheck details on the organiser's p
+ age before travelling.
+URL:https://www.bittonhistory.org.uk/meetings/
+GEO:51.42469;-2.45736
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-71345ba796cc@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:Oct 2021 (TBC): International Early Engines Conference (NAMHO Confe
+ rence)
+LOCATION:214 Badminton Road\, Coalpit Heath\, BS36 2QB
+DESCRIPTION:South Gloucestershire Mines Research Group\nCheck details on th
+ e organiser's page before travelling.
+URL:https://sgmrg.co.uk/diary-of-events/
+GEO:51.52644;-2.46827
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d88014fbbd35@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270705T193000
+DTEND;TZID=Europe/London:20270705T210000
+SUMMARY:Ten Tudor Queens - Part 1 (Rev Nicholas Henderson)
+LOCATION:Temple Guiting Church
+DESCRIPTION:Upper Windrush Local History Society\nCheck details on the orga
+ niser's page before travelling.
+URL:https://www.uwlhs.uk/evt_hdr.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-67274bdcde76@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270707T140000
+DTEND;TZID=Europe/London:20270707T153000
+SUMMARY:Return to the Centre Please” Bristol’s early charabancs\, buses
+  & coaches (John Hitchings)
+LOCATION:Wessex Room\, Hanham Community Centre\, Hanham\, BS15 3EJ
+DESCRIPTION:Hanham Local History Society\nCheck details on the organiser's 
+ page before travelling.
+URL:https://hanhamhistory.blogspot.com
+GEO:51.44848;-2.51516
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d119369fe6ef@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:Westonbirt Arboretum and the Gloucester
+LOCATION:Montpellier Street\, Cheltenham\, GL50 1SP
+DESCRIPTION:Gloucestershire Archaeology\nCheck details on the organiser's p
+ age before travelling.
+URL:https://glosarch.org.uk/wp-content/uploads/2026/09/GlosArch-Newsletter-
+ 158.pdf
+GEO:51.89665;-2.08149
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-440298b02ffa@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270722
+SUMMARY:Guided walk of France Lynch
+LOCATION:Chalford
+DESCRIPTION:Chalford Parish Local History Group\nCheck details on the organ
+ iser's page before travelling.
+URL:https://www.chalfordparishlocalhistorygroup.org.uk/meetings/current/
+GEO:51.72605;-2.15052
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-0ac94dda960e@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270802T193000
+DTEND;TZID=Europe/London:20270802T210000
+SUMMARY:The Lives & Works of the Dymock Poets - Pioneers\, Poets & Performe
+ rs (Andrew Meller)
+LOCATION:Upper slaughter Village Hall
+DESCRIPTION:Upper Windrush Local History Society\nCheck details on the orga
+ niser's page before travelling.
+URL:https://www.uwlhs.uk/evt_hdr.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-5c46ec41c296@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270810T103000
+DTEND;TZID=Europe/London:20270810T120000
+SUMMARY:Village Hall Coffee Mornings. 1st Sat excl
+LOCATION:Gotherington
+DESCRIPTION:Gotherington and District Local History Society\nCheck details 
+ on the organiser's page before travelling.
+URL:https://gotherington.org.uk/wp-content/uploads/2026/11/topics.pdf
+GEO:51.96454;-2.05311
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-5174f41c2261@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270817
+SUMMARY:Two weeks later we were at the St Oswald’s
+LOCATION:Montpellier Street\, Cheltenham\, GL50 1SP
+DESCRIPTION:Gloucestershire Archaeology\nCheck details on the organiser's p
+ age before travelling.
+URL:https://glosarch.org.uk/wp-content/uploads/2026/09/GlosArch-Newsletter-
+ 158.pdf
+GEO:51.89665;-2.08149
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-1b3947ddf0b7@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:Society Visit
+LOCATION:Hanham
+DESCRIPTION:Hanham Local History Society\nCheck details on the organiser's 
+ page before travelling.
+URL:https://hanhamhistory.blogspot.com
+GEO:51.44881;-2.51536
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d7369f977e4b@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:Gloucester Day
+LOCATION:Gloucester
+DESCRIPTION:Gloucester Local History Society\nCheck details on the organise
+ r's page before travelling.
+URL:https://www.gloucesterlocalhistory.co.uk/
+GEO:51.86455;-2.24693
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-0eb3177cb5eb@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270914T140000
+DTEND;TZID=Europe/London:20270914T153000
+SUMMARY:Dates for your diary 2026
+DESCRIPTION:Gloucestershire Local History Association\nCheck details on the
+  organiser's page before travelling.
+URL:https://gloshistory.org.uk/forum-meetings/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-31c7fcc6c292@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270918
+SUMMARY:The Market House (Tony Carver)
+LOCATION:Minchinhampton
+DESCRIPTION:Minchinhampton Local History Group\nCheck details on the organi
+ ser's page before travelling.
+URL:https://www.minchinhamptonlocalhistorygroup.org.uk/
+GEO:51.70538;-2.18614
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-f0e99f1b9940@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270923
+SUMMARY:And in 2027
+LOCATION:Bristol
+DESCRIPTION:Bristol Civic Society\nCheck details on the organiser's page be
+ fore travelling.
+URL:https://www.bristolcivicsociety.org.uk/events/
+GEO:51.45313;-2.60098
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-112179093d93@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:For members joining after (Membership Secretary)
+LOCATION:Nailsworth
+DESCRIPTION:Nailsworth Society Local History Research Group\nCheck details 
+ on the organiser's page before travelling.
+URL:https://www.thenailsworthsociety.co.uk/wp-content/uploads/2026/01/Yearb
+ ook-2026.pdf
+GEO:51.69386;-2.22022
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-12fd67fcf9ae@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271007
+SUMMARY:Accept All (Cookie SettingsAccept All)
+DESCRIPTION:Gloucestershire Local History Association\nCheck details on the
+  organiser's page before travelling.
+URL:https://gloshistory.org.uk/events/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-593ba6e6f76d@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271007
+SUMMARY:60 Years of Change in the Bristol Coalfield (David Hardwick)
+LOCATION:214 Badminton Road\, Coalpit Heath\, BS36 2QB
+DESCRIPTION:South Gloucestershire Mines Research Group\nCheck details on th
+ e organiser's page before travelling.
+URL:https://sgmrg.co.uk/diary-of-events/
+GEO:51.52644;-2.46827
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-6e84eae6b1bc@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20271006T193000
+DTEND;TZID=Europe/London:20271006T210000
+SUMMARY:Talk 3 – Coal Mining in Pucklechurch Parish (Steve Grudgings)
+LOCATION:The Miners Institute\, Coalpit Heath\, Westerleigh\, BS36 2QB
+DESCRIPTION:South Gloucestershire Mines Research Group\nCheck details on th
+ e organiser's page before travelling.
+URL:https://sgmrg.co.uk/diary-of-events/
+GEO:51.52644;-2.46827
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d58f9470cbe1@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20271012T143000
+DTEND;TZID=Europe/London:20271012T160000
+SUMMARY:AGM followed by more from our archive with Mike Hooper
+LOCATION:Redcatch Community Centre\, Redcatch Road\, Knowle\, BS4 2EP
+DESCRIPTION:Knowle & Totterdown Local History Society\nCheck details on the
+  organiser's page before travelling.
+URL:https://www.knowleandtotterdownhistory.org.uk/events
+GEO:51.43503;-2.56853
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-19a72efbbf22@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:The Market House
+LOCATION:Minchinhampton
+DESCRIPTION:Minchinhampton Local History Group\nCheck details on the organi
+ ser's page before travelling.
+URL:https://www.minchinhamptonlocalhistorygroup.org.uk/
+GEO:51.70538;-2.18614
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-f4a33608ab41@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20271029T193000
+DTEND;TZID=Europe/London:20271029T210000
+SUMMARY:Illustrated Talk on Brunelleschi's Dome
+LOCATION:Church of St Peter and St Paul\, Mill View\, Northleach\, GL54 3HL
+ \, Northleach\, GL54 3HL
+DESCRIPTION:Northleach Historical Society\nRoss King returns for the fourth
+  year to talk about the history of Brunelleschi’s dome in Florence – t
+ he story of how a Renaissance man bent men\, materials\, and the very forc
+ es of nature to build an architectural wonder. Tickets at northleachevents
+ .co.uk and Northleach Post Office\nCheck details on the organiser's page b
+ efore travelling.
+URL:https://www.northleach.gov.uk/event/illustrated-talk-on-brunelleschis-d
+ ome/
+GEO:51.82936;-1.83973
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e5fa7dedf9ce@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271110
+SUMMARY:AGM followed by more from our archive (Mike Hooper)
+LOCATION:Knowle
+DESCRIPTION:Knowle & Totterdown Local History Society\nCheck details on the
+  organiser's page before travelling.
+URL:https://www.knowleandtotterdownhistory.org.uk/events
+GEO:51.43816;-2.57523
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-39bffd15b5ed@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20271117T200000
+DTEND;TZID=Europe/London:20271117T213000
+SUMMARY:& production processes plus tasting a varied selection of English W
+ ines. We
+LOCATION:Gotherington
+DESCRIPTION:Gotherington and District Local History Society\nCheck details 
+ on the organiser's page before travelling.
+URL:https://gotherington.org.uk/wp-content/uploads/2026/11/topics.pdf
+GEO:51.96454;-2.05311
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-1ab331ca3ad9@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:John Padmores Pumping Engine
+LOCATION:214 Badminton Road\, Coalpit Heath\, BS36 2QB
+DESCRIPTION:South Gloucestershire Mines Research Group\nCheck details on th
+ e organiser's page before travelling.
+URL:https://sgmrg.co.uk/diary-of-events/
+GEO:51.52644;-2.46827
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-7dcf00abe259@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20271201T140000
+DTEND;TZID=Europe/London:20271201T153000
+SUMMARY:September various dates: Mining related Heritage Open Days (Bedmins
+ ter Coal-Blood)
+LOCATION:214 Badminton Road\, Coalpit Heath\, BS36 2QB
+DESCRIPTION:South Gloucestershire Mines Research Group\nCheck details on th
+ e organiser's page before travelling.
+URL:https://sgmrg.co.uk/diary-of-events/
+GEO:51.52644;-2.46827
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e0b51e0b4fb0@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20271214T143000
+DTEND;TZID=Europe/London:20271214T160000
+SUMMARY:Christmas party buffet
+LOCATION:Redcatch Community Centre\, Redcatch Road\, Knowle\, BS4 2EP
+DESCRIPTION:Knowle & Totterdown Local History Society\nChristmas party buff
+ et - talk information in planning\nCheck details on the organiser's page b
+ efore travelling.
+URL:https://www.knowleandtotterdownhistory.org.uk/events
+GEO:51.43503;-2.56853
+END:VEVENT
+END:VCALENDAR

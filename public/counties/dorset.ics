@@ -1,0 +1,1747 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UK history events//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:History talks and events: Dorset
+X-WR-TIMEZONE:Europe/London
+BEGIN:VTIMEZONE
+TZID:Europe/London
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0000
+TZOFFSETTO:+0100
+TZNAME:BST
+DTSTART:19700329T010000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0000
+TZNAME:GMT
+DTSTART:19701025T020000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ev-8001bef570ef@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20260613T200000
+DTEND;TZID=Europe/London:20260613T213000
+SUMMARY:In Search of Mary Anning: New Discoveries
+LOCATION:Lyme Regis Museum\, Bridge Street\, Lyme Regis\, Lyme Regis\, DT7 
+ 3QA
+DESCRIPTION:Lyme Regis Museum
+URL:https://www.lymeregismuseum.co.uk/event/in-search-of-mary-anning-new-di
+ scoveries-a-temporary-exhibition/
+GEO:50.72496;-2.93254
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-76ca82642824@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20260623
+DTEND;VALUE=DATE:20261224
+SUMMARY:Lost Properties
+LOCATION:Bridport Museum\, 25 South Street\, Bridport\, Dorset\, DT6 3NR\, 
+ Bridport\, DT6 3NR
+DESCRIPTION:Bridport Museum\nCheck details on the organiser's page before t
+ ravelling.
+URL:https://www.bridportmuseum.co.uk/whats-on/view/?v=lost-properties
+GEO:50.73289;-2.75795
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d2ce3b98a300@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20260710T100000
+DTEND;TZID=Europe/London:20260710T113000
+SUMMARY:Life in Full Colour: The Art of Jason Wilsher-Mills
+LOCATION:Poole Museum\, Poole
+DESCRIPTION:Poole Museum\nAn exciting exhibition featuring bold designs\, b
+ right colours\, and art that doesn't shy away from big ideas. Explores Jas
+ on's experience of disability and love of popular culture\nCheck details o
+ n the organiser's page before travelling.
+URL:https://www.poolemuseum.org.uk/discover/exhibitions/jason-wilsher-mills
+ -exhibition
+GEO:50.71893;-1.97983
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-181614dfceef@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20260725
+DTEND;VALUE=DATE:20270124
+SUMMARY:Home: Gypsy and Traveller Lives in Dorset
+LOCATION:Museum of East Dorset\, 23–29 High Street\, Wimborne Minster\, W
+ imborne\, BH21 1HR
+DESCRIPTION:Museum of East Dorset
+URL:https://museumofeastdorset.co.uk/home-gypsy-and-traveller-lives-in-dors
+ et/
+GEO:50.79959;-1.98747
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-6615ac2e68f1@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20260908
+DTEND;VALUE=DATE:20270317
+SUMMARY:Dr Roberts: A Poor Man’s Friend
+LOCATION:West Bay Discovery Centre (the Chapel on the Beach)\, West Bay\, W
+ est Bay\, DT6 (West Bay)
+DESCRIPTION:West Bay Discovery Centre
+URL:https://www.westbaydiscoverycentre.org.uk/exhibitions-events/
+GEO:50.7112;-2.7645
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-792eb5316c50@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20270317
+SUMMARY:Dr Roberts – A Poor Man's Friend
+LOCATION:West Bay Discovery Centre\, West Bay\, Bridport\, Bridport\, DT6 4
+ EN
+DESCRIPTION:West Bay Discovery Centre\nFrom the harbour to the “Poor Man
+ ’s Friend” – discover the remarkable story of one of Bridport’s mo
+ st fascinating characters\nCheck details on the organiser's page before tr
+ avelling.
+URL:https://www.westbaydiscoverycentre.org.uk/upcoming-events-west-bay/
+GEO:50.71042;-2.7614
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-25103b4e3fc9@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20260918T100000
+DTEND;TZID=Europe/London:20260918T113000
+SUMMARY:ART EXHIBITION ‘Wish You Were Here!’ (Caro Lester)
+LOCATION:Lyme Regis Museum\, Bridge Street\, Lyme Regis\, Lyme Regis\, DT7 
+ 3QA
+DESCRIPTION:Friends of Lyme Regis Museum\nCheck details on the organiser's 
+ page before travelling.
+URL:https://www.lymeregismuseum.co.uk/event/art-exhibition-wish-you-were-he
+ re-by-caro-lester/
+GEO:50.72496;-2.93254
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-fa23687e63c6@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261001T193000
+DTEND;TZID=Europe/London:20261001T210000
+SUMMARY:Slow Art Exhibition
+LOCATION:Blandford Town Museum\, Beres Yard\, Blandford Forum\, Blandford F
+ orum\, DT11 7HQ
+DESCRIPTION:Blandford Town Museum\nComing to Blandford Town Museum this aut
+ umn! Bring a coffee (or your refreshing drink of choice) and take some tim
+ e […]\nCheck details on the organiser's page before travelling.
+URL:https://blandfordtownmuseum.org.uk/event/slow-art-exhibition/
+GEO:50.85547;-2.16419
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-b873574b06df@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20270411
+SUMMARY:Bridport's Sea Dragon
+LOCATION:Bridport Museum\, 25 South Street\, Bridport\, Dorset\, DT6 3NR\, 
+ Bridport\, DT6 3NR
+DESCRIPTION:Bridport Museum\nExhibition about a locally-discovered ichthyos
+ aur fossil\nCheck details on the organiser's page before travelling.
+URL:https://www.bridportmuseum.co.uk/whats-on/view/?v=ichthyosaur-exhibitio
+ n
+GEO:50.73289;-2.75795
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-0e9b13a860a0@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20270412
+SUMMARY:Edo Women: Japanese Prints 1820–1900
+LOCATION:Russell-Cotes Art Gallery & Museum\, East Cliff Promenade\, Bourne
+ mouth\, Bournemouth\, BH1 3AA
+DESCRIPTION:Russell-Cotes Art Gallery & Museum\nA collection of prints illu
+ minating the lives of Japanese women across a transformative era
+URL:https://russellcotes.com/event/edo-women/
+GEO:50.71757;-1.87084
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-9c7bd8750c10@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20270125
+SUMMARY:Things Seen
+LOCATION:Red House Museum and Gardens\, Christchurch\, Red House
+DESCRIPTION:Red House Museum (Christchurch)\nCheck details on the organiser
+ 's page before travelling.
+URL:https://www.hampshireculture.org.uk/event/things-seen
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ab5012f39c69@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261214T120000
+DTEND;TZID=Europe/London:20261214T133000
+SUMMARY:Christmas with King Henry VIII at Eltham Palace
+LOCATION:Eltham Palace and Gardens\, Portland Castle
+DESCRIPTION:Portland Castle (English Heritage)\nCheck details on the organi
+ ser's page before travelling.
+URL:https://www.english-heritage.org.uk/members-area/members-events/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-aaf6b5dc4733@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Museum of the Iron Age
+LOCATION:Christchurch
+DESCRIPTION:Friends of the Red House Museum\nCheck details on the organiser
+ 's page before travelling.
+URL:https://hampshireculturaltrust.org.uk/events
+GEO:50.73837;-1.78181
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-10ff3c395738@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261215T120000
+DTEND;TZID=Europe/London:20261215T133000
+SUMMARY:Victorian Christmas Tour
+LOCATION:Russell-Cotes Art Gallery & Museum\, East Cliff Promenade\, Bourne
+ mouth\, Bournemouth\, BH1 3AA
+DESCRIPTION:Russell-Cotes Art Gallery & Museum
+URL:https://russellcotes.com/event/christmas-tours/
+GEO:50.71757;-1.87084
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-165519a75cf8@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261215T140000
+DTEND;TZID=Europe/London:20261215T153000
+SUMMARY:Domestic Technology: We Had One of Those! (Stephen Hoadley)
+LOCATION:Castleman Suite\, Allendale House\, Hanham Road\, Wimborne\, Wimbo
+ rne\, BH21 1AS
+DESCRIPTION:East Dorset Heritage Trust\nA talk on how home life has changed
+  through household technology\, from the wireless and mangle to DIY televi
+ sion. Tickets: £7.00
+URL:https://www.edht.org.uk/heritage-events/
+GEO:50.80138;-1.98652
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-db4db8473734@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261216T140000
+DTEND;TZID=Europe/London:20261216T153000
+SUMMARY:Store Tour: Collections Discovery Centre (Family Activity)
+LOCATION:Dorset Museum\, Dorchester\, Dorchester\, DT1 1XA
+DESCRIPTION:Dorset Museum & Art Gallery\nJoin our Collections Team for an o
+ pportunity to explore behind the scenes in the Museum’s Collections Disc
+ overy Centre
+URL:https://www.dorsetmuseum.org/whats-on/
+GEO:50.71568;-2.43727
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-64af97072062@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261218T110000
+DTEND;TZID=Europe/London:20261218T123000
+SUMMARY:Victorian Christmas Tour
+LOCATION:Russell-Cotes Art Gallery & Museum\, East Cliff Promenade\, Bourne
+ mouth\, Bournemouth\, BH1 3AA
+DESCRIPTION:Russell-Cotes Art Gallery & Museum
+URL:https://russellcotes.com/event/christmas-tours/
+GEO:50.71757;-1.87084
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-04d1965035fe@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261219T110000
+DTEND;TZID=Europe/London:20261219T123000
+SUMMARY:Castlerigg - A Beautiful Stone Circle at Solstice
+LOCATION:Castlerigg Stone Circle\, Portland Castle
+DESCRIPTION:Portland Castle (English Heritage)\nCheck details on the organi
+ ser's page before travelling.
+URL:https://www.english-heritage.org.uk/members-area/members-events/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-c5e79351566b@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261220T140000
+DTEND;TZID=Europe/London:20261220T153000
+SUMMARY:Download Booking Form (Please book no later than
+LOCATION:Royal Motor Yacht Club\, Sandbanks\, Poole\, Sandbanks\, Poole\, B
+ H13 7RE
+DESCRIPTION:Poole Maritime Trust\nCheck details on the organiser's page bef
+ ore travelling.
+URL:https://www.poolemaritimetrust.org/programme/
+GEO:50.68744;-1.94642
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-3442499fab41@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261222T110000
+DTEND;TZID=Europe/London:20261222T123000
+SUMMARY:Victorian Christmas Tour
+LOCATION:Russell-Cotes Art Gallery & Museum\, East Cliff Promenade\, Bourne
+ mouth\, Bournemouth\, BH1 3AA
+DESCRIPTION:Russell-Cotes Art Gallery & Museum
+URL:https://russellcotes.com/event/christmas-tours/
+GEO:50.71757;-1.87084
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-806341650a6a@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261222T140000
+DTEND;TZID=Europe/London:20261222T153000
+SUMMARY:Highlights Tour
+LOCATION:Dorset Museum & Art Gallery\, High West Street\, Dorchester\, Dorc
+ hester\, DT1 1XA
+DESCRIPTION:Dorset Museum & Art Gallery\nHighlights Tours take you through 
+ our world-class collections\, exploring the natural wonders\, archaeologic
+ al treasures\, and cultural heritage that define Dorset\nCheck details on 
+ the organiser's page before travelling.
+URL:https://www.dorsetmuseum.org/whats-on/highlights-tour-22-12-26/
+GEO:50.71568;-2.43727
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-fbc315992111@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261222T153000
+DTEND;TZID=Europe/London:20261222T170000
+SUMMARY:Object Spotlight Talk: Dorset Smugglers
+LOCATION:Dorset Museum\, Dorchester\, DT1 1XA
+DESCRIPTION:Dorset Museum & Art Gallery\nCheck details on the organiser's p
+ age before travelling.
+URL:https://www.dorsetmuseum.org/whats-on/
+GEO:50.71568;-2.43727
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-dbe0702ec5b3@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261223
+SUMMARY:Carols Round the Piano – a traditional Victorian delight. Enjoy t
+ raditional Christmas Carols played
+LOCATION:Russell-Cotes Art Gallery & Museum\, East Cliff Promenade\, Bourne
+ mouth\, Bournemouth\, BH1 3AA
+DESCRIPTION:Russell-Cotes Art Gallery & Museum\nCheck details on the organi
+ ser's page before travelling.
+URL:https://russellcotes.com/whats-on/
+GEO:50.71757;-1.87084
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-9fca38eeeb00@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261223
+SUMMARY:Victorian Christmas Tours
+LOCATION:Russell-Cotes Art Gallery & Museum\, East Cliff Promenade\, Bourne
+ mouth\, Bournemouth\, BH1 3AA
+DESCRIPTION:Russell-Cotes Art Gallery & Museum\nCheck details on the organi
+ ser's page before travelling.
+URL:https://russellcotes.com/whats-on/
+GEO:50.71757;-1.87084
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-7c45d0a7dcac@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Dress up\, get creative with themed art\, play\, and handle real an
+ d replica objects from our collection in the Museum’s Victorian Hall (Se
+ lf-guided Family Activities)
+LOCATION:Dorset Museum\, Dorchester\, Dorchester\, DT1 1XA
+DESCRIPTION:Dorset Museum & Art Gallery\nCheck details on the organiser's p
+ age before travelling.
+URL:https://www.dorsetmuseum.org/whats-on/
+GEO:50.71568;-2.43727
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-4ab432cb3a1d@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Willis Museum and Sainsbury Gallery
+LOCATION:Christchurch
+DESCRIPTION:Friends of the Red House Museum\nCheck details on the organiser
+ 's page before travelling.
+URL:https://hampshireculturaltrust.org.uk/events
+GEO:50.73837;-1.78181
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-b8ae2413594f@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Flax Forward Exhibition
+LOCATION:Bridport
+DESCRIPTION:Bridport Museum\nCheck details on the organiser's page before t
+ ravelling.
+URL:https://www.bridportmuseum.co.uk/whats-on/view/?v=flax-forward
+GEO:50.73364;-2.75836
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-744a1c92b863@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270105T143000
+DTEND;TZID=Europe/London:20270105T160000
+SUMMARY:Clergy & Criminal Violence in Later Mediaeval England & Wales (Prof
+ essor Peter Clarke)
+LOCATION:Anna McDowell Garden Room\, Gold Hill Museum\, Gold Hill\, Shaftes
+ bury\, Shaftesbury\, SP7 8JW
+DESCRIPTION:Shaftesbury and District Historical Society\nMediaevalist Peter
+  Clarke talks on the subject of his most recent research and publications
+URL:https://www.goldhillmuseum.org.uk/lectures-speakers
+GEO:51.00544;-2.19693
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-21033a644f77@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270105T193000
+DTEND;TZID=Europe/London:20270105T210000
+SUMMARY:Evening Talk - Tuesday 5th January 2027 - "Pillar to Post" (Peter H
+ ellawell)
+LOCATION:Christchurch Junior School\, Clarendon Rd\, Christchurch BH23 2AA\
+ , UK\, Christchurch\, BH23 2AA
+DESCRIPTION:Christchurch History Society\nIntriguing history of iconic post
+  boxes with outstanding local examples\nCheck details on the organiser's p
+ age before travelling.
+URL:https://www.historychristchurch.org.uk/event-details/evening-talk-tuesd
+ ay-5th-january-2027-pillar-to-post-by-peter-hellawell
+GEO:50.73963;-1.7846
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-c4b2a16a508e@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270106T120000
+DTEND;TZID=Europe/London:20270106T133000
+SUMMARY:Poole Maritime New Year Luncheon – The Swash Channel Wreck (Tom C
+ ousins)
+LOCATION:Royal Motor Yacht Club Sandbanks\, Poole BH13 7RE\, Sandbanks\, Po
+ ole\, BH13 7RE
+DESCRIPTION:Poole Maritime Trust\nThe Fame set off from Holland in 1631 on 
+ a voyage to the West Indies. The ship broke up on Hooks Sand\, in Poole Ha
+ rbour\, in February 1631 and was rediscovered in 1990. Booking required by
+  20th December 2026\nCheck details on the organiser's page before travelli
+ ng.
+URL:https://www.poolemaritimetrust.org/wp-content/uploads/2026/11/New-Year-
+ Luncheon-PMT-2027.docx
+GEO:50.68744;-1.94642
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-8b1b687e85b6@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270106T123000
+DTEND;TZID=Europe/London:20270106T140000
+SUMMARY:The Swash Channel Wreck (New Year Luncheon talk) (Dave Parham & Tho
+ mas Cousins)
+LOCATION:Royal Motor Yacht Club\, Sandbanks\, Poole\, Sandbanks\, Poole\, B
+ H13 7RE
+DESCRIPTION:Poole Maritime Trust\nThe Fame\, bound for the West Indies in 1
+ 631\, broke up on Hooks Sand in Poole Harbour\; the wreck was rediscovered
+  in 1990 after being struck by a dredger
+URL:https://www.poolemaritimetrust.org/programme/
+GEO:50.68744;-1.94642
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-987f827b0f87@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270107T200000
+DTEND;TZID=Europe/London:20270107T213000
+SUMMARY:The First King of England: Æthelstan and the Birth of a Kingdom (P
+ rofessor David Woodman)
+LOCATION:Digby Hall\, Hound Street\, Sherborne\, Sherborne\, DT9 3AA
+DESCRIPTION:Sherborne Historical Society
+URL:https://www.sherbornehistoricalsociety.co.uk/talks/the-first-king-of-en
+ gland-aethelstan-and-the-birth-of-a-kingdom/
+GEO:50.94867;-2.51327
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-41f6e5ffbf97@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270108T143000
+DTEND;TZID=Europe/London:20270108T160000
+SUMMARY:History of Paper (Charlotte Nickels)
+LOCATION:United Church Hall\, East Street\, Bridport\, Bridport\, DT6 3LJ
+DESCRIPTION:Bridport History Society\nCheck details on the organiser's page
+  before travelling.
+URL:https://www.bridporthistorysociety.org.uk/2026-programme
+GEO:50.7331;-2.75538
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-5148c9f766be@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Inside the Chieftain Tank Tour
+LOCATION:The Tank Museum Workshop\, Bovington\, Bovington\, BH20 6JG
+DESCRIPTION:The Tank Museum\nCheck details on the organiser's page before t
+ ravelling.
+URL:https://tankmuseum.org/events
+GEO:50.69514;-2.24339
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-16b62d0b3609@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Tricia Blakstad: Perspectives (City Space)
+LOCATION:Christchurch
+DESCRIPTION:Friends of the Red House Museum\nCheck details on the organiser
+ 's page before travelling.
+URL:https://hampshireculturaltrust.org.uk/events
+GEO:50.73837;-1.78181
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-a8abc987a88e@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:CPD1 25
+LOCATION:Online
+DESCRIPTION:SPAB Dorset Group\nCheck details on the organiser's page before
+  travelling.
+URL:https://www.spab.org.uk/whats-on
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-2d67f09f003d@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270113T193000
+DTEND;TZID=Europe/London:20270113T210000
+SUMMARY:Re-discovering the lost medieval manor at Putton Lane\, Chickerel (
+ Cheryl Green)
+LOCATION:St Catherine's Church Hall\, 4 Lewens Lane\, Wimborne\, Wimborne\,
+  BH21 1LE
+DESCRIPTION:East Dorset Antiquarian Society\nDorset's first extensively exc
+ avated manorial centre at Putton Lane uncovered buildings and fields from 
+ the late C12th until the early C15th
+URL:https://dorset-archaeology.org.uk/meetings/
+GEO:50.79808;-1.98141
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-f9c52ff15e79@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Living through multiple floods (Sue Cashmore)
+LOCATION:West Bay Discovery Centre (the Chapel on the Beach)\, West Bay\, W
+ est Bay
+DESCRIPTION:West Bay Discovery Centre\nWinter talk listed with more details
+  to follow\nCheck details on the organiser's page before travelling.
+URL:https://www.westbaydiscoverycentre.org.uk/exhibitions-events/
+GEO:50.71139;-2.7597
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-1a768732f8a6@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270114T140000
+DTEND;TZID=Europe/London:20270114T153000
+SUMMARY:Phoenicians Before Columbus Expedition (Philip Beale)
+LOCATION:Royal Motor Yacht Club\, Sandbanks\, Poole\, Sandbanks\, Poole\, B
+ H13 7RE
+DESCRIPTION:Poole Maritime Trust\nThe 2019–2020 expedition sailed a repli
+ ca 600 BC Phoenician vessel from Tunisia to the Caribbean and Florida
+URL:https://www.poolemaritimetrust.org/programme/
+GEO:50.68744;-1.94642
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-edcb804e456d@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270119T193000
+DTEND;TZID=Europe/London:20270119T210000
+SUMMARY:The Wimborne Cemetery (Chris Brown and Chris Mills)
+LOCATION:1st Floor\, Allendale House\, Hanham Road\, Wimborne\, Wimborne\, 
+ BH21 1AS
+DESCRIPTION:Wimborne Civic Society\nA tour through facts and stories uncove
+ red by research into the Commonwealth War Graves Commission graves in the 
+ cemetery
+URL:https://www.wimbornecivicsoc.org.uk/events.html
+GEO:50.80138;-1.98652
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-95be6188914a@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:A Purbeck Village: The Afflington Deserted Medieval Village (Chris 
+ Tripp)
+LOCATION:Furzebrook Village Hall\, Furzebrook Road\, Wareham\, Wareham\, BH
+ 20 5AR
+DESCRIPTION:Wareham & District Archaeology & Local History Society\nAn arch
+ aeological and historical investigation of an Isle of Purbeck settlement\,
+  the Afflington Deserted Medieval Village\, undertaken by Dorset Diggers C
+ ommunity Archaeology Group
+URL:https://www.wareham-archaeology.com/meetings-2026-27/
+GEO:50.65402;-2.09862
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-1deed772a676@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270121T140000
+DTEND;TZID=Europe/London:20270121T153000
+SUMMARY:Why is Sherborne Famous in the History of Geology?
+LOCATION:Digby Memorial Church Hall\, Digby Road\, Sherborne\, Sherborne\, 
+ DT9 3NL
+DESCRIPTION:Sherborne Museum\nCheck details on the organiser's page before 
+ travelling.
+URL:https://www.sherbornemuseum.com/exhibitions/#talks
+GEO:50.94567;-2.51614
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-058f42b90306@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270121T193000
+DTEND;TZID=Europe/London:20270121T210000
+SUMMARY:The History of Sandford and Holton Heath (Ben Buxton)
+LOCATION:Venue to be confirmed (usually Langton Matravers Village Hall)\, L
+ angton Matravers\, BH19 3HA
+DESCRIPTION:Langton Matravers Local History and Preservation Society\nA tal
+ k by Ben Buxton. All welcome. £3 Members\, £4 Guests. The talk begins at
+  7.30pm and the doors open at 7.00pm
+URL:https://www.langtonia.org/forthcoming-events.html
+GEO:50.6094;-2.00349
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e9eeda080fbc@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270121T200000
+DTEND;TZID=Europe/London:20270121T213000
+SUMMARY:Confessions of a Vellomaniac: exploring medieval manuscripts (Rober
+ t Weaver FSA)
+LOCATION:Digby Hall\, Hound Street\, Sherborne\, Sherborne\, DT9 3AA
+DESCRIPTION:Sherborne Historical Society
+URL:https://www.sherbornehistoricalsociety.co.uk/talks/confessions-of-a-vel
+ lomaniac-exploring-medieval-manuscripts/
+GEO:50.94867;-2.51327
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-87878637ef32@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Dorset Group visit to Rose of Jericho Factory
+LOCATION:Rose of Jericho\, SPAB Dorset
+DESCRIPTION:SPAB Dorset Group\nJoin the Dorset Group at the factory of Rose
+  of Jericho\, specialist producer of traditional paints and building mater
+ ials. A rare chance to see behind the scenes and learn about production\, 
+ research and their role in heritage projects\nCheck details on the organis
+ er's page before travelling.
+URL:https://www.spab.org.uk/whats-on/dorset-group-visit-rose-jericho-factor
+ y-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-bcb00bfb20fa@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270122T183000
+DTEND;TZID=Europe/London:20270122T200000
+SUMMARY:New Year Quiz
+LOCATION:Blandford Corn Exchange\, Blandford Forum\, DT11 7AG
+DESCRIPTION:Blandford Town Museum\nWe’re pleased to announce the return o
+ f our popular New Year Quiz\, to help raise funds for the Museum and […]
+ \nCheck details on the organiser's page before travelling.
+URL:https://blandfordtownmuseum.org.uk/event/new-year-quiz/
+GEO:50.85633;-2.16494
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ac86034ce5e9@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270122T183000
+DTEND;TZID=Europe/London:20270122T200000
+SUMMARY:New Year Quiz
+LOCATION:Blandford Corn Exchange\, Blandford
+DESCRIPTION:Blandford and District Civic Society\nWe’re pleased to announ
+ ce the return of our popular New Year Quiz\, to help raise funds for the M
+ useum and […]\nCheck details on the organiser's page before travelling.
+URL:https://blandfordtownmuseum.org.uk/event/new-year-quiz/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-88eccfafe50f@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270128T143000
+DTEND;TZID=Europe/London:20270128T160000
+SUMMARY:The Man Who Didn’t Succeed (David Beardsley)
+LOCATION:Dorford Centre\, Dorchester Baptist Church\, Bridport Road\, Dorch
+ ester\, Dorchester\, DT1 1RR
+DESCRIPTION:Dorchester Association\nCheck details on the organiser's page b
+ efore travelling.
+URL:https://www.dorchester-association.co.uk/event/the-man-who-didnt-succee
+ d-by-david-beardsley/
+GEO:50.71457;-2.44235
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-1d0821b2ecfa@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270128T193000
+DTEND;TZID=Europe/London:20270128T210000
+SUMMARY:2026-7 AGM & Party
+LOCATION:Cerne Abbas Village Hall\, Cerne Abbas\, DT2 7GY
+DESCRIPTION:Cerne Historical Society\nCheck details on the organiser's page
+  before travelling.
+URL:https://cerneabbashistory.org/newssearch-2/
+GEO:50.81191;-2.47715
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e9120ece7377@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270503
+SUMMARY:Mary Anning: Fossil Hunter
+LOCATION:Dorset Museum\, Dorchester\, Dorchester\, DT1 1XA
+DESCRIPTION:Dorset Museum & Art Gallery
+URL:https://www.dorsetmuseum.org/whats-on/mary-anning-fossil-hunter/
+GEO:50.71568;-2.43727
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-4a1aa22b5ab5@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270202T143000
+DTEND;TZID=Europe/London:20270202T160000
+SUMMARY:Jutland 1916: the Mightiest Sea Battle (Dr Rodney Atwood)
+LOCATION:Anna McDowell Garden Room\, Gold Hill Museum\, Gold Hill\, Shaftes
+ bury\, Shaftesbury\, SP7 8JW
+DESCRIPTION:Shaftesbury and District Historical Society\nDr Rodney Atwood t
+ urns his expert gaze onto the Royal Navy and a crucial WWI sea battle wher
+ e his great-uncle served on the destroyer 'Magic'
+URL:https://www.goldhillmuseum.org.uk/lectures-speakers
+GEO:51.00544;-2.19693
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-9e0494c0fec3@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270202T190000
+DTEND;TZID=Europe/London:20270202T203000
+SUMMARY:Lady Gwendolen Gascoyne-Cecil talk (Adrian King)
+LOCATION:Cranborne Village Hall\, Cranborne\, BH21 5QB
+DESCRIPTION:Cranborne Local History Society\nA talk by Adrian King about La
+ dy Gwendolen Gascoyne-Cecil\, a remarkable woman and academic. Watch this 
+ space in the new year\nCheck details on the organiser's page before travel
+ ling.
+URL:https://e-voice.org.uk/cranbornelocalhistorysociety/news/
+GEO:50.91921;-1.91965
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-dac2c9ca22b3@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270203T193000
+DTEND;TZID=Europe/London:20270203T210000
+SUMMARY:The Trees at Milton Abbey (Karen Mott and Lawrence)
+LOCATION:Reading Room\, Almshouses\, Milton Abbas\, Milton Abbas\, DT11 0BN
+DESCRIPTION:Milton Abbas Local History Group\nTalk on the trees at Milton A
+ bbey. Meetings are 19.30 - 22:00\, all welcome\, or via Zoom for members o
+ nly
+URL:https://miltonabbashistorygroup.com/
+GEO:50.81562;-2.27631
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-bf0364675ac5@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:0 Comments
+LOCATION:Mapperton
+DESCRIPTION:Mapperton\nCheck details on the organiser's page before travell
+ ing.
+URL:https://mapperton.com/category/events/
+GEO:50.79617;-2.70617
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-230e4764a561@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270204T200000
+DTEND;TZID=Europe/London:20270204T213000
+SUMMARY:The Royal and Russian Navies: Cooperation\, Competition and Confron
+ tation (David Fields (Captain RN ret'd))
+LOCATION:Digby Hall\, Hound Street\, Sherborne\, Sherborne\, DT9 3AA
+DESCRIPTION:Sherborne Historical Society
+URL:https://www.sherbornehistoricalsociety.co.uk/talks/the-royal-and-russia
+ n-navies-cooperation-competition-and-confrontation/
+GEO:50.94867;-2.51327
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-a9715de5a117@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270212T143000
+DTEND;TZID=Europe/London:20270212T160000
+SUMMARY:The West Country and James II (Prof. William Gibson)
+LOCATION:United Church Hall\, East Street\, Bridport\, Bridport\, DT6 3LJ
+DESCRIPTION:Bridport History Society\nCheck details on the organiser's page
+  before travelling.
+URL:https://www.bridporthistorysociety.org.uk/2026-programme
+GEO:50.7331;-2.75538
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-a64876f21a48@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270213T143000
+DTEND;TZID=Europe/London:20270213T160000
+SUMMARY:(Title TBC) (James Scott)
+LOCATION:The Old School\, Sturminster Marshall\, Sturminster Marshall\, BH2
+ 1 4BU
+DESCRIPTION:Mackrell Charity (Mackrell Lectures)\nTalk will be a follow-up 
+ on the progress of AI\; title not yet published.
+URL:https://mackrellcharity.org.uk/mackrell-lectures
+GEO:50.80265;-2.0707
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-39e8eb6cdc09@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270213T143000
+DTEND;TZID=Europe/London:20270213T160000
+SUMMARY:David Hockney (James Scott)
+LOCATION:The Old School\, Sturminster Marshall\, Sturminster Marshall\, BH2
+ 1 4BU
+DESCRIPTION:Mackrell Charity (Mackrell Lectures)\nCheck details on the orga
+ niser's page before travelling.
+URL:https://mackrellcharity.org.uk/mackrell-lectures/
+GEO:50.80265;-2.0707
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e6b3c8c1cb06@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Make a difference today
+LOCATION:Christchurch
+DESCRIPTION:Friends of the Red House Museum\nCheck details on the organiser
+ 's page before travelling.
+URL:https://hampshireculturaltrust.org.uk/events
+GEO:50.73837;-1.78181
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-24138ab9651d@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270214T110000
+DTEND;TZID=Europe/London:20270214T123000
+SUMMARY:The Storming of Bristol of 1643 Guided Walk
+LOCATION:The Cabot Tower\, Brandon Hill\, Bristol\, BS1 5RR\, Bristol\, BS1
+  5RR
+DESCRIPTION:Portland Castle (English Heritage)\nCheck details on the organi
+ ser's page before travelling.
+URL:https://www.english-heritage.org.uk/members-area/members-events/
+GEO:51.45386;-2.60328
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-1cccffd07f20@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Autumn termtime (Ancient Romans Vs Ancient Britons)
+LOCATION:Christchurch
+DESCRIPTION:Friends of the Red House Museum\nCheck details on the organiser
+ 's page before travelling.
+URL:https://hampshireculturaltrust.org.uk/events
+GEO:50.73837;-1.78181
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-6a709a0e46c6@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Every 2nd Sunday of the month
+LOCATION:Christchurch
+DESCRIPTION:Friends of the Red House Museum\nCheck details on the organiser
+ 's page before travelling.
+URL:https://hampshireculturaltrust.org.uk/events
+GEO:50.73837;-1.78181
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-704d1c4b1e64@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270216T110000
+DTEND;TZID=Europe/London:20270216T123000
+SUMMARY:The Battle of Great Torrington (1646)
+LOCATION:Sydney House (South Street) Car Park\, Great Torrington\, Devon\, 
+ EX38 8AA\, Great Torrington\, EX38 8AA
+DESCRIPTION:Portland Castle (English Heritage)\nCheck details on the organi
+ ser's page before travelling.
+URL:https://www.english-heritage.org.uk/members-area/members-events/
+GEO:50.95134;-4.14379
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-495d8d0cff1c@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270216T193000
+DTEND;TZID=Europe/London:20270216T210000
+SUMMARY:A Year at the Ancient Technology Centre (Robert Phillpot)
+LOCATION:1st Floor\, Allendale House\, Hanham Road\, Wimborne\, Wimborne\, 
+ BH21 1AS
+DESCRIPTION:Wimborne Civic Society\nCovers a year at the Ancient Technology
+  Centre\, including experimental archaeology\, Roman and Iron Age areas\, 
+ and public open weekends and site tours
+URL:https://www.wimbornecivicsoc.org.uk/events.html
+GEO:50.80138;-1.98652
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-c94418e94a04@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:WW1: artefacts and their stories from the European Theatre (Steve L
+ imburn)
+LOCATION:Furzebrook Village Hall\, Furzebrook Road\, Wareham\, Wareham\, BH
+ 20 5AR
+DESCRIPTION:Wareham & District Archaeology & Local History Society\nSteve L
+ imburn will share his knowledge of the period and bring artefacts from the
+  era for members to enjoy
+URL:https://www.wareham-archaeology.com/meetings-2026-27/
+GEO:50.65402;-2.09862
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-2164084a753d@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270217T193000
+DTEND;TZID=Europe/London:20270217T210000
+SUMMARY:Fifty sherds of grey: making sense of pottery (Lorraine Mepham)
+LOCATION:St Catherine's Church Hall\, 4 Lewens Lane\, Wimborne\, Wimborne\,
+  BH21 1LE
+DESCRIPTION:East Dorset Antiquarian Society\nConsiders some of the other wa
+ ys in which pottery can tell us about the past
+URL:https://dorset-archaeology.org.uk/meetings/
+GEO:50.79808;-1.98141
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-84dc05fb219f@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270218T140000
+DTEND;TZID=Europe/London:20270218T153000
+SUMMARY:How To Fly A Seaplane\, And Why Are They So Tricky! (Philip Brigsto
+ ck)
+LOCATION:Royal Motor Yacht Club\, Sandbanks\, Poole\, Sandbanks\, Poole\, B
+ H13 7RE
+DESCRIPTION:Poole Maritime Trust\nTechniques for flying seaplanes\, Schneid
+ er Cup seaplane racing in the Solent in the 1920s\, and flying boats based
+  in Poole Harbour in WW2
+URL:https://www.poolemaritimetrust.org/programme/
+GEO:50.68744;-1.94642
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-23b126357204@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270218T190000
+DTEND;TZID=Europe/London:20270218T203000
+SUMMARY:The Wessex Water Archives
+LOCATION:Dorset History Centre\, Dorchester\, Dorchester
+DESCRIPTION:Dorset History Centre / Dorset Archives Trust\nCheck details on
+  the organiser's page before travelling.
+URL:https://www.ticketsource.com/dorset-archives-trust/the-wessex-water-arc
+ hives/e-jlxvgdj
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-166c8f41fb33@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270218T193000
+DTEND;TZID=Europe/London:20270218T210000
+SUMMARY:Meeting – topic to be announced
+LOCATION:Langton Matravers Village Hall\, Langton Matravers\, BH19 3HA
+DESCRIPTION:Langton Matravers Local History and Preservation Society\nTalk 
+ begins at 7.30pm and doors open at 7.00pm. £3 Members\, £4 Guests. More 
+ information will appear here soon\nCheck details on the organiser's page b
+ efore travelling.
+URL:https://langtonia.org/forthcoming-events.html
+GEO:50.6094;-2.00349
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e83c7ed3e2d5@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270218T200000
+DTEND;TZID=Europe/London:20270218T213000
+SUMMARY:Rulman Merswin and the Knights Hospitaller: God's House in Medieval
+  Strasbourg (Professor Stephen Mossman)
+LOCATION:Digby Hall\, Hound Street\, Sherborne\, Sherborne\, DT9 3AA
+DESCRIPTION:Sherborne Historical Society
+URL:https://www.sherbornehistoricalsociety.co.uk/talks/rulman-merswin-and-t
+ he-knights-hospitaller-gods-house-in-medieval-strasbourg/
+GEO:50.94867;-2.51327
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-27a21fdf5354@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270222T090000
+DTEND;TZID=Europe/London:20270222T103000
+SUMMARY:Barnes Night: A Celebration of the Life and Work of William Barnes 
+ (Tim Laycock)
+LOCATION:Online
+DESCRIPTION:William Barnes Society\nA special online programme in associati
+ on with KeeP 106 radio\, celebrating the life of William Barnes and featur
+ ing poetry and music in the Dorset dialect\nCheck details on the organiser
+ 's page before travelling.
+URL:https://williambarnessociety.org.uk/events/read/152/online-barnes-night
+ -a-celebration-of-the-life-and-work-of-william-barnes/
+GEO:50.71305;-2.43648
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-90ccf38b67fe@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270223T183000
+DTEND;TZID=Europe/London:20270223T200000
+SUMMARY:The Hinton Mosaic (Peter Guest)
+LOCATION:Wyke Primary School\, Deane Avenue\, GILLINGHAM\, Dorset SP8 4SH\,
+  Gillingham\, SP8 4SH
+DESCRIPTION:Gillingham Local History Society\nCheck details on the organise
+ r's page before travelling.
+URL:https://www.gillinghammuseum.co.uk/events
+GEO:51.03697;-2.28726
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ee9bb70c91a7@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:A Ship\, A Gate and A Country Estate (Steven Richardson)
+LOCATION:West Bay Discovery Centre (the Chapel on the Beach)\, West Bay\, W
+ est Bay
+DESCRIPTION:West Bay Discovery Centre\nWinter talk with more detailed infor
+ mation to follow\nCheck details on the organiser's page before travelling.
+URL:https://www.westbaydiscoverycentre.org.uk/exhibitions-events/
+GEO:50.71139;-2.7597
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ee9b0bbe4793@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270225T143000
+DTEND;TZID=Europe/London:20270225T160000
+SUMMARY:Mapperton House (Pete Rand)
+LOCATION:Dorford Centre\, Dorchester Baptist Church\, Bridport Road\, Dorch
+ ester\, Dorchester\, DT1 1RR
+DESCRIPTION:Dorchester Association\nCheck details on the organiser's page b
+ efore travelling.
+URL:https://www.dorchester-association.co.uk/event/mapperton-house-by-pete-
+ rand/
+GEO:50.71457;-2.44235
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-8e1f4882cd13@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270225T193000
+DTEND;TZID=Europe/London:20270225T210000
+SUMMARY:Dorset Folklore and Traditions (Martin Maudsley)
+LOCATION:Cerne Abbas Village Hall\, Cerne Abbas\, DT2 7GY
+DESCRIPTION:Cerne Historical Society\nCheck details on the organiser's page
+  before travelling.
+URL:https://cerneabbashistory.org/newssearch-2/
+GEO:50.81191;-2.47715
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-fddc09695511@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:The Annual Parish or Town Meeting
+LOCATION:Church Street\, Yetminster\, DT9 6LG
+DESCRIPTION:Hundred of Yetminster History Society\nCheck details on the org
+ aniser's page before travelling.
+URL:https://yetminsterparishes.gov.uk/council/meetings/
+GEO:50.89396;-2.5775
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-7eca59e5b0be@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270302T110000
+DTEND;TZID=Europe/London:20270302T123000
+SUMMARY:Neolithic Death and Ecology Tour at Stoney Littleton
+LOCATION:Stoney Littleton Long Barrow\, Portland Castle
+DESCRIPTION:Portland Castle (English Heritage)\nCheck details on the organi
+ ser's page before travelling.
+URL:https://www.english-heritage.org.uk/members-area/members-events/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d0cbb20ab395@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270302T143000
+DTEND;TZID=Europe/London:20270302T160000
+SUMMARY:A Ship\, a Gate and a Country Estate (Steve Richardson)
+LOCATION:Anna McDowell Garden Room\, Gold Hill Museum\, Gold Hill\, Shaftes
+ bury\, Shaftesbury\, SP7 8JW
+DESCRIPTION:Shaftesbury and District Historical Society\nHistorian and geog
+ rapher Steve Richardson takes a wander through some of Dorset's imperial c
+ onnections\, including a Bridport-built ship\, the Opium Wars\, and gates 
+ at Dewlish looted from the Summer Palace in Beijing
+URL:https://www.goldhillmuseum.org.uk/lectures-speakers
+GEO:51.00544;-2.19693
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-b7a644f51dde@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270304T193000
+DTEND;TZID=Europe/London:20270304T210000
+SUMMARY:The Fascinating Follies of Dorset (Jonathon Holt)
+LOCATION:Reading Room\, Almshouses\, Milton Abbas\, Milton Abbas\, DT11 0BN
+DESCRIPTION:Milton Abbas Local History Group\nTalk on the follies of Dorset
+ . Meetings are 19.30 - 22:00\, all welcome\, or via Zoom for members only
+URL:https://miltonabbashistorygroup.com/
+GEO:50.81562;-2.27631
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-232d66d1014a@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270304T200000
+DTEND;TZID=Europe/London:20270304T213000
+SUMMARY:Artists of History: Churchill and de Gaulle (Professor Richard Vine
+ n)
+LOCATION:Digby Hall\, Hound Street\, Sherborne\, Sherborne\, DT9 3AA
+DESCRIPTION:Sherborne Historical Society
+URL:https://www.sherbornehistoricalsociety.co.uk/talks/artists-of-history-c
+ hurchill-and-de-gaulle/
+GEO:50.94867;-2.51327
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-1c2bf5171258@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Gosport Museum and Art Gallery (Drawing Course)
+LOCATION:Christchurch
+DESCRIPTION:Friends of the Red House Museum\nCheck details on the organiser
+ 's page before travelling.
+URL:https://hampshireculturaltrust.org.uk/events
+GEO:50.73837;-1.78181
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-0adb6bfb0e36@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270310T193000
+DTEND;TZID=Europe/London:20270310T210000
+SUMMARY:AGM and lecture (Robert Heaton)
+LOCATION:St Catherine's Church Hall\, 4 Lewens Lane\, Wimborne\, Wimborne\,
+  BH21 1LE
+DESCRIPTION:East Dorset Antiquarian Society\nCheck details on the organiser
+ 's page before travelling.
+URL:https://dorset-archaeology.org.uk/edaswp/meetings/
+GEO:50.79848;-1.98222
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-f631c0fefe92@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270310T193000
+DTEND;TZID=Europe/London:20270310T210000
+SUMMARY:AGM and lecture: Exploring opportunities with GPR (Robert Heaton)
+LOCATION:St Catherine's Church Hall\, 4 Lewens Lane\, Wimborne\, Wimborne\,
+  BH21 1LE
+DESCRIPTION:East Dorset Antiquarian Society\nEDAS recently acquired a groun
+ d penetrating radar (GPR) jointly with Poole Maritime Trust. This talk loo
+ ks at how its capabilities can be used to investigate excavation opportuni
+ ties and unknown underground features
+URL:https://dorset-archaeology.org.uk/meetings/
+GEO:50.79808;-1.98141
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-3327349d68df@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270312T143000
+DTEND;TZID=Europe/London:20270312T160000
+SUMMARY:Bridport's Early Labour Movement (Prof. Karen Hunt)
+LOCATION:United Church Hall\, East Street\, Bridport\, Bridport\, DT6 3LJ
+DESCRIPTION:Bridport History Society\nAGM listed on the programme with talk
+  'On the Centenary of the General Strike of 1926'\nCheck details on the or
+ ganiser's page before travelling.
+URL:https://www.bridporthistorysociety.org.uk/2026-programme
+GEO:50.7331;-2.75538
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-6804a6d4ea0e@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270313T143000
+DTEND;TZID=Europe/London:20270313T160000
+SUMMARY:David Hockney (Douglas Skeggs)
+LOCATION:The Old School\, Sturminster Marshall\, Mackrell
+DESCRIPTION:Mackrell Charity (Sturminster Marshall)\nThe final lecture of t
+ he series\, by Douglas Skeggs\, on David Hockney. Date in March not given 
+ exactly on the page\nCheck details on the organiser's page before travelli
+ ng.
+URL:https://www.mackrellcharity.org.uk/mackrell-lectures
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-0c1e169bbec9@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270316T193000
+DTEND;TZID=Europe/London:20270316T210000
+SUMMARY:A ramble through some of Dorset's hidden church gems (Keith Loveles
+ s)
+LOCATION:1st Floor\, Allendale House\, Hanham Road\, Wimborne\, Wimborne\, 
+ BH21 1AS
+DESCRIPTION:Wimborne Civic Society\nInsights and photographs of Dorset chur
+ ches and their relationship with the wider communities in which they sit
+URL:https://www.wimbornecivicsoc.org.uk/events.html
+GEO:50.80138;-1.98652
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-3dbec40d969b@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:The Miraculous Escape of Charles II (Chris Stevens)
+LOCATION:West Bay Discovery Centre (the Chapel on the Beach)\, West Bay\, W
+ est Bay
+DESCRIPTION:West Bay Discovery Centre\nWinter talk with more detailed infor
+ mation to follow\nCheck details on the organiser's page before travelling.
+URL:https://www.westbaydiscoverycentre.org.uk/exhibitions-events/
+GEO:50.71139;-2.7597
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-3dd8569a666e@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270318T140000
+DTEND;TZID=Europe/London:20270318T153000
+SUMMARY:Poole Quay Railway (Graham Sutton)
+LOCATION:Royal Motor Yacht Club\, Sandbanks\, Poole\, Sandbanks\, Poole\, B
+ H13 7RE
+DESCRIPTION:Poole Maritime Trust\nA talk on the history and decline of the 
+ Historic Poole Quay Railway\, illustrated with a model made by the speaker
+URL:https://www.poolemaritimetrust.org/programme/
+GEO:50.68744;-1.94642
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-9ac08f431871@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270318T193000
+DTEND;TZID=Europe/London:20270318T210000
+SUMMARY:Meeting – topic to be announced
+LOCATION:Langton Matravers Village Hall\, Langton Matravers\, BH19 3HA
+DESCRIPTION:Langton Matravers Local History and Preservation Society\nTalk 
+ begins at 7.30pm and doors open at 7.00pm. £3 Members\, £4 Guests. More 
+ information will appear here soon\nCheck details on the organiser's page b
+ efore travelling.
+URL:https://langtonia.org/forthcoming-events.html
+GEO:50.6094;-2.00349
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-914766620794@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270318T200000
+DTEND;TZID=Europe/London:20270318T213000
+SUMMARY:Carthage: Epic History and Collective Memory (Dr Eve MacDonald)
+LOCATION:Digby Hall\, Hound Street\, Sherborne\, Sherborne\, DT9 3AA
+DESCRIPTION:Sherborne Historical Society
+URL:https://www.sherbornehistoricalsociety.co.uk/talks/carthage-epic-histor
+ y-and-collective-memory/
+GEO:50.94867;-2.51327
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-344ac38d98e0@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270320T090000
+DTEND;TZID=Europe/London:20270320T103000
+SUMMARY:A Dorset Spring through the Poetry of William Barnes
+LOCATION:Online
+DESCRIPTION:William Barnes Society\nA FREE online event featuring a selecti
+ on of poetry and music performed by members of the William Barnes Society\
+ nCheck details on the organiser's page before travelling.
+URL:https://williambarnessociety.org.uk/events/read/153/online-a-dorset-spr
+ ing-through-the-poetry-of-william-barnes/
+GEO:50.71305;-2.43648
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-cff42f5b189b@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270321T130000
+DTEND;TZID=Europe/London:20270321T143000
+SUMMARY:The Battle of Clyst St Mary Guided Walk (1549)
+LOCATION:Clyst Bridge\, Clyst St Mary\, EX5 1BR\, Clyst St. Mary\, EX5 1BR
+DESCRIPTION:Portland Castle (English Heritage)\nCheck details on the organi
+ ser's page before travelling.
+URL:https://www.english-heritage.org.uk/members-area/members-events/
+GEO:50.70996;-3.45613
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-7dec66b7db8b@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270325T193000
+DTEND;TZID=Europe/London:20270325T210000
+SUMMARY:Dorset Heroines (David Deacon)
+LOCATION:Cerne Abbas Village Hall\, Cerne Abbas\, DT2 7GY
+DESCRIPTION:Cerne Historical Society\nCheck details on the organiser's page
+  before travelling.
+URL:https://cerneabbashistory.org/newssearch-2/
+GEO:50.81191;-2.47715
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-38ab9c793d81@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270325T193000
+DTEND;TZID=Europe/London:20270325T210000
+SUMMARY:Law in the Eighteenth Century (Chris Thomas)
+LOCATION:Dorford Centre\, Dorchester Baptist Church\, Bridport Road\, Dorch
+ ester\, Dorchester\, DT1 1RR
+DESCRIPTION:Dorchester Association\nCheck details on the organiser's page b
+ efore travelling.
+URL:https://www.dorchester-association.co.uk/event/law-in-the-eighteenth-ce
+ ntury-by-chris-thomas/
+GEO:50.71457;-2.44235
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-c8d72fe8fcab@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270329T113000
+DTEND;TZID=Europe/London:20270329T130000
+SUMMARY:Wiltshire's Forgotten Henge at Hatfield Earthworks
+LOCATION:Hatfield Earthworks (Marden Henge)\, Portland Castle
+DESCRIPTION:Portland Castle (English Heritage)\nCheck details on the organi
+ ser's page before travelling.
+URL:https://www.english-heritage.org.uk/members-area/members-events/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-c0f6fef11c6d@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270406T143000
+DTEND;TZID=Europe/London:20270406T160000
+SUMMARY:Plain Tales from the Records of the East India Company (Hedley Sutt
+ on)
+LOCATION:Anna McDowell Garden Room\, Gold Hill Museum\, Gold Hill\, Shaftes
+ bury\, Shaftesbury\, SP7 8JW
+DESCRIPTION:Shaftesbury and District Historical Society\nHedley Sutton draw
+ s on over 40 years' BL experience to concentrate on four quirky true stori
+ es found within the East India Company and India Office collection
+URL:https://www.goldhillmuseum.org.uk/lectures-speakers
+GEO:51.00544;-2.19693
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e3234060f3ea@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270407T193000
+DTEND;TZID=Europe/London:20270407T210000
+SUMMARY:Census 1841–1921 (title TBC) (Pamela Phillips)
+LOCATION:Reading Room\, Almshouses\, Milton Abbas\, Milton Abbas\, DT11 0BN
+DESCRIPTION:Milton Abbas Local History Group\nTalk on the census 1841 to 19
+ 21\; title to be confirmed. Meetings are 19.30 - 22:00\, all welcome\, or 
+ via Zoom for members only
+URL:https://miltonabbashistorygroup.com/
+GEO:50.81562;-2.27631
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-3b42bd3309ee@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270409T143000
+DTEND;TZID=Europe/London:20270409T160000
+SUMMARY:The Falklands War — a Personal Story (Col (Rtd) Mike Pope)
+LOCATION:United Church Hall\, East Street\, Bridport\, Bridport\, DT6 3LJ
+DESCRIPTION:Bridport History Society\nCheck details on the organiser's page
+  before travelling.
+URL:https://www.bridporthistorysociety.org.uk/2026-programme
+GEO:50.7331;-2.75538
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-1e1e22beec18@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270414T110000
+DTEND;TZID=Europe/London:20270414T123000
+SUMMARY:Poole Maritime Trust AGM & Luncheon
+LOCATION:Royal Motor Yacht Club Sandbanks\, Poole BH13 7RE\, Sandbanks\, Po
+ ole\, BH13 7RE
+DESCRIPTION:Poole Maritime Trust\nLuncheon to follow the AGM\, with speaker
+  Mr Harry Gregory\, Poole Harbour Master\nCheck details on the organiser's
+  page before travelling.
+URL:https://www.poolemaritimetrust.org/programme/
+GEO:50.68744;-1.94642
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-6031527bd0c3@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270414T193000
+DTEND;TZID=Europe/London:20270414T210000
+SUMMARY:Dorset & Dr Beeching (Colin Edwards)
+LOCATION:St Catherine's Church Hall\, 4 Lewens Lane\, Wimborne\, Wimborne\,
+  BH21 1LE
+DESCRIPTION:East Dorset Antiquarian Society\nColin Edwards offers statistic
+ s from the archives on whether the closures of branch lines were justified
+URL:https://dorset-archaeology.org.uk/meetings/
+GEO:50.79808;-1.98141
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ede854218df7@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270420T183000
+DTEND;TZID=Europe/London:20270420T200000
+SUMMARY:Hospital Blues (Luke Mouland)
+LOCATION:Wyke Primary School\, Deane Avenue\, GILLINGHAM\, Dorset SP8 4SH\,
+  Gillingham\, SP8 4SH
+DESCRIPTION:Gillingham Local History Society\nCheck details on the organise
+ r's page before travelling.
+URL:https://www.gillinghammuseum.co.uk/events
+GEO:51.03697;-2.28726
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-16f75498f670@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270428T193000
+DTEND;TZID=Europe/London:20270428T210000
+SUMMARY:Visits to Martin Green’s Down Farm and museum
+LOCATION:St Catherine's Church Hall\, 4 Lewens Lane\, Wimborne\, Wimborne\,
+  BH21 1LE
+DESCRIPTION:East Dorset Antiquarian Society\nCheck details on the organiser
+ 's page before travelling.
+URL:https://dorset-archaeology.org.uk/edaswp/our-events/
+GEO:50.79848;-1.98222
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-40fec1641f64@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:Yetminster\, Ryme Intrinseca & Hamlet
+LOCATION:Church Street\, Yetminster\, DT9 6LG
+DESCRIPTION:Hundred of Yetminster History Society\nCheck details on the org
+ aniser's page before travelling.
+URL:https://yetminsterparishes.gov.uk/copy-of-agendas-2020-2021/
+GEO:50.89396;-2.5775
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-1096418a4e3a@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270429T193000
+DTEND;TZID=Europe/London:20270429T210000
+SUMMARY:Walter Ralegh at Sherborne (Anna Beer)
+LOCATION:Cerne Abbas Village Hall\, Cerne Abbas\, DT2 7GY
+DESCRIPTION:Cerne Historical Society\nCheck details on the organiser's page
+  before travelling.
+URL:https://cerneabbashistory.org/newssearch-2/
+GEO:50.81191;-2.47715
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-882804c5764c@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270429T193000
+DTEND;TZID=Europe/London:20270429T210000
+SUMMARY:Sticks and Stones (Philip Browne)
+LOCATION:Dorford Centre\, Dorchester Baptist Church\, Bridport Road\, Dorch
+ ester\, Dorset\, DT1 1RR\, United Kingdom\, Dorchester\, DT1 1RR
+DESCRIPTION:Dorchester Association\nCheck details on the organiser's page b
+ efore travelling.
+URL:https://www.dorchester-association.co.uk/event/sticks-and-stones-by-phi
+ lip-browne/
+GEO:50.71457;-2.44235
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-af3090bc4f93@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Flax Forward Exhibition
+LOCATION:Bridport Museum\, 25 South Street\, Bridport\, Dorset\, DT6 3NR\, 
+ Bridport\, DT6 3NR
+DESCRIPTION:Bridport Museum\nOpens 1 May 2027\nCheck details on the organis
+ er's page before travelling.
+URL:https://www.bridportmuseum.co.uk/whats-on/view/?v=flax-forward
+GEO:50.73289;-2.75795
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-5790a7cb6b96@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270505T193000
+DTEND;TZID=Europe/London:20270505T210000
+SUMMARY:Hard Times and a Little Girl Dressed in Blue: Milton Abbas in the e
+ arly 19th century (Clive Barnes)
+LOCATION:Reading Room\, Almshouses\, Milton Abbas\, Milton Abbas\, DT11 0BN
+DESCRIPTION:Milton Abbas Local History Group\nTalk on Milton Abbas in the e
+ arly 19th century. Meetings are 19.30 - 22:00\, all welcome\, or via Zoom 
+ for members only
+URL:https://miltonabbashistorygroup.com/
+GEO:50.81562;-2.27631
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-4d2a30b18f37@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270512T193000
+DTEND;TZID=Europe/London:20270512T210000
+SUMMARY:Garson's Field Roman villa (David Roberts & Denise Wilding)
+LOCATION:Online
+DESCRIPTION:East Dorset Antiquarian Society\nMetal detectorist finds in a f
+ ield in Wiltshire led to the excavation of a Roman villa in 2024. The team
+  returned in Summer 2026
+URL:https://dorset-archaeology.org.uk/meetings/
+GEO:50.79848;-1.98222
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-8a791d03957a@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270512T193000
+DTEND;TZID=Europe/London:20270512T210000
+SUMMARY:Talk by David Roberts & Denise Wilding
+LOCATION:Online
+DESCRIPTION:East Dorset Antiquarian Society\nCheck details on the organiser
+ 's page before travelling.
+URL:https://dorset-archaeology.org.uk/edaswp/meetings/
+GEO:50.79848;-1.98222
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-48558c8eb5f1@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270514T143000
+DTEND;TZID=Europe/London:20270514T160000
+SUMMARY:Uriah Haddock and other Hapless Bristol Bankrupts (Dr Robert Nantes
+ )
+LOCATION:United Church Hall\, East Street\, Bridport\, Bridport\, DT6 3LJ
+DESCRIPTION:Bridport History Society\nCheck details on the organiser's page
+  before travelling.
+URL:https://www.bridporthistorysociety.org.uk/2026-programme
+GEO:50.7331;-2.75538
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-21fbbbfce35a@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270518T183000
+DTEND;TZID=Europe/London:20270518T200000
+SUMMARY:Emily Read's Wedding Dress (Shirley Gear-Evans and Angela Baker)
+LOCATION:Wyke Primary School\, Deane Avenue\, GILLINGHAM\, Dorset SP8 4SH\,
+  Gillingham\, SP8 4SH
+DESCRIPTION:Gillingham Local History Society\nCheck details on the organise
+ r's page before travelling.
+URL:https://www.gillinghammuseum.co.uk/events
+GEO:51.03697;-2.28726
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-a34103da40d9@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270518T193000
+DTEND;TZID=Europe/London:20270518T210000
+SUMMARY:Annual General Meeting
+LOCATION:1st Floor\, Allendale House\, Hanham Road\, Wimborne\, Wimborne\, 
+ BH21 1AS
+DESCRIPTION:Wimborne Civic Society\nAGM for members with a short talk or pr
+ esentation\, TBA\nCheck details on the organiser's page before travelling.
+URL:https://wimbornecivicsoc.org.uk/events.html
+GEO:50.80099;-1.98487
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-5b9840daaa93@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270522T193000
+DTEND;TZID=Europe/London:20270522T210000
+SUMMARY:Salisbury guided visits
+LOCATION:St Catherine's Church Hall\, 4 Lewens Lane\, Wimborne\, Wimborne\,
+  BH21 1LE
+DESCRIPTION:East Dorset Antiquarian Society\nCheck details on the organiser
+ 's page before travelling.
+URL:https://dorset-archaeology.org.uk/edaswp/our-events/
+GEO:50.79848;-1.98222
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-1d5c5d97393f@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270527T143000
+DTEND;TZID=Europe/London:20270527T160000
+SUMMARY:Sylvia Townsend Warner (Mark Chutter)
+LOCATION:Dorford Centre\, Dorchester Baptist Church\, Bridport Road\, Dorch
+ ester\, Dorset\, DT1 1RR\, United Kingdom\, Dorchester\, DT1 1RR
+DESCRIPTION:Dorchester Association\nCheck details on the organiser's page b
+ efore travelling.
+URL:https://www.dorchester-association.co.uk/event/sylvia-townsend-warner-b
+ y-mark-chutter/
+GEO:50.71457;-2.44235
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-914f56d09bea@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270527T193000
+DTEND;TZID=Europe/London:20270527T210000
+SUMMARY:Members’ Evening
+LOCATION:Cerne Abbas Village Hall\, Cerne Abbas\, DT2 7GY
+DESCRIPTION:Cerne Historical Society\nWhere members present their own inves
+ tigations and findings\nCheck details on the organiser's page before trave
+ lling.
+URL:https://cerneabbashistory.org/newssearch-2/
+GEO:50.81191;-2.47715
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-9e219e3f59a5@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270602T193000
+DTEND;TZID=Europe/London:20270602T210000
+SUMMARY:Milton Abbas in the 18th Century (Bryan Phillips)
+LOCATION:Reading Room\, Almshouses\, Milton Abbas\, Milton Abbas\, DT11 0BN
+DESCRIPTION:Milton Abbas Local History Group\nTalk on Milton Abbas in the 1
+ 8th century. Meetings are 19.30 - 22:00\, all welcome\, or via Zoom for me
+ mbers only
+URL:https://miltonabbashistorygroup.com/
+GEO:50.81562;-2.27631
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-6bde463b0d18@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270611T143000
+DTEND;TZID=Europe/London:20270611T160000
+SUMMARY:Drax of Drax Hall: Researching the Landed Gentry in Britain and The
+  Caribbean (Dr Paul Lashmar)
+LOCATION:United Church Hall\, East Street\, Bridport\, Bridport\, DT6 3LJ
+DESCRIPTION:Bridport History Society\nCheck details on the organiser's page
+  before travelling.
+URL:https://www.bridporthistorysociety.org.uk/2026-programme
+GEO:50.7331;-2.75538
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-9b7f3fb994c9@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270624T193000
+DTEND;TZID=Europe/London:20270624T210000
+SUMMARY:The History of Police in Dorset (Richard Hutley)
+LOCATION:Cerne Abbas Village Hall\, Cerne Abbas\, DT2 7GY
+DESCRIPTION:Cerne Historical Society\nCheck details on the organiser's page
+  before travelling.
+URL:https://cerneabbashistory.org/newssearch-2/
+GEO:50.81191;-2.47715
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-70dedcd96437@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270707T193000
+DTEND;TZID=Europe/London:20270707T210000
+SUMMARY:The Blandford Forum Fire of 1731 (Colin Fletcher)
+LOCATION:Reading Room\, Almshouses\, Milton Abbas\, Milton Abbas\, DT11 0BN
+DESCRIPTION:Milton Abbas Local History Group\nTalk on the Blandford Forum f
+ ire of 1731. Meetings are 19.30 - 22:00\, all welcome\, or via Zoom for me
+ mbers only
+URL:https://miltonabbashistorygroup.com/
+GEO:50.81562;-2.27631
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-7185aeef55bb@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270715T193000
+DTEND;TZID=Europe/London:20270715T210000
+SUMMARY:Year 5 of the planned Abbey excavations in Beauvoir Field\, Cerne A
+ bbas (Dr H Willmott)
+LOCATION:Beauvoir Field\, Cerne Abbas\, Cerne Abbas\, DT2 7GY
+DESCRIPTION:Cerne Historical Society\nYear 5 of the planned Abbey excavatio
+ ns by Dr H Willmott and his team from Sheffield University\nCheck details 
+ on the organiser's page before travelling.
+URL:https://cerneabbashistory.org/newssearch-2/
+GEO:50.81191;-2.47715
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-86560077534f@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270818T110000
+DTEND;TZID=Europe/London:20270818T123000
+SUMMARY:Date and time
+LOCATION:Stalbridge
+DESCRIPTION:Stalbridge History Society\nCheck details on the organiser's pa
+ ge before travelling.
+URL:https://stalbridgehistorysociety.uk/news-and-events/5/
+GEO:50.95941;-2.37833
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-0fe768177a5c@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270914
+SUMMARY:Treasure- Lost and Found!
+LOCATION:Stalbridge
+DESCRIPTION:Stalbridge History Society\nCheck details on the organiser's pa
+ ge before travelling.
+URL:https://stalbridgehistorysociety.uk/news-and-events/5/
+GEO:50.95941;-2.37833
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-b53d65704d66@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270921T183000
+DTEND;TZID=Europe/London:20270921T200000
+SUMMARY:The British Honours System (Ashley Jones)
+LOCATION:Wyke Primary School\, Deane Avenue\, GILLINGHAM\, Dorset SP8 4SH\,
+  Gillingham\, SP8 4SH
+DESCRIPTION:Gillingham Local History Society\nCheck details on the organise
+ r's page before travelling.
+URL:https://www.gillinghammuseum.co.uk/events
+GEO:51.03697;-2.28726
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-2ef36d790b7c@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270924
+SUMMARY:Red House Museum and Gardens
+LOCATION:Christchurch
+DESCRIPTION:Friends of the Red House Museum\nCheck details on the organiser
+ 's page before travelling.
+URL:https://hampshireculturaltrust.org.uk/event/friends-red-house-museum-ta
+ lks-0
+GEO:50.73837;-1.78181
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-6d121ad2f18f@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270930T193000
+DTEND;TZID=Europe/London:20270930T210000
+SUMMARY:Water and Sewerage in C19th Dorchester (Philip Browne)
+LOCATION:Cerne Abbas Village Hall\, Cerne Abbas\, DT2 7GY
+DESCRIPTION:Cerne Historical Society\nCheck details on the organiser's page
+  before travelling.
+URL:https://cerneabbashistory.org/newssearch-2/
+GEO:50.81191;-2.47715
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-a6bc6d095e14@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271003
+SUMMARY:Sleep amongst the tanks\, and enjoy living history\, tours\, food\,
+  and much more!
+LOCATION:The Tank Museum Workshop\, Bovington\, Bovington\, BH20 6JG
+DESCRIPTION:The Tank Museum\nCheck details on the organiser's page before t
+ ravelling.
+URL:https://tankmuseum.org/events
+GEO:50.69514;-2.24339
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e809df40307a@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20271003T193000
+DTEND;TZID=Europe/London:20271003T210000
+SUMMARY:Uncovering Roman Wimborne
+LOCATION:Allendale House\, Wimborne Minster\, BH21 1LE
+DESCRIPTION:East Dorset Antiquarian Society\nCheck details on the organiser
+ 's page before travelling.
+URL:https://dorset-archaeology.org.uk/edaswp/our-events/
+GEO:50.79848;-1.98222
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-01d92bfd22b4@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20271028T193000
+DTEND;TZID=Europe/London:20271028T210000
+SUMMARY:The Voyage of the Molly (Steve Richardson)
+LOCATION:Cerne Abbas Village Hall\, Cerne Abbas\, DT2 7GY
+DESCRIPTION:Cerne Historical Society\nCheck details on the organiser's page
+  before travelling.
+URL:https://cerneabbashistory.org/newssearch-2/
+GEO:50.81191;-2.47715
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-8aabb7ed1db9@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20271116T183000
+DTEND;TZID=Europe/London:20271116T200000
+SUMMARY:HERALDRY (Stephen Slater)
+LOCATION:Wyke Primary School\, Deane Avenue\, GILLINGHAM\, Dorset SP8 4SH\,
+  Gillingham\, SP8 4SH
+DESCRIPTION:Gillingham Local History Society\nCheck details on the organise
+ r's page before travelling.
+URL:https://www.gillinghammuseum.co.uk/events
+GEO:51.03697;-2.28726
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-f40ef7eb7f2b@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20271125T193000
+DTEND;TZID=Europe/London:20271125T210000
+SUMMARY:Lost Dorset (David Burnett)
+LOCATION:Cerne Abbas Village Hall\, Cerne Abbas\, DT2 7GY
+DESCRIPTION:Cerne Historical Society\nCheck details on the organiser's page
+  before travelling.
+URL:https://cerneabbashistory.org/newssearch-2/
+GEO:50.81191;-2.47715
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-1bb33872a346@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20271127
+DTEND;VALUE=DATE:20271128
+SUMMARY:Seeing Arabia Talk – George Thompson
+LOCATION:Wareham
+DESCRIPTION:Wareham Town Museum\nCheck details on the organiser's page befo
+ re travelling.
+URL:https://www.warehamtownmuseum.org/council_events/
+GEO:50.686;-2.10989
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-9c1da6082b1f@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20280101T193000
+DTEND;TZID=Europe/London:20280101T210000
+SUMMARY:CHS AGM
+LOCATION:Cerne Abbas Village Hall\, Cerne Abbas\, DT2 7GY
+DESCRIPTION:Cerne Historical Society\nCheck details on the organiser's page
+  before travelling.
+URL:https://cerneabbashistory.org/newssearch-2/
+GEO:50.81191;-2.47715
+END:VEVENT
+END:VCALENDAR

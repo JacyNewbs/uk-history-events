@@ -1,0 +1,180 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UK history events//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:History talks and events: Bedfordshire
+X-WR-TIMEZONE:Europe/London
+BEGIN:VTIMEZONE
+TZID:Europe/London
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0000
+TZOFFSETTO:+0100
+TZNAME:BST
+DTSTART:19700329T010000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0000
+TZNAME:GMT
+DTSTART:19701025T020000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ev-0a0e73386324@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261218T200000
+DTEND;TZID=Europe/London:20261218T213000
+SUMMARY:Chamberlane return to the Hat Factory! Rooted in their Irish herita
+ ge\, the band (Desperately Seeking Bassline)
+LOCATION:Wardown House Museum\, Old Bedford Road\, Luton\, LU2 7HA
+DESCRIPTION:Luton & District Historical Society\nCheck details on the organ
+ iser's page before travelling.
+URL:https://www.culturetrust.com/whats-on
+GEO:51.89467;-0.41836
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d3ed9c38b0a1@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270112T193000
+DTEND;TZID=Europe/London:20270112T210000
+SUMMARY:History of the Police in Bedfordshire
+LOCATION:Methodist Church Hall\, High Street South\, Dunstable\, LU6 3HD
+DESCRIPTION:Dunstable History Society\nCheck details on the organiser's pag
+ e before travelling.
+URL:https://dunstablehistory.co.uk/events.php
+GEO:51.88448;-0.51943
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-88770c8d82d6@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270113T200000
+DTEND;TZID=Europe/London:20270113T213000
+SUMMARY:The Life & Curious Wartime Death of the Duke of Kent (Tony Eaton)
+LOCATION:Linslade Community Hall\, Waterloo Road\, Leighton Buzzard\, LU7 2
+ NR
+DESCRIPTION:Leighton Buzzard and District Archaeological and Historical Soc
+ iety\nCheck details on the organiser's page before travelling.
+URL:https://www.lbdahs.org.uk/events
+GEO:51.91493;-0.67554
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-c15309e6e956@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:USA at War with UK (David Adsley)
+DESCRIPTION:Caddington Local History Group\nCheck details on the organiser'
+ s page before travelling.
+URL:http://www.caddhist.org.uk/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-081ba7bdbc86@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270209T193000
+DTEND;TZID=Europe/London:20270209T210000
+SUMMARY:Cardinal Wolsey and his Wife
+LOCATION:Methodist Church Hall\, High Street South\, Dunstable\, LU6 3HD
+DESCRIPTION:Dunstable History Society\nCheck details on the organiser's pag
+ e before travelling.
+URL:https://dunstablehistory.co.uk/events.php
+GEO:51.88448;-0.51943
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-1d62ef2686b9@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270210T200000
+DTEND;TZID=Europe/London:20270210T213000
+SUMMARY:1000 Years of History - Berkhamsted Castle Through the Ages (Brian 
+ Snowdon)
+LOCATION:Linslade Community Hall\, Waterloo Road\, Leighton Buzzard\, LU7 2
+ NR
+DESCRIPTION:Leighton Buzzard and District Archaeological and Historical Soc
+ iety\nCheck details on the organiser's page before travelling.
+URL:https://www.lbdahs.org.uk/events
+GEO:51.91493;-0.67554
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-a3d226e50e41@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:USA at War with UK
+DESCRIPTION:Caddington Local History Group\nCheck details on the organiser'
+ s page before travelling.
+URL:http://www.caddhist.org.uk/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-3eed4c78cd26@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270309T193000
+DTEND;TZID=Europe/London:20270309T210000
+SUMMARY:Tales From Bedfordshire Churches
+LOCATION:Methodist Church Hall\, High Street South\, Dunstable\, LU6 3HD
+DESCRIPTION:Dunstable History Society\nCheck details on the organiser's pag
+ e before travelling.
+URL:https://dunstablehistory.co.uk/events.php
+GEO:51.88448;-0.51943
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-428b22fbac12@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270310T200000
+DTEND;TZID=Europe/London:20270310T213000
+SUMMARY:Crime in 19th Century Bedfordshire - Pamela Birch\, County Archivis
+ t Beds Archives
+LOCATION:Linslade Community Hall\, Waterloo Road\, Leighton Buzzard\, LU7 2
+ NR
+DESCRIPTION:Leighton Buzzard and District Archaeological and Historical Soc
+ iety\nCheck details on the organiser's page before travelling.
+URL:https://www.lbdahs.org.uk/events
+GEO:51.91493;-0.67554
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-5ec1b52c5261@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:It’s Hell on Wheels being a Driving Instructor
+DESCRIPTION:Caddington Local History Group\nCheck details on the organiser'
+ s page before travelling.
+URL:http://www.caddhist.org.uk/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-85a2bfe081b7@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270413T193000
+DTEND;TZID=Europe/London:20270413T210000
+SUMMARY:Yesteryear in the Gazette
+LOCATION:Methodist Church Hall\, High Street South\, Dunstable\, LU6 3HD
+DESCRIPTION:Dunstable History Society\nCheck details on the organiser's pag
+ e before travelling.
+URL:https://dunstablehistory.co.uk/events.php
+GEO:51.88448;-0.51943
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-1121cf70ba65@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:Can You Help Us?
+DESCRIPTION:Caddington Local History Group\nCheck details on the organiser'
+ s page before travelling.
+URL:http://www.caddhist.org.uk/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-cddfa69cfe62@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270512T200000
+DTEND;TZID=Europe/London:20270512T213000
+SUMMARY:Archaeology and Planning in Bedfordshire - Members of the Central B
+ edfordshire Council Planning Archaeology Team
+LOCATION:Linslade Community Hall\, Waterloo Road\, Leighton Buzzard\, LU7 2
+ NR
+DESCRIPTION:Leighton Buzzard and District Archaeological and Historical Soc
+ iety\nCheck details on the organiser's page before travelling.
+URL:https://www.lbdahs.org.uk/events
+GEO:51.91493;-0.67554
+END:VEVENT
+END:VCALENDAR

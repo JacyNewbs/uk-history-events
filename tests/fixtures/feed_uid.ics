@@ -1,0 +1,8 @@
+BEGIN:VCALENDAR
+BEGIN:VEVENT
+UID:abc123@example.org
+DTSTART;TZID=Europe/London:20270318T193000
+SUMMARY:Turnpike roads of Dorset
+LOCATION:Corn Exchange\, Dorchester DT1 1HF
+END:VEVENT
+END:VCALENDAR

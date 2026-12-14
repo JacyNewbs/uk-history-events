@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+*.bak*
+# keys and passwords never go in the repository: use GitHub secrets, or a key file kept outside this folder
+*key*.txt
+*.key
+.env
+secrets.*
+# local scratch
+*.zip

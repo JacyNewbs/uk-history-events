@@ -1,0 +1,199 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UK history events//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:History talks and events: East Sussex
+X-WR-TIMEZONE:Europe/London
+BEGIN:VTIMEZONE
+TZID:Europe/London
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0000
+TZOFFSETTO:+0100
+TZNAME:BST
+DTSTART:19700329T010000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0000
+TZNAME:GMT
+DTSTART:19701025T020000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ev-15f735f4d4a2@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20270322
+SUMMARY:The Biba Look: Photography and Fashion
+LOCATION:Brighton Museum & Art Gallery\, Brighton\, BN1 1EE
+DESCRIPTION:Brighton & Hove Museums (Royal Pavilion\, Preston Manor)\nStep 
+ into a vivid vision of the creativity\, style and influence of Biba’s go
+ lden years and rediscover the style that defined an era\nCheck details on 
+ the organiser's page before travelling.
+URL:https://brightonmuseums.org.uk/whats-on/
+GEO:50.82199;-0.13821
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-6e51cbde5ca3@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20270301
+SUMMARY:Where are all the Lesbians?
+LOCATION:Brighton Museum & Art Gallery\, Brighton\, BN1 1EE
+DESCRIPTION:Brighton & Hove Museums (Royal Pavilion\, Preston Manor)\nDisco
+ ver hidden stories of lesbian lives through selected objects from Brighton
+  & Hove Museums' collections\, along with artistic responses\nCheck detail
+ s on the organiser's page before travelling.
+URL:https://brightonmuseums.org.uk/whats-on/
+GEO:50.82199;-0.13821
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-78cfdd51cd40@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261219T140000
+DTEND;TZID=Europe/London:20261219T153000
+SUMMARY:Official Tour of the Royal Pavilion
+LOCATION:Royal Pavilion & Garden\, Brighton\, BN1 1EE
+DESCRIPTION:Brighton & Hove Museums (Royal Pavilion\, Preston Manor)\nExplo
+ re the opulent Royal Pavilion with expert-guided tours every Saturday at 2
+ pm\nCheck details on the organiser's page before travelling.
+URL:https://brightonmuseums.org.uk/public-tours-of-the-royal-pavilion/
+GEO:50.82199;-0.13821
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-0eec9c18877b@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261226T140000
+DTEND;TZID=Europe/London:20261226T153000
+SUMMARY:Official Tour of the Royal Pavilion
+LOCATION:Royal Pavilion & Garden\, Brighton\, BN1 1EE
+DESCRIPTION:Brighton & Hove Museums (Royal Pavilion\, Preston Manor)\nExplo
+ re the opulent Royal Pavilion with expert-guided tours every Saturday at 2
+ pm\nCheck details on the organiser's page before travelling.
+URL:https://brightonmuseums.org.uk/public-tours-of-the-royal-pavilion/
+GEO:50.82199;-0.13821
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-7f9d884ce8e8@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270102T140000
+DTEND;TZID=Europe/London:20270102T153000
+SUMMARY:Official Tour of the Royal Pavilion
+LOCATION:Royal Pavilion & Garden\, Brighton\, BN1 1EE
+DESCRIPTION:Brighton & Hove Museums (Royal Pavilion\, Preston Manor)\nExplo
+ re the opulent Royal Pavilion with expert-guided tours every Saturday at 2
+ pm\nCheck details on the organiser's page before travelling.
+URL:https://brightonmuseums.org.uk/public-tours-of-the-royal-pavilion/
+GEO:50.82199;-0.13821
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e5b7d76dcf12@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Where are all the Lesbians? Talk and tour (Lisa Hinkins)
+LOCATION:Brighton Museum & Art Gallery\, Brighton\, BN1 1EE
+DESCRIPTION:Brighton & Hove Museums (Royal Pavilion\, Preston Manor)\nJoin 
+ Lisa Hinkins curator of Where are all the Lesbians? for a talk and tour\, 
+ including objects in the Central Gallery\nCheck details on the organiser's
+  page before travelling.
+URL:https://brightonmuseums.org.uk/whats-on/
+GEO:50.82199;-0.13821
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-4aeacb67dc3d@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Secrets of the Royal Pavilion
+LOCATION:Royal Pavilion & Garden\, Brighton\, BN1 1EE
+DESCRIPTION:Brighton & Hove Museums (Royal Pavilion\, Preston Manor)\nHave 
+ you ever wondered what lies behind all those closed doors in the Royal Pav
+ ilion?\nCheck details on the organiser's page before travelling.
+URL:https://brightonmuseums.org.uk/whats-on/
+GEO:50.82199;-0.13821
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-6fbf83c6f345@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Basement & Tunnel Tours
+LOCATION:Royal Pavilion & Garden\, Brighton\, BN1 1EE
+DESCRIPTION:Brighton & Hove Museums (Royal Pavilion\, Preston Manor)\nOur p
+ opular Basement & Tunnel tours offer a behind-the-scenes glimpse of areas 
+ of the building not normally open to the public\nCheck details on the orga
+ niser's page before travelling.
+URL:https://brightonmuseums.org.uk/whats-on/
+GEO:50.82199;-0.13821
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-7c0934a857cb@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270419
+SUMMARY:Seaside Memories: Photographs (Anne Braybon)
+LOCATION:Brighton Museum & Art Gallery\, Brighton\, BN1 1EE
+DESCRIPTION:Brighton & Hove Museums (Royal Pavilion\, Preston Manor)\nExplo
+ re nostalgic images of Brighton seafront in the late 1960s\nCheck details 
+ on the organiser's page before travelling.
+URL:https://brightonmuseums.org.uk/whats-on/
+GEO:50.82199;-0.13821
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-2935b1fd8b27@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Behind-the-Scenes at Booth Museum
+LOCATION:Booth Museum of Natural History\, Brighton\, BN1 1EE
+DESCRIPTION:Brighton & Hove Museums (Royal Pavilion\, Preston Manor)\nCome 
+ and celebrate the re-opening of the Booth Museum!\nCheck details on the or
+ ganiser's page before travelling.
+URL:https://brightonmuseums.org.uk/whats-on/
+GEO:50.82199;-0.13821
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-633ca08a1e7d@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Royal Romance: The Complicated Love Life of George IV
+LOCATION:Royal Pavilion & Garden\, Brighton\, BN1 1EE
+DESCRIPTION:Brighton & Hove Museums (Royal Pavilion\, Preston Manor)\nJoin 
+ our loved-up guide as we explore the Royal Pavilion and get all the juicy 
+ gossip on the life and loves of King George IV\nCheck details on the organ
+ iser's page before travelling.
+URL:https://brightonmuseums.org.uk/whats-on/
+GEO:50.82199;-0.13821
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-0f0b3344cb3c@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:FEAST!
+LOCATION:Royal Pavilion & Garden\, Brighton\, BN1 1EE
+DESCRIPTION:Brighton & Hove Museums (Royal Pavilion\, Preston Manor)\nFeed 
+ your imagination with Feast! a delicious new exhibition at the Royal Pavil
+ ion\, discover how food and flamboyant dining shaped Regency royal life\nC
+ heck details on the organiser's page before travelling.
+URL:https://brightonmuseums.org.uk/whats-on/
+GEO:50.82199;-0.13821
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-91111687bd5e@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Victorian Cookery Club for Adults
+LOCATION:Preston Manor & Gardens\, Brighton\, BN1 1EE
+DESCRIPTION:Brighton & Hove Museums (Royal Pavilion\, Preston Manor)\nLearn
+  the secrets of a Victorian Kitchen at Easter\nCheck details on the organi
+ ser's page before travelling.
+URL:https://brightonmuseums.org.uk/whats-on/
+GEO:50.82199;-0.13821
+END:VEVENT
+END:VCALENDAR

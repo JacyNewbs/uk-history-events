@@ -1,0 +1,184 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UK history events//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:History talks and events: Jersey
+X-WR-TIMEZONE:Europe/London
+BEGIN:VTIMEZONE
+TZID:Europe/London
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0000
+TZOFFSETTO:+0100
+TZNAME:BST
+DTSTART:19700329T010000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0000
+TZNAME:GMT
+DTSTART:19701025T020000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ev-df44ddf619d4@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20270101
+SUMMARY:Seeing the Light
+LOCATION:St Helier
+DESCRIPTION:Jersey Heritage\nAn exhibition inspired by the exceptional prop
+ erties of the light in Jersey\nCheck details on the organiser's page befor
+ e travelling.
+URL:https://www.jerseyheritage.org/visit/whats-on/seeing-the-light/
+GEO:49.186;-2.106
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e1e68949bd6f@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261214T193000
+DTEND;TZID=Europe/London:20261214T210000
+SUMMARY:Christmas Party and Quiz (Members Only)
+LOCATION:St Helier
+DESCRIPTION:Channel Islands Family History Society\nA festive Christmas gat
+ hering with a fun quiz for members only\nCheck details on the organiser's 
+ page before travelling.
+URL:https://www.jerseyfamilyhistory.org/christmas-party-and-quiz-members-on
+ ly-214
+GEO:49.186;-2.106
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-eb98acc1c989@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261215T171500
+DTEND;TZID=Europe/London:20261215T184500
+SUMMARY:History Section Meeting
+LOCATION:St Helier
+DESCRIPTION:Société Jersiaise\nCheck details on the organiser's page befo
+ re travelling.
+URL:https://www.eventbrite.co.uk/e/history-section-meeting-tickets-42794785
+ 2547?aff=ebdsoporgprofile
+GEO:49.186;-2.106
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-5de7e0d6f1ee@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261216T131000
+DTEND;TZID=Europe/London:20261216T144000
+SUMMARY:The Life of General Touzel
+LOCATION:St Helier
+DESCRIPTION:Société Jersiaise\nCheck details on the organiser's page befo
+ re travelling.
+URL:https://www.eventbrite.co.uk/e/the-life-of-general-touzel-tickets-20015
+ 76037810?aff=ebdsoporgprofile
+GEO:49.186;-2.106
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-55bd6c2e23b7@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270120T190000
+DTEND;TZID=Europe/London:20270120T203000
+SUMMARY:Numismatics Section Meeting
+LOCATION:St Helier
+DESCRIPTION:Société Jersiaise\nCheck details on the organiser's page befo
+ re travelling.
+URL:https://www.eventbrite.co.uk/e/numismatics-section-meeting-tickets-5043
+ 63734507?aff=ebdsoporgprofile
+GEO:49.186;-2.106
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-a2ceeb04a10e@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270125T193000
+DTEND;TZID=Europe/London:20270125T210000
+SUMMARY:Family history and Economic history: Breton migrants to Jersey
+LOCATION:St Helier
+DESCRIPTION:Channel Islands Family History Society\nCheck details on the or
+ ganiser's page before travelling.
+URL:https://www.jerseyfamilyhistory.org/family-history-and-economic-history
+ -breton-migrants-to-jersey-240
+GEO:49.186;-2.106
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d95fb3701abb@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Death by a Deadly Brew
+LOCATION:St Helier
+DESCRIPTION:Jersey Heritage\nAn immersive Victorian murder mystery\nCheck d
+ etails on the organiser's page before travelling.
+URL:https://www.jerseyheritage.org/visit/whats-on/death-by-a-deadly-brew/
+GEO:49.186;-2.106
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-8cfe8724de55@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270222T193000
+DTEND;TZID=Europe/London:20270222T210000
+SUMMARY:Lost Heirs and Unexpected Inheritances: Administering Intestate Est
+ ates in Jersey
+LOCATION:St Helier
+DESCRIPTION:Channel Islands Family History Society\nCheck details on the or
+ ganiser's page before travelling.
+URL:https://www.jerseyfamilyhistory.org/lost-heirs-and-unexpected-inheritan
+ ces-administering-intestate-estates-in-jersey-242
+GEO:49.186;-2.106
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-272b29837049@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20271101
+SUMMARY:The Abbey of St Helier: Jersey in the Norman World
+LOCATION:St Helier
+DESCRIPTION:Jersey Heritage\nHow did a sixth-century hermit's shrine grow i
+ nto one of the most important religious institutions linking Jersey to Nor
+ mandy and England?\nCheck details on the organiser's page before travellin
+ g.
+URL:https://www.jerseyheritage.org/visit/whats-on/the-abbey-of-st-helier-je
+ rsey-in-the-norman-world/
+GEO:49.186;-2.106
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-cf68a75cc90a@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20271101
+SUMMARY:Playmobile Battle of Hastings
+LOCATION:St Helier
+DESCRIPTION:Jersey Heritage\nIf you thought Playmobil figures were only for
+  children to play with at home\, think again!\nCheck details on the organi
+ ser's page before travelling.
+URL:https://www.jerseyheritage.org/visit/whats-on/playmobile-battle-of-hast
+ ings/
+GEO:49.186;-2.106
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-4acafcd2b397@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20280101
+SUMMARY:Unknown Normandy
+LOCATION:St Helier
+DESCRIPTION:Jersey Heritage\nThis exhibition showcases early photographs ta
+ ken by the family and circle of Victor Hugo\nCheck details on the organise
+ r's page before travelling.
+URL:https://www.jerseyheritage.org/visit/whats-on/unknown-normandy/
+GEO:49.186;-2.106
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-c80bd67249d1@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271007
+SUMMARY:Wace at Lunchtime (Geraint Jennings)
+LOCATION:St Helier
+DESCRIPTION:Jersey Heritage\nCome and listen to our Jèrriais Language Offi
+ cer\, Geraint Jennings\, read aloud in Jèrriais from the 12th-century wor
+ ks of Wace\nCheck details on the organiser's page before travelling.
+URL:https://www.jerseyheritage.org/visit/whats-on/wace-at-lunchtime/
+GEO:49.186;-2.106
+END:VEVENT
+END:VCALENDAR

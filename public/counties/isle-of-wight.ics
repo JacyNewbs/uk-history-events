@@ -1,0 +1,168 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UK history events//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:History talks and events: Isle of Wight
+X-WR-TIMEZONE:Europe/London
+BEGIN:VTIMEZONE
+TZID:Europe/London
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0000
+TZOFFSETTO:+0100
+TZNAME:BST
+DTSTART:19700329T010000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0000
+TZNAME:GMT
+DTSTART:19701025T020000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ev-4bc402a26d12@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20260613T100000
+DTEND;TZID=Europe/London:20260613T113000
+SUMMARY:J. B. Priestley
+LOCATION:Dimbola Museum & Galleries\, Terrace Lane\, Freshwater Bay\, Fresh
+ water\, PO40 9QE
+DESCRIPTION:Dimbola Museum & Galleries\nThis summer we are proud to present
+  a fascinating exhibition exploring the life\, work\, and lasting influenc
+ e of one of Britain\\'s most celebrated literary figures. Best known today
+  as the author of An Inspector Calls\, J.B. Priestley was far more than a 
+ playwright. Over the course of his remarkable…\nCheck details on the org
+ aniser's page before travelling.
+URL:https://dimbola.co.uk/calendar/j-b-priestley/
+GEO:50.67235;-1.51613
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-f42547be9b52@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20260905T100000
+DTEND;TZID=Europe/London:20260905T113000
+SUMMARY:West Wight Portraits of a Landscape (Creative Island)
+LOCATION:Dimbola Museum & Galleries\, Terrace Lane\, Freshwater Bay\, Isle 
+ of Wight\, PO40 9QE\, United Kingdom\, Freshwater\, PO40 9QE
+DESCRIPTION:Dimbola Museum & Galleries\nWest Wight Portraits of a Landscape
+  is a multi-sensory project exploring life in our home on the Isle of Wigh
+ t through photographs\, sounds and shared stories. Celebrating both deep-r
+ ooted traditions and contemporary innovation\, the project tells the stori
+ es of people who live and work in…\nCheck details on the organiser's pag
+ e before travelling.
+URL:https://dimbola.co.uk/calendar/west-wight-portraits-of-a-landscape/
+GEO:50.67235;-1.51613
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-05748f9616a7@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270116T140000
+DTEND;TZID=Europe/London:20270116T153000
+SUMMARY:14:00 hrs
+LOCATION:Arreton Community Hall
+DESCRIPTION:Isle of Wight Natural History and Archaeological Society\nCheck
+  details on the organiser's page before travelling.
+URL:https://iwnhas.org/groups/forthcoming-meetings/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-32079bab5d96@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270120T100000
+DTEND;TZID=Europe/London:20270120T113000
+SUMMARY:Looking at the Countryside
+LOCATION:Main Road\, Arreton\, PO30 3AD
+DESCRIPTION:Isle of Wight Natural History and Archaeological Society\nCheck
+  details on the organiser's page before travelling.
+URL:https://iwnhas.org/groups/forthcoming-meetings/
+GEO:50.67551;-1.24158
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-f247f42f2114@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270215
+SUMMARY:Follow in the footsteps of Julia Margaret Cameron Sri Lanka Tour
+LOCATION:Terrace Lane\, Freshwater Bay\, PO40 9QE
+DESCRIPTION:Dimbola Museum & Galleries\nFollow in the footsteps of two trai
+ l-blazing Victorians\, pioneering photographer Julia Margaret Cameron and 
+ intrepid explorer and painter Marianne North\, whose 850 studies of exotic
+  flora and fauna are on permanent view in her Kew Gardens Gallery. Explore
+  the culture\, heritage\, history\,…\nCheck details on the organiser's p
+ age before travelling.
+URL:https://dimbola.co.uk/calendar/follow-in-the-footsteps-of-julia-margare
+ t-cameron-sri-lanka-tour/
+GEO:50.67235;-1.51613
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-df0b5f56ab4c@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270204T192500
+DTEND;TZID=Europe/London:20270204T205500
+SUMMARY:Who Actually Discovered Brading Roman Villa (Pat Barber)
+LOCATION:Falcon Cross Hall\, Shanklin\, PO37 7LA\, Shanklin\, PO37 7LA
+DESCRIPTION:Shanklin and District History Society\nCheck details on the org
+ aniser's page before travelling.
+URL:http://www.shanklinhistory.net/page2.html
+GEO:50.63119;-1.17892
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-826290ae358a@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270210T100000
+DTEND;TZID=Europe/London:20270210T113000
+SUMMARY:Looking at the Countryside
+LOCATION:Main Road\, Arreton\, PO30 3AD
+DESCRIPTION:Isle of Wight Natural History and Archaeological Society\nCheck
+  details on the organiser's page before travelling.
+URL:https://iwnhas.org/groups/forthcoming-meetings/
+GEO:50.67551;-1.24158
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-57a359ee89ea@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270216T193000
+DTEND;TZID=Europe/London:20270216T210000
+SUMMARY:MP and local representatives visit the Museum of Ryde
+LOCATION:Yelf's Hotel\, Historic Ryde
+DESCRIPTION:Historic Ryde Society\nCheck details on the organiser's page be
+ fore travelling.
+URL:https://historicrydesociety.com/category/latest-news/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e4112bed4cc2@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270320T134500
+DTEND;TZID=Europe/London:20270320T151500
+SUMMARY:13:45 hrs for 14:00 hrs start
+LOCATION:Main Road\, Arreton\, PO30 3AD
+DESCRIPTION:Isle of Wight Natural History and Archaeological Society\nCheck
+  details on the organiser's page before travelling.
+URL:https://iwnhas.org/groups/forthcoming-meetings/
+GEO:50.67551;-1.24158
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d8fb50a796e4@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270510T100000
+DTEND;TZID=Europe/London:20270510T113000
+SUMMARY:10am -4pm
+LOCATION:Bembridge
+DESCRIPTION:Bembridge Heritage Society\nCheck details on the organiser's pa
+ ge before travelling.
+URL:http://www.bembridgeheritage.org.uk/news.php
+GEO:50.69036;-1.08918
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-9b2cb0cc6279@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270822
+SUMMARY:UNESCO launched the first World UCH Day. MAT (Cultural Heritage)
+DESCRIPTION:Hampshire and Wight Trust for Maritime Archaeology\nCheck detai
+ ls on the organiser's page before travelling.
+URL:https://maritimearchaeologytrust.org/wp-content/uploads/2026/10/MAT_AR_
+ 2026_web.pdf
+END:VEVENT
+END:VCALENDAR

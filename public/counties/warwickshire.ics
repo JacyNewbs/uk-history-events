@@ -1,0 +1,60 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UK history events//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:History talks and events: Warwickshire
+X-WR-TIMEZONE:Europe/London
+BEGIN:VTIMEZONE
+TZID:Europe/London
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0000
+TZOFFSETTO:+0100
+TZNAME:BST
+DTSTART:19700329T010000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0000
+TZNAME:GMT
+DTSTART:19701025T020000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ev-4db8f3d0cab3@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270109T143000
+DTEND;TZID=Europe/London:20270109T160000
+SUMMARY:Check ticket price on event
+LOCATION:Townsend Hall\, Sheep Street\, Shipston-on-Stour\, CV36 4AE
+DESCRIPTION:Shipston & District Local History Society\nCheck details on the
+  organiser's page before travelling.
+URL:https://www.eventbrite.co.uk/o/115185134101
+GEO:52.06297;-1.62623
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-188242386971@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270220T143000
+DTEND;TZID=Europe/London:20270220T160000
+SUMMARY:Check ticket price on event
+LOCATION:Townsend Hall\, Sheep Street\, Shipston-on-Stour\, CV36 4AE
+DESCRIPTION:Shipston & District Local History Society\nCheck details on the
+  organiser's page before travelling.
+URL:https://www.eventbrite.co.uk/o/115185134101
+GEO:52.06297;-1.62623
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-68899286e69a@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270306T143000
+DTEND;TZID=Europe/London:20270306T160000
+SUMMARY:Check ticket price on event (Site Navigation)
+LOCATION:Townsend Hall\, Sheep Street\, Shipston-on-Stour\, CV36 4AE
+DESCRIPTION:Shipston & District Local History Society\nCheck details on the
+  organiser's page before travelling.
+URL:https://www.eventbrite.co.uk/o/115185134101
+GEO:52.06297;-1.62623
+END:VEVENT
+END:VCALENDAR

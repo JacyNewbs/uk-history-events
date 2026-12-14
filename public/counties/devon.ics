@@ -1,0 +1,3132 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UK history events//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:History talks and events: Devon
+X-WR-TIMEZONE:Europe/London
+BEGIN:VTIMEZONE
+TZID:Europe/London
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0000
+TZOFFSETTO:+0100
+TZNAME:BST
+DTSTART:19700329T010000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0000
+TZNAME:GMT
+DTSTART:19701025T020000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ev-59fe859bc5a2@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20260331
+DTEND;VALUE=DATE:20270322
+SUMMARY:A Sense of Colour
+LOCATION:RAMM\, Queen St\, Exeter\, Exeter\, EX4 3RX
+DESCRIPTION:Royal Albert Memorial Museum (RAMM)\nColour is more than just s
+ omething we see – it's something we feel and sometimes even smell\nCheck
+  details on the organiser's page before travelling.
+URL:https://rammuseum.org.uk/whats-on/a-sense-of-colour/
+GEO:50.72528;-3.53254
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-abed7758d8a6@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20260721
+DTEND;VALUE=DATE:20270208
+SUMMARY:What do you collect? The Deaf Academy: Deaf technology through the 
+ ages
+LOCATION:RAMM\, Queen St\, Exeter\, Exeter\, EX4 3RX
+DESCRIPTION:Royal Albert Memorial Museum (RAMM)\nThe Deaf Academy is celebr
+ ating its 200th anniversary in 2026 as the oldest Deaf school in England\n
+ Check details on the organiser's page before travelling.
+URL:https://rammuseum.org.uk/whats-on/what-do-you-collect-the-deaf-academy-
+ deaf-technology-through-the-ages/
+GEO:50.72528;-3.53254
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-46e8f4c19ed7@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20270712
+SUMMARY:Bayeux Around Britain digital trail
+LOCATION:RAMM\, Queen St\, Exeter\, Exeter\, EX4 3RX
+DESCRIPTION:Royal Albert Memorial Museum (RAMM)\nBayeux Around Britain: A B
+ ritish Museum partnership\, supported by WorldQuant\nCheck details on the 
+ organiser's page before travelling.
+URL:https://rammuseum.org.uk/whats-on/bayeux-around-britain-digital-trail/
+GEO:50.72528;-3.53254
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-93b62c81c7d8@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20270222
+SUMMARY:Art Collection Highlights
+LOCATION:Plymouth
+DESCRIPTION:The Box\, Plymouth\nCheck details on the organiser's page befor
+ e travelling.
+URL:https://theboxplymouth.com/events/art-collection-highlights/
+GEO:50.37001;-4.14207
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-fdc25a0c7d60@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20270125
+SUMMARY:Grenfell (Steve McQueen)
+LOCATION:Plymouth
+DESCRIPTION:The Box\, Plymouth\nBooking required\nCheck details on the orga
+ niser's page before travelling.
+URL:https://theboxplymouth.com/events/grenfell-by-steve-mcqueen/
+GEO:50.37001;-4.14207
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-273f0b89b25c@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20270222
+SUMMARY:The Way We Live
+LOCATION:Plymouth
+DESCRIPTION:The Box\, Plymouth\nBooking required\nCheck details on the orga
+ niser's page before travelling.
+URL:https://theboxplymouth.com/events/the-way-we-live/
+GEO:50.37001;-4.14207
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-3bbef890eca4@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261024T100000
+DTEND;TZID=Europe/London:20261024T113000
+SUMMARY:An Ancient Lineage: The Story of the Dartmoor Hill Pony
+LOCATION:Torquay
+DESCRIPTION:Torquay Museum Society\nCheck details on the organiser's page b
+ efore travelling.
+URL:https://torquaymuseum.org/events/view/an-ancient-lineage-the-story-of-t
+ he-dartmoor-hill-pony
+GEO:50.46883;-3.53141
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e5a9f2b45f19@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20270104
+SUMMARY:The Way We Gather
+LOCATION:Plymouth
+DESCRIPTION:The Box\, Plymouth\nCheck details on the organiser's page befor
+ e travelling.
+URL:https://theboxplymouth.com/events/the-way-we-gather/
+GEO:50.37001;-4.14207
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-460cb377cec1@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261215T100000
+DTEND;TZID=Europe/London:20261215T113000
+SUMMARY:The Penn's Pen Hill Perambulations
+LOCATION:Otter Valley
+DESCRIPTION:Otter Valley Association\n6 miles\, 3 hours\nCheck details on t
+ he organiser's page before travelling.
+URL:https://www.ova.org.uk/event/ova-walk-tuesday-15th-december-1000am-6-mi
+ les-3-hours
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-cb318fa04c06@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261215T104500
+DTEND;TZID=Europe/London:20261215T121500
+SUMMARY:TALK: Landscape and Society of Dumnonia (Professor Stephen Rippon)
+LOCATION:Torquay Museum\, 529 Babbacombe Rd\, Torquay\, TQ1 1HG\, Wellswood
+ \, TQ1 1HG
+DESCRIPTION:Torquay Museum Society\nVice-Chairman of the Torquay Museum boa
+ rd\, Professor Stephen Rippon talks about his team’s excavations at Dain
+ ton Elms Cross\, Ipplepen from 2011 to 2019\nCheck details on the organise
+ r's page before travelling.
+URL:https://torquaymuseum.org/events/view/talk-landscape-and-society-of-dum
+ nonia
+GEO:50.46289;-3.51796
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-2754da4a2df4@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Roman Exeter and the Seaton Down Hoard gallery handling
+LOCATION:RAMM\, Queen St\, Exeter\, Exeter\, EX4 3RX
+DESCRIPTION:Royal Albert Memorial Museum (RAMM)\nStep into the world of Rom
+ an Exeter and discover the story of Isca through RAMM's Roman collection\n
+ Check details on the organiser's page before travelling.
+URL:https://rammuseum.org.uk/whats-on/roman-exeter-gallery-handling/
+GEO:50.72528;-3.53254
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-20041c763a85@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261216T110000
+DTEND;TZID=Europe/London:20261216T123000
+SUMMARY:History Walk
+LOCATION:Teign Heritage Centre\, 29 French Street\, Teignmouth\, Teignmouth
+ \, TQ14 8ST
+DESCRIPTION:Teign Heritage Centre\nJoin our guide for a stroll around Teign
+ mouth and learn more about the history of the town. The walk lasts about 1
+  hour and starts and ends at the museum\nCheck details on the organiser's 
+ page before travelling.
+URL:https://www.teignheritage.org.uk/index.php/visit-us/what-s-on
+GEO:50.54733;-3.49327
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-3138ec299617@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Avalon Archaeology Discovery Tours
+LOCATION:Avalon Archaeology\, Exeter
+DESCRIPTION:South West Heritage Trust (Devon Heritage Centre)\nExplore arch
+ aeological reconstructions from prehistory to the medieval period on a gui
+ ded tour\nCheck details on the organiser's page before travelling.
+URL:https://swheritage.org.uk/events/avalon-tours/
+GEO:50.72258;-3.5326
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-69302419d432@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261217T190000
+DTEND;TZID=Europe/London:20261217T203000
+SUMMARY:The President's Talk\, subject title to be confirmed (Nick Pannell)
+LOCATION:Gerston Chapel (Opposite the Post Office)\, Paignton
+DESCRIPTION:Paignton Heritage Society\nEntry £4 for members and £5 for gu
+ ests\nCheck details on the organiser's page before travelling.
+URL:https://www.paigntonheritagesociety.co.uk/meetings/
+GEO:50.43603;-3.56776
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-b6c19786263d@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Coffee Time Talk: Negotiating Devon’s Highways in Times Past (Rac
+ hel Ponting)
+LOCATION:Devon Heritage Centre\; Digital Event\; Somerset Heritage Centre\,
+  Exeter
+DESCRIPTION:South West Heritage Trust (Devon Heritage Centre)\nJoin Archive
+  Researcher Rachel Ponting for a metaphorical journey on Devon’s roads a
+ nd bridges from the 18th century onwards\nCheck details on the organiser's
+  page before travelling.
+URL:https://swheritage.org.uk/events/devons-highways-in-times-past/
+GEO:50.72258;-3.5326
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-c990c6821b07@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20270530
+SUMMARY:The Janette Rosing Collection: Landscapes of Change
+LOCATION:Somerset Rural Life Museum\, Exeter
+DESCRIPTION:South West Heritage Trust (Devon Heritage Centre)\nA display of
+  historic photographs capturing Somerset from the mid-19th to the early 20
+ th century\nCheck details on the organiser's page before travelling.
+URL:https://swheritage.org.uk/events/the-janette-rosing-collection-landscap
+ es-of-change/
+GEO:50.72258;-3.5326
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-64dcff79ec85@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261219T203000
+DTEND;TZID=Europe/London:20261219T220000
+SUMMARY:Lympstone Mummers
+LOCATION:Lympstone
+DESCRIPTION:Lympstone History Society\nLYMPSTONE MUMMERS – SATURDAY 19TH 
+ DECEMBER The Mummers annual pub crawl\, with the Village’s traditional M
+ ummers Play\, will take place on the evening of the Saturday before Christ
+ mas\, December 19th. The play compresses about 1\,000 years of England’s
+  history into a boisterous ten minutes or so – and…\nCheck details on 
+ the organiser's page before travelling.
+URL:https://www.lympstone.org/event/lympstone-mummers
+GEO:50.64748;-3.43149
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d187b07c45d4@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261220T113000
+DTEND;TZID=Europe/London:20261220T130000
+SUMMARY:Thomas Gregory: Blue Plaque Unveiling
+LOCATION:Exeter Quay\, outside Prospect Inn\, Exeter
+DESCRIPTION:Exeter Civic Society\nUnveiling of a blue plaque celebrating Th
+ omas Gregory (1872-1926)\, an Exeter boat proprietor who saved more than 4
+ 00 people from drowning in the River Exe\nCheck details on the organiser's
+  page before travelling.
+URL:https://exetercivicsociety.org.uk/events/thomas-gregory-blue-plaque-unv
+ eiling-20261220/
+GEO:50.72258;-3.5326
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ee4d339bb10e@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270102T110000
+DTEND;TZID=Europe/London:20270102T123000
+SUMMARY:New Year Plant Hunt 2027\, Plymouth Hoe (Botany Section) (Plymouth 
+ Climate Action)
+LOCATION:(for venue\, see text)
+DESCRIPTION:Devonshire Association\nThe Botanical Society of Britain and Ir
+ eland holds a New Year Plant Hunt every year in the last few days of Decem
+ ber and the first few of January. The objective is to record species of pl
+ ant in flower over a period of not more than three hours. The data is used
+  to help assess the effects of…\nCheck details on the organiser's page b
+ efore travelling.
+URL:https://devonassoc.org.uk/event/new-year-plant-hunt-2027-plymouth-hoe-b
+ otany-section/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-2e06adbdc1c3@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270105T143000
+DTEND;TZID=Europe/London:20270105T160000
+SUMMARY:The History of Shipbuilding in Teignmouth (Bob Kethro)
+LOCATION:Manor House\, Dawlish\, Dawlish
+DESCRIPTION:Dawlish Local History Group\nShipbuilding in Teignmouth dates b
+ ack to at least the 17th century and expanded during the Napoleonic Wars\,
+  when yards operated on both sides of the River Teign estuary\nCheck detai
+ ls on the organiser's page before travelling.
+URL:http://www.dawlishhistory.org.uk/programme.html
+GEO:50.58192;-3.46959
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d898ba663dfa@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270107T143000
+DTEND;TZID=Europe/London:20270107T160000
+SUMMARY:Finding the Real Kat Ashley (Rosemary Griggs)
+LOCATION:St Nicholas Church\, Topsham\, Topsham
+DESCRIPTION:Topsham History Group\nRosemary Griggs returns to give the stor
+ y of Kat Ashley\, governess to the young Queen Elizabeth and later her Fir
+ st Lady of the Bedchamber\nCheck details on the organiser's page before tr
+ avelling.
+URL:https://topshamhistorygroup.org.uk/future-meetings
+GEO:50.68358;-3.46559
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-8796c57af45a@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270108T143000
+DTEND;TZID=Europe/London:20270108T160000
+SUMMARY:A Lifetime of Ornithology in Devon and Beyond (E Devon Branch) (Dr.
+  Humphrey Sitters)
+LOCATION:Manor Pavilion Theatre\, Manor Road\, Sidmouth\, Devon\, EX10 8RP\
+ , Sidmouth\, EX10 8RP
+DESCRIPTION:Devonshire Association\nA talk by Dr. Humphrey Sitters. Dr Sitt
+ ers is a former President of the Devon Birdwatching and Preservation Socie
+ ty ( now Devon Birds). In this talk\, he will describe his early work on t
+ he project to produce the first Atlas of Breeding Birds in Devon (a comple
+ x project that took 12 years from…\nCheck details on the organiser's pag
+ e before travelling.
+URL:https://devonassoc.org.uk/event/a-lifetime-of-ornithology-in-devon-and-
+ beyond/
+GEO:50.6799;-3.24282
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-6c10b1bd0b92@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270108T193000
+DTEND;TZID=Europe/London:20270108T210000
+SUMMARY:Down to Earth: Archaeological Aerial Survey and Excavation in South
+  Devon (Bill Horner)
+LOCATION:Galmpton Village Institute\, Galmpton
+DESCRIPTION:Galmpton & Churston District Local History Group\nAn illustrate
+ d talk by Bill Horner\, Devon County Archaeologist & Historic Environment 
+ Manager\, on aerial survey and excavation of archaeological sites across S
+ outh Devon\nCheck details on the organiser's page before travelling.
+URL:https://www.galmptonandchurstonhistory.org.uk/event/bill-horner/
+GEO:50.24955;-3.84033
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-677ce416f2f1@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270111T190000
+DTEND;TZID=Europe/London:20270111T203000
+SUMMARY:The Edges of Early Medieval England: Some South-Western Thoughts (H
+ istory Section) (Professor Ryan Lavelle)
+LOCATION:Online\, (see text for details)
+DESCRIPTION:Devonshire Association\nA Zoom talk by Professor Ryan Lavelle w
+ ho will address the ‘fuzzy edges’ of the early medieval English kingdo
+ m\, focusing particularly on the West Saxon kingdom and its policies in th
+ e South-West. What role did the making of borders play in the making of En
+ gland\, and what limitations did English…\nCheck details on the organise
+ r's page before travelling.
+URL:https://devonassoc.org.uk/event/the-edges-of-early-medieval-england-his
+ tory-section/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-b186b18fff8f@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270111T193000
+DTEND;TZID=Europe/London:20270111T210000
+SUMMARY:The Portable Antiquities Scheme @ Southwest Heritage Trust
+LOCATION:Crediton
+DESCRIPTION:Crediton Area History and Museum Society\nCheck details on the 
+ organiser's page before travelling.
+URL:http://creditonhistory.org.uk/whats-on/2027/localarchaeology.aspx
+GEO:50.79058;-3.65828
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-2efb1f900b47@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270112T141500
+DTEND;TZID=Europe/London:20270112T154500
+SUMMARY:Creation\, Operation and Decline of the Stover Canal (IA Section) (
+ John Ellis)
+LOCATION:Newton’s Place\, 43 Wolborough St\, Newton Abbot\, Devon\, TQ12 
+ 1JQ\, Newton Abbot\, TQ12 1JQ
+DESCRIPTION:Devonshire Association\nA talk by John Ellis\, local historian 
+ on behalf of the Stover Canal Trust. Door open 2.0 pm. Details to follow\n
+ Check details on the organiser's page before travelling.
+URL:https://devonassoc.org.uk/event/creation-operation-and-decline-of-the-s
+ tover-canal-ia-section/
+GEO:50.5286;-3.61497
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-83680c9707fa@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270112T190000
+DTEND;TZID=Europe/London:20270112T203000
+SUMMARY:Henry the Eighth and Powderham
+LOCATION:Online\, (see text for details)
+DESCRIPTION:Devonshire Association\nAn online Zoom talk to be given by Anth
+ ony Musson. Details to follow. Please book with the organiser (details bel
+ ow) by a day before the event. You will be sent a link to access the Zoom 
+ session. There is no charge for DA members\; the price for non-members is 
+ £2.50. This talk is part of The…\nCheck details on the organiser's page
+  before travelling.
+URL:https://devonassoc.org.uk/event/henry-the-eighth-and-powderham/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-5266dd438d87@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Country Seats and Sporting Feats (Margaret Roberts)
+LOCATION:Online
+DESCRIPTION:Buckland Brewer History Group\nCheck details on the organiser's
+  page before travelling.
+URL:https://bucklandbrewerhistorygroup.wordpress.com/events/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-6483dbd33c7e@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270113T193000
+DTEND;TZID=Europe/London:20270113T210000
+SUMMARY:AGM 2027 and members' presentations (Plymouth Branch)
+LOCATION:The Plymouth Athenaeum\, Derry's Cross\, Plymouth\, Devon\, PL1 2S
+ W\, Plymouth\, PL1 2SW
+DESCRIPTION:Devonshire Association\nThe Branch Annual General Meeting and m
+ embers’ presentations. Members are invited to bring digital images\, exh
+ ibits\, mini-talks\, etc (offers to the Secretary in advance please)\nChec
+ k details on the organiser's page before travelling.
+URL:https://devonassoc.org.uk/event/agm-2027-and-members-presentations-plym
+ outh-branch/
+GEO:50.36946;-4.14588
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-691dc451288e@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270113T193000
+DTEND;TZID=Europe/London:20270113T210000
+SUMMARY:Bardic Blaze
+LOCATION:St Nicholas Priory\, Exeter\, EX4 3BL
+DESCRIPTION:St Nicholas Priory\nJoin together in the winter to warm your he
+ arts and open your minds at our first "Bardic Blaze." A performance of wor
+ k from local writers\, [...]\nCheck details on the organiser's page before
+  travelling.
+URL:https://nicholaspriory.com/events/bardic-blaze/
+GEO:50.72182;-3.53487
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-bfbb5314ba6d@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270114T190000
+DTEND;TZID=Europe/London:20270114T203000
+SUMMARY:Meteorites: Messengers from the Solar System (Geology Section) (Mik
+ e Simms)
+LOCATION:Online\, (see text for details)
+DESCRIPTION:Devonshire Association\nAn online Zoom talk to be given by Mike
+  Simms. Billions of £/€/$ are spent sending people and machines to exam
+ ine other worlds in our Solar System\, yet we have samples from more than 
+ 100 of these worlds that have arrived here for free. They are meteorites. 
+ Most are from asteroids\, remnants of…\nCheck details on the organiser's
+  page before travelling.
+URL:https://devonassoc.org.uk/event/meteorites-messengers-from-the-solar-sy
+ stem-geology-section/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-88e375d50568@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Coffee Time Talk: Explore Library Collections
+LOCATION:Devon Heritage Centre\; Digital Event\; Somerset Heritage Centre\,
+  Exeter
+DESCRIPTION:South West Heritage Trust (Devon Heritage Centre)\nJoin our Loc
+ al Studies Librarian for a look into the printed collections held in the S
+ omerset and West Country Studies Libraries\nCheck details on the organiser
+ 's page before travelling.
+URL:https://swheritage.org.uk/events/coffee-time-talk-explore-the-somerset-
+ and-devon-library-collections/
+GEO:50.72258;-3.5326
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-5f9527ee34f2@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270115T140000
+DTEND;TZID=Europe/London:20270115T153000
+SUMMARY:Barnstaple Bridge Trust – its History and Future (Bideford & N De
+ von Branch) (Gerry Duffy)
+LOCATION:Burton at Bideford\, Kingsley Road\, Bideford\, Devon\, EX39 2QQ\,
+  Bideford\, EX39 2QQ
+DESCRIPTION:Devonshire Association\nA talk by Gerry Duffy. The Trust is a m
+ ajor charity in Barnstaple\, operating in the town for over 700 years. Fol
+ lowing recent renovation of parts of Bridge Chambers\, its headquarters bu
+ ilding\, the Trust’s Business Manager will review the history of the org
+ anisation and the impact of recent events…\nCheck details on the organis
+ er's page before travelling.
+URL:https://devonassoc.org.uk/event/barnstaple-bridge-trust-bideford-n-devo
+ n-branch/
+GEO:51.02129;-4.20397
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-20d89809c22a@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270115T140000
+DTEND;TZID=Europe/London:20270115T153000
+SUMMARY:Granite Grave Markers of West Devon (Tavistock & W Devon Branch) (D
+ r Helen Wilson)
+LOCATION:Tavistock Parish Centre\, 5a Plymouth Road\, Tavistock\, PL19 8AU\
+ , Tavistock\, PL19 8AU
+DESCRIPTION:Devonshire Association\nA talk by Dr Helen Wilson highlighting 
+ some rather unusual grave markers in several West Devon churchyards. The s
+ earch for comparisons led to other churches on the fringe of Dartmoor\, an
+ d those located on granite outcrops in Cornwall. The social status of the 
+ people commemorated by these stones…\nCheck details on the organiser's p
+ age before travelling.
+URL:https://devonassoc.org.uk/event/granite-grave-markers-of-west-devon-tav
+ istock-w-devon-branch/
+GEO:50.54833;-4.14612
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-1d0b9718e9df@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Behind the Closed Door: Tour the Archive Strongrooms
+LOCATION:Somerset Heritage Centre\, Exeter
+DESCRIPTION:South West Heritage Trust (Devon Heritage Centre)\nStep behind 
+ the closed doors of the archive strongrooms and discover how the collectio
+ ns are cared for\, with a chance to see some prize documents up close\nChe
+ ck details on the organiser's page before travelling.
+URL:https://swheritage.org.uk/events/behind-the-closed-door-a-tour-of-the-a
+ rchive-strongrooms/
+GEO:50.72258;-3.5326
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-9eaa22f58c2d@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270116T103000
+DTEND;TZID=Europe/London:20270116T120000
+SUMMARY:Open Meeting: George Brendon on ‘Abraham Cann and West Country Wr
+ estling
+LOCATION:The Mint Methodist Church Centre\, Fore Street\, Exeter EX4 3AT\, 
+ Exeter\, EX4 3AT
+DESCRIPTION:Exeter Civic Society\nGeorge Brendon talks about his new book o
+ n 'West Country Wrestling' and the Cornish and Devon figures Abraham Cann 
+ and others in the 1820s\nCheck details on the organiser's page before trav
+ elling.
+URL:https://exetercivicsociety.org.uk/events/open-meeting-george-brendon-on
+ -abraham-cann-and-west-country-wrestling-20270116/
+GEO:50.72151;-3.53428
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ba3058bb3159@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270116T110000
+DTEND;TZID=Europe/London:20270116T123000
+SUMMARY:Afraid of our own shadows exhibition
+LOCATION:St Nicholas Priory\, Exeter\, EX4 3BL
+DESCRIPTION:St Nicholas Priory\nA multimedia exhibition exploring the horro
+ r of witch hunting across place and time. History\, poetry\, art\, animati
+ on and sound Martin Levinson\, Paul Leyland\, Michael Fairfax\, [...]\nChe
+ ck details on the organiser's page before travelling.
+URL:https://nicholaspriory.com/events/afraid-of-our-own-shadows-exhibition/
+GEO:50.72182;-3.53487
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-383eb19ae0c6@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270116T110000
+DTEND;TZID=Europe/London:20270116T123000
+SUMMARY:Haccombe Silver
+LOCATION:Teign Heritage Centre\, 29 French Street\, Teignmouth\, Teignmouth
+ \, TQ14 8ST
+DESCRIPTION:Teign Heritage Centre\nTalk at the Teign Heritage Centre\; free
+  to members or £3 for non-members. Tea/coffee available from 30 minutes b
+ efore\nCheck details on the organiser's page before travelling.
+URL:https://www.teignheritage.org.uk/index.php/visit-us/what-s-on
+GEO:50.54733;-3.49327
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-9cc4db646f28@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270116T140000
+DTEND;TZID=Europe/London:20270116T153000
+SUMMARY:Anne Glanville (Barry Brooking MBE)
+LOCATION:Spurgeon Hall\, Mutley Baptist Church\, Plymouth
+DESCRIPTION:Old Plymouth Society\nBy Barry Brooking MBE\, RN Retired\, Loca
+ l Historian\nCheck details on the organiser's page before travelling.
+URL:https://oldplymouthsociety.net/friday-16-january-anne-glanville-by-barr
+ y-brooking-mbe/
+GEO:50.37001;-4.14207
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-7952b0ad19de@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270119T190000
+DTEND;TZID=Europe/London:20270119T203000
+SUMMARY:From the Archives (Gareth Harrison)
+LOCATION:Passmore Edwards Centre\, Newton Abbot\, Newton Abbot\, TQ12 2RJ
+DESCRIPTION:Friends of the Railway Studies Collection\nSubject and speaker 
+ arranged by Peter Skinns. Guests are welcome at a small fee of £2 per mee
+ ting\nCheck details on the organiser's page before travelling.
+URL:https://www.railwaystudies.org.uk/
+GEO:50.53067;-3.61257
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-8706a5e4930c@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270119T193000
+DTEND;TZID=Europe/London:20270119T210000
+SUMMARY:A Brief Introduction to the Ordnance Survey of Great Britain and ho
+ w the Tavistock Theodolite helped map the World (Paul Blowey)
+LOCATION:Meavy Parish Hall\, Yelverton
+DESCRIPTION:Yelverton and District Local History Society\nCheck details on 
+ the organiser's page before travelling.
+URL:https://www.yelvertonhistory.co.uk/238-2/
+GEO:50.49152;-4.08633
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e5f78805a13b@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Otter Valley Beaver Update
+LOCATION:Otter Valley
+DESCRIPTION:Otter Valley Association\nTalks are open to all and the ticket 
+ cost is £4.00 for members and non-members\, payable at the door\nCheck de
+ tails on the organiser's page before travelling.
+URL:https://www.ova.org.uk/event/ova-talk-otter-valley-beaver-update
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-5c55d0b567cf@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270120T130000
+DTEND;TZID=Europe/London:20270120T143000
+SUMMARY:Library & Archives In Focus: Satirical Cartoons (Free Drop-In Sessi
+ on)
+LOCATION:Exeter Cathedral\, 1 The Cloisters\, Exeter\, Exeter\, EX1 1HS
+DESCRIPTION:Exeter Cathedral\nA free\, relaxed look at 18th and 19th centur
+ y satirical cartoons that stirred debate in their time\nCheck details on t
+ he organiser's page before travelling.
+URL:https://www.exeter-cathedral.org.uk/whats-on/
+GEO:50.72221;-3.53057
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-dfbf90b8e24e@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270120T193000
+DTEND;TZID=Europe/London:20270120T210000
+SUMMARY:Members’ Evening
+LOCATION:Methodist Church\, Buckland Brewer\, Buckland Brewer
+DESCRIPTION:Buckland Brewer History Group\nCheck details on the organiser's
+  page before travelling.
+URL:https://bucklandbrewerhistorygroup.wordpress.com/events/
+GEO:50.96484;-4.25195
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-a38c3745644b@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Talk and Tea: The Janette Rosing Collection (Pippa Ketley)
+LOCATION:Somerset Rural Life Museum\, Exeter
+DESCRIPTION:South West Heritage Trust (Devon Heritage Centre)\nJoin archivi
+ st Pippa Ketley for a fascinating talk on the Janette Rosing Photographic 
+ Collection\nCheck details on the organiser's page before travelling.
+URL:https://swheritage.org.uk/events/talk-and-tea-the-janette-rosing-collec
+ tion/
+GEO:50.72258;-3.5326
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-7cce2737022e@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270121T190000
+DTEND;TZID=Europe/London:20270121T203000
+SUMMARY:Meeting – topic to be announced
+LOCATION:Gerston Chapel (Opposite the Post Office)\, Paignton
+DESCRIPTION:Paignton Heritage Society\nSubject title to be confirmed. Entry
+  £4 for members and £5 for guests\nCheck details on the organiser's page
+  before travelling.
+URL:https://www.paigntonheritagesociety.co.uk/meetings/
+GEO:50.43603;-3.56776
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-f45ab69bff03@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270121T193000
+DTEND;TZID=Europe/London:20270121T210000
+SUMMARY:Ian's A-Zs of English History (Dr Ian Mortimer)
+LOCATION:Parish Hall\, Fore St TQ13 8LL\, Moretonhampstead\, TQ13 8LL
+DESCRIPTION:Moretonhampstead History Society\nDr Ian Mortimer's Presidentia
+ l Talk\nCheck details on the organiser's page before travelling.
+URL:https://www.moretonhampstead.org.uk/wp-content/uploads/2026/01/2026-Pro
+ gramme.pdf
+GEO:50.66101;-3.76393
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-5fbf0bfa67d9@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270121T193000
+DTEND;TZID=Europe/London:20270121T210000
+SUMMARY:Napoleon's visit to Plymouth Sound in 1815
+LOCATION:War Memorial Hall\, Barton Close\, Wembury PL9 0LF\, Wembury\, PL9
+  0LF
+DESCRIPTION:Wembury Local History Society\nCheck details on the organiser's
+  page before travelling.
+URL:http://wemburyhistory.org.uk/wemburyhistory/calendar/item/61901665
+GEO:50.32668;-4.07042
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ee5f29812aa1@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270125T140000
+DTEND;TZID=Europe/London:20270125T153000
+SUMMARY:AGM 2027 and Members’ Research Updates (History Section)
+LOCATION:Boniface Centre\, East of the Parish Church\, Crediton\, Devon\, E
+ X17 2AH\, Crediton\, EX17 2AH
+DESCRIPTION:Devonshire Association\nThe Section AGM will be followed by Mem
+ bers’ Research Updates and a talk by Dr Julia Neville about the Devon Hi
+ story Society research pilot study. All members of the History Section are
+  welcome to attend and are invited to present brief (5-10 minute) talks on
+  research projects with which you are…\nCheck details on the organiser's
+  page before travelling.
+URL:https://devonassoc.org.uk/event/agm-2027-and-members-research-updates-h
+ istory-section/
+GEO:50.79017;-3.6519
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-3e90060638aa@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270126T140000
+DTEND;TZID=Europe/London:20270126T153000
+SUMMARY:Exclusive Tour: Spotlight On… Wax Votives
+LOCATION:Exeter Cathedral\, 1 The Cloisters\, Exeter\, Exeter\, EX1 1HS
+DESCRIPTION:Exeter Cathedral\nStep back into the Cathedral's medieval life 
+ and discover the story behind the wax votives collection found above Bisho
+ p Lacy's tomb in 1943\nCheck details on the organiser's page before travel
+ ling.
+URL:https://www.exeter-cathedral.org.uk/whats-on/
+GEO:50.72221;-3.53057
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d7e3e571183b@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270126T193000
+DTEND;TZID=Europe/London:20270126T210000
+SUMMARY:Dartmoor Archaeological Updates (Andy Crabb)
+LOCATION:Online
+DESCRIPTION:Harberton and Harbertonford History Society (H3S)\nAndy will up
+ date us on various archaeological projects and findings on the moor – as
+  he has done every January for several years\nCheck details on the organis
+ er's page before travelling.
+URL:https://us06web.zoom.us/meeting/register/lD3upNqMSvOfx5xPycNmow
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-76e16d57d79f@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270127T193000
+DTEND;TZID=Europe/London:20270127T210000
+SUMMARY:Moor Barton Wilding (Robin Bowman)
+LOCATION:Lustleigh Village Hall – TQ13 9TA\, Lustleigh\, TQ13 9TA
+DESCRIPTION:Lustleigh Society\nThe story of Moor Barton Wilding\, founded i
+ n 2005 just north-east of Lustleigh\, to re-wild the woods and restore thr
+ iving wildlife\nCheck details on the organiser's page before travelling.
+URL:https://www.lustleigh-society.org.uk/events/
+GEO:50.61818;-3.71946
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-0eb84af92ffd@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Friends of the Museum Talks Programme
+LOCATION:Wolborough Street\, Newton Abbot\, TQ12 1JQ
+DESCRIPTION:Newton Abbot Museum\nCheck details on the organiser's page befo
+ re travelling.
+URL:https://www.museum-newtonabbot.org.uk/whats-on/2027/01/28/friends-of-th
+ e-museum-talks-programme-3
+GEO:50.5286;-3.61497
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ab71388c268c@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270128T183000
+DTEND;TZID=Europe/London:20270128T200000
+SUMMARY:Dr Katie Brown\, “Unlocking the secrets of Medieval Europe’s lo
+ ngest universal history: An international and interdisciplinary study of t
+ he General e grand estoria
+LOCATION:Devon and Exeter Institution\, 7 Cathedral Close\, Exeter EX1 1EZ\
+ , Exeter\, EX1 1EZ
+DESCRIPTION:Devon & Exeter Institution\nPart of the "Roots and Networks" ev
+ ening lecture series. Doors open at 6pm\, lecture begins at 6:30. Tickets 
+ £10 via Ticket Tailor\nCheck details on the organiser's page before trave
+ lling.
+URL:https://www.tickettailor.com/events/devonandexeterinstitution
+GEO:50.72297;-3.52897
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-c8480fd44531@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270128T193000
+DTEND;TZID=Europe/London:20270128T210000
+SUMMARY:Plymouth Shops (Alan Bricknell)
+LOCATION:The Reading Room\, Kingston
+DESCRIPTION:Kingston Local History Society\nCheck details on the organiser'
+ s page before travelling.
+URL:https://kingstonlocalhistory.co.uk/about/events/
+GEO:50.31528;-3.91372
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-3e4acf3b6efb@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270129T103000
+DTEND;TZID=Europe/London:20270129T120000
+SUMMARY:Why Bother Saving Them? (Dave Thomas)
+LOCATION:The Palace Theatre\, Palace Avenue\, Paignton\, Paignton\, TQ3 3HF
+DESCRIPTION:Torbay Civic Society\nThe difficult choice behind protecting To
+ rbay's landmark buildings\nCheck details on the organiser's page before tr
+ avelling.
+URL:https://torbaycivicsociety.co.uk/events
+GEO:50.43491;-3.57053
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-20be34d1b497@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270130T143000
+DTEND;TZID=Europe/London:20270130T160000
+SUMMARY:AGM 2027 (Lit & Art Section)
+LOCATION:Boniface Centre\, East of the Parish Church\, Crediton\, Devon\, E
+ X17 2AH\, Crediton\, EX17 2AH
+DESCRIPTION:Devonshire Association\nThe Annual General Meeting of the Liter
+ ature and Art Section. After the AGM we intend for a third time to hold th
+ ree lively workshops – much enjoyed in the last two years. Topics are no
+ t yet decided\, but it is probable that Calligraphy will again be one\, an
+ d so may Origami (or perhaps this time…\nCheck details on the organiser'
+ s page before travelling.
+URL:https://devonassoc.org.uk/event/agm-2027-lit-art-section/
+GEO:50.79017;-3.6519
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d35a2333015c@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270201T190000
+DTEND;TZID=Europe/London:20270201T203000
+SUMMARY:Arthur's Stone: A Neolithic Monumental Complex in Herefordshire
+LOCATION:Sherwell Church\, Plymouth\, PL4 8ER
+DESCRIPTION:Plymouth & District Archaeological Society\nExcavations at Arth
+ ur's Stone\, a chambered tomb in Herefordshire\, reveal a multi-phase monu
+ ment complex built over several centuries\nCheck details on the organiser'
+ s page before travelling.
+URL:http://www.plymarchsoc.org.uk/winter-lectures
+GEO:50.37577;-4.13725
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e8650726231f@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270202T140000
+DTEND;TZID=Europe/London:20270202T153000
+SUMMARY:Talk : Paul Bartlett\, Stone Lane Gardens
+LOCATION:Sowton\, EX5 1AA
+DESCRIPTION:Devon Gardens Trust\nCheck details on the organiser's page befo
+ re travelling.
+URL:http://www.devongardenstrust.org.uk/events/talk-paul-bartlett-stone-lan
+ e-gardens
+GEO:50.70942;-3.45081
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-16f2ebf8e281@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270202T143000
+DTEND;TZID=Europe/London:20270202T160000
+SUMMARY:The Chapman Albums (Mike Trigger)
+LOCATION:Manor House\, Dawlish\, Dawlish
+DESCRIPTION:Dawlish Local History Group\nA look at pages from the four Chap
+ man Albums covering the Dawlish area from about 1863 to about 1963\, with 
+ Chapman's descriptions\nCheck details on the organiser's page before trave
+ lling.
+URL:http://www.dawlishhistory.org.uk/programme.html
+GEO:50.58192;-3.46959
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-9a6d2faa70e2@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270203T143000
+DTEND;TZID=Europe/London:20270203T160000
+SUMMARY:Along the Shoreline: Women’s Economic Roles in the Maritime Econo
+ my of Early Modern Devon (Exeter Branch)
+LOCATION:The Mint Methodist Centre\, Fore Street\, Exeter\, Devon\, EX4 3AT
+ \, Exeter\, EX4 3AT
+DESCRIPTION:Devonshire Association\nThe subject of women’s maritime roles
+  brings great enthusiasm for discussions about female pirates and tars\, o
+ r any unusual example of women working outside of a gender typical role. H
+ owever\, insufficient attention has been given to the land-based maritime 
+ communities where women worked alongside…\nCheck details on the organise
+ r's page before travelling.
+URL:https://devonassoc.org.uk/event/along-the-shoreline-exeter-branch-2/
+GEO:50.72151;-3.53428
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-87c48fa82071@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:The BSO – The Power of Music (Dougie Scarfe)
+LOCATION:RAMM\, Queen St\, Exeter\, Exeter\, EX4 3RX
+DESCRIPTION:Royal Albert Memorial Museum (RAMM)\nFounded in Bournemouth in 
+ 1893\, the BSO has been defying expectations for over 133 years. The BSO's
+  Chief Executive\, Dougie Scarfe\, speaks\nCheck details on the organiser'
+ s page before travelling.
+URL:https://rammuseum.org.uk/whats-on/the-bso-the-power-of-music/
+GEO:50.72528;-3.53254
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-994a1f9a390d@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270204T143000
+DTEND;TZID=Europe/London:20270204T160000
+SUMMARY:Admiral Edward Pellew\, 1st Baron Exmouth\, and the Siege of Algier
+ s (John Davidson)
+LOCATION:St Nicholas Church\, Topsham\, Topsham
+DESCRIPTION:Topsham History Group\nThis action in 1816 resulted in the free
+ ing of over 3\,000 European slaves\nCheck details on the organiser's page 
+ before travelling.
+URL:https://topshamhistorygroup.org.uk/future-meetings
+GEO:50.68358;-3.46559
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-189637acded5@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270204T193000
+DTEND;TZID=Europe/London:20270204T210000
+SUMMARY:The Societies AGM
+LOCATION:Woodbury Village Hall\, Flower Street\, Woodbury
+DESCRIPTION:Woodbury History Society\nThe Society's AGM (activity to be con
+ firmed)\, followed by light refreshments\nCheck details on the organiser's
+  page before travelling.
+URL:http://www.woodburyhistorysociety.co.uk/meetings.html
+GEO:50.67686;-3.40051
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-2d7c8486df0b@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270208T193000
+DTEND;TZID=Europe/London:20270208T210000
+SUMMARY:Last Will and Testament
+LOCATION:Crediton
+DESCRIPTION:Crediton Area History and Museum Society\nCheck details on the 
+ organiser's page before travelling.
+URL:http://creditonhistory.org.uk/whats-on/2027/localwills.aspx
+GEO:50.79058;-3.65828
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-9708f2b00ee7@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20271004
+SUMMARY:What Do You Collect? Tinplate Toys
+LOCATION:RAMM\, Queen St\, Exeter\, Exeter\, EX4 3RX
+DESCRIPTION:Royal Albert Memorial Museum (RAMM)\nA collection of clockwork 
+ tinplate toys started around 40 years ago\nCheck details on the organiser'
+ s page before travelling.
+URL:https://rammuseum.org.uk/whats-on/what-do-you-collect-tinplate-toys/
+GEO:50.72528;-3.53254
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-fd3033fa1ccf@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270209T130000
+DTEND;TZID=Europe/London:20270209T143000
+SUMMARY:Library & Archives In Focus: A Book Of One’s Own
+LOCATION:Exeter Cathedral\, 1 The Cloisters\, Exeter\, Exeter\, EX1 1HS
+DESCRIPTION:Exeter Cathedral\nExplores how people have re-imagined and re-f
+ ormed their books\, transforming them into personal spaces for recording a
+ nd collecting thoughts and ideas\nCheck details on the organiser's page be
+ fore travelling.
+URL:https://www.exeter-cathedral.org.uk/whats-on/
+GEO:50.72221;-3.53057
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d2ab098abbea@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270209T190000
+DTEND;TZID=Europe/London:20270209T203000
+SUMMARY:The patriotic heart of Devonshire beats true”: Patriotism in Devo
+ n during the First World War (Richard Batten)
+LOCATION:Online\, (see text for details)
+DESCRIPTION:Devonshire Association\nAn online Zoom talk to be given by Rich
+ ard Batten. After the declaration of war in August 1914\, Devon’s local 
+ elite hoped the county would set an exemplary standard for patriotism by a
+ chieving high recruitment numbers for Earl Kitchener’s new volunteer arm
+ y. However\, patriotism in the county was…\nCheck details on the organis
+ er's page before travelling.
+URL:https://devonassoc.org.uk/event/the-patriotic-heart-of-devon/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ff0524339ffb@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270209T190000
+DTEND;TZID=Europe/London:20270209T203000
+SUMMARY:Women and the Royal Navy in the Age of Sail
+LOCATION:Plymouth
+DESCRIPTION:Historical Association – Plymouth Branch\nCheck details on th
+ e organiser's page before travelling.
+URL:https://www.eventbrite.com/e/women-and-the-royal-navy-in-the-age-of-sai
+ l-tickets-1993821052440?aff=ebdsoporgprofile&_gl=1*j4zz5m*_up*MQ..*_ga*MTU
+ 3OTExNjAwNC4xNzg0OTg5NDQ5*_ga_TQVES5V6SH*czE3ODQ5ODk0NDgkbzEkZzAkdDE3ODQ5O
+ Dk0NDgkajYwJGwwJGgw
+GEO:50.37001;-4.14207
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-7deda34b600b@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270209T193000
+DTEND;TZID=Europe/London:20270209T210000
+SUMMARY:An Astonishing Infantryman: The Life of Jack Hill from Hennock (Ste
+ ve McCarthy)
+LOCATION:Teign Valley Community Hall\, Christow\, Teign Valley
+DESCRIPTION:Teign Valley History Group\nCheck details on the organiser's pa
+ ge before travelling.
+URL:http://www.teignvalleyhistorygroup.org/events.php
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-c6687da8a9d2@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270210T193000
+DTEND;TZID=Europe/London:20270210T210000
+SUMMARY:The Pembrokeshire Iron Age chariot (Ken Murphy)
+LOCATION:Zoom
+DESCRIPTION:Devon Archaeological Society\nA talk by Ken Murphy\nCheck detai
+ ls on the organiser's page before travelling.
+URL:http://www.devonarchaeologicalsociety.org.uk/events-diary/the-pembrokes
+ hire-iron-age-chariot/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-7d2749f83ca3@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270210T193000
+DTEND;TZID=Europe/London:20270210T210000
+SUMMARY:The Building of Burrator Reservoir (Plymouth Branch) (Paul Rendell)
+LOCATION:The Plymouth Athenaeum\, Derry's Cross\, Plymouth\, Devon\, PL1 2S
+ W\, Plymouth\, PL1 2SW
+DESCRIPTION:Devonshire Association\nA talk by Paul Rendell\, Dartmoor and W
+ est Country guide\, author and local historian\, regarding the constructio
+ n and history of the Burrator Reservoir\nCheck details on the organiser's 
+ page before travelling.
+URL:https://devonassoc.org.uk/event/the-building-of-burrator-reservoir-plym
+ outh-branch/
+GEO:50.36946;-4.14588
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-2fe3d4c4b262@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270211T190000
+DTEND;TZID=Europe/London:20270211T203000
+SUMMARY:A microscopic perspective on macroevolution (Geology Section) (Dr T
+ racy Aze)
+LOCATION:Online\, (see text for details)
+DESCRIPTION:Devonshire Association\nAn online Zoom talk to be given by Dr T
+ racy Aze\, University of Plymouth. Macroevolutionary patterns\, such as sp
+ eciation\, extinction\, and global diversity gradients\, are often studied
+  over vast timescales and across the entire tree of life. Yet some of the 
+ clearest insights into these large-scale…\nCheck details on the organise
+ r's page before travelling.
+URL:https://devonassoc.org.uk/event/a-microscopic-perspective-on-macroevolu
+ tion-geology-section/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-6fbb8a3547f4@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270212T143000
+DTEND;TZID=Europe/London:20270212T160000
+SUMMARY:Peter Orlando Hutchinson – Some New Insights (E Devon Branch) (Ni
+ gel Hyman)
+LOCATION:Manor Pavilion Theatre\, Manor Road\, Sidmouth\, Devon\, EX10 8RP\
+ , Sidmouth\, EX10 8RP
+DESCRIPTION:Devonshire Association\nA talk by Nigel Hyman. Hutchinson\, kno
+ wn as ‘POH’\, was Sidmouth’s most important Victorian resident and p
+ robably the most important in its entire history. He was an historian\, ar
+ tist\, geologist\, archaeologist and musician. His written output was prod
+ igious\, and his Diaries and History of Sidmouth…\nCheck details on the 
+ organiser's page before travelling.
+URL:https://devonassoc.org.uk/event/peter-orlando-hutchinson-some-new-insig
+ hts/
+GEO:50.6799;-3.24282
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-fb4e7bbe5c99@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270212T193000
+DTEND;TZID=Europe/London:20270212T210000
+SUMMARY:The Early History of Greenway House and Estate (1522 – 1832) (San
+ dy Howard)
+LOCATION:Galmpton Village Institute\, Galmpton
+DESCRIPTION:Galmpton & Churston District Local History Group\nAn illustrate
+ d talk by Sandy Howard on the early history of Greenway before its Victori
+ an owners\, using maps\, documents and paintings\nCheck details on the org
+ aniser's page before travelling.
+URL:https://www.galmptonandchurstonhistory.org.uk/event/greenway-history-ta
+ lk-12-feb-2027/
+GEO:50.24955;-3.84033
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-7e7a5a3c80bc@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270216T190000
+DTEND;TZID=Europe/London:20270216T203000
+SUMMARY:Swiss railway scenic splendour (David Goodyear)
+LOCATION:Passmore Edwards Centre\, Newton Abbot\, Newton Abbot\, TQ12 2RJ
+DESCRIPTION:Friends of the Railway Studies Collection\nSubject and speaker 
+ arranged by Peter Skinns. Guests are welcome at a small fee of £2 per mee
+ ting\nCheck details on the organiser's page before travelling.
+URL:https://www.railwaystudies.org.uk/
+GEO:50.53067;-3.61257
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-3b9772817e61@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270216T193000
+DTEND;TZID=Europe/London:20270216T210000
+SUMMARY:Mining in the Tamar Valley
+LOCATION:Meavy Parish Hall\, Yelverton
+DESCRIPTION:Yelverton and District Local History Society\nCheck details on 
+ the organiser's page before travelling.
+URL:https://www.yelvertonhistory.co.uk/238-2/
+GEO:50.49152;-4.08633
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-393447fc0947@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270217T193000
+DTEND;TZID=Europe/London:20270217T210000
+SUMMARY:Many Shades of Anthony Huxtable
+LOCATION:Methodist Church\, Buckland Brewer\, Buckland Brewer
+DESCRIPTION:Buckland Brewer History Group\nCheck details on the organiser's
+  page before travelling.
+URL:https://bucklandbrewerhistorygroup.wordpress.com/events/
+GEO:50.96484;-4.25195
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-5aa059325383@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270218T141500
+DTEND;TZID=Europe/London:20270218T154500
+SUMMARY:The Work of the Dartmoor Trust (S Devon Branch) (Simon Butler)
+LOCATION:Newton’s Place\, 43 Wolborough St\, Newton Abbot\, Devon\, TQ12 
+ 1JQ\, Newton Abbot\, TQ12 1JQ
+DESCRIPTION:Devonshire Association\nSimon Butler will give an illustrated t
+ alk on the work of the Dartmoor Trust and the preservation of old photogra
+ phs of Dartmoor. DA members: £4\, non-members: £6\nCheck details on the 
+ organiser's page before travelling.
+URL:https://devonassoc.org.uk/event/the-work-of-the-dartmoor-trust-s-devon-
+ branch/
+GEO:50.5286;-3.61497
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-537609104d55@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270218T193000
+DTEND;TZID=Europe/London:20270218T210000
+SUMMARY:Everyday Life in the Seventeenth-Century West Country (Dr Mark Hail
+ wood)
+LOCATION:Parish Hall\, Fore St TQ13 8LL\, Moretonhampstead\, TQ13 8LL
+DESCRIPTION:Moretonhampstead History Society\nDr Mark Hailwood\, Bristol & 
+ Exeter Universities\nCheck details on the organiser's page before travelli
+ ng.
+URL:https://www.moretonhampstead.org.uk/wp-content/uploads/2026/01/2026-Pro
+ gramme.pdf
+GEO:50.66101;-3.76393
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ce7d1e3b5186@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270218T193000
+DTEND;TZID=Europe/London:20270218T210000
+SUMMARY:Daughters of Devon - The wives\, sisters\, daughters and mothers wh
+ o played their part during the tumultuous Tudor years
+LOCATION:War Memorial Hall\, Barton Close\, Wembury PL9 0LF\, Wembury\, PL9
+  0LF
+DESCRIPTION:Wembury Local History Society\nThe wives\, sisters\, daughters 
+ and mothers who played their part during the tumultuous Tudor years\nCheck
+  details on the organiser's page before travelling.
+URL:http://wemburyhistory.org.uk/wemburyhistory/calendar/item/61901669
+GEO:50.32668;-4.07042
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e93f3ce7059b@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270219T140000
+DTEND;TZID=Europe/London:20270219T153000
+SUMMARY:Dig the Castle: We Dug It! (Bideford & N Devon Branch) (Emily Wapsh
+ ott)
+LOCATION:Burton at Bideford\, Kingsley Road\, Bideford\, Devon\, EX39 2QQ\,
+  Bideford\, EX39 2QQ
+DESCRIPTION:Devonshire Association\nFull title: “Dig the Castle: We Dug I
+ t! An exploration of one town’s adventures in archaeology”. A talk by 
+ Emily Wapshott. Emily has over 17 years’ experience as a commercial arch
+ aeologist and historic buildings specialist within the construction and pl
+ anning industry. She has won several awards\,…\nCheck details on the org
+ aniser's page before travelling.
+URL:https://devonassoc.org.uk/event/dig-the-castle-bideford-n-devon-branch/
+GEO:51.02129;-4.20397
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e22cce4b8b02@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270219T140000
+DTEND;TZID=Europe/London:20270219T153000
+SUMMARY:HistoryScapes: Estate Histories through the Lives of Ordinary Peopl
+ e (Tavistock & W Devon Branch) (Fabrizio Nevola)
+LOCATION:Tavistock Parish Centre\, 5a Plymouth Road\, Tavistock\, PL19 8AU\
+ , Tavistock\, PL19 8AU
+DESCRIPTION:Devonshire Association\nA talk by Fabrizio Nevola\, Professor o
+ f Art History and Visual Culture\, Exeter University\, about the HistorySc
+ apes project launched in association with the National Trust. A free app t
+ akes users on GPS-triggered trails at National Trust properties\, includin
+ g Saltram\, to connect people to landscape…\nCheck details on the organi
+ ser's page before travelling.
+URL:https://devonassoc.org.uk/event/historyscapes-estate-histories-through-
+ the-lives-of-ordinary-people-tavistock-w-devon-branch/
+GEO:50.54833;-4.14612
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-50643d039d25@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270220T110000
+DTEND;TZID=Europe/London:20270220T123000
+SUMMARY:Admiral Nelson - celebrating the 225th anniversary of him being gra
+ nted freedom of the cities of Exeter and Plymouth (Dave Kingdom)
+LOCATION:Teign Heritage Centre\, 29 French Street\, Teignmouth\, Teignmouth
+ \, TQ14 8ST
+DESCRIPTION:Teign Heritage Centre\nTalk at the Teign Heritage Centre\; free
+  to members or £3 for non-members. Tea/coffee available from 30 minutes b
+ efore\nCheck details on the organiser's page before travelling.
+URL:https://www.teignheritage.org.uk/index.php/visit-us/what-s-on
+GEO:50.54733;-3.49327
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e58abc90f832@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270220T140000
+DTEND;TZID=Europe/London:20270220T153000
+SUMMARY:Helen Wilson\, Lecturer and Writer
+LOCATION:Spurgeon Hall\, Mutley Baptist Church\, Plymouth
+DESCRIPTION:Old Plymouth Society\nCheck details on the organiser's page bef
+ ore travelling.
+URL:https://oldplymouthsociety.net/friday-20-february-the-pinwill-sisters-l
+ ocal-wood-carvers/
+GEO:50.37001;-4.14207
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-bb466fdd773f@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270220T140000
+DTEND;TZID=Europe/London:20270220T153000
+SUMMARY:The Pinwill Sisters\, local wood carvers
+LOCATION:Spurgeon Hall\, Mutley Baptist Church\, Plymouth
+DESCRIPTION:Old Plymouth Society\nCheck details on the organiser's page bef
+ ore travelling.
+URL:https://oldplymouthsociety.net/friday-20-february-the-pinwill-sisters-l
+ ocal-wood-carvers/
+GEO:50.37001;-4.14207
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-73dd20c3ced3@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270223T190000
+DTEND;TZID=Europe/London:20270223T203000
+SUMMARY:A Night at the Inn: the Elite Experience of Empire 1650 - 1850
+LOCATION:Plymouth
+DESCRIPTION:Historical Association – Plymouth Branch\nCheck details on th
+ e organiser's page before travelling.
+URL:https://www.eventbrite.com/e/a-night-at-the-inn-the-elite-experience-of
+ -empire-1650-1850-tickets-1993832753438?aff=ebdsoporgprofile&_gl=1*1mcb3tg
+ *_up*MQ..*_ga*MTU3OTExNjAwNC4xNzg0OTg5NDQ5*_ga_TQVES5V6SH*czE3ODQ5ODk0NDgk
+ bzEkZzAkdDE3ODQ5ODk0NDgkajYwJGwwJGgw
+GEO:50.37001;-4.14207
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-7ee814814f73@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:Exploring French Printed Cotton Textiles: Toile de Jouy (Professor 
+ Melissa Percival)
+LOCATION:RAMM\, Queen St\, Exeter\, Exeter\, EX4 3RX
+DESCRIPTION:Royal Albert Memorial Museum (RAMM)\nWith Professor Melissa Per
+ cival\, Head of Art History and Visual Culture\, University of Exeter\nChe
+ ck details on the organiser's page before travelling.
+URL:https://rammuseum.org.uk/whats-on/exploring-french-printed-cotton-texti
+ les-toile-de-jouy/
+GEO:50.72528;-3.53254
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-7532e8e11d4c@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270224T193000
+DTEND;TZID=Europe/London:20270224T210000
+SUMMARY:Dartmoor's Bridges (Andy Crabb)
+LOCATION:Lustleigh Village Hall – TQ13 9TA\, Lustleigh\, TQ13 9TA
+DESCRIPTION:Lustleigh Society\nThe Dartmoor National Park archaeologist tak
+ es an illustrated tour of the types of bridge found on Dartmoor and their 
+ history and purposes\nCheck details on the organiser's page before travell
+ ing.
+URL:https://www.lustleigh-society.org.uk/events/
+GEO:50.61818;-3.71946
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-2a53ecd7ca45@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Friends of the Museum Talks Programme
+LOCATION:Wolborough Street\, Newton Abbot\, TQ12 1JQ
+DESCRIPTION:Newton Abbot Museum\nCheck details on the organiser's page befo
+ re travelling.
+URL:https://www.museum-newtonabbot.org.uk/whats-on/2027/02/25/friends-of-th
+ e-museum-talks-programme
+GEO:50.5286;-3.61497
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-99993815be7b@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270225T140000
+DTEND;TZID=Europe/London:20270225T153000
+SUMMARY:Talk : Andrew Young
+LOCATION:Sowton\, EX5 1AA
+DESCRIPTION:Devon Gardens Trust\nCheck details on the organiser's page befo
+ re travelling.
+URL:http://www.devongardenstrust.org.uk/events/talk-andrew-young
+GEO:50.70942;-3.45081
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-3bb4aa5ef279@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270225T183000
+DTEND;TZID=Europe/London:20270225T200000
+SUMMARY:Roots and Boundaries: Enclosure and Belonging in Hardy’s Wessex (
+ Maisie Corkhill)
+LOCATION:Devon and Exeter Institution\, 7 Cathedral Close\, Exeter EX1 1EZ\
+ , Exeter\, EX1 1EZ
+DESCRIPTION:Devon & Exeter Institution\nPart of the "Roots and Networks" ev
+ ening lecture series. Doors open at 6pm\, lecture begins at 6:30. Tickets 
+ £10 via Ticket Tailor\nCheck details on the organiser's page before trave
+ lling.
+URL:https://www.tickettailor.com/events/devonandexeterinstitution
+GEO:50.72297;-3.52897
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-6e4aa37d1fcc@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270225T193000
+DTEND;TZID=Europe/London:20270225T210000
+SUMMARY:A Woman of Noble Wit – The Life of Katherine Champernowne (Rosema
+ ry Griggs)
+LOCATION:The Reading Room\, Kingston
+DESCRIPTION:Kingston Local History Society\nTalk in Tudor costume\; prize f
+ or best audience costume\nCheck details on the organiser's page before tra
+ velling.
+URL:https://kingstonlocalhistory.co.uk/about/events/
+GEO:50.31528;-3.91372
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-7e1da39128ed@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270226T103000
+DTEND;TZID=Europe/London:20270226T120000
+SUMMARY:Torquay's Antarctic Connections (Paul Davies)
+LOCATION:The Palace Theatre\, Palace Avenue\, Paignton\, Paignton\, TQ3 3HF
+DESCRIPTION:Torbay Civic Society\nTorquay's links with Scott and Shackleton
+ 's expeditions to the Antarctic\, and new research into Roald Amundsen's t
+ alk at Torquay Pavilion in 1912\nCheck details on the organiser's page bef
+ ore travelling.
+URL:https://torbaycivicsociety.co.uk/events
+GEO:50.43491;-3.57053
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-1c61167d8545@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270301T190000
+DTEND;TZID=Europe/London:20270301T203000
+SUMMARY:Faces from the Grave - The Beautiful and Mysterious Mummy Portraits
+  of Roman Egypt
+LOCATION:Sherwell Church\, Plymouth\, PL4 8ER
+DESCRIPTION:Plymouth & District Archaeological Society\nA look at Roman-era
+  funerary portraits from Egypt and what they reveal about ancient people\,
+  fashion\, hairstyles and jewellery\nCheck details on the organiser's page
+  before travelling.
+URL:http://www.plymarchsoc.org.uk/winter-lectures
+GEO:50.37577;-4.13725
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-33487da4035a@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270301T193000
+DTEND;TZID=Europe/London:20270301T210000
+SUMMARY:Meeting – topic to be announced (Paul Hawthorne)
+LOCATION:Main Hall\, Marldon
+DESCRIPTION:Marldon Local History Group\nProvisionally booked guest speaker
+ \, subject to be confirmed\nCheck details on the organiser's page before t
+ ravelling.
+URL:https://marldonlocalhistorygroup.com/events/
+GEO:50.45886;-3.59527
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-f2a501a8793a@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270302T143000
+DTEND;TZID=Europe/London:20270302T160000
+SUMMARY:The Roman Army in Devon (John Allen)
+LOCATION:Manor House\, Dawlish\, Dawlish
+DESCRIPTION:Dawlish Local History Group\nJohn Allen\, as the Archaeologist 
+ at Exeter Cathedral\, covers the Roman Army in Devon\, including remains b
+ uried outside the front of the Cathedral\nCheck details on the organiser's
+  page before travelling.
+URL:http://www.dawlishhistory.org.uk/programme.html
+GEO:50.58192;-3.46959
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-f0d2f27aff06@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270302T190000
+DTEND;TZID=Europe/London:20270302T203000
+SUMMARY:Oliver Cromwell: Commander in Chief. Christopher Durston Memorial L
+ ecture
+LOCATION:Plymouth
+DESCRIPTION:Historical Association – Plymouth Branch\nCheck details on th
+ e organiser's page before travelling.
+URL:https://www.eventbrite.com/e/oliver-cromwell-commander-in-chief-tickets
+ -1993834546802?aff=ebdsoporgprofile&_gl=1*112otzw*_up*MQ..*_ga*MTU3OTExNjA
+ wNC4xNzg0OTg5NDQ5*_ga_TQVES5V6SH*czE3ODQ5ODk0NDgkbzEkZzAkdDE3ODQ5ODk0NDgka
+ jYwJGwwJGgw
+GEO:50.37001;-4.14207
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-9ff223e3fc7b@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:In Xanadu: Coleridge and the West Country
+LOCATION:Somerset Rural Life Museum\, Exeter
+DESCRIPTION:South West Heritage Trust (Devon Heritage Centre)\nJoin Tom May
+ berry as he discusses the time Coleridge spent at Nether Stowey\, writing 
+ some of the most enduring poetry in English history\nCheck details on the 
+ organiser's page before travelling.
+URL:https://swheritage.org.uk/events/coleridge-talk-and-tea/
+GEO:50.72258;-3.5326
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-3611e3eac552@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270304T143000
+DTEND;TZID=Europe/London:20270304T160000
+SUMMARY:Exeter City Mission - The rise & fall of the West Quarter (David We
+ stcott)
+LOCATION:St Nicholas Church\, Topsham\, Topsham
+DESCRIPTION:Topsham History Group\nCheck details on the organiser's page be
+ fore travelling.
+URL:https://topshamhistorygroup.org.uk/future-meetings
+GEO:50.68358;-3.46559
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-b1e028861734@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270304T193000
+DTEND;TZID=Europe/London:20270304T210000
+SUMMARY:Devon's Home Front Diaries 1937-1945 (Todd Gray FRHistS MBE)
+LOCATION:Woodbury Village Hall\, Flower Street\, Woodbury
+DESCRIPTION:Woodbury History Society\nDevon historian Todd Gray draws on Ma
+ ss Observation Archive writings from over 100 Devon people documenting the
+ ir experience of World War II\nCheck details on the organiser's page befor
+ e travelling.
+URL:http://www.woodburyhistorysociety.co.uk/meetings.html
+GEO:50.67686;-3.40051
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-6cb163bfa50e@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Pixie Relics & Charms: Keys to the West Country Otherworld (Claire 
+ Casely)
+LOCATION:Newton Abbot Museum\, Teignbridge
+DESCRIPTION:Teignbridge Archaeological Society\nIllustrated talk by Claire 
+ Casely on the tactile folklore of the pixies and objects as portals to the
+  hidden world of West Country faeries. Approximately 60 minutes with quest
+ ions\nCheck details on the organiser's page before travelling.
+URL:https://teignarch.co.uk/events?select=NWl8x6N8sVh8HBMzF70r
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-92f888f8cc49@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270306T110000
+DTEND;TZID=Europe/London:20270306T123000
+SUMMARY:Annual Meeting 2027 (Botany Section)
+LOCATION:Whiddon Down Village Hall\, SX691925\, EX20 2QT\, Okehampton\, EX2
+ 0 2QT
+DESCRIPTION:Devonshire Association\nThe Botany Section Annual Meeting at Wh
+ iddon Down Village Hall. A day of talks\, updates and discussion. Agenda t
+ o be confirmed. (Note change of date from 27 Feb) Whiddon Down is just off
+  the A30\, 7 miles east of Okehampton\nCheck details on the organiser's pa
+ ge before travelling.
+URL:https://devonassoc.org.uk/event/annual-meeting-2027-botany-section/
+GEO:50.71815;-3.85398
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-8eeb5586aa31@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270306T193000
+DTEND;TZID=Europe/London:20270306T210000
+SUMMARY:Devon's Home Front Diaries 1937-1945 (Todd Gray)
+LOCATION:Village Hall\, Sampford Peverell\, Sampford Peverell
+DESCRIPTION:Sampford Peverell Society\nQuarterly Meeting with guest speaker
+  Todd Gray. Meetings are free for members\, £3 for non-members\nCheck det
+ ails on the organiser's page before travelling.
+URL:http://www.sampevsoc.co.uk/current-schedule-of-meetings--visits.html
+GEO:50.91986;-3.3834
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-a39284ff481c@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270308T193000
+DTEND;TZID=Europe/London:20270308T210000
+SUMMARY:Archaeological Dig at ‘Peddlars Pool
+LOCATION:Crediton
+DESCRIPTION:Crediton Area History and Museum Society\nCheck details on the 
+ organiser's page before travelling.
+URL:http://creditonhistory.org.uk/whats-on/2027/wessexarchaeology.aspx
+GEO:50.79058;-3.65828
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-77708362878d@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270309T180000
+DTEND;TZID=Europe/London:20270309T193000
+SUMMARY:A Persian Student in Regency Devon (Nile Green)
+LOCATION:Online\, (see text for details)
+DESCRIPTION:Devonshire Association\nAn online Zoom talk to be given by Nile
+  Green (title is provisional). Note earlier start time. Details to follow.
+  Please book with the organiser (details below) by a day before the event.
+  You will be sent a link to access the Zoom session. There is no charge fo
+ r DA members\; the price for…\nCheck details on the organiser's page bef
+ ore travelling.
+URL:https://devonassoc.org.uk/event/a-persian-student-in-regency-devon/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-0218693af795@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270309T193000
+DTEND;TZID=Europe/London:20270309T210000
+SUMMARY:The Medieval Perambulation of Dartmoor (Josephine Collingwood)
+LOCATION:Teign Valley Community Hall\, Christow\, Teign Valley
+DESCRIPTION:Teign Valley History Group\nCheck details on the organiser's pa
+ ge before travelling.
+URL:http://www.teignvalleyhistorygroup.org/events.php
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-1eedb2efeaa4@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270310T193000
+DTEND;TZID=Europe/London:20270310T210000
+SUMMARY:Discovering the Importance of our South Devon Estuaries (Plymouth B
+ ranch) (Nigel Mortimer)
+LOCATION:The Plymouth Athenaeum\, Derry's Cross\, Plymouth\, Devon\, PL1 2S
+ W\, Plymouth\, PL1 2SW
+DESCRIPTION:Devonshire Association\nA talk by Nigel Mortimer\, South Devon 
+ National Landscapes (AONB) Officer\, regarding the significance and ecolog
+ ical importance of the estuaries in South Devon\nCheck details on the orga
+ niser's page before travelling.
+URL:https://devonassoc.org.uk/event/discovering-the-importance-of-our-south
+ -devon-estuaries-plymouth-branch/
+GEO:50.36946;-4.14588
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-27c97d46ad52@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270310T193000
+DTEND;TZID=Europe/London:20270310T210000
+SUMMARY:The Prayer Book Rebellion and its impact on Heavitree (Evie Hesford
+ -Thomas)
+LOCATION:Heavitree United Reformed Church\, Fore Street\, Heavitree\, Heavi
+ tree
+DESCRIPTION:Heavitree Local History Society\nCheck details on the organiser
+ 's page before travelling.
+URL:https://www.heavitreelocalhistorysociety.co.uk/events.html
+GEO:50.72008;-3.49451
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-70dfeef4debf@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Appledore Local History Society Open Day
+LOCATION:Appledore
+DESCRIPTION:Appledore History Group\nCheck details on the organiser's page 
+ before travelling.
+URL:https://appledorehistory.org.uk/events/?date_from=2015-01-01&date_to=&o
+ rder=desc
+GEO:51.053;-4.19152
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-99c12ea91c0f@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270312T140000
+DTEND;TZID=Europe/London:20270312T153000
+SUMMARY:Devon’s Pioneering Technologists (Tavistock & W Devon Branch) (Co
+ lin White)
+LOCATION:Tavistock Parish Centre\, 5a Plymouth Road\, Tavistock\, PL19 8AU\
+ , Tavistock\, PL19 8AU
+DESCRIPTION:Devonshire Association\nFull title: Devon’s Pioneering Techno
+ logists: A coterie of influential mathematicians and engineers. A talk by 
+ Colin White highlighting the life and innovations of four less-well-known 
+ Devon scientists: George Bidder of Moretonhampstead\, Thomas Fowler of Gre
+ at Torrington\, William Froude of…\nCheck details on the organiser's pag
+ e before travelling.
+URL:https://devonassoc.org.uk/event/devons-pioneering-technologists-tavisto
+ ck-w-devon-branch/
+GEO:50.54833;-4.14612
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-95ea3a46cba9@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270312T143000
+DTEND;TZID=Europe/London:20270312T160000
+SUMMARY:Shedding Light on Moths (E Devon Branch) (Prof. Richard Fox)
+LOCATION:Manor Pavilion Theatre\, Manor Road\, Sidmouth\, Devon\, EX10 8RP\
+ , Sidmouth\, EX10 8RP
+DESCRIPTION:Devonshire Association\nA talk by Prof. Richard Fox. Around 1\,
+ 750 moth species have been recorded in Devon\, yet the amazing diversity a
+ nd important roles that moths play in ecosystems remain understudied and u
+ nderappreciated. In this talk Professor Fox\, Head of Science for Butterfl
+ y Conservation and Chair of Devon Moth…\nCheck details on the organiser'
+ s page before travelling.
+URL:https://devonassoc.org.uk/event/shedding-light-on-moths/
+GEO:50.6799;-3.24282
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-fa8d4daa54fc@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270312T193000
+DTEND;TZID=Europe/London:20270312T210000
+SUMMARY:The Renewal of Churston's Cross 2\,000 AD (John Risdon)
+LOCATION:Galmpton Village Institute\, Galmpton
+DESCRIPTION:Galmpton & Churston District Local History Group\nAn illustrate
+ d talk by our very own historian John Risdon\nCheck details on the organis
+ er's page before travelling.
+URL:https://www.galmptonandchurstonhistory.org.uk/event/the-renewal-of-chur
+ stons-cross-2000-ad/
+GEO:50.24955;-3.84033
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-4a40e0c2d4aa@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270313T110000
+DTEND;TZID=Europe/London:20270313T123000
+SUMMARY:The Ladies of Teignmouth Cemetery (Neil Howell)
+LOCATION:Teign Heritage Centre\, 29 French Street\, Teignmouth\, Teignmouth
+ \, TQ14 8ST
+DESCRIPTION:Teign Heritage Centre\nTalk at the Teign Heritage Centre\; free
+  to members or £3 for non-members. Tea/coffee available from 30 minutes b
+ efore\nCheck details on the organiser's page before travelling.
+URL:https://www.teignheritage.org.uk/index.php/visit-us/what-s-on
+GEO:50.54733;-3.49327
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-7fa8a6b26907@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270316T193000
+DTEND;TZID=Europe/London:20270316T210000
+SUMMARY:AGM
+LOCATION:Meavy Parish Hall\, Yelverton
+DESCRIPTION:Yelverton and District Local History Society\nAGM held alongsid
+ e the March talk\, with a raffle\nCheck details on the organiser's page be
+ fore travelling.
+URL:https://www.yelvertonhistory.co.uk/238-2/
+GEO:50.49152;-4.08633
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d6d4fbb7a9c0@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270316T193000
+DTEND;TZID=Europe/London:20270316T210000
+SUMMARY:Faulty Towers: a Revisionist History of Betsy Grimbal’s Tower (Sh
+ aron Gedye)
+LOCATION:Meavy Parish Hall\, Yelverton
+DESCRIPTION:Yelverton and District Local History Society\nPlus AGM & raffle
+ \nCheck details on the organiser's page before travelling.
+URL:https://www.yelvertonhistory.co.uk/238-2/
+GEO:50.49152;-4.08633
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-13e34162fb3e@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270317T193000
+DTEND;TZID=Europe/London:20270317T210000
+SUMMARY:The Torridge in the 1920s (Mike Teare)
+LOCATION:Methodist Church\, Buckland Brewer\, Buckland Brewer
+DESCRIPTION:Buckland Brewer History Group\nCheck details on the organiser's
+  page before travelling.
+URL:https://bucklandbrewerhistorygroup.wordpress.com/events/
+GEO:50.96484;-4.25195
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-938fd068eb48@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270318T193000
+DTEND;TZID=Europe/London:20270318T210000
+SUMMARY:Times of the Hunter Gatherers on Dartmoor (Dr Emily Stockley)
+LOCATION:Parish Hall\, Fore St TQ13 8LL\, Moretonhampstead\, TQ13 8LL
+DESCRIPTION:Moretonhampstead History Society\nDr Emily Stockley\, Leicester
+  University\nCheck details on the organiser's page before travelling.
+URL:https://www.moretonhampstead.org.uk/wp-content/uploads/2026/01/2026-Pro
+ gramme.pdf
+GEO:50.66101;-3.76393
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-b7de2b013159@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270320T140000
+DTEND;TZID=Europe/London:20270320T153000
+SUMMARY:Education\, enlightenment\, entertainment: Plymouth Mechanics Insti
+ tute 1825-99 (Dr Owen Ryles\, FRSA)
+LOCATION:Spurgeon Hall\, Mutley Baptist Church\, Plymouth
+DESCRIPTION:Old Plymouth Society\nChief Executive and Company Secretary of 
+ the Plymouth Athenaeum\nCheck details on the organiser's page before trave
+ lling.
+URL:https://oldplymouthsociety.net/friday-20-march-education-enlightenment-
+ entertainment-plymouth-mechanics-institute1825-99/
+GEO:50.37001;-4.14207
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-48cc31fe15ad@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270323T193000
+DTEND;TZID=Europe/London:20270323T210000
+SUMMARY:Devon’s Home Front Writers\, 1937-1945 (Dr Todd Gray)
+LOCATION:Bow Village Hall\, EX17 6HU\, Bow\, EX17 6HU
+DESCRIPTION:Bow and District History Society\nDr Todd Gray talks about rese
+ arch on Devon life during WW2\, including Mass Observation accounts\nCheck
+  details on the organiser's page before travelling.
+URL:https://www.devonhistorysociety.org.uk/wp-content/uploads/2026/01/Bow-2
+ 026-Programme.pdf
+GEO:50.79887;-3.81428
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-27053c7d368b@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270323T193000
+DTEND;TZID=Europe/London:20270323T210000
+SUMMARY:The Normans in Devon (Levi Roach)
+LOCATION:Village Hall\, Sampford Peverell\, Sampford Peverell
+DESCRIPTION:Sampford Peverell Society\nQuarterly Meeting with guest speaker
+  Levi Roach\nCheck details on the organiser's page before travelling.
+URL:http://www.sampevsoc.co.uk/current-schedule-of-meetings--visits.html
+GEO:50.91986;-3.3834
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-53121a9bad96@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270324T093000
+DTEND;TZID=Europe/London:20270324T110000
+SUMMARY:Annual General Meeting (Dr Kevin Dixon)
+LOCATION:Palace Avenue\, Paignton\, TQ3 3HF
+DESCRIPTION:Torbay Civic Society\nChaired by Dr Kevin Dixon\, followed by a
+  talk from Tino Savvas\, Chair of the South West Coast Path\nCheck details
+  on the organiser's page before travelling.
+URL:https://torbaycivicsociety.co.uk/events
+GEO:50.43491;-3.57053
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-94f3600df1f1@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:Friends of the Museum Talks Programme
+LOCATION:Wolborough Street\, Newton Abbot\, TQ12 1JQ
+DESCRIPTION:Newton Abbot Museum\nCheck details on the organiser's page befo
+ re travelling.
+URL:https://www.museum-newtonabbot.org.uk/whats-on/2027/03/25/friends-of-th
+ e-museum-talks-programme-4
+GEO:50.5286;-3.61497
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-bace0118f1e1@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270325T140000
+DTEND;TZID=Europe/London:20270325T153000
+SUMMARY:Talk : Geraldine King
+LOCATION:Sowton\, EX5 1AA
+DESCRIPTION:Devon Gardens Trust\nCheck details on the organiser's page befo
+ re travelling.
+URL:http://www.devongardenstrust.org.uk/events/talk-geraldine-king
+GEO:50.70942;-3.45081
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-fcfa5c8a44f7@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270325T183000
+DTEND;TZID=Europe/London:20270325T200000
+SUMMARY:Networks of Impunity: Native Courts\, Sexual Violence\, and Colonia
+ l Governance in Nigeria\, c.1916 (Chiedozie Obia)
+LOCATION:Devon and Exeter Institution\, 7 Cathedral Close\, Exeter EX1 1EZ\
+ , Exeter\, EX1 1EZ
+DESCRIPTION:Devon & Exeter Institution\nPart of the "Roots and Networks" ev
+ ening lecture series. Doors open at 6pm\, lecture begins at 6:30. Tickets 
+ £10 via Ticket Tailor\nCheck details on the organiser's page before trave
+ lling.
+URL:https://www.tickettailor.com/events/devonandexeterinstitution
+GEO:50.72297;-3.52897
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-5cae506068b9@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270325T193000
+DTEND;TZID=Europe/London:20270325T210000
+SUMMARY:The Evacuation of the South Hams 1943-44 (Gail Ham)
+LOCATION:The Reading Room\, Kingston
+DESCRIPTION:Kingston Local History Society\nCheck details on the organiser'
+ s page before travelling.
+URL:https://kingstonlocalhistory.co.uk/about/events/
+GEO:50.31528;-3.91372
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-fd176807970a@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270331T193000
+DTEND;TZID=Europe/London:20270331T210000
+SUMMARY:Rock Idols: a new vision of Dartmoor's Tors (Sophie Pierce & Alex M
+ urdin)
+LOCATION:Lustleigh Village Hall – TQ13 9TA\, Lustleigh\, TQ13 9TA
+DESCRIPTION:Lustleigh Society\nThe authors of Rock Idols: A guide to Dartmo
+ or in 28 Tors share tales of these ancient stones\, exploring archaeology\
+ , folklore and geology\nCheck details on the organiser's page before trave
+ lling.
+URL:https://www.lustleigh-society.org.uk/events/
+GEO:50.61818;-3.71946
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d3b21e2c7a3f@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Outing (April\, date TBC)
+LOCATION:Buckland Brewer
+DESCRIPTION:Buckland Brewer History Group\nDate to be confirmed in April\nC
+ heck details on the organiser's page before travelling.
+URL:https://bucklandbrewerhistorygroup.wordpress.com/events/
+GEO:50.96484;-4.25195
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-397280f8cb6c@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270401T143000
+DTEND;TZID=Europe/London:20270401T160000
+SUMMARY:Lady Harriet Acland’s American Adventure (1776-1778) (Robert Guyv
+ er)
+LOCATION:St Nicholas Church\, Topsham\, Topsham
+DESCRIPTION:Topsham History Group\nCheck details on the organiser's page be
+ fore travelling.
+URL:https://topshamhistorygroup.org.uk/future-meetings
+GEO:50.68358;-3.46559
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d5fd327b6d0f@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270404T193000
+DTEND;TZID=Europe/London:20270404T210000
+SUMMARY:The Story of Mr Pitt’s Ditch – back by popular demand!
+LOCATION:The Village Hall\, Appledore
+DESCRIPTION:Appledore History Group\nCheck details on the organiser's page 
+ before travelling.
+URL:https://appledorehistory.org.uk/events/?date_from=2015-01-01&date_to=&o
+ rder=desc
+GEO:51.053;-4.19152
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ebff9d8ceef5@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270405T190000
+DTEND;TZID=Europe/London:20270405T203000
+SUMMARY:Trading Places: exploring the Bronze Age Salcombe shipwrecks and th
+ e pan-European metals trade
+LOCATION:Sherwell Church\, Plymouth\, PL4 8ER
+DESCRIPTION:Plymouth & District Archaeological Society\nBronze Age seabed a
+ ssemblages from Salcombe reveal a prehistoric trade network linking southw
+ est England with northern France\, Iberia\, Italy and the southern Levant\
+ nCheck details on the organiser's page before travelling.
+URL:http://www.plymarchsoc.org.uk/winter-lectures
+GEO:50.37577;-4.13725
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-bdfd57f3e9f8@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270406T143000
+DTEND;TZID=Europe/London:20270406T160000
+SUMMARY:AGM and The History of the Orangery at Bitton House Teignmouth
+LOCATION:Manor House\, Dawlish\, Dawlish
+DESCRIPTION:Dawlish Local History Group\nAn illustrated talk on the Oranger
+ y\, built in 1842 for Maxwell Praed in the Palladian style\nCheck details 
+ on the organiser's page before travelling.
+URL:http://www.dawlishhistory.org.uk/programme.html
+GEO:50.58192;-3.46959
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-5e68d75a1bd0@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270408T110000
+DTEND;TZID=Europe/London:20270408T123000
+SUMMARY:Visit to Central Park\, Plymouth
+LOCATION:Peverell\, PL2 3DG
+DESCRIPTION:Devon Gardens Trust\nCheck details on the organiser's page befo
+ re travelling.
+URL:http://www.devongardenstrust.org.uk/events/visit-central-park-plymouth-
+ 0
+GEO:50.38552;-4.15173
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-26f28c475375@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270410T110000
+DTEND;TZID=Europe/London:20270410T123000
+SUMMARY:Agatha Christie and Greeway (John Risdon)
+LOCATION:Teign Heritage Centre\, 29 French Street\, Teignmouth\, Teignmouth
+ \, TQ14 8ST
+DESCRIPTION:Teign Heritage Centre\nTalk at the Teign Heritage Centre\; free
+  to members or £3 for non-members. Tea/coffee available from 30 minutes b
+ efore\nCheck details on the organiser's page before travelling.
+URL:https://www.teignheritage.org.uk/index.php/visit-us/what-s-on
+GEO:50.54733;-3.49327
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ef8e7f0054c4@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270412T193000
+DTEND;TZID=Europe/London:20270412T210000
+SUMMARY:Sabine Baring-Gould & Traditional Songs of Devon
+LOCATION:Crediton
+DESCRIPTION:Crediton Area History and Museum Society\nCheck details on the 
+ organiser's page before travelling.
+URL:http://creditonhistory.org.uk/whats-on/2027/jimcausley.aspx
+GEO:50.79058;-3.65828
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d9e354d3169f@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270413T193000
+DTEND;TZID=Europe/London:20270413T210000
+SUMMARY:Through the Windows of an Ordinary House: A History of England (Ian
+  Mortimer)
+LOCATION:Teign Valley Community Hall\, Christow\, Teign Valley
+DESCRIPTION:Teign Valley History Group\nCheck details on the organiser's pa
+ ge before travelling.
+URL:http://www.teignvalleyhistorygroup.org/events.php
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-41e45a1cb0cc@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:Railways and Landscapes (Paul Atterbury)
+LOCATION:RAMM\, Queen St\, Exeter\, Exeter\, EX4 3RX
+DESCRIPTION:Royal Albert Memorial Museum (RAMM)\nPresented by Paul Atterbur
+ y\, best known for his appearances on the BBC's Antiques Roadshow. The bui
+ lding of the railway networks\nCheck details on the organiser's page befor
+ e travelling.
+URL:https://rammuseum.org.uk/whats-on/railways-and-landscapes/
+GEO:50.72528;-3.53254
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-5cc35e0eac46@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270415T193000
+DTEND;TZID=Europe/London:20270415T210000
+SUMMARY:Road Travel before the Railway Era (Alan Rosevear)
+LOCATION:Parish Hall\, Fore St TQ13 8LL\, Moretonhampstead\, TQ13 8LL
+DESCRIPTION:Moretonhampstead History Society\nAlan Rosevear\, author with a
+  lifetime interest in the history of road transport\nCheck details on the 
+ organiser's page before travelling.
+URL:https://www.moretonhampstead.org.uk/wp-content/uploads/2026/01/2026-Pro
+ gramme.pdf
+GEO:50.66101;-3.76393
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-23fa2120d5cb@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270417T140000
+DTEND;TZID=Europe/London:20270417T153000
+SUMMARY:AGM & Talk by Chris Robinson MBE
+LOCATION:Spurgeon Hall\, Mutley Baptist Church\, Plymouth
+DESCRIPTION:Old Plymouth Society\nLocal Historian and President of OPS\nChe
+ ck details on the organiser's page before travelling.
+URL:https://oldplymouthsociety.net/friday-17-april-agm-talk-by-chris-robins
+ on-mbe/
+GEO:50.37001;-4.14207
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-12db93341632@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270420T190000
+DTEND;TZID=Europe/London:20270420T203000
+SUMMARY:Railway Renaissance (Ian Mundy)
+LOCATION:Passmore Edwards Centre\, Newton Abbot\, Newton Abbot\, TQ12 2RJ
+DESCRIPTION:Friends of the Railway Studies Collection\nSubject and speaker 
+ arranged by Peter Skinns. Guests are welcome at a small fee of £2 per mee
+ ting\nCheck details on the organiser's page before travelling.
+URL:https://www.railwaystudies.org.uk/
+GEO:50.53067;-3.61257
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-13fb8ed34164@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270420T193000
+DTEND;TZID=Europe/London:20270420T210000
+SUMMARY:A House by the RIver: West Indian Wealth in West Devon (Malcolm Cro
+ ss)
+LOCATION:Meavy Parish Hall\, Yelverton
+DESCRIPTION:Yelverton and District Local History Society\nCheck details on 
+ the organiser's page before travelling.
+URL:https://www.yelvertonhistory.co.uk/238-2/
+GEO:50.49152;-4.08633
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-286f197111a8@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:Devon Land Girls (Rebekah Pearson)
+LOCATION:Online
+DESCRIPTION:Buckland Brewer History Group\nCheck details on the organiser's
+  page before travelling.
+URL:https://bucklandbrewerhistorygroup.wordpress.com/events/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-bd6c054ed953@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:Visit to Mechanical Music Collection at Chudleigh
+LOCATION:Moretonhampstead
+DESCRIPTION:Moretonhampstead History Society\nCheck details on the organise
+ r's page before travelling.
+URL:https://www.moretonhampstead.org.uk/wp-content/uploads/2026/01/2026-Pro
+ gramme.pdf
+GEO:50.66103;-3.76484
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-27ef0adb0a2d@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270422T193000
+DTEND;TZID=Europe/London:20270422T210000
+SUMMARY:Water From the Moor – An Exploration of Dartmoor Leats and Reserv
+ oirs (Paul Rendell)
+LOCATION:The Reading Room\, Kingston
+DESCRIPTION:Kingston Local History Society\nCheck details on the organiser'
+ s page before travelling.
+URL:https://kingstonlocalhistory.co.uk/about/events/
+GEO:50.31528;-3.91372
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d6c109345693@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:Lost Devon (Felicity Goodall)
+LOCATION:Harbertonford Village Hall\, Harberton
+DESCRIPTION:Harberton and Harbertonford History Society (H3S)\nFelicity Goo
+ dall will focus on the forgotten stories of Devon's past\nCheck details on
+  the organiser's page before travelling.
+URL:https://h3s-history.org/2027-programme/
+GEO:50.41518;-3.7273
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-8afd605c2c33@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270427T190000
+DTEND;TZID=Europe/London:20270427T203000
+SUMMARY:Old Appledore Quiz (Spring Event)
+LOCATION:The Village Hall\, Appledore
+DESCRIPTION:Appledore History Group\nCheck details on the organiser's page 
+ before travelling.
+URL:https://appledorehistory.org.uk/events/?date_from=2015-01-01&date_to=&o
+ rder=desc
+GEO:51.053;-4.19152
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-992399ef6e59@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270427T193000
+DTEND;TZID=Europe/London:20270427T210000
+SUMMARY:The Roman Coin Hoard and what it tells us about Roman Devon (Thomas
+  Cadbury – RAMM)
+LOCATION:Bow Village Hall\, EX17 6HU\, Bow\, EX17 6HU
+DESCRIPTION:Bow and District History Society\nThomas Cadbury of RAMM talks 
+ about the Seaton Down Roman coin hoard and what it reveals about Roman Dev
+ on\nCheck details on the organiser's page before travelling.
+URL:https://www.devonhistorysociety.org.uk/wp-content/uploads/2026/01/Bow-2
+ 026-Programme.pdf
+GEO:50.79887;-3.81428
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-9a212b01b208@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270428T193000
+DTEND;TZID=Europe/London:20270428T210000
+SUMMARY:The Edgcumbes: the rise and rise of a South-West family and their g
+ entle descent (Clive Charlton)
+LOCATION:Lustleigh Village Hall – TQ13 9TA\, Lustleigh\, TQ13 9TA
+DESCRIPTION:Lustleigh Society\nThe history of the Edgcumbe family from yeom
+ en farmers through their rise to regional and national prominence\, then c
+ hallenges in the 20th century\nCheck details on the organiser's page befor
+ e travelling.
+URL:https://www.lustleigh-society.org.uk/events/
+GEO:50.61818;-3.71946
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-a34898501504@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270429T130000
+DTEND;TZID=Europe/London:20270429T143000
+SUMMARY:Visit to Stone Lane Gardens
+LOCATION:Drewsteignton\, TQ13 8JU
+DESCRIPTION:Devon Gardens Trust\nCheck details on the organiser's page befo
+ re travelling.
+URL:http://www.devongardenstrust.org.uk/events/visit-stone-lane-gardens
+GEO:50.70062;-3.82846
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-503fbde06ef7@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270429T183000
+DTEND;TZID=Europe/London:20270429T200000
+SUMMARY:The History of University Medicine in Devon and Cornwall (Sir Denis
+  Pereira Gray)
+LOCATION:Devon and Exeter Institution\, 7 Cathedral Close\, Exeter EX1 1EZ\
+ , Exeter\, EX1 1EZ
+DESCRIPTION:Devon & Exeter Institution\nPart of the "Roots and Networks" ev
+ ening lecture series. Doors open at 6pm\, lecture begins at 6:30. Tickets 
+ £10 via Ticket Tailor\nCheck details on the organiser's page before trave
+ lling.
+URL:https://www.tickettailor.com/events/devonandexeterinstitution
+GEO:50.72297;-3.52897
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-1f6ac4a5fbe9@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270430T103000
+DTEND;TZID=Europe/London:20270430T120000
+SUMMARY:Talk by Jim Parker
+LOCATION:The Palace Theatre\, Palace Avenue\, Paignton\, Paignton\, TQ3 3HF
+DESCRIPTION:Torbay Civic Society\nEditor of Torbay Weekly\, Chair of the To
+ rbay Place Leadership Board and of Sport Torbay\nCheck details on the orga
+ niser's page before travelling.
+URL:https://torbaycivicsociety.co.uk/events
+GEO:50.43491;-3.57053
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-b50149e7b14e@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Outing To Be Confirmed
+LOCATION:Kingston
+DESCRIPTION:Kingston Local History Society\nDate and details to be confirme
+ d\nCheck details on the organiser's page before travelling.
+URL:https://kingstonlocalhistory.co.uk/about/events/
+GEO:50.31528;-3.91372
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-1fe7f65d9009@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Walk to Cut Hill — the site of newly discovered archaeological fi
+ nds (Debbie Jenkin)
+LOCATION:Moretonhampstead
+DESCRIPTION:Moretonhampstead History Society\nDebbie Jenkin\, Moorland Guid
+ e & MHS member. Date tbc\nCheck details on the organiser's page before tra
+ velling.
+URL:https://www.moretonhampstead.org.uk/wp-content/uploads/2026/01/2026-Pro
+ gramme.pdf
+GEO:50.66103;-3.76484
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-79083d8b3774@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270504T130000
+DTEND;TZID=Europe/London:20270504T143000
+SUMMARY:Visit to Shobrooke Park\, Crediton
+LOCATION:Shobrooke\, EX17 1DG
+DESCRIPTION:Devon Gardens Trust\nCheck details on the organiser's page befo
+ re travelling.
+URL:http://www.devongardenstrust.org.uk/events/visit-shobrooke-park-credito
+ n
+GEO:50.80297;-3.62848
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e82e16e0e88d@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270504T143000
+DTEND;TZID=Europe/London:20270504T160000
+SUMMARY:Meeting – topic to be announced
+LOCATION:Manor House\, Dawlish\, Dawlish
+DESCRIPTION:Dawlish Local History Group\nSpeaker and topic to be advised\nC
+ heck details on the organiser's page before travelling.
+URL:http://www.dawlishhistory.org.uk/programme.html
+GEO:50.58192;-3.46959
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-9d4c6e13b626@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270504T190000
+DTEND;TZID=Europe/London:20270504T203000
+SUMMARY:An unexpected window on English maritime history: the Spanish Inqui
+ sition archives
+LOCATION:Plymouth
+DESCRIPTION:Historical Association – Plymouth Branch\nCheck details on th
+ e organiser's page before travelling.
+URL:https://www.eventbrite.com/e/unexpected-window-on-english-maritime-hist
+ ory-spanish-inquisition-archives-tickets-1993836073368?aff=ebdsoporgprofil
+ e&_gl=1*w2eev5*_up*MQ..*_ga*MTU3OTExNjAwNC4xNzg0OTg5NDQ5*_ga_TQVES5V6SH*cz
+ E3ODQ5ODk0NDgkbzEkZzAkdDE3ODQ5ODk0NDgkajYwJGwwJGgw
+GEO:50.37001;-4.14207
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-6d148d0806b8@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:Fake News: Spin and Propaganda in Art throughout the Ages (Geri Par
+ lby)
+LOCATION:RAMM\, Queen St\, Exeter\, Exeter\, EX4 3RX
+DESCRIPTION:Royal Albert Memorial Museum (RAMM)\nGeri Parlby uncovers the s
+ ubtle art of spin and propaganda in art\, from ancient Egypt and Mesopotam
+ ia onwards\nCheck details on the organiser's page before travelling.
+URL:https://rammuseum.org.uk/whats-on/fake-news-spin-and-propaganda-in-art-
+ throughout-the-ages/
+GEO:50.72528;-3.53254
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-02cc8c001cca@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270506T143000
+DTEND;TZID=Europe/London:20270506T160000
+SUMMARY:1918 – The Last Hundred Days (Robert Hesketh)
+LOCATION:St Nicholas Church\, Topsham\, Topsham
+DESCRIPTION:Topsham History Group\nRobert relates how some Devon newspapers
+  reported the final phases of the First World War\, starting in August and
+  finishing with Armistice Day on November 11th\nCheck details on the organ
+ iser's page before travelling.
+URL:https://topshamhistorygroup.org.uk/future-meetings
+GEO:50.68358;-3.46559
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e0ece7587f4a@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270506T193000
+DTEND;TZID=Europe/London:20270506T210000
+SUMMARY:The Templar Way (Maureen Bond)
+LOCATION:Woodbury Village Hall\, Flower Street\, Woodbury
+DESCRIPTION:Woodbury History Society\nThe story of the late 18th century Te
+ mplar Way\, 18 miles between Haytor on Dartmoor and Teignmouth\, tracing g
+ ranite export via the Haytor Granite Tramway and Stover Canal\nCheck detai
+ ls on the organiser's page before travelling.
+URL:http://www.woodburyhistorysociety.co.uk/meetings.html
+GEO:50.67686;-3.40051
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ce26e70be45e@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270507T190000
+DTEND;TZID=Europe/London:20270507T203000
+SUMMARY:A Kiwi Drops In
+LOCATION:The Village Hall\, Appledore
+DESCRIPTION:Appledore History Group\nCheck details on the organiser's page 
+ before travelling.
+URL:https://appledorehistory.org.uk/events/?date_from=2015-01-01&date_to=&o
+ rder=desc
+GEO:51.053;-4.19152
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-01a5b15b4d49@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270510T193000
+DTEND;TZID=Europe/London:20270510T210000
+SUMMARY:Crediton Church and its Monumental Landscape
+LOCATION:Crediton
+DESCRIPTION:Crediton Area History and Museum Society\nCheck details on the 
+ organiser's page before travelling.
+URL:http://creditonhistory.org.uk/whats-on/2027/creditonchurch.aspx
+GEO:50.79058;-3.65828
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-33ee768258c1@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270511T130000
+DTEND;TZID=Europe/London:20270511T143000
+SUMMARY:Visit to South Wood Farm
+LOCATION:Cotleigh\, EX14 9HU
+DESCRIPTION:Devon Gardens Trust\nCheck details on the organiser's page befo
+ re travelling.
+URL:http://www.devongardenstrust.org.uk/events/visit-south-wood-farm
+GEO:50.83058;-3.12512
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-4386448a7301@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270511T193000
+DTEND;TZID=Europe/London:20270511T210000
+SUMMARY:What Have the Normans Ever Done for Us? The Evolution of English la
+ w (Geoff Hodgson)
+LOCATION:Teign Valley Community Hall\, Christow\, Teign Valley
+DESCRIPTION:Teign Valley History Group\nCheck details on the organiser's pa
+ ge before travelling.
+URL:http://www.teignvalleyhistorygroup.org/events.php
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-9b9d7c73cd41@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+SUMMARY:Visit to Coldharbour Mill
+LOCATION:Coldharbour Mill\, Sampford Peverell
+DESCRIPTION:Sampford Peverell Society\nSociety outing to Coldharbour Mill\n
+ Check details on the organiser's page before travelling.
+URL:http://www.sampevsoc.co.uk/current-schedule-of-meetings--visits.html
+GEO:50.91986;-3.3834
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-3d438761518c@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270515T110000
+DTEND;TZID=Europe/London:20270515T123000
+SUMMARY:Dartmoor Prison Museum (Paul Finegan)
+LOCATION:Teign Heritage Centre\, 29 French Street\, Teignmouth\, Teignmouth
+ \, TQ14 8ST
+DESCRIPTION:Teign Heritage Centre\nTalk at the Teign Heritage Centre\; free
+  to members or £3 for non-members. Tea/coffee available from 30 minutes b
+ efore\nCheck details on the organiser's page before travelling.
+URL:https://www.teignheritage.org.uk/index.php/visit-us/what-s-on
+GEO:50.54733;-3.49327
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-867b066af7b3@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270517T190000
+DTEND;TZID=Europe/London:20270517T203000
+SUMMARY:The Centenary of the RH & DR (Edward Ruane)
+LOCATION:Passmore Edwards Centre\, Newton Abbot\, Newton Abbot\, TQ12 2RJ
+DESCRIPTION:Friends of the Railway Studies Collection\nTalk on the centenar
+ y of the RH & DR\, also the club AGM\nCheck details on the organiser's pag
+ e before travelling.
+URL:https://www.railwaystudies.org.uk/
+GEO:50.53067;-3.61257
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-653bbc2c4333@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270518T193000
+DTEND;TZID=Europe/London:20270518T210000
+SUMMARY:History of Photography in Devon (James Downs)
+LOCATION:Bow Village Hall\, EX17 6HU\, Bow\, EX17 6HU
+DESCRIPTION:Bow and District History Society\nJames Downs of the University
+  of Exeter on the development of photography in Devon and Crediton\, with 
+ old cameras and daguerreotypes to view\nCheck details on the organiser's p
+ age before travelling.
+URL:https://www.devonhistorysociety.org.uk/wp-content/uploads/2026/01/Bow-2
+ 026-Programme.pdf
+GEO:50.79887;-3.81428
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-5be0da8971eb@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270518T193000
+DTEND;TZID=Europe/London:20270518T210000
+SUMMARY:From Topsham to the Poles. The Tale of H.M.S. Terror (John Davidson
+ )
+LOCATION:Shillingford
+DESCRIPTION:Shillingford Local History Society\nH.M.S. Terror was built in 
+ Topsham during the Napoleonic Wars\, for the Royal Navy. After active serv
+ ice she went to both the Arctic and Antarctic on voyages of exploration. T
+ he Annual General Meeting will precede the talk\nCheck details on the orga
+ niser's page before travelling.
+URL:https://shillingford-pc.gov.uk/events
+GEO:51.00632;-3.45168
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-190079357f55@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270518T193000
+DTEND;TZID=Europe/London:20270518T210000
+SUMMARY:Early Granite Grave Markers in West Devon (Dr. Helen Wilson)
+LOCATION:Meavy Parish Hall\, Yelverton
+DESCRIPTION:Yelverton and District Local History Society\nCheck details on 
+ the organiser's page before travelling.
+URL:https://www.yelvertonhistory.co.uk/238-2/
+GEO:50.49152;-4.08633
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-f7e7b7bcb3f0@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270519T193000
+DTEND;TZID=Europe/London:20270519T210000
+SUMMARY:A History of Seafield House\, Westward Ho! – the ‘Haunted’ Ho
+ use (Sharon Snell)
+LOCATION:Methodist Church\, Buckland Brewer\, Buckland Brewer
+DESCRIPTION:Buckland Brewer History Group\nCheck details on the organiser's
+  page before travelling.
+URL:https://bucklandbrewerhistorygroup.wordpress.com/events/
+GEO:50.96484;-4.25195
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-0ee6ec483b96@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270520T193000
+DTEND;TZID=Europe/London:20270520T210000
+SUMMARY:Fiction\, Fallacy & Fake News - Spin and Propaganda in art througho
+ ut the ages (Dr Geri Palby)
+LOCATION:Parish Hall\, Fore St TQ13 8LL\, Moretonhampstead\, TQ13 8LL
+DESCRIPTION:Moretonhampstead History Society\nDr Geri Palby\, former Fleet 
+ Street journalist & film PR\nCheck details on the organiser's page before 
+ travelling.
+URL:https://www.moretonhampstead.org.uk/wp-content/uploads/2026/01/2026-Pro
+ gramme.pdf
+GEO:50.66101;-3.76393
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-3d6c85269bae@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:Friends of the Museum Talks Programme
+LOCATION:Wolborough Street\, Newton Abbot\, TQ12 1JQ
+DESCRIPTION:Newton Abbot Museum\nCheck details on the organiser's page befo
+ re travelling.
+URL:https://www.museum-newtonabbot.org.uk/whats-on/2027/05/27/friends-of-th
+ e-museum-talks-programme-5
+GEO:50.5286;-3.61497
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-f8208e280e59@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270528T103000
+DTEND;TZID=Europe/London:20270528T120000
+SUMMARY:Talk by Nigel Wollen
+LOCATION:The Palace Theatre\, Palace Avenue\, Paignton\, Paignton\, TQ3 3HF
+DESCRIPTION:Torbay Civic Society\nHonorary Admiral of the Royal Torbay Yach
+ t Club\, former Senior Partner at Wollens Solicitors and Deputy Lord Lieut
+ enant of Devon\nCheck details on the organiser's page before travelling.
+URL:https://torbaycivicsociety.co.uk/events
+GEO:50.43491;-3.57053
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-6950318ddaa5@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270601T143000
+DTEND;TZID=Europe/London:20270601T160000
+SUMMARY:Talk by Dr Tony Lidington
+LOCATION:Manor House\, Dawlish\, Dawlish
+DESCRIPTION:Dawlish Local History Group\nDr Tony Lidington\, a researcher a
+ nd teacher at the University of Exeter\, is the country's leading authorit
+ y on seaside entertainment and presents on historical popular entertainmen
+ t\nCheck details on the organiser's page before travelling.
+URL:http://www.dawlishhistory.org.uk/programme.html
+GEO:50.58192;-3.46959
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-14401885bf7d@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+SUMMARY:Monthly visit
+LOCATION:Topsham
+DESCRIPTION:Topsham History Group\nCheck details on the organiser's page be
+ fore travelling.
+URL:https://topshamhistorygroup.org.uk/future-meetings
+GEO:50.68358;-3.46559
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-1dacd6ffbc5a@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270603T190000
+DTEND;TZID=Europe/London:20270603T203000
+SUMMARY:Missing\, No Known Grave
+LOCATION:The Village Hall\, Appledore
+DESCRIPTION:Appledore History Group\nCheck details on the organiser's page 
+ before travelling.
+URL:https://appledorehistory.org.uk/events/?date_from=2015-01-01&date_to=&o
+ rder=desc
+GEO:51.053;-4.19152
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-fb774082120c@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:Poo\, Power & Potable Water - a Hydrological History Walk Around Ta
+ vistock (Dr Sharon Gedye)
+LOCATION:Moretonhampstead
+DESCRIPTION:Moretonhampstead History Society\nDr Sharon Gedye\, University 
+ of the West of England\nCheck details on the organiser's page before trave
+ lling.
+URL:https://www.moretonhampstead.org.uk/wp-content/uploads/2026/01/2026-Pro
+ gramme.pdf
+GEO:50.66103;-3.76484
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-c8b003b3c9f7@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270607T193000
+DTEND;TZID=Europe/London:20270607T210000
+SUMMARY:Torbay Harbour (Nick Parnell)
+LOCATION:Main Hall\, Marldon
+DESCRIPTION:Marldon Local History Group\nProvisionally booked illustrated t
+ alk\nCheck details on the organiser's page before travelling.
+URL:https://marldonlocalhistorygroup.com/events/
+GEO:50.45886;-3.59527
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-1068b6c485fc@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
+SUMMARY:An outside visit\, to be arranged by Geoff Hodgson
+LOCATION:Village Road\, Christow\, EX6 7WA
+DESCRIPTION:Teign Valley History Group\nCheck details on the organiser's pa
+ ge before travelling.
+URL:http://www.teignvalleyhistorygroup.org/events.php
+GEO:50.65397;-3.64654
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-3a1ea338d3d9@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270608T130000
+DTEND;TZID=Europe/London:20270608T143000
+SUMMARY:Visit to James Hitchmough's garden at Wadeford
+LOCATION:Combe St Nicholas\, TA20 3BJ
+DESCRIPTION:Devon Gardens Trust\nCheck details on the organiser's page befo
+ re travelling.
+URL:http://www.devongardenstrust.org.uk/events/visit-james-hitchmoughs-gard
+ en-wadeford
+GEO:50.89686;-2.97005
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-831da9005287@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:At Home in History – reflections on writing the history of domest
+ ic life (Jane Hamlett)
+LOCATION:Online
+DESCRIPTION:Buckland Brewer History Group\nCheck details on the organiser's
+  page before travelling.
+URL:https://bucklandbrewerhistorygroup.wordpress.com/events/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-64750784eff3@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270609T193000
+DTEND;TZID=Europe/London:20270609T210000
+SUMMARY:Meeting – topic to be announced
+LOCATION:Heavitree United Reformed Church\, Fore Street\, Heavitree\, Heavi
+ tree
+DESCRIPTION:Heavitree Local History Society\nSpeaker and subject to be anno
+ unced\nCheck details on the organiser's page before travelling.
+URL:https://www.heavitreelocalhistorysociety.co.uk/newsletters/hlhs-news-re
+ cent.pdf
+GEO:50.72008;-3.49451
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-be86c72d3e2a@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270615T190000
+DTEND;TZID=Europe/London:20270615T203000
+SUMMARY:A guided walk at Powdermills old Gunpowder Factory (Liz Miall)
+LOCATION:The Pottery PL20 6SP\, Horrabridge\, PL20 6SP
+DESCRIPTION:Yelverton and District Local History Society\nMeet at the Potte
+ ry 6.45pm for a 7 pm start\nCheck details on the organiser's page before t
+ ravelling.
+URL:https://www.yelvertonhistory.co.uk/238-2/
+GEO:50.57599;-3.93867
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-9d5769756480@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:Early Modern Paignton (Kevin Dixon)
+LOCATION:Paignton\, Lustleigh
+DESCRIPTION:Lustleigh Society\nPreview of the restored Edwardian cinema\, t
+ hen the impact of the Singer family on the town\, with bar lunch at the Re
+ dcliffe Hotel and a view of Oldways Mansion. Tour price £15\nCheck detail
+ s on the organiser's page before travelling.
+URL:https://www.lustleigh-society.org.uk/events/
+GEO:50.61838;-3.71924
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-9290cb237302@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270616T190000
+DTEND;TZID=Europe/London:20270616T203000
+SUMMARY:People and Places (10) (Paul Shackcloth)
+LOCATION:Passmore Edwards Centre\, Newton Abbot\, Newton Abbot\, TQ12 2RJ
+DESCRIPTION:Friends of the Railway Studies Collection\nSubject and speaker 
+ arranged by Peter Skinns. Guests are welcome at a small fee of £2 per mee
+ ting\nCheck details on the organiser's page before travelling.
+URL:https://www.railwaystudies.org.uk/
+GEO:50.53067;-3.61257
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e32ef2feb6b7@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270616T193000
+DTEND;TZID=Europe/London:20270616T210000
+SUMMARY:School Memories
+LOCATION:Methodist Church\, Buckland Brewer\, Buckland Brewer
+DESCRIPTION:Buckland Brewer History Group\nCheck details on the organiser's
+  page before travelling.
+URL:https://bucklandbrewerhistorygroup.wordpress.com/events/
+GEO:50.96484;-4.25195
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-167327690a30@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270617T193000
+DTEND;TZID=Europe/London:20270617T210000
+SUMMARY:Down Memory Lane\, Salcombe & Beyond: 1960s to the ’80s
+LOCATION:Salcombe Rugby Club\, Camperdown Road\, Salcombe\, TQ8 8AX\, Salco
+ mbe\, TQ8 8AX
+DESCRIPTION:Salcombe History Society\nA slide show with audience participat
+ ion. Everyone welcome\; admission members free\, £5 non-members\nCheck de
+ tails on the organiser's page before travelling.
+URL:https://salcombehistorysociety.co.uk/down-memory-lane-salcombe-beyond-1
+ 960s-to-the-80s/
+GEO:50.23598;-3.77522
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-330d9cba57a0@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270622T193000
+DTEND;TZID=Europe/London:20270622T210000
+SUMMARY:The Ordeal of Miss Lucy Jones (Elizabeth Shakespeare)
+LOCATION:Bow Village Hall\, EX17 6HU\, Bow\, EX17 6HU
+DESCRIPTION:Bow and District History Society\nAuthor Elizabeth Shakespeare 
+ talks about her novel set in nineteenth-century Torrington\, based on a tr
+ ue story\nCheck details on the organiser's page before travelling.
+URL:https://www.devonhistorysociety.org.uk/wp-content/uploads/2026/01/Bow-2
+ 026-Programme.pdf
+GEO:50.79887;-3.81428
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-364fa30fe01d@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:Visit and tour of Charlestown Harbour
+LOCATION:Kingston
+DESCRIPTION:Kingston Local History Society\nDetails to be confirmed\nCheck 
+ details on the organiser's page before travelling.
+URL:https://kingstonlocalhistory.co.uk/about/events/
+GEO:50.31528;-3.91372
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-b99cc107a2d6@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:Dartington Gardens & the Elmhirst Centre (Rosemary Griggs)
+LOCATION:Moretonhampstead
+DESCRIPTION:Moretonhampstead History Society\nRosemary Griggs\, author & Da
+ rtington Guide\nCheck details on the organiser's page before travelling.
+URL:https://www.moretonhampstead.org.uk/wp-content/uploads/2026/01/2026-Pro
+ gramme.pdf
+GEO:50.66103;-3.76484
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-b7e6b9068abc@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270624T193000
+DTEND;TZID=Europe/London:20270624T210000
+SUMMARY:Social evening
+LOCATION:Woodbury Village Hall\, Flower Street\, Woodbury
+DESCRIPTION:Woodbury History Society\nCheck details on the organiser's page
+  before travelling.
+URL:http://www.woodburyhistorysociety.co.uk/meetings.html
+GEO:50.67686;-3.40051
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-c36416bde476@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270625T103000
+DTEND;TZID=Europe/London:20270625T120000
+SUMMARY:Update on the Restoration of The Pavilion and Oldway (Tim Jones)
+LOCATION:The Palace Theatre\, Palace Avenue\, Paignton\, Paignton\, TQ3 3HF
+DESCRIPTION:Torbay Civic Society\nSpeakers Tim Jones\, Chief Engineer\, and
+  Dr Rachael Kiddey\, Strategic Lead on Culture\, Torbay Council. All membe
+ rs and guests welcome\nCheck details on the organiser's page before travel
+ ling.
+URL:https://torbaycivicsociety.co.uk/events
+GEO:50.43491;-3.57053
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-fc32f9178f83@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270626T193000
+DTEND;TZID=Europe/London:20270626T210000
+SUMMARY:The history of Wellington and some of its famous characters (Mike M
+ enhenitt)
+LOCATION:Village Hall\, Sampford Peverell\, Sampford Peverell
+DESCRIPTION:Sampford Peverell Society\nQuarterly Meeting with guest speaker
+  Mike Menhenitt\nCheck details on the organiser's page before travelling.
+URL:http://www.sampevsoc.co.uk/current-schedule-of-meetings--visits.html
+GEO:50.91986;-3.3834
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d217c2022f0c@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270629T130000
+DTEND;TZID=Europe/London:20270629T143000
+SUMMARY:Visit to Burrow Farm Gardens
+LOCATION:Dalwood\, EX13 7ET
+DESCRIPTION:Devon Gardens Trust\nCheck details on the organiser's page befo
+ re travelling.
+URL:http://www.devongardenstrust.org.uk/events/visit-burrow-farm-gardens
+GEO:50.78844;-3.07607
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-5c31c3250b3d@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Monthly visit
+LOCATION:Topsham
+DESCRIPTION:Topsham History Group\nCheck details on the organiser's page be
+ fore travelling.
+URL:https://topshamhistorygroup.org.uk/future-meetings
+GEO:50.68358;-3.46559
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-99e7a846abf0@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270708T130000
+DTEND;TZID=Europe/London:20270708T143000
+SUMMARY:Visit to Knightshayes
+LOCATION:Tiverton\, EX16 7RG
+DESCRIPTION:Devon Gardens Trust\nCheck details on the organiser's page befo
+ re travelling.
+URL:http://www.devongardenstrust.org.uk/events/visit-knightshayes
+GEO:50.92986;-3.48144
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-5d662ca35c5f@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:Visit to Cadhay House and Garden
+LOCATION:Cadhay House and Garden\, Sampford Peverell
+DESCRIPTION:Sampford Peverell Society\nSociety outing to Cadhay House and G
+ arden\nCheck details on the organiser's page before travelling.
+URL:http://www.sampevsoc.co.uk/current-schedule-of-meetings--visits.html
+GEO:50.91986;-3.3834
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-70c9c7c67d8e@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270713T193000
+DTEND;TZID=Europe/London:20270713T210000
+SUMMARY:AGM\, chaired by Geoff Hodgson
+LOCATION:Teign Valley Community Hall\, Christow\, Teign Valley
+DESCRIPTION:Teign Valley History Group\nCheck details on the organiser's pa
+ ge before travelling.
+URL:http://www.teignvalleyhistorygroup.org/events.php
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e6e2ef2e31cf@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+SUMMARY:Britannia Royal Naval College\, Dartmouth
+LOCATION:Britannia Royal Naval College\, Dartmouth\, Lustleigh
+DESCRIPTION:Lustleigh Society\nA private visit to the Royal Navy's officer 
+ training academy including a guided tour of Aston Webb's 1905 building\, l
+ unch and navigational training simulators. Tour price £15\nCheck details 
+ on the organiser's page before travelling.
+URL:https://www.lustleigh-society.org.uk/events/
+GEO:50.61838;-3.71924
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-eac4e55ba1f9@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270716T190000
+DTEND;TZID=Europe/London:20270716T203000
+SUMMARY:The History of Tenterden And Its Street Names
+LOCATION:The Village Hall\, Appledore
+DESCRIPTION:Appledore History Group\nCheck details on the organiser's page 
+ before travelling.
+URL:https://appledorehistory.org.uk/events/?date_from=2015-01-01&date_to=&o
+ rder=desc
+GEO:51.053;-4.19152
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-8ca95f43bc31@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270720T190000
+DTEND;TZID=Europe/London:20270720T203000
+SUMMARY:Plymouth Castle & the Early defences of the City (Peter Holt)
+LOCATION:Mayflower Steps\, Barbican\, Yelverton
+DESCRIPTION:Yelverton and District Local History Society\nA follow-up to Pe
+ ter Holt's 2026 talk. Meet at the Mayflower Steps\, Barbican 6.45pm for a 
+ 7pm start\nCheck details on the organiser's page before travelling.
+URL:https://www.yelvertonhistory.co.uk/238-2/
+GEO:50.49152;-4.08633
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-fb6c4cbd35cb@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270722
+SUMMARY:Outing (July)
+LOCATION:Buckland Brewer
+DESCRIPTION:Buckland Brewer History Group\nCheck details on the organiser's
+  page before travelling.
+URL:https://bucklandbrewerhistorygroup.wordpress.com/events/
+GEO:50.96484;-4.25195
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-6147b9617517@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+SUMMARY:Monthly visit
+LOCATION:Topsham
+DESCRIPTION:Topsham History Group\nCheck details on the organiser's page be
+ fore travelling.
+URL:https://topshamhistorygroup.org.uk/future-meetings
+GEO:50.68358;-3.46559
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-481420badeff@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270817T184500
+DTEND;TZID=Europe/London:20270817T201500
+SUMMARY:A guided visit to the Virtuous Lady Mine at Double Waters\, Bucklan
+ d Monachorum (Tracy Dearing)
+LOCATION:Coppicetown Moorgate SX479695\, Yelverton
+DESCRIPTION:Yelverton and District Local History Society\nMeet at Coppiceto
+ wn Moorgate SX479695 6.30pm for 6.45pm start\nCheck details on the organis
+ er's page before travelling.
+URL:https://www.yelvertonhistory.co.uk/238-2/
+GEO:50.49152;-4.08633
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ee7625abbf4c@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270818T193000
+DTEND;TZID=Europe/London:20270818T210000
+SUMMARY:Jane Hannah Macdonald: the restoration of Appledore’s Lifeboat (A
+ ndrew Laugharne)
+LOCATION:Methodist Church\, Buckland Brewer\, Buckland Brewer
+DESCRIPTION:Buckland Brewer History Group\nCheck details on the organiser's
+  page before travelling.
+URL:https://bucklandbrewerhistorygroup.wordpress.com/events/
+GEO:50.96484;-4.25195
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d664923e4cdf@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270827T110000
+DTEND;TZID=Europe/London:20270827T123000
+SUMMARY:Appledore Local History Society Open Day – Coronets & Kings
+LOCATION:Methodist Hall\, Appledore
+DESCRIPTION:Appledore History Group\nCheck details on the organiser's page 
+ before travelling.
+URL:https://appledorehistory.org.uk/events/?date_from=2015-01-01&date_to=&o
+ rder=desc
+GEO:51.053;-4.19152
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-3ddf5c0e9a95@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270903
+SUMMARY:Monthly visit
+LOCATION:Topsham
+DESCRIPTION:Topsham History Group\nCheck details on the organiser's page be
+ fore travelling.
+URL:https://topshamhistorygroup.org.uk/future-meetings
+GEO:50.68358;-3.46559
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-8b5da8771d78@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270902T193000
+DTEND;TZID=Europe/London:20270902T210000
+SUMMARY:Sabine Baring-Gould and the Traditional Folk Songs of Devon (Jim Ca
+ usley)
+LOCATION:Woodbury Village Hall\, Flower Street\, Woodbury
+DESCRIPTION:Woodbury History Society\nFolk singer and musician Jim Causley 
+ on researching and reviving forgotten folk songs of Devon\nCheck details o
+ n the organiser's page before travelling.
+URL:http://www.woodburyhistorysociety.co.uk/meetings.html
+GEO:50.67686;-3.40051
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d69d6df8d7e5@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270908
+SUMMARY:Devon’s Forgotten Women (Janet Few)
+LOCATION:Online
+DESCRIPTION:Buckland Brewer History Group\nCheck details on the organiser's
+  page before travelling.
+URL:https://bucklandbrewerhistorygroup.wordpress.com/events/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-f99e0c3b7383@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270908T193000
+DTEND;TZID=Europe/London:20270908T210000
+SUMMARY:AGM + Executions in Exeter and Heavitree (Mike Richards)
+LOCATION:Heavitree United Reformed Church\, Fore Street\, Heavitree\, Heavi
+ tree
+DESCRIPTION:Heavitree Local History Society\nAnnual general meeting followe
+ d by a talk on executions in Exeter and Heavitree\nCheck details on the or
+ ganiser's page before travelling.
+URL:https://www.heavitreelocalhistorysociety.co.uk/events.html
+GEO:50.72008;-3.49451
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-4c56d97a1bfe@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270915T193000
+DTEND;TZID=Europe/London:20270915T210000
+SUMMARY:HMS Bideford (Dave Watson)
+LOCATION:Methodist Church\, Buckland Brewer\, Buckland Brewer
+DESCRIPTION:Buckland Brewer History Group\nCheck details on the organiser's
+  page before travelling.
+URL:https://bucklandbrewerhistorygroup.wordpress.com/events/
+GEO:50.96484;-4.25195
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-1572c6698315@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270921T193000
+DTEND;TZID=Europe/London:20270921T210000
+SUMMARY:Houndtor Medieval Village (David Stone)
+LOCATION:Meavy Parish Hall\, Yelverton
+DESCRIPTION:Yelverton and District Local History Society\nCheck details on 
+ the organiser's page before travelling.
+URL:https://www.yelvertonhistory.co.uk/238-2/
+GEO:50.49152;-4.08633
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-a1bcdd2b447e@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20270929
+SUMMARY:Brunel's Atmospheric Caper (Jonathan Turner)
+LOCATION:Harberton Parish Hall\, Harberton
+DESCRIPTION:Harberton and Harbertonford History Society (H3S)\nThe failure 
+ of the South Devon Railway's decision to go with Brunel's atmospheric rail
+ way proposal\, c1848\nCheck details on the organiser's page before travell
+ ing.
+URL:https://h3s-history.org/2027-programme/
+GEO:50.41518;-3.7273
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-549632c09bae@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270929T193000
+DTEND;TZID=Europe/London:20270929T210000
+SUMMARY:Dartmoor & Agatha (Victoria Dowd)
+LOCATION:Lustleigh Village Hall – TQ13 9TA\, Lustleigh\, TQ13 9TA
+DESCRIPTION:Lustleigh Society\nThe award-winning Devon novelist explores th
+ e influence of Dartmoor on Agatha Christie's life and work\, including The
+  Mysterious Affair at Styles written at the Moorland Hotel at Haytor\nChec
+ k details on the organiser's page before travelling.
+URL:https://www.lustleigh-society.org.uk/events/
+GEO:50.61818;-3.71946
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-cd13446c7e33@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20271007T143000
+DTEND;TZID=Europe/London:20271007T160000
+SUMMARY:Monthly talk
+LOCATION:St Nicholas Church\, Topsham\, Topsham
+DESCRIPTION:Topsham History Group\nCheck details on the organiser's page be
+ fore travelling.
+URL:https://topshamhistorygroup.org.uk/future-meetings
+GEO:50.68358;-3.46559
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-274ce7cb7776@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20271008T193000
+DTEND;TZID=Europe/London:20271008T210000
+SUMMARY:Daughters of Devon (Rosemary Griggs)
+LOCATION:Village Hall\, Sampford Peverell\, Sampford Peverell
+DESCRIPTION:Sampford Peverell Society\nQuarterly Meeting and AGM with guest
+  speaker Rosemary Griggs\nCheck details on the organiser's page before tra
+ velling.
+URL:http://www.sampevsoc.co.uk/current-schedule-of-meetings--visits.html
+GEO:50.91986;-3.3834
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-c2969246bc9f@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20271019T193000
+DTEND;TZID=Europe/London:20271019T210000
+SUMMARY:The History of Cranmere Pool (Chris Walpole)
+LOCATION:Meavy Parish Hall\, Yelverton
+DESCRIPTION:Yelverton and District Local History Society\nCheck details on 
+ the organiser's page before travelling.
+URL:https://www.yelvertonhistory.co.uk/238-2/
+GEO:50.49152;-4.08633
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-6c60bb3decef@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20271020T193000
+DTEND;TZID=Europe/London:20271020T210000
+SUMMARY:Mark Rolle (Phil Slocombe)
+LOCATION:Methodist Church\, Buckland Brewer\, Buckland Brewer
+DESCRIPTION:Buckland Brewer History Group\nCheck details on the organiser's
+  page before travelling.
+URL:https://bucklandbrewerhistorygroup.wordpress.com/events/
+GEO:50.96484;-4.25195
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ca0b52b4abfa@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20271027T193000
+DTEND;TZID=Europe/London:20271027T210000
+SUMMARY:Medieval Inns and Alehouses and Modern Myths (Dr. Ian Mortimer)
+LOCATION:Lustleigh Village Hall – TQ13 9TA\, Lustleigh\, TQ13 9TA
+DESCRIPTION:Lustleigh Society\nDr Mortimer sorts out genuine medieval inns 
+ and alehouses from modern claims\, points up regional differences and show
+ s how old inns functioned\nCheck details on the organiser's page before tr
+ avelling.
+URL:https://www.lustleigh-society.org.uk/events/
+GEO:50.61818;-3.71946
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e84f2c656e95@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20271104T143000
+DTEND;TZID=Europe/London:20271104T160000
+SUMMARY:AGM
+LOCATION:St Nicholas Church\, Topsham\, Topsham
+DESCRIPTION:Topsham History Group\nCheck details on the organiser's page be
+ fore travelling.
+URL:https://topshamhistorygroup.org.uk/future-meetings
+GEO:50.68358;-3.46559
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-c6cd7a304f4e@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20271104T193000
+DTEND;TZID=Europe/London:20271104T210000
+SUMMARY:What's in a name (Jowan Albon)
+LOCATION:Woodbury Village Hall\, Flower Street\, Woodbury
+DESCRIPTION:Woodbury History Society\nThe meanings of local place names and
+  what they\, and tithe maps\, reveal about the past\, presented by Jowan A
+ lbon of Teignbridge Archaeological Society\nCheck details on the organiser
+ 's page before travelling.
+URL:http://www.woodburyhistorysociety.co.uk/meetings.html
+GEO:50.67686;-3.40051
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-88413e6cba1b@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20271116T193000
+DTEND;TZID=Europe/London:20271116T210000
+SUMMARY:The Plymouth\, Stonehouse & Devonport Leats (Alan Bricknell)
+LOCATION:Meavy Parish Hall\, Yelverton
+DESCRIPTION:Yelverton and District Local History Society\nPlus raffle and c
+ omplimentary wine & mince pies\nCheck details on the organiser's page befo
+ re travelling.
+URL:https://www.yelvertonhistory.co.uk/238-2/
+GEO:50.49152;-4.08633
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-b443dc902ecc@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
+SUMMARY:The REAL Abbots Way (Nick Pannell)
+LOCATION:Online
+DESCRIPTION:Harberton and Harbertonford History Society (H3S)\nNick Pannell
+  has spent four years researching the ancient Abbot's Way across Dartmoor\
+ nCheck details on the organiser's page before travelling.
+URL:https://h3s-history.org/2027-programme/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-56e324e9ffa7@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20271117T193000
+DTEND;TZID=Europe/London:20271117T210000
+SUMMARY:AGM and From Exploration to Illumination: using local history to te
+ ll stories of the past (Liz Shakespeare)
+LOCATION:Methodist Church\, Buckland Brewer\, Buckland Brewer
+DESCRIPTION:Buckland Brewer History Group\nCheck details on the organiser's
+  page before travelling.
+URL:https://bucklandbrewerhistorygroup.wordpress.com/events/
+GEO:50.96484;-4.25195
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-775074f1f840@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20271124T193000
+DTEND;TZID=Europe/London:20271124T210000
+SUMMARY:Lustleigh Society AGM followed by A West Country Christmas (Jim Cau
+ sley)
+LOCATION:Lustleigh Village Hall – TQ13 9TA\, Lustleigh\, TQ13 9TA
+DESCRIPTION:Lustleigh Society\nAGM followed by refreshments and seasonal en
+ tertainment from Devon's best known folk singer\, songwriter and musician\
+ nCheck details on the organiser's page before travelling.
+URL:https://www.lustleigh-society.org.uk/events/
+GEO:50.61818;-3.71946
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-0f163b930dbb@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20271208T193000
+DTEND;TZID=Europe/London:20271208T210000
+SUMMARY:The Normans in Devon: Castle\, Communities and Colonisation
+LOCATION:Heavitree United Reformed Church\, Fore Street\, Heavitree\, Heavi
+ tree
+DESCRIPTION:Heavitree Local History Society\nCheck details on the organiser
+ 's page before travelling.
+URL:https://www.heavitreelocalhistorysociety.co.uk/events.html
+GEO:50.72008;-3.49451
+END:VEVENT
+END:VCALENDAR

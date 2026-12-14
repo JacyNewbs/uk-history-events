@@ -1,0 +1,1199 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UK history events//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:History talks and events: Berkshire
+X-WR-TIMEZONE:Europe/London
+BEGIN:VTIMEZONE
+TZID:Europe/London
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0000
+TZOFFSETTO:+0100
+TZNAME:BST
+DTSTART:19700329T010000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0000
+TZNAME:GMT
+DTSTART:19701025T020000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ev-b2688edf97ad@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20260609
+DTEND;VALUE=DATE:20270118
+SUMMARY:Imprint
+LOCATION:The Museum of English Rural Life\, Reading\, RG1 5EX
+DESCRIPTION:The Museum of English Rural Life (The MERL)\nDisplay celebratin
+ g prints made by early twentieth-century women artists from the University
+  of Reading’s School of Art\nCheck details on the organiser's page befor
+ e travelling.
+URL:https://merl.reading.ac.uk/whats-on/imprint/
+GEO:51.44859;-0.95922
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-210f2ee38da5@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20260908
+DTEND;VALUE=DATE:20270906
+SUMMARY:Ladybird in Focus: Behind the Hamster
+LOCATION:The Museum of English Rural Life\, Reading\, RG1 5EX
+DESCRIPTION:The Museum of English Rural Life (The MERL)\nDiscover how a Lad
+ ybird book is made following the journey of a curious hamster\nCheck detai
+ ls on the organiser's page before travelling.
+URL:https://merl.reading.ac.uk/whats-on/ladybird-in-focus-behind-the-hamste
+ r/
+GEO:51.44859;-0.95922
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-866c5ba1bb38@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20261219
+SUMMARY:Agatha Christie: A Tribute to her Life and Work
+LOCATION:The Royal Berkshire Archives\, 9 Coley Avenue\, Reading\, Berkshir
+ e RG1 6AF\, Coley\, RG1 6AF
+DESCRIPTION:Berkshire Record Office\nThis free exhibition about the life an
+ d legacy of author and Berkshire resident Agatha Christie will showcase ar
+ tefacts and memorabilia\nCheck details on the organiser's page before trav
+ elling.
+URL:https://www.royalberkshirearchives.org.uk/events/agatha-christie-tribut
+ e-her-life-and-work
+GEO:51.45039;-0.9818
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-842dd0b91f77@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20270118
+SUMMARY:A Life of Poetry: The Peter Robinson Archive
+LOCATION:The Museum of English Rural Life\, Reading\, RG1 5EX
+DESCRIPTION:The Museum of English Rural Life (The MERL)\nDiscover how poetr
+ y is made\nCheck details on the organiser's page before travelling.
+URL:https://merl.reading.ac.uk/whats-on/a-life-of-poetry-the-peter-robinson
+ -archive/
+GEO:51.44859;-0.95922
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-2eaf1baae634@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20270118
+SUMMARY:Farming the Future
+LOCATION:The MERL\, Community Case\, Reading\, RG1 5EX
+DESCRIPTION:The Museum of English Rural Life (The MERL)\nLearn about the co
+ ntents of a time capsule buried in The MERL garden this summer\, reflectin
+ g on the next 100 years of farming\nCheck details on the organiser's page 
+ before travelling.
+URL:https://merl.reading.ac.uk/whats-on/farming-the-future/
+GEO:51.44859;-0.95922
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-61ff8d63faa6@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261214T183000
+DTEND;TZID=Europe/London:20261214T200000
+SUMMARY:Our Christmas Party
+LOCATION:All Saints Church\, Marcham\, Marcham
+DESCRIPTION:Marcham Society\nChristmas party of the Marcham Society. Book b
+ y emailing shirley.marsoc@gmail.com\nCheck details on the organiser's page
+  before travelling.
+URL:https://www.marchamsociety.org.uk/programme.php
+GEO:51.66747;-1.34414
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-550e07425765@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261214T193000
+DTEND;TZID=Europe/London:20261214T210000
+SUMMARY:BIAG – A History (Ann Middleton)
+LOCATION:St Mary's Church Hall\, Castle Street\, Reading\, Reading\, RG1 7R
+ D
+DESCRIPTION:Berkshire Industrial Archaeological Group\nAnn Middleton has be
+ en part of BIAG for many years and she will enlighten us about what went o
+ n in the society's history\nCheck details on the organiser's page before t
+ ravelling.
+URL:https://biag.org.uk/event/biag-a-history/
+GEO:51.45375;-0.97479
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-b84d1d084865@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261214T193000
+DTEND;TZID=Europe/London:20261214T210000
+SUMMARY:Christmas Social and Quiz
+LOCATION:Kennet School\, Stoney Lane\, Thatcham RG19 4LL\, Thatcham\, RG19 
+ 4LL
+DESCRIPTION:Thatcham Historical Society\nJoin the team for the Christmas So
+ cial and Quiz\nCheck details on the organiser's page before travelling.
+URL:https://www.thatchamhistoricalsociety.org.uk/events/2026/archaeological
+ -discoveries-of-the-district-407-543-659-371-555-122-904-875-143/
+GEO:51.40174;-1.24866
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-0b712682df24@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261214T194500
+DTEND;TZID=Europe/London:20261214T211500
+SUMMARY:A History of Candle Lighting (Trevor Ottlewski)
+LOCATION:The Piggott School Library\, Twyford Road\, Twyford\, RG10 9NT\, T
+ wyford\, RG10 9NT
+DESCRIPTION:Twyford & Ruscombe Local History Society\nTalk on the history o
+ f candle lighting\, followed by the Bring & Share Christmas Party\nCheck d
+ etails on the organiser's page before travelling.
+URL:https://www.trlhs.org.uk/xTalksProgram.pdf
+GEO:51.47595;-0.86498
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-5d91c9a2d8cf@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261214T194500
+DTEND;TZID=Europe/London:20261214T211500
+SUMMARY:Members Christmas Party
+LOCATION:The Piggott School Library\, Twyford Road\, Twyford\, RG10 9NT\, T
+ wyford\, RG10 9NT
+DESCRIPTION:Twyford & Ruscombe Local History Society\nBring and share Chris
+ tmas nibbles\nCheck details on the organiser's page before travelling.
+URL:https://www.trlhs.org.uk/Meetings.html
+GEO:51.47595;-0.86498
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-7250544cec98@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Presidential Address (Joan Dils)
+LOCATION:Online
+DESCRIPTION:History of Reading Society\nWe are delighted to welcome back ou
+ r president Joan Dils\, to bring to life one of her wonderful pieces of lo
+ cal research\nCheck details on the organiser's page before travelling.
+URL:https://historyofreadingsociety.org.uk/programme/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-71c809eff91d@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:From Horse to Electric: The Rise and Fall of Reading’s Tramways (
+ Dr Richard Marks)
+LOCATION:Online
+DESCRIPTION:History of Reading Society\nThis well illustrated talk by Dr Ri
+ chard Marks will show us a lost piece of local history\nCheck details on t
+ he organiser's page before travelling.
+URL:https://historyofreadingsociety.org.uk/programme/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-24ffb214a9fd@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Astrochef: three courses
+LOCATION:Small Hall\, Marcham Centre\, Barrow Close\, Marcham OX13 6TY\, Ma
+ rcham\, OX13 6TY
+DESCRIPTION:Marcham Society\nAstronomy Christmas meeting in the Small Hall\
+ , themed 'Astrochef: three courses'\nCheck details on the organiser's page
+  before travelling.
+URL:https://www.marchamsociety.org.uk/programme.php
+GEO:51.66762;-1.33881
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-bb661c0816c7@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261216T150000
+DTEND;TZID=Europe/London:20261216T163000
+SUMMARY:Introduction to the Solange and Stephen James Joyce Collection
+LOCATION:The Museum of English Rural Life\, Reading\, RG1 5EX
+DESCRIPTION:The Museum of English Rural Life (The MERL)\nDiscover the scale
+  and significance of the James Joyce collection at the University of Readi
+ ng\, opening December 2026\nCheck details on the organiser's page before t
+ ravelling.
+URL:https://merl.reading.ac.uk/whats-on/introduction-to-the-solange-and-ste
+ phen-james-joyce-collection/
+GEO:51.44859;-0.95922
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e8c693618945@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261216T180000
+DTEND;TZID=Europe/London:20261216T193000
+SUMMARY:Executive Committee Meeting
+LOCATION:Pearson Hall\, Sonning
+DESCRIPTION:Sonning & Sonning Eye Society\nExecutive Committee meeting held
+  at 6pm in the Pearson Hall. All Society members are welcome to attend\nCh
+ eck details on the organiser's page before travelling.
+URL:https://www.sonning.org.uk/events.php?tab=3
+GEO:51.47369;-0.91133
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-afd9aca1407c@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261221T140000
+DTEND;TZID=Europe/London:20261221T153000
+SUMMARY:Christmas Quiz (David Clow)
+LOCATION:St John's Parish Room\, St John's Church\, St John’s Road\, Newb
+ ury RG14 7PY\, Newbury\, RG14 7PY
+DESCRIPTION:Newbury District Field Club\n2.00 pm\, 21st December 2026 Quizm
+ aster: Ros Clow assisted by David A Club tradition of the festive season\,
+  Ros and Dave return with more braintwisting questions - mainly general kn
+ owledge but Ros usually manages to test us on how much we remember from ou
+ r talks in 2026?\nCheck details on the organiser's page before travelling.
+URL:https://ndfc.org.uk/events/all/christmas-quiz/
+GEO:51.39503;-1.32479
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e4f9b0719a26@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261221T143000
+DTEND;TZID=Europe/London:20261221T160000
+SUMMARY:Signs of the Times: Some of Reading's Memorials (Malcolm Summers)
+LOCATION:Goring Village Hall\, Goring
+DESCRIPTION:Goring Gap Local History Society\nMalcolm returns to uncover th
+ e hidden stories behind more of Reading's historical monuments\, with fest
+ ive surprises and Christmas cheer\nCheck details on the organiser's page b
+ efore travelling.
+URL:http://www.goringgaphistory.org.uk/talks-programme.html
+GEO:51.52263;-1.13647
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-7c838947f668@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Visit – status postponed (no details given)
+LOCATION:Henley-on-Thames
+DESCRIPTION:Henley Archaeological & Historical Group\nListed as POSTPONED o
+ n the Planned Visits page. No meeting place or details given for this visi
+ t\; the time shown is 12:00 am\, which is a placeholder\nCheck details on 
+ the organiser's page before travelling.
+URL:https://hahg.org.uk/visits-coming/
+GEO:51.53755;-0.90463
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-99b91f616d19@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Research Day
+LOCATION:Windsor Library\, Windsor
+DESCRIPTION:Windsor Local History Group\nThe Group is continuing its Resear
+ ch Day in 2027\; the exact date is still being worked out\nCheck details o
+ n the organiser's page before travelling.
+URL:https://windsorlocalhistorygroup.org/local-history-research-day/
+GEO:51.47984;-0.61048
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-507ea66ae04b@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270104T193000
+DTEND;TZID=Europe/London:20270104T210000
+SUMMARY:Three Mauds and a Monk - Oxfordshire in the anarchy of the 12th cen
+ tury (Tim Own)
+LOCATION:South Stoke Village Hall\, Goring
+DESCRIPTION:Goring Gap Local History Society\nTim Own\, a historian\, autho
+ r\, public speaker and battlefield tour guide\, gives a talk on Oxfordshir
+ e in the anarchy of the 12th century. This talk is by South Stoke Historic
+ al Society\, listed on this page\nCheck details on the organiser's page be
+ fore travelling.
+URL:http://www.goringgaphistory.org.uk/events.html
+GEO:51.52263;-1.13647
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-80231e4090c7@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270107T123000
+DTEND;TZID=Europe/London:20270107T140000
+SUMMARY:Midweek Walk
+LOCATION:Marcham
+DESCRIPTION:Marcham Society\nCheck details on the organiser's page before t
+ ravelling.
+URL:https://www.marchamsociety.org.uk/programme.php
+GEO:51.66747;-1.34414
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-10446eb073a6@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270108T193000
+DTEND;TZID=Europe/London:20270108T210000
+SUMMARY:The Darkness Behind the Edelweiss (Bernard Foot)
+LOCATION:The Hastings Room\, St Andrew's Church Centre\, Roger's Lane\, Sto
+ ke Poges\, SL2 4LN\, Stoke Poges\, SL2 4LN
+DESCRIPTION:Mid Thames Archaeological & Historical Society\nThe dark histor
+ y of Austria in the first half of the 20th century\, a turbulent period th
+ at fashioned the modern world\nCheck details on the organiser's page befor
+ e travelling.
+URL:https://e-voice.org.uk/mtahs/talks/
+GEO:51.54762;-0.58737
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-bdcbb4055450@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:2\,000 Years Around Newbury
+LOCATION:West Berkshire Museum\, Newbury
+DESCRIPTION:West Berkshire Museum\nLocal history course\, starts 12 Jan\nCh
+ eck details on the organiser's page before travelling.
+URL:https://bookinglabimagerepo.s3.eu-west-1.amazonaws.com/westberkshire/Wh
+ ats-On_Autumn-Winter-2026.pdf
+GEO:51.40027;-1.32305
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d3c721ff41b6@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270112T194500
+DTEND;TZID=Europe/London:20270112T211500
+SUMMARY:The History of Windsor c.850-1800 (David Lewis)
+LOCATION:School Green Centre\, Shinfield\, Shinfield
+DESCRIPTION:Shinfield & District Local History Society\nCheck details on th
+ e organiser's page before travelling.
+URL:http://www.shinfieldhistory.org.uk/
+GEO:51.40556;-0.94577
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-63e539b96d07@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270112T200000
+DTEND;TZID=Europe/London:20270112T213000
+SUMMARY:WH Smith\, ‘Our fortune was made a farthing at a time! (Dr Dan Re
+ menyi)
+LOCATION:Old Pavilion\, Recreation Ground\, Wargrave\, Wargrave\, RG10 8BG
+DESCRIPTION:Wargrave Local History Society\nThe Smith family were among the
+  wealthiest and most influential in the Empire. Dan will examine how the f
+ amily fortune was created\, how it was used\, and what became of it therea
+ fter\nCheck details on the organiser's page before travelling.
+URL:https://www.wargravehistory.org.uk/meeting-programme-2026-2027
+GEO:51.50153;-0.8583
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-dc79fdb150f3@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270116T143000
+DTEND;TZID=Europe/London:20270116T160000
+SUMMARY:Impact of Climate Change on Archaeological Preservation (Frank Gill
+ is)
+LOCATION:RISC\, London St\, Reading\, RG1 4PS\, Reading\, RG1 4PS
+DESCRIPTION:Berkshire Archaeology Society\nBAS lecture by Frank Gillis\nChe
+ ck details on the organiser's page before travelling.
+URL:https://www.berksarch.co.uk/index.php/events-programme/
+GEO:51.4526;-0.96802
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d8c3b0a850dd@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270118T143000
+DTEND;TZID=Europe/London:20270118T160000
+SUMMARY:The Invisible Corps (Roy Larkin)
+LOCATION:Goring Village Hall\, Goring
+DESCRIPTION:Goring Gap Local History Society\nCheck details on the organise
+ r's page before travelling.
+URL:http://www.goringgaphistory.org.uk/talks-programme.html
+GEO:51.52263;-1.13647
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-38e65e1e7b94@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Photo Quiz (Vicki Chesterman)
+LOCATION:Online
+DESCRIPTION:History of Reading Society\nTest your memory with more seldom s
+ een scenes of Reading\nCheck details on the organiser's page before travel
+ ling.
+URL:https://historyofreadingsociety.org.uk/programme/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-050a20ce196e@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270120T200000
+DTEND;TZID=Europe/London:20270120T213000
+SUMMARY:The History of British Gardens (Lindsey Engers)
+LOCATION:Hedgerley Memorial Hall\, Hedgerley
+DESCRIPTION:Hedgerley Historical Society\nCovers the story of gardening and
+  horticultural techniques in Britain from prehistoric times to the present
+  day\nCheck details on the organiser's page before travelling.
+URL:https://hedgerleyhistoricalsociety.org/programme/
+GEO:51.5727;-0.60398
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-3b2ec7983841@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:New Year's Dinner
+LOCATION:The George & Dragon\, Swallowfield
+DESCRIPTION:Swallowfield Local History Society\nCheck details on the organi
+ ser's page before travelling.
+URL:https://www.slhsoc.org.uk/currentprogramme
+GEO:51.37538;-0.96665
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-817d597021cc@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270125T193000
+DTEND;TZID=Europe/London:20270125T210000
+SUMMARY:The Annual Lecture
+LOCATION:Main Hall\, Marcham Centre\, Barrow Close\, Marcham OX13 6TY\, Mar
+ cham\, OX13 6TY
+DESCRIPTION:Marcham Society\nThe Annual Lecture by James Allan (Emeritus Pr
+ ofessor of Eastern Art)\nCheck details on the organiser's page before trav
+ elling.
+URL:https://www.marchamsociety.org.uk/programme.php
+GEO:51.66762;-1.33881
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-1c35c905bf25@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270202T193000
+DTEND;TZID=Europe/London:20270202T210000
+SUMMARY:BAS Study Group
+LOCATION:Woosehill Community Centre\, Woosehill Court\, Emmview Close\, Wok
+ ingham\, RG41 3DA\, Wokingham\, RG41 3DA
+DESCRIPTION:Berkshire Archaeology Society\nCheck details on the organiser's
+  page before travelling.
+URL:https://www.berksarch.co.uk/index.php/events-programme/
+GEO:51.41497;-0.85365
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-79db1985d870@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270203T143000
+DTEND;TZID=Europe/London:20270203T160000
+SUMMARY:BAS Study Group
+LOCATION:Woosehill Community Centre\, Woosehill Court\, Emmview Close\, Wok
+ ingham\, RG41 3DA\, Wokingham\, RG41 3DA
+DESCRIPTION:Berkshire Archaeology Society\nCheck details on the organiser's
+  page before travelling.
+URL:https://www.berksarch.co.uk/index.php/events-programme/
+GEO:51.41497;-0.85365
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-1019ab75c4a2@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270204T123000
+DTEND;TZID=Europe/London:20270204T140000
+SUMMARY:Midweek Walk
+LOCATION:Marcham
+DESCRIPTION:Marcham Society\nCheck details on the organiser's page before t
+ ravelling.
+URL:https://www.marchamsociety.org.uk/programme.php
+GEO:51.66747;-1.34414
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-a4908aaef729@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Henry V\, Duke of Normandy: Reviving the Memory of William the Conq
+ ueror in the Hundred Years War (Professor Anne Curry)
+LOCATION:Reading Museum\, Reading
+DESCRIPTION:Friends of Reading Abbey\nProfessor Anne Curry\, Emeritus Profe
+ ssor of Medieval History\, University of Southampton\, speaks at Reading M
+ useum as part of the Year of the Normans series\nCheck details on the orga
+ niser's page before travelling.
+URL:https://www.readingmuseum.org.uk/year-normans-2026-2027
+GEO:51.4538;-0.97376
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-42a81b851774@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270206T110000
+DTEND;TZID=Europe/London:20270206T123000
+SUMMARY:Henry V\, Duke of Normandy: Reviving the Memory of William the Conq
+ ueror in the Hundred Years War (Professor Anne Curry)
+LOCATION:Reading Museum\, Blagrave Street\, Reading\, RG1 1QH\, Reading\, R
+ G1 1QH
+DESCRIPTION:Reading Museum\nProfessor Anne Curry\, Emeritus Professor of Me
+ dieval History\, University of Southampton. Adults\, 11am\; £15 per talk 
+ or 10% off all three talks\nCheck details on the organiser's page before t
+ ravelling.
+URL:https://www.readingmuseum.org.uk/sites/default/files/2026-09/Reading%20
+ Borough%20Council%20-%20What%27s%20On%20guide%20Sep-Dec%202026%20WEB.pdf
+GEO:51.45712;-0.96986
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-31bcea961096@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270206T140000
+DTEND;TZID=Europe/London:20270206T153000
+SUMMARY:The Wonders of Wembley (Dr Kathryn Ferry)
+LOCATION:Hedgerley
+DESCRIPTION:Hedgerley Historical Society\nLooks at the 1924 British Empire 
+ Exhibition at Wembley\, a huge event with a 50-acre amusement park\, a rec
+ onstruction of Tutankhamun's tomb and a never-stop railway\nCheck details 
+ on the organiser's page before travelling.
+URL:https://hedgerleyhistoricalsociety.org/programme/
+GEO:51.5727;-0.60398
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-c43327203b99@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270209T194500
+DTEND;TZID=Europe/London:20270209T211500
+SUMMARY:AGM followed by Buildings fit for learning: elementary school build
+ ing in Berkshire\, 1870-1914 (Peter Durrant)
+LOCATION:School Green Centre\, Shinfield\, Shinfield
+DESCRIPTION:Shinfield & District Local History Society\nAGM followed by a t
+ alk by Peter Durrant\nCheck details on the organiser's page before travell
+ ing.
+URL:http://www.shinfieldhistory.org.uk/
+GEO:51.40556;-0.94577
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-b3af21749efd@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270209T200000
+DTEND;TZID=Europe/London:20270209T213000
+SUMMARY:Frankenstein and Ozymandias: The Shelleys of Marlow (Heather Adams)
+LOCATION:Old Pavilion\, Recreation Ground\, Wargrave\, Wargrave\, RG10 8BG
+DESCRIPTION:Wargrave Local History Society\nRomantic poet Percy Bysshe Shel
+ ley and his wife Mary\, creator of Frankenstein\, chose Marlow for their m
+ arried home. Heather will explore their lives in the town\nCheck details o
+ n the organiser's page before travelling.
+URL:https://www.wargravehistory.org.uk/meeting-programme-2026-2027
+GEO:51.50153;-0.8583
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-f128b22412de@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270210T120000
+DTEND;TZID=Europe/London:20270210T133000
+SUMMARY:BAS Pub Lunch
+LOCATION:The Wheelwright's Arms\, Davis Way\, Hurst\, Reading\, RG10 0TR\, 
+ Winnersh\, RG10 0TR
+DESCRIPTION:Berkshire Archaeology Society\nSociety pub lunch at The Wheelwr
+ ight's Arms\, Hurst. Notify Tim Lloyd by the Saturday before\nCheck detail
+ s on the organiser's page before travelling.
+URL:https://www.berksarch.co.uk/index.php/events-programme/
+GEO:51.43863;-0.87026
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-8e3248fc2536@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270212T193000
+DTEND;TZID=Europe/London:20270212T210000
+SUMMARY:Historic Iver (Christine Isles)
+LOCATION:The Hastings Room\, St Andrew's Church Centre\, Roger's Lane\, Sto
+ ke Poges\, SL2 4LN\, Stoke Poges\, SL2 4LN
+DESCRIPTION:Mid Thames Archaeological & Historical Society\nA pictorial str
+ oll around the village of Iver\, with archaeological evidence of human pre
+ sence dating back to Mesolithic times\nCheck details on the organiser's pa
+ ge before travelling.
+URL:https://e-voice.org.uk/mtahs/talks/
+GEO:51.54762;-0.58737
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-29aaa4868a5a@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270215T140000
+DTEND;TZID=Europe/London:20270215T153000
+SUMMARY:John Porter and Newbury Racecourse (Gareth Martin)
+LOCATION:St John's Parish Room\, St John's Church\, St John's Road\, Newbur
+ y RG14 7PY\, St John's Parish Room\, St John's Church\, St John's Road\, N
+ ewbury RG14 7PY\, Newbury\, RG14 7PY
+DESCRIPTION:Aldermaston History Group\nJohn Porter was famous in his day as
+  a racehorse trainer based in Kingsclere\, but his most lasting legacy to 
+ Newbury is the racecourse he founded in 1905. Gareth Martin will tell the 
+ story of the man and his racecourse. Non-members pay a small charge to att
+ end speaker meetings. For more…\nCheck details on the organiser's page b
+ efore travelling.
+URL:https://westberkshireheritageforum.org.uk/events/2027/02/john-porter-an
+ d-newbury-racecourse/
+GEO:51.39503;-1.32479
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-a3270c1e8b64@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270215T140000
+DTEND;TZID=Europe/London:20270215T153000
+SUMMARY:John Porter & Newbury Racecourse (Gareth Martin)
+LOCATION:St John's Parish Room\, St John's Church\, St John’s Road\, Newb
+ ury RG14 7PY\, Newbury\, RG14 7PY
+DESCRIPTION:Newbury District Field Club\n2.00 pm\, 15th February 2027. Spea
+ ker: Gareth Martin. John Porter was famous in his day as a racehorse train
+ er based in Kingsclere\, but his most lasting legacy to Newbury is the rac
+ ecourse he founded in 1905. Gareth will tell the story of the man and his 
+ racecourse.The picture shows him in cartoon…\nCheck details on the organ
+ iser's page before travelling.
+URL:https://ndfc.org.uk/events/all/john-porter-newbury-raecourse/
+GEO:51.39503;-1.32479
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-3eaeee7d9959@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270215T143000
+DTEND;TZID=Europe/London:20270215T160000
+SUMMARY:Maps as Art (Nick Millea)
+LOCATION:Goring Village Hall\, Goring
+DESCRIPTION:Goring Gap Local History Society\nCheck details on the organise
+ r's page before travelling.
+URL:http://www.goringgaphistory.org.uk/talks-programme.html
+GEO:51.52263;-1.13647
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-c1bfc6c88ee0@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Reading’s Electricity Supply Industry (Jo Alexander-Jones)
+LOCATION:Online
+DESCRIPTION:History of Reading Society\nJo is a member of Berkshire Industr
+ ial Archaeology Group and on the committee of the History of Reading Socie
+ ty\nCheck details on the organiser's page before travelling.
+URL:https://historyofreadingsociety.org.uk/programme/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-dc4202064bdb@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270217T200000
+DTEND;TZID=Europe/London:20270217T213000
+SUMMARY:Unusual Pubs – Amazing Stories (Bob Barton)
+LOCATION:Hedgerley Memorial Hall\, Hedgerley
+DESCRIPTION:Hedgerley Historical Society\nBob Barton talks about his search
+  for unusual pubs across Britain\, including the White Horse in Hedgerley\
+ nCheck details on the organiser's page before travelling.
+URL:https://hedgerleyhistoricalsociety.org/programme/
+GEO:51.5727;-0.60398
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-9d26f2139eaf@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270219T200000
+DTEND;TZID=Europe/London:20270219T213000
+SUMMARY:Talk by Mike Cooper (subject to be announced)
+LOCATION:Rose Room\, Swallowfield Parish Hall\, Swallowfield
+DESCRIPTION:Swallowfield Local History Society\nCheck details on the organi
+ ser's page before travelling.
+URL:https://www.slhsoc.org.uk/currentprogramme
+GEO:51.37538;-0.96665
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-55639155ff58@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270220T143000
+DTEND;TZID=Europe/London:20270220T160000
+SUMMARY:BAS Lecture: TBA (Dr Peter Thompson)
+LOCATION:RISC\, London St\, Reading\, RG1 4PS\, Reading\, RG1 4PS
+DESCRIPTION:Berkshire Archaeology Society\nBAS lecture by Dr Peter Thompson
+ \; title to be announced\nCheck details on the organiser's page before tra
+ velling.
+URL:https://www.berksarch.co.uk/index.php/events-programme/
+GEO:51.4526;-0.96802
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-9b15d53cc9d0@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270222T193000
+DTEND;TZID=Europe/London:20270222T210000
+SUMMARY:Wantage Tanneries (Sem Seaborne)
+LOCATION:Main Hall\, Marcham Centre\, Barrow Close\, Marcham OX13 6TY\, Mar
+ cham\, OX13 6TY
+DESCRIPTION:Marcham Society\nCheck details on the organiser's page before t
+ ravelling.
+URL:https://www.marchamsociety.org.uk/programme.php
+GEO:51.66762;-1.33881
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-91239de3978f@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:Lady Craven’s Travels Through the Crimea to Constantinople in 178
+ 6
+LOCATION:West Berkshire Museum\, Newbury
+DESCRIPTION:West Berkshire Museum\nCheck details on the organiser's page be
+ fore travelling.
+URL:https://bookinglabimagerepo.s3.eu-west-1.amazonaws.com/westberkshire/Wh
+ ats-On_Autumn-Winter-2026.pdf
+GEO:51.40027;-1.32305
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-49f3ff6ccacc@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:Medieval architecture around Newbury
+LOCATION:West Berkshire Museum\, Newbury
+DESCRIPTION:West Berkshire Museum\nCheck details on the organiser's page be
+ fore travelling.
+URL:https://bookinglabimagerepo.s3.eu-west-1.amazonaws.com/westberkshire/Wh
+ ats-On_Autumn-Winter-2026.pdf
+GEO:51.40027;-1.32305
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-c98681c43b28@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270302T193000
+DTEND;TZID=Europe/London:20270302T210000
+SUMMARY:BAS Study Group
+LOCATION:Woosehill Community Centre\, Woosehill Court\, Emmview Close\, Wok
+ ingham\, RG41 3DA\, Wokingham\, RG41 3DA
+DESCRIPTION:Berkshire Archaeology Society\nCheck details on the organiser's
+  page before travelling.
+URL:https://www.berksarch.co.uk/index.php/events-programme/
+GEO:51.41497;-0.85365
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-0e6b22358274@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270303T143000
+DTEND;TZID=Europe/London:20270303T160000
+SUMMARY:BAS Study Group
+LOCATION:Woosehill Community Centre\, Woosehill Court\, Emmview Close\, Wok
+ ingham\, RG41 3DA\, Wokingham\, RG41 3DA
+DESCRIPTION:Berkshire Archaeology Society\nCheck details on the organiser's
+  page before travelling.
+URL:https://www.berksarch.co.uk/index.php/events-programme/
+GEO:51.41497;-0.85365
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-13c74d6316e9@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270304T123000
+DTEND;TZID=Europe/London:20270304T140000
+SUMMARY:Midweek Walk
+LOCATION:Marcham
+DESCRIPTION:Marcham Society\nCheck details on the organiser's page before t
+ ravelling.
+URL:https://www.marchamsociety.org.uk/programme.php
+GEO:51.66747;-1.34414
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d085b763b644@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270309T200000
+DTEND;TZID=Europe/London:20270309T213000
+SUMMARY:Annual General Meeting
+LOCATION:Old Pavilion\, Recreation Ground\, Wargrave\, Wargrave\, RG10 8BG
+DESCRIPTION:Wargrave Local History Society\nCheck details on the organiser'
+ s page before travelling.
+URL:https://www.wargravehistory.org.uk/meeting-programme-2026-2027
+GEO:51.50153;-0.8583
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-624ac26d6a25@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270310T120000
+DTEND;TZID=Europe/London:20270310T133000
+SUMMARY:BAS Pub Lunch
+LOCATION:The Wheelwright's Arms\, Davis Way\, Hurst\, Reading\, RG10 0TR\, 
+ Winnersh\, RG10 0TR
+DESCRIPTION:Berkshire Archaeology Society\nSociety pub lunch at The Wheelwr
+ ight's Arms\, Hurst. Notify Tim Lloyd by the Saturday before\nCheck detail
+ s on the organiser's page before travelling.
+URL:https://www.berksarch.co.uk/index.php/events-programme/
+GEO:51.43863;-0.87026
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-77da1d6a7c8d@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270312T193000
+DTEND;TZID=Europe/London:20270312T210000
+SUMMARY:Zulu battles of Isandhlwana & Rorkes Drift (Tony Birkett)
+LOCATION:The Hastings Room\, St Andrew's Church Centre\, Roger's Lane\, Sto
+ ke Poges\, SL2 4LN\, Stoke Poges\, SL2 4LN
+DESCRIPTION:Mid Thames Archaeological & Historical Society\nThe 1879 Zulu b
+ attles of Isandhlwana and Rorkes Drift\, put in context with reference to 
+ the films Zulu Dawn and Zulu\nCheck details on the organiser's page before
+  travelling.
+URL:https://e-voice.org.uk/mtahs/talks/
+GEO:51.54762;-0.58737
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-cd401db2a228@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270315T140000
+DTEND;TZID=Europe/London:20270315T153000
+SUMMARY:BBOWT (Local Wildlife) (Ailsa Claybourn)
+LOCATION:St John's Parish Room\, St John's Church\, St John’s Road\, Newb
+ ury RG14 7PY\, Newbury\, RG14 7PY
+DESCRIPTION:Newbury District Field Club\nSpeaker: Ailsa Claybourn\nCheck de
+ tails on the organiser's page before travelling.
+URL:https://ndfc.org.uk/events/all/bbowt-local-wildlife/
+GEO:51.39503;-1.32479
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-fcdeeeb9f855@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270315T143000
+DTEND;TZID=Europe/London:20270315T160000
+SUMMARY:The lady pilots of the Air Transport Auxiliary in WW2 (Aldon Fergus
+ on)
+LOCATION:Goring Village Hall\, Goring
+DESCRIPTION:Goring Gap Local History Society\nCheck details on the organise
+ r's page before travelling.
+URL:http://www.goringgaphistory.org.uk/talks-programme.html
+GEO:51.52263;-1.13647
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ec9e126137af@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:A Tour of the Archaeology displays
+LOCATION:West Berkshire Museum\, Newbury
+DESCRIPTION:West Berkshire Museum\nCheck details on the organiser's page be
+ fore travelling.
+URL:https://bookinglabimagerepo.s3.eu-west-1.amazonaws.com/westberkshire/Wh
+ ats-On_Autumn-Winter-2026.pdf
+GEO:51.40027;-1.32305
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-a7e313c857aa@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:Tudor architecture around Newbury
+LOCATION:West Berkshire Museum\, Newbury
+DESCRIPTION:West Berkshire Museum\nCheck details on the organiser's page be
+ fore travelling.
+URL:https://bookinglabimagerepo.s3.eu-west-1.amazonaws.com/westberkshire/Wh
+ ats-On_Autumn-Winter-2026.pdf
+GEO:51.40027;-1.32305
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-71dc1c268cb8@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270317T190000
+DTEND;TZID=Europe/London:20270317T203000
+SUMMARY:ANNUAL GENERAL MEETING followed by THE NORMANS IN READING (Mike Coo
+ per)
+LOCATION:Abbey Baptist Church\, Abbey Square\, Reading (rear of the Central
+  Library\, Kings Road)\, Reading
+DESCRIPTION:History of Reading Society\nMike is a former Reading librarian 
+ who has authored several books on Reading\nCheck details on the organiser'
+ s page before travelling.
+URL:https://historyofreadingsociety.org.uk/programme/
+GEO:51.4538;-0.97376
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-f45d9269d7da@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270318T200000
+DTEND;TZID=Europe/London:20270318T213000
+SUMMARY:Annual General Meeting
+LOCATION:Rose Room\, Swallowfield Parish Hall\, Swallowfield
+DESCRIPTION:Swallowfield Local History Society\nCheck details on the organi
+ ser's page before travelling.
+URL:https://www.slhsoc.org.uk/currentprogramme
+GEO:51.37538;-0.96665
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-c80afe6e3548@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270320T143000
+DTEND;TZID=Europe/London:20270320T160000
+SUMMARY:Saxon Princely Burials (Lorna (?))
+LOCATION:RISC\, London St\, Reading\, RG1 4PS\, Reading\, RG1 4PS
+DESCRIPTION:Berkshire Archaeology Society\nBAS lecture on Saxon princely bu
+ rials\; speaker given as Lorna (?)\nCheck details on the organiser's page 
+ before travelling.
+URL:https://www.berksarch.co.uk/index.php/events-programme/
+GEO:51.4526;-0.96802
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-626d4b53bf58@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270324T180000
+DTEND;TZID=Europe/London:20270324T193000
+SUMMARY:Executive Committee Meeting
+LOCATION:Pearson Hall\, Sonning
+DESCRIPTION:Sonning & Sonning Eye Society\nExecutive Committee meeting held
+  at 6pm in the Pearson Hall. All Society members are welcome to attend\nCh
+ eck details on the organiser's page before travelling.
+URL:https://www.sonning.org.uk/events.php?tab=3
+GEO:51.47369;-0.91133
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-7be33328fdc9@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270401T123000
+DTEND;TZID=Europe/London:20270401T140000
+SUMMARY:Midweek Walk
+LOCATION:Marcham
+DESCRIPTION:Marcham Society\nCheck details on the organiser's page before t
+ ravelling.
+URL:https://www.marchamsociety.org.uk/programme.php
+GEO:51.66747;-1.34414
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-6e78fbc0ceb8@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270409T193000
+DTEND;TZID=Europe/London:20270409T210000
+SUMMARY:Talk to be confirmed
+LOCATION:The Hastings Room\, St Andrew's Church Centre\, Roger's Lane\, Sto
+ ke Poges\, SL2 4LN\, Stoke Poges\, SL2 4LN
+DESCRIPTION:Mid Thames Archaeological & Historical Society\nSpeaker and tal
+ k details to be confirmed\nCheck details on the organiser's page before tr
+ avelling.
+URL:https://e-voice.org.uk/mtahs/talks/
+GEO:51.54762;-0.58737
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e0a66fa68296@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270413T194500
+DTEND;TZID=Europe/London:20270413T211500
+SUMMARY:Hall Farm: history and landscape (Richard Hoyle)
+LOCATION:School Green Centre\, Shinfield\, Shinfield
+DESCRIPTION:Shinfield & District Local History Society\nCheck details on th
+ e organiser's page before travelling.
+URL:http://www.shinfieldhistory.org.uk/
+GEO:51.40556;-0.94577
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-3a8e067ed263@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270414T120000
+DTEND;TZID=Europe/London:20270414T133000
+SUMMARY:BAS Pub Lunch
+LOCATION:The Wheelwright's Arms\, Davis Way\, Hurst\, Reading\, RG10 0TR\, 
+ Winnersh\, RG10 0TR
+DESCRIPTION:Berkshire Archaeology Society\nSociety pub lunch at The Wheelwr
+ ight's Arms\, Hurst (time TBC)\nCheck details on the organiser's page befo
+ re travelling.
+URL:https://www.berksarch.co.uk/index.php/events-programme/
+GEO:51.43863;-0.87026
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-f7b629b506f8@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:The Professor Brian Kemp Memorial lecture: Lost Tombs of Medieval L
+ ondon (Dr Christian Steer)
+LOCATION:St Laurence's Church\, Reading\, Reading
+DESCRIPTION:Friends of Reading Abbey\nSpring lecture at St Laurence's Churc
+ h on Lost Tombs of Medieval London. The afternoon start time is to be conf
+ irmed\nCheck details on the organiser's page before travelling.
+URL:http://www.readingabbey.org.uk/fora/past.html
+GEO:51.4538;-0.97376
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-52fe6fc79a36@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270417T143000
+DTEND;TZID=Europe/London:20270417T160000
+SUMMARY:Greys Court (Adrian Cox)
+LOCATION:RISC\, London St\, Reading\, RG1 4PS\, Reading\, RG1 4PS
+DESCRIPTION:Berkshire Archaeology Society\nBAS lecture on Greys Court by Ad
+ rian Cox\nCheck details on the organiser's page before travelling.
+URL:https://www.berksarch.co.uk/index.php/events-programme/
+GEO:51.4526;-0.96802
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-f9974627c3ae@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270419T143000
+DTEND;TZID=Europe/London:20270419T160000
+SUMMARY:Adventures in maps
+LOCATION:Goring Village Hall\, Goring
+DESCRIPTION:Goring Gap Local History Society\nCheck details on the organise
+ r's page before travelling.
+URL:http://www.goringgaphistory.org.uk/talks-programme.html
+GEO:51.52263;-1.13647
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-6e90d57d3bb9@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270419T150000
+DTEND;TZID=Europe/London:20270419T163000
+SUMMARY:Robbed and Ridiculed (Overshadowed Women in History) (Chris Curry)
+LOCATION:St John's Parish Room\, St John's Church\, St John’s Road\, Newb
+ ury RG14 7PY\, Newbury\, RG14 7PY
+DESCRIPTION:Newbury District Field Club\nSpeaker: Chris Curry\nCheck detail
+ s on the organiser's page before travelling.
+URL:https://ndfc.org.uk/events/all/robbed-and-ridiculed-overshadowed-women-
+ in-history/
+GEO:51.39503;-1.32479
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-7ac6d6bf8b43@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:17th-century architecture around Newbury
+LOCATION:West Berkshire Museum\, Newbury
+DESCRIPTION:West Berkshire Museum\nCheck details on the organiser's page be
+ fore travelling.
+URL:https://bookinglabimagerepo.s3.eu-west-1.amazonaws.com/westberkshire/Wh
+ ats-On_Autumn-Winter-2026.pdf
+GEO:51.40027;-1.32305
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d81f296b053b@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:Bits and Bobs: Unidentified and Misidentified Finds from West Berks
+ hire
+LOCATION:West Berkshire Museum\, Newbury
+DESCRIPTION:West Berkshire Museum\nCheck details on the organiser's page be
+ fore travelling.
+URL:https://bookinglabimagerepo.s3.eu-west-1.amazonaws.com/westberkshire/Wh
+ ats-On_Autumn-Winter-2026.pdf
+GEO:51.40027;-1.32305
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-0e3f7ff02534@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270421T190000
+DTEND;TZID=Europe/London:20270421T203000
+SUMMARY:Reading-düsseldorf Association (Mark Clements)
+LOCATION:Abbey Baptist Church\, Abbey Square\, Reading (rear of the Central
+  Library\, Kings Road)\, Reading
+DESCRIPTION:History of Reading Society\nMark is a member of the Reading-Dü
+ sseldorf Association as well as the History of Reading Society\nCheck deta
+ ils on the organiser's page before travelling.
+URL:https://historyofreadingsociety.org.uk/programme/
+GEO:51.4538;-0.97376
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-a32089c3696c@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270426T193000
+DTEND;TZID=Europe/London:20270426T210000
+SUMMARY:Whites of Appleton (Bell Hangers)
+LOCATION:Main Hall\, Marcham Centre\, Barrow Close\, Marcham OX13 6TY\, Mar
+ cham\, OX13 6TY
+DESCRIPTION:Marcham Society\nCheck details on the organiser's page before t
+ ravelling.
+URL:https://www.marchamsociety.org.uk/programme.php
+GEO:51.66762;-1.33881
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-994cc2bbd308@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:Field Trip to Hall Farm\, Arborfield
+LOCATION:Hall Farm\, Arborfield\, Shinfield
+DESCRIPTION:Shinfield & District Local History Society\nCheck details on th
+ e organiser's page before travelling.
+URL:http://www.shinfieldhistory.org.uk/
+GEO:51.40556;-0.94577
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-fd62b92196c6@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270514T193000
+DTEND;TZID=Europe/London:20270514T210000
+SUMMARY:John Herschel (Richard Emerson)
+LOCATION:The Hastings Room\, St Andrew's Church Centre\, Roger's Lane\, Sto
+ ke Poges\, SL2 4LN\, Stoke Poges\, SL2 4LN
+DESCRIPTION:Mid Thames Archaeological & Historical Society\nRichard Emerson
+  on John Herschel\, son of William and Caroline Herschel\, and his notewor
+ thy achievements\nCheck details on the organiser's page before travelling.
+URL:https://e-voice.org.uk/mtahs/talks/
+GEO:51.54762;-0.58737
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-aff2e51c0754@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270517T143000
+DTEND;TZID=Europe/London:20270517T160000
+SUMMARY:A headache and a heartache: The Indian Army at partition (Mike Tick
+ ner)
+LOCATION:Goring Village Hall\, Goring
+DESCRIPTION:Goring Gap Local History Society\nCheck details on the organise
+ r's page before travelling.
+URL:http://www.goringgaphistory.org.uk/talks-programme.html
+GEO:51.52263;-1.13647
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d3799b58efe9@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270519T190000
+DTEND;TZID=Europe/London:20270519T203000
+SUMMARY:The History of Reading Dispensary Trust (Malcolm Summers)
+LOCATION:Abbey Baptist Church\, Abbey Square\, Reading (rear of the Central
+  Library\, Kings Road)\, Reading
+DESCRIPTION:History of Reading Society\nMalcolm is a local historian and au
+ thor of several books on aspects of Reading\nCheck details on the organise
+ r's page before travelling.
+URL:https://historyofreadingsociety.org.uk/programme/
+GEO:51.4538;-0.97376
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-b80cacdbf50b@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270524T193000
+DTEND;TZID=Europe/London:20270524T210000
+SUMMARY:Members Evening
+LOCATION:Main Hall\, Marcham Centre\, Barrow Close\, Marcham OX13 6TY\, Mar
+ cham\, OX13 6TY
+DESCRIPTION:Marcham Society\nSeveral short talks in the Main Hall\nCheck de
+ tails on the organiser's page before travelling.
+URL:https://www.marchamsociety.org.uk/programme.php
+GEO:51.66762;-1.33881
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-faf324cda901@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270611T193000
+DTEND;TZID=Europe/London:20270611T210000
+SUMMARY:AGM 2027 followed by: Talk to be confirmed
+LOCATION:The Hastings Room\, St Andrew's Church Centre\, Roger's Lane\, Sto
+ ke Poges\, SL2 4LN\, Stoke Poges\, SL2 4LN
+DESCRIPTION:Mid Thames Archaeological & Historical Society\nAGM for 2027\, 
+ followed by a talk to be confirmed\nCheck details on the organiser's page 
+ before travelling.
+URL:https://e-voice.org.uk/mtahs/talks/
+GEO:51.54762;-0.58737
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-636c8126cb4f@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:Visit – Reading Hydro (Neil Bonner)
+LOCATION:Reading
+DESCRIPTION:History of Reading Society\nNeil Bonner will give a tour of the
+  hydro and explain its inception and ongoing operation\nCheck details on t
+ he organiser's page before travelling.
+URL:https://historyofreadingsociety.org.uk/programme/
+GEO:51.4538;-0.97376
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-aee2c9ce9e58@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270623T180000
+DTEND;TZID=Europe/London:20270623T193000
+SUMMARY:Executive Committee Meeting
+LOCATION:Pearson Hall\, Sonning
+DESCRIPTION:Sonning & Sonning Eye Society\nExecutive Committee meeting held
+  at 6pm in the Pearson Hall. All Society members are welcome to attend\nCh
+ eck details on the organiser's page before travelling.
+URL:https://www.sonning.org.uk/events.php?tab=3
+GEO:51.47369;-0.91133
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-99d65446cf19@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270722
+SUMMARY:Visit – ST Michael’s\, Tilehurst (Clare Hunter)
+LOCATION:Reading
+DESCRIPTION:History of Reading Society\nClare Hunter will tell the history 
+ of the church and its parish\nCheck details on the organiser's page before
+  travelling.
+URL:https://historyofreadingsociety.org.uk/programme/
+GEO:51.4538;-0.97376
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e09a1e301150@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271123
+SUMMARY:Oxfordshire on Canvas (Poster Brize Norton)
+LOCATION:Brookside\, East Hanney\, OX12 0JL
+DESCRIPTION:Hanney History Group\nCheck details on the organiser's page bef
+ ore travelling.
+URL:http://hanneyhistory.org.uk/activities/next-meeting/
+GEO:51.63305;-1.40348
+END:VEVENT
+END:VCALENDAR

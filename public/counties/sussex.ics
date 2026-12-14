@@ -1,0 +1,1363 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UK history events//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:History talks and events: Sussex
+X-WR-TIMEZONE:Europe/London
+BEGIN:VTIMEZONE
+TZID:Europe/London
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0000
+TZOFFSETTO:+0100
+TZNAME:BST
+DTSTART:19700329T010000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0000
+TZNAME:GMT
+DTSTART:19701025T020000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ev-31378d896100@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261017T090000
+DTEND;TZID=Europe/London:20261017T103000
+SUMMARY:ChichestHER: Their Story\, Our Inspiration
+LOCATION:Novium Museum\, Tower Street\, Chichester\, England\, PO19 1QH\, U
+ K\, Chichester\, PO19 1QH
+DESCRIPTION:Chichester Women's History Group\nCheck details on the organise
+ r's page before travelling.
+URL:https://www.chichesterwomenshistorygroup.org/talks-and-events/chichesth
+ er-novium-museum?format=ical
+GEO:50.8373;-0.78152
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-faa10238a1fc@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20270201
+SUMMARY:Shoreham Fort - Past\, Present and Future - A hidden gem in Sussex
+LOCATION:Rustington Museum\, Samuel Wickens Centre\, Broadmark Parade\, Car
+  Park\,\, Rustington\, West Sussex\, BN16 2NW\, United Kingdom\, Rustingto
+ n\, BN16 2NW
+DESCRIPTION:Rustington Heritage Association\nFriends of Shoreham Fort join 
+ us putting on their exhibition about the history and future of Shoreham Fo
+ rt a short hop along the south coast. To find out more about Shoreham Fort
+ \, please visit their website here\nCheck details on the organiser's page 
+ before travelling.
+URL:https://www.rustingtonmuseum.org/exhibition/shoreham-fort-past-present-
+ and-future-a-hidden-gem-in-sussex-2/
+GEO:50.80942;-0.50504
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-23bb532bb223@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Share on Facebook (Opens in new window)
+LOCATION:Lewes
+DESCRIPTION:Lewes History Group\nCheck details on the organiser's page befo
+ re travelling.
+URL:https://leweshistory.org.uk/meetings/
+GEO:50.87314;0.0104
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-aa6fbb2f2938@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261214T190000
+DTEND;TZID=Europe/London:20261214T203000
+SUMMARY:George Crawley and Crowhurst Place\; The work of an architect\, art
+ ist or archaeologist? (Chris Reynolds)
+LOCATION:Online
+DESCRIPTION:Wealden Buildings Study Group\nA talk on the history and contex
+ t of the Grade I listed Crowhurst Place in Surrey\, and the early 20th-cen
+ tury alterations made by Crawley\nCheck details on the organiser's page be
+ fore travelling.
+URL:https://wealdenbuildings.org.uk/events/meetings-and-workshops
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d3023d5f1392@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261214T190000
+DTEND;TZID=Europe/London:20261214T203000
+SUMMARY:Late C16th and C17th Decorative Wall Painting (Andrea Kirkham)
+LOCATION:Online
+DESCRIPTION:Wealden Buildings Study Group\nA talk on recent investigations 
+ in three buildings in Sussex and Kent\, by a professional wall painting co
+ nservator\nCheck details on the organiser's page before travelling.
+URL:https://wealdenbuildings.org.uk/events/meetings-and-workshops
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-8af2b00c4544@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261214T193000
+DTEND;TZID=Europe/London:20261214T210000
+SUMMARY:Invited presentations scheduled for January – December 2026
+LOCATION:Lewes
+DESCRIPTION:Lewes History Group\nCheck details on the organiser's page befo
+ re travelling.
+URL:https://leweshistory.org.uk/meetings/
+GEO:50.87314;0.0104
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-9c012433dab4@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:International Merthyr Tydfil: Iron\, Royalty and the Mabinogion (Ge
+ neral Interest)
+LOCATION:Friends Meeting House\, Priory Road\, Chichester PO19\, Chichester
+ \, PO19 1NX
+DESCRIPTION:Historical Association – Chichester Branch\nCheck details on 
+ the organiser's page before travelling.
+URL:https://www.history.org.uk/events/calendar
+GEO:50.83796;-0.77538
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-413d3533232a@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261216T190000
+DTEND;TZID=Europe/London:20261216T203000
+SUMMARY:Historic Portslade: More than you'd expect (John Shepherd)
+LOCATION:The Hove Club\, 28 Fourth Avenue\, Hove\, BN3 2PJ
+DESCRIPTION:Regency Society\nA virtual tour of Portslade's conservation are
+ a and its 28 listed buildings\, from 1066 onwards\, including its resident
+ s and history. Speaker is a project worker at Fresh Start Portslade
+URL:https://regencysociety.org/events/event/historic-portslade-more-than-yo
+ ud-expect
+GEO:50.82678;-0.17188
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-f8703f3bd9c4@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261216T200000
+DTEND;TZID=Europe/London:20261216T213000
+SUMMARY:Show and Tell
+LOCATION:Lewes Town Hall\, High Street\, Lewes\, Lewes\, BN7 2QS
+DESCRIPTION:Sussex Military History Society\nThe second of the year. As men
+ tioned before\, please bring in any military artefacts if you have them an
+ d talk for a few minutes about them\, and pass them around if you wish to 
+ do so. If you do not have such items\, do still come along and enjoy the e
+ vening. The laptop and projector […]\nCheck details on the organiser's p
+ age before travelling.
+URL:https://sussexmilitary.com/event/show-and-tell-2/
+GEO:50.87354;0.01039
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-7aee81dfbaa0@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261217T193000
+DTEND;TZID=Europe/London:20261217T210000
+SUMMARY:Christmas meeting
+LOCATION:Wynne Room\, Battle Memorial Hall\, Battle
+DESCRIPTION:Battle and District Historical Society\nA social event with a c
+ hance to meet other members and chat over refreshments\nCheck details on t
+ he organiser's page before travelling.
+URL:https://battlehistorysociety.com/Documents/Newsletter 2611.pdf
+GEO:50.91846;0.48229
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ce1a30d165d4@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261218T190000
+DTEND;TZID=Europe/London:20261218T203000
+SUMMARY:Annual Christmas Supper (Normandy Dining)
+LOCATION:Steyning
+DESCRIPTION:Steyning Society\nAnnual Christmas supper held jointly with the
+  Museum\, catered by Normandy Catering. Further information to be provided
+  later in the autumn\nCheck details on the organiser's page before travell
+ ing.
+URL:https://steyningsociety.org.uk/events/
+GEO:50.88886;-0.32978
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-dece0e527b80@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270107T190000
+DTEND;TZID=Europe/London:20270107T203000
+SUMMARY:Resorting To The Coast- Aspects Of Holiday History (Dr Geoffrey Mea
+ d)
+LOCATION:Uckfield\, Bridge Cottage\, High St\, Uckfield TN22 1AZ\, UK\, Uck
+ field\, TN22 1AZ
+DESCRIPTION:Uckfield and District Preservation Society\nCheck details on th
+ e organiser's page before travelling.
+URL:https://www.uckfieldheritage.co.uk/event-details/resorting-to-the-coast
+ -aspects-of-holiday-history
+GEO:50.96887;0.09563
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-419fe7e42f44@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Orkney Rock Art (Antonia Thomas)
+LOCATION:Online
+DESCRIPTION:Brighton & Hove Archaeological Society\nOnline lecture by Anton
+ ia Thomas\nCheck details on the organiser's page before travelling.
+URL:https://www.brightonarch.org.uk/4.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-daef84cea0c6@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270108T200000
+DTEND;TZID=Europe/London:20270108T213000
+SUMMARY:Silly Sussex - County tales & legends (John Lawrenson)
+LOCATION:Cyprus Hall\, Cyprus Road\, Burgess Hill\, Burgess Hill
+DESCRIPTION:Burgess Hill Heritage and History Association\nJohn Lawrenson w
+ ill explain how tall tales and urban legends of Sussex reveal a sense of h
+ umour\nCheck details on the organiser's page before travelling.
+URL:https://burgesshillheritagehistory.org.uk/index.php/talks-and-events/
+GEO:50.95661;-0.13367
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-a1fe9038236c@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270111T193000
+DTEND;TZID=Europe/London:20270111T210000
+SUMMARY:The Story of English Freedom (Andy Thomas)
+LOCATION:The Salvation Army\, Canada Grove\, Bognor Regis
+DESCRIPTION:Bognor Regis Local History Society\nTalk on The Story of Englis
+ h Freedom by Andy Thomas. Talks are free to BRLHS Members or £3 for visit
+ ors\nCheck details on the organiser's page before travelling.
+URL:https://bognormuseum.org/diary.html
+GEO:50.7844;-0.67069
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-6931cb9cfc5c@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Farmers on the Move - Migration from the West Country to Sussex (Ma
+ thew Homewood)
+LOCATION:Ashurst Wood
+DESCRIPTION:Ashurst Wood Historians\nCheck details on the organiser's page 
+ before travelling.
+URL:https://awhistorians.wordpress.com/wp-content/uploads/2026/08/programme
+ 2026-27-copy.pdf
+GEO:51.1108;0.02627
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-bed01a8a6bfc@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:The Climping Funeral Urn and Early Roman Settlement on the Sussex C
+ oastal Plain between Aldingbourne and Ferring (Keith Bolton)
+LOCATION:Worthing
+DESCRIPTION:Worthing Archaeological Society\nA look at a cremation urn foun
+ d at Atherington beach and the early Roman settlement either side of the R
+ iver Arun\nCheck details on the organiser's page before travelling.
+URL:https://worthingarchaeological.org/events/
+GEO:50.81426;-0.37122
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-3c300a36554d@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Tour of the whole island of Great Britain (Dr Geoffrey Mead)
+LOCATION:Lewes
+DESCRIPTION:Lewes Archaeological Group\nCheck details on the organiser's pa
+ ge before travelling.
+URL:http://www.bryancreer.com/lag/LAGprogramme.php
+GEO:50.87314;0.0104
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-10d55a46b4e5@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270115T193000
+DTEND;TZID=Europe/London:20270115T210000
+SUMMARY:Auntie's Bloomers (Nigel Hartley)
+LOCATION:Steyning Centre\, Steyning
+DESCRIPTION:Steyning Society\nBehind the scenes at the BBC - a sort of hist
+ ory of broadcasting from one who was there for part of it\nCheck details o
+ n the organiser's page before travelling.
+URL:https://steyningsociety.org.uk/wp-content/uploads/2026/05/Programme-26.
+ 27-as-published.pdf
+GEO:50.88886;-0.32978
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-b94b87a4bb26@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:The working coast (Dr Geoffrey Mead)
+LOCATION:Brighton
+DESCRIPTION:Brighton & Hove Archaeological Society\nLocal History Forum tal
+ k\nCheck details on the organiser's page before travelling.
+URL:https://www.brightonarch.org.uk/4.htm
+GEO:50.82237;-0.13768
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-f67fe57aaa1b@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Open Meeting
+LOCATION:Westbourne
+DESCRIPTION:Westbourne Local History Group\nCheck details on the organiser'
+ s page before travelling.
+URL:https://www.westbourne-history.org.uk/news/
+GEO:50.86178;-0.9255
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-49e75711d18c@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Some Westbourne Bankrupts
+LOCATION:Westbourne
+DESCRIPTION:Westbourne Local History Group\nCheck details on the organiser'
+ s page before travelling.
+URL:https://www.westbourne-history.org.uk/news/
+GEO:50.86178;-0.9255
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-6af610ea67be@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270119T134500
+DTEND;TZID=Europe/London:20270119T151500
+SUMMARY:Charlotte Turner Smith (1749-1806): a Sussex poet and novelist
+LOCATION:Assembly Rooms (The Council House)\, 80 North Street\, Chichester\
+ , PO19 1LQ\, UK\, Chichester\, PO19 1LQ
+DESCRIPTION:Chichester Women's History Group\nCheck details on the organise
+ r's page before travelling.
+URL:https://www.chichesterwomenshistorygroup.org/talks-and-events/women-and
+ -evacuation-gsrbx?format=ical
+GEO:50.83719;-0.77861
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-4d15ff32ef28@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270120T140000
+DTEND;TZID=Europe/London:20270120T153000
+SUMMARY:TALK- Jane Austen and the Worthing Connection
+LOCATION:Samuel Wickens Centre\, Rustington Museum\, Broadmark Parade\, Rus
+ tington\, West Sussex\, BN16 2NW\, United Kingdom\, Rustington\, BN16 2NW
+DESCRIPTION:Rustington Heritage Association\nCheck details on the organiser
+ 's page before travelling.
+URL:https://www.rustingtonmuseum.org/exhibition/jane-austen-and-the-worthin
+ g-connection/
+GEO:50.80942;-0.50504
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ca9f5100ece7@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270120T190000
+DTEND;TZID=Europe/London:20270120T203000
+SUMMARY:Conventions and innovations: Photography in Brighton in the 19th ce
+ ntury (Dr Frank Gray)
+LOCATION:Online
+DESCRIPTION:Regency Society\nA talk by Frank Gray introducing photography i
+ n Brighton in the 19th century\, with examples of work by Constable\, Henn
+ ah & Kent\, Mason\, Mayall\, Merrick and Harry Pointer
+URL:https://regencysociety.org/events/event/conventions-and-innovations-pho
+ tography-in-brighton-in-the-19th-century
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d5fbce24733d@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270120T194500
+DTEND;TZID=Europe/London:20270120T211500
+SUMMARY:Surprise us again Antony! (Antony Smith)
+LOCATION:Sharpthorne Church Hall\, Station Road\, RH19 4NY\, West Hoathly\,
+  RH19 4NY
+DESCRIPTION:West Hoathly Local History Group\nCheck details on the organise
+ r's page before travelling.
+URL:https://whhistory.org.uk/events.php
+GEO:51.07625;-0.04194
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-09b2ad509666@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270120T200000
+DTEND;TZID=Europe/London:20270120T213000
+SUMMARY:Britain’s Cold War ROTOR air defence radar systems – and RAF Wa
+ rtling (John Smiles)
+LOCATION:Lewes Town Hall\, High Street\, Lewes\, Lewes\, BN7 2QS
+DESCRIPTION:Sussex Military History Society\nJohn has led the volunteer gro
+ up which cares for the remains of RAF Wartling near Pevensey for the past 
+ 23 years since he first organised the effort to pump out around 25 million
+  litres of water. He has been the site’s guardian for approximately twic
+ e as long as the RAF operated the site! John is…\nCheck details on the o
+ rganiser's page before travelling.
+URL:https://sussexmilitary.com/event/britains-cold-war-rotor-air-defence-ra
+ dar-systems-and-raf-wartling-by-john-smiles/
+GEO:50.87354;0.01039
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-24258b2b96a2@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:The Norman Conquest’s Importance to English Law (Tom McAuliffe)
+LOCATION:Battle
+DESCRIPTION:Battle and District Historical Society\nTalk by Tom McAuliffe\,
+  postdoctoral member of the History Faculty at the University of Oxford\nC
+ heck details on the organiser's page before travelling.
+URL:https://battlehistorysociety.com/Programme/
+GEO:50.91846;0.48229
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-982d7c241e3c@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270122T100000
+DTEND;TZID=Europe/London:20270122T113000
+SUMMARY:With very best wishes from our committee (Jean Wright)
+LOCATION:Shipley
+DESCRIPTION:Shipley History Society\nCheck details on the organiser's page 
+ before travelling.
+URL:https://shipleyhistory.wordpress.com/category/forthcoming-talks/
+GEO:50.98535;-0.37077
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-4b7c8d09cf5e@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270122T193000
+DTEND;TZID=Europe/London:20270122T210000
+SUMMARY:Roman Settlement at Hassocks (Chris Butler)
+LOCATION:St Saviour's Church\, Spencer Road\, Eastbourne BN21 4UT\, Meads\,
+  BN21 4UT
+DESCRIPTION:Eastbourne Natural History and Archaeological Society\nCheck de
+ tails on the organiser's page before travelling.
+URL:https://www.eastbournearchaeology.com/programme/friday-22nd-january-202
+ 7-chris-butler-roman-settlement-at-hassocks
+GEO:50.7664;0.28089
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e5f0f071350b@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270123T140000
+DTEND;TZID=Europe/London:20270123T153000
+SUMMARY:Harold Frankland\, My Fascinating Neighbour
+LOCATION:West Blatchington Windmill\, Hove BN3 7LF\, Hove\, BN3 7LF
+DESCRIPTION:Sussex Industrial Archaeology Society\nA talk about Harold Will
+ iam Frankland\, a Lower Willingdon craftsman whose house and tools were re
+ scued and photographed by the speaker\nCheck details on the organiser's pa
+ ge before travelling.
+URL:https://www.sussexias.co.uk/programme/
+GEO:50.84555;-0.18536
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ae7219b660bc@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270127T200000
+DTEND;TZID=Europe/London:20270127T213000
+SUMMARY:Sussex Village Names & their Meanings (Simon Mansfield)
+LOCATION:Scout and Guide Hall\, Mayfield\, Mayfield
+DESCRIPTION:Mayfield Local History Society\nLearn more about Toponymy - the
+  study of place names (toponyms)\, their origins\, meanings\, use\, and ty
+ pology\nCheck details on the organiser's page before travelling.
+URL:http://www.mayfieldlhs.org.uk/MLHS_events.html
+GEO:51.02017;0.259
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-996bfbab0406@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270130T100000
+DTEND;TZID=Europe/London:20270130T113000
+SUMMARY:Georgian and Regency Brighton from 1740 to 1840—from declining to
+ wn to leading resort
+LOCATION:Brighton Friends Meeeting House\, Ship Street\, Brighton\, BN1 1AF
+ \, Brighton\, BN1 1AF
+DESCRIPTION:Regency Society\nA study day exploring how Brighton grew from a
+  declining old town into a fashionable resort in the Georgian and Regency 
+ period\, with talks by several speakers. Costs £25.00 including coffee/te
+ a
+URL:https://regencysociety.org/events/event/georgian-and-regency-brighton-f
+ rom-1740-to-1840-from-declining-town-to-leading-resort
+GEO:50.82248;-0.14143
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-0e3fd96636a9@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270130T193000
+DTEND;TZID=Europe/London:20270130T210000
+SUMMARY:Tom Cole at Bridge Cottage
+LOCATION:Uckfield\, TN22 1AZ
+DESCRIPTION:Uckfield and District Preservation Society\nCheck details on th
+ e organiser's page before travelling.
+URL:https://www.uckfieldheritage.co.uk/
+GEO:50.96887;0.09563
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-6f526df3de0b@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270204T190000
+DTEND;TZID=Europe/London:20270204T203000
+SUMMARY:Polgate Windmill (Multiple Dates)
+LOCATION:Uckfield\, Bridge Cottage\, High St\, Uckfield TN22 1AZ\, UK\, Uck
+ field\, TN22 1AZ
+DESCRIPTION:Uckfield and District Preservation Society\nCheck details on th
+ e organiser's page before travelling.
+URL:https://www.uckfieldheritage.co.uk/event-details/polgate-windmill
+GEO:50.96887;0.09563
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-66e09c7bafec@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270208T193000
+DTEND;TZID=Europe/London:20270208T210000
+SUMMARY:Witches\, Warlocks and Wellingtons: the ritual protection of the ho
+ me (Janet Pennington)
+LOCATION:The Salvation Army\, Canada Grove\, Bognor Regis
+DESCRIPTION:Bognor Regis Local History Society\nTalk by Janet Pennington. T
+ alks are free to BRLHS Members or £3 for visitors\nCheck details on the o
+ rganiser's page before travelling.
+URL:https://bognormuseum.org/diary.html
+GEO:50.7844;-0.67069
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-284bdf97d8e6@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Farmers on the Move - Migration from the West Country to Sussex (Ma
+ thew Homewood)
+LOCATION:Ashurst Wood
+DESCRIPTION:Ashurst Wood Historians\nCheck details on the organiser's page 
+ before travelling.
+URL:https://awhistorians.wordpress.com/wp-content/uploads/2026/08/programme
+ 2026-27-copy.pdf
+GEO:51.1108;0.02627
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-6001887cfbee@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:The John Pull Memorial Lecture: The Archaeology of the Arun Valley 
+ from Burpham to Pulborough (James Sainsbury)
+LOCATION:Worthing
+DESCRIPTION:Worthing Archaeological Society\nThe archaeology of the Arun va
+ lley across all periods\, from Palaeolithic to Anglo-Saxon\, focusing on h
+ istoric finds and recent metal-detecting discoveries\nCheck details on the
+  organiser's page before travelling.
+URL:https://worthingarchaeological.org/events/
+GEO:50.81426;-0.37122
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-9702d79b147f@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:The Spitalfields Charnel House (Jane Sidell)
+LOCATION:Online
+DESCRIPTION:Brighton & Hove Archaeological Society\nOnline lecture by Jane 
+ Sidell\nCheck details on the organiser's page before travelling.
+URL:https://www.brightonarch.org.uk/4.htm
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e8a5ea89ca38@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270212T200000
+DTEND;TZID=Europe/London:20270212T213000
+SUMMARY:The Romans in Burgess Hill & Mid Sussex (David Rudling)
+LOCATION:Cyprus Hall\, Cyprus Road\, Burgess Hill\, Burgess Hill
+DESCRIPTION:Burgess Hill Heritage and History Association\nDavid Rudling wi
+ ll speak on Roman Settlements and land use in Burgess Hill/Mid Sussex\, lo
+ oking at roads and key sites such as Roman Villas at Clayton & Hurstpierpo
+ int\nCheck details on the organiser's page before travelling.
+URL:https://burgesshillheritagehistory.org.uk/index.php/talks-and-events/
+GEO:50.95661;-0.13367
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-7d2f97e0892a@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Pam\, explaining some of the history of the Forest
+LOCATION:Ashurst Wood
+DESCRIPTION:Ashurst Wood Historians\nCheck details on the organiser's page 
+ before travelling.
+URL:https://awhistorians.wordpress.com/recent-events/
+GEO:51.1108;0.02627
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ce159a899784@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270216T193000
+DTEND;TZID=Europe/London:20270216T210000
+SUMMARY:Winter Talk (Zoom) (Tanya Szendeffy)
+LOCATION:Online
+DESCRIPTION:Friends of Lewes\nCheck details on the organiser's page before 
+ travelling.
+URL:https://friends-of-lewes.org.uk/diary/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-7bb0646b3574@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Wednesday 17th (Goo Coomber)
+LOCATION:West Hoathly
+DESCRIPTION:West Hoathly Local History Group\nCheck details on the organise
+ r's page before travelling.
+URL:https://whhistory.org.uk/events.php
+GEO:51.07661;-0.0556
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-b74f14589659@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270217T140000
+DTEND;TZID=Europe/London:20270217T153000
+SUMMARY:TALK- The Bayeux Tapestry
+LOCATION:Samuel Wickens Centre\, Rustington Museum\, Broadmark Parade\, Rus
+ tington\, West Sussex\, BN16 2NW\, United Kingdom\, Rustington\, BN16 2NW
+DESCRIPTION:Rustington Heritage Association\nBayeux Tapestry is a medieval 
+ embroidery depicting the Norman Conquest of England in 1066. It is remarka
+ ble both as a work of art and important as a source for 11th-century histo
+ ry. The tapestry is a band of linen 231 feet (70 metres) long\, on which a
+ re embroidered\, in worsteds of eight colours\,…\nCheck details on the o
+ rganiser's page before travelling.
+URL:https://www.rustingtonmuseum.org/exhibition/talk-the-bayeux-tapestry/
+GEO:50.80942;-0.50504
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-9e3a3b634554@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270217T200000
+DTEND;TZID=Europe/London:20270217T213000
+SUMMARY:The Battle of Dorking – Nick Cook (George Tomkyns Chesney)
+LOCATION:Lewes Town Hall\, High Street\, Lewes\, Lewes\, BN7 2QS
+DESCRIPTION:Sussex Military History Society\nThe Battle of Dorking (1871) b
+ y George Tomkyns Chesney is one of the most influential works of early inv
+ asion literature—a vivid and unsettling fictional account of Britain’s
+  sudden defeat by a technologically advanced European power. Written in th
+ e aftermath of the Franco-Prussian War\, it…\nCheck details on the organ
+ iser's page before travelling.
+URL:https://sussexmilitary.com/event/the-battle-of-dorking-nick-cook/
+GEO:50.87354;0.01039
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-412b4c6db1bc@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270219T193000
+DTEND;TZID=Europe/London:20270219T210000
+SUMMARY:The Archaeology of Bodiam Castle (Dr Nathalie Cohen)
+LOCATION:Lecture Room\, Lewes Town Hall\, Fisher Street\, Lewes\, Lewes
+DESCRIPTION:Lewes Archaeological Group\nNathalie will share the latest resu
+ lts of recent archaeological investigations at Bodiam Castle\, Robertsbrid
+ ge\, East Sussex\, including magnetometry and ground penetrating radar sur
+ veys\nCheck details on the organiser's page before travelling.
+URL:http://www.bryancreer.com/lag/LAGprogramme.php
+GEO:50.87314;0.0104
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-f63b0d868308@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Chris Littledale (Founder
+LOCATION:Brighton
+DESCRIPTION:Brighton & Hove Archaeological Society\nCheck details on the or
+ ganiser's page before travelling.
+URL:https://www.brightonarch.org.uk/4.htm
+GEO:50.82237;-0.13768
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-1f1235e94fc9@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Open Meeting (Recent Comments)
+LOCATION:Westbourne
+DESCRIPTION:Westbourne Local History Group\nCheck details on the organiser'
+ s page before travelling.
+URL:https://www.westbourne-history.org.uk/news/
+GEO:50.86178;-0.9255
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-19ad9eeb0a96@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270223T134500
+DTEND;TZID=Europe/London:20270223T151500
+SUMMARY:Women of Courage: Stories from RAF Tangmere
+LOCATION:Assembly Rooms (The Council House)\, 80 North Street\, Chichester\
+ , PO19 1LQ\, UK\, Chichester\, PO19 1LQ
+DESCRIPTION:Chichester Women's History Group\nCheck details on the organise
+ r's page before travelling.
+URL:https://www.chichesterwomenshistorygroup.org/talks-and-events/women-of-
+ courage-stories-part-two-talk?format=ical
+GEO:50.83719;-0.77861
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-c8a623fa70ed@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:Including murder\, poisonings\, prison escapes and much more! (Rich
+ ard Nabavi Hear)
+LOCATION:Mayfield
+DESCRIPTION:Mayfield Local History Society\nCheck details on the organiser'
+ s page before travelling.
+URL:http://www.mayfieldlhs.org.uk/MLHS_events.html
+GEO:51.02017;0.259
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-8e998e89d837@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270224T140000
+DTEND;TZID=Europe/London:20270224T153000
+SUMMARY:Frances Farrer Brown: The Greatest Treasure House in England (Petwo
+ rth House)
+LOCATION:Wesley Hall\, London Road Chapel (formerly known as London Road Me
+ thodist Church)\, Horsham
+DESCRIPTION:Friends of the Horsham Museum\nCheck details on the organiser's
+  page before travelling.
+URL:https://friendsofhorshammuseum.co.uk/friends-calendar-of-events-2024/
+GEO:51.0621;-0.3281
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-c0945324175a@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270226T193000
+DTEND;TZID=Europe/London:20270226T210000
+SUMMARY:The Stiances Archaeological Project (Simon Stevens)
+LOCATION:St Saviour's Church\, Spencer Road\, Eastbourne BN21 4UT\, Meads\,
+  BN21 4UT
+DESCRIPTION:Eastbourne Natural History and Archaeological Society\nThe Stia
+ nces Archaeological Project\, set up in 2010\, offers primary school child
+ ren from Newick an archaeological dig\; finds range from Mesolithic to med
+ ieval and post-medieval\nCheck details on the organiser's page before trav
+ elling.
+URL:https://www.eastbournearchaeology.com/programme/friday-26th-february-20
+ 27-simon-stevens-the-stiances-archaeological-project
+GEO:50.7664;0.28089
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-be546c537fa4@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270227T193000
+DTEND;TZID=Europe/London:20270227T210000
+SUMMARY:Emerald Hill at Bridge Cottage
+LOCATION:Uckfield\, TN22 1AZ
+DESCRIPTION:Uckfield and District Preservation Society\nCheck details on th
+ e organiser's page before travelling.
+URL:https://www.uckfieldheritage.co.uk/
+GEO:50.96887;0.09563
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-20bbe94c7ed5@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270304T190000
+DTEND;TZID=Europe/London:20270304T203000
+SUMMARY:Religion and Disposal of the Dead in Roman Sussex (David Rudling)
+LOCATION:Uckfield\, Bridge Cottage\, High St\, Uckfield TN22 1AZ\, UK\, Uck
+ field\, TN22 1AZ
+DESCRIPTION:Uckfield and District Preservation Society\nCheck details on th
+ e organiser's page before travelling.
+URL:https://www.uckfieldheritage.co.uk/event-details/religion-and-disposal-
+ of-the-dead-in-roman-sussex
+GEO:50.96887;0.09563
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-6f587b5f097f@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270308T193000
+DTEND;TZID=Europe/London:20270308T210000
+SUMMARY:Talk (topic to be announced)
+LOCATION:The Salvation Army\, Canada Grove\, Bognor Regis
+DESCRIPTION:Bognor Regis Local History Society\nTalk listed as TBC\, speake
+ r not yet announced\nCheck details on the organiser's page before travelli
+ ng.
+URL:https://bognormuseum.org/diary.html
+GEO:50.7844;-0.67069
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ad6f4b072887@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:A Tale of Two Cities: Pompeii and Herculaneum (Dr David Rudling FSA
+ )
+LOCATION:Worthing
+DESCRIPTION:Worthing Archaeological Society\nThe form\, functions and inhab
+ itants of Pompeii and Herculaneum before the AD 79 eruption of Vesuvius\nC
+ heck details on the organiser's page before travelling.
+URL:https://worthingarchaeological.org/events/
+GEO:50.81426;-0.37122
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-b572795ce1a5@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270309T193000
+DTEND;TZID=Europe/London:20270309T210000
+SUMMARY:Radio Warfare from Ashdown Forest' - an Illustrated talk by Rob Bri
+ ght
+LOCATION:St Dunstan's Hall\, Ashurst Wood
+DESCRIPTION:Ashurst Wood Historians\nAn illustrated talk by Rob Bright\nChe
+ ck details on the organiser's page before travelling.
+URL:https://awhistorians.wordpress.com/wp-content/uploads/2026/08/programme
+ 2026-27-copy.pdf
+GEO:51.1108;0.02627
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e9ef0ef37def@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:A good opportunity to review some of our records\, supplemented by 
+ an interesting talk by Robert Lewin on the history of local families
+LOCATION:Ashurst Wood
+DESCRIPTION:Ashurst Wood Historians\nCheck details on the organiser's page 
+ before travelling.
+URL:https://awhistorians.wordpress.com/recent-events/
+GEO:51.1108;0.02627
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-5b7236aa073c@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270312T200000
+DTEND;TZID=Europe/London:20270312T213000
+SUMMARY:A family story - The Ashdown Forest dispute (Helen Rimmer)
+LOCATION:Cyprus Hall\, Cyprus Road\, Burgess Hill\, Burgess Hill
+DESCRIPTION:Burgess Hill Heritage and History Association\nHelen Rimmer tal
+ ks on discovering John Buckman\, an ancestor\, and uses his experiences to
+  explore The Ashdown Forest dispute\nCheck details on the organiser's page
+  before travelling.
+URL:https://burgesshillheritagehistory.org.uk/index.php/talks-and-events/
+GEO:50.95661;-0.13367
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-1ee64a2078d7@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:Wednesday 17th (Katherine Ferry)
+LOCATION:West Hoathly
+DESCRIPTION:West Hoathly Local History Group\nCheck details on the organise
+ r's page before travelling.
+URL:https://whhistory.org.uk/events.php
+GEO:51.07661;-0.0556
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-db7c8ab8b346@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270317T140000
+DTEND;TZID=Europe/London:20270317T153000
+SUMMARY:TALK- Toys\, Games and Haunted Dolls: The Folklore of Our Early Yea
+ rs
+LOCATION:Samuel Wickens Centre\, Rustington Museum\, Broadmark Parade\, Rus
+ tington\, West Sussex\, BN16 2NW\, United Kingdom\, Rustington\, BN16 2NW
+DESCRIPTION:Rustington Heritage Association\nThis St Patrick’s Day\, join
+  folklorist and author\, Liza Frank as she discusses folklore from the nur
+ sery to the playground and further beyond to where the haunted dolls lurk
+ … Photograph of Ponyhenge\, a strange installation of children’s rocki
+ ng horses in Lincoln\, Massachusetts. Credit- Alexandra…\nCheck details 
+ on the organiser's page before travelling.
+URL:https://www.rustingtonmuseum.org/exhibition/talk-childhood-folklore/
+GEO:50.80942;-0.50504
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-2fe8256442bd@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Palmeira Mansions history and update (Jackie Marsh-Hobbs)
+LOCATION:Brighton
+DESCRIPTION:Brighton & Hove Archaeological Society\nLocal History Forum tal
+ k\nCheck details on the organiser's page before travelling.
+URL:https://www.brightonarch.org.uk/4.htm
+GEO:50.82237;-0.13768
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-da8596ec0f42@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270326T193000
+DTEND;TZID=Europe/London:20270326T210000
+SUMMARY:Recent Research at Bodiam Castle (Nathalie Cohen)
+LOCATION:St Saviour's Church\, Spencer Road\, Eastbourne BN21 4UT\, Meads\,
+  BN21 4UT
+DESCRIPTION:Eastbourne Natural History and Archaeological Society\nCheck de
+ tails on the organiser's page before travelling.
+URL:https://www.eastbournearchaeology.com/programme/friday-26th-march-natha
+ lie-cohen-recent-research-at-bodiam-castle
+GEO:50.7664;0.28089
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d3e8ede6b9c8@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270327T193000
+DTEND;TZID=Europe/London:20270327T210000
+SUMMARY:Jason McNiff at Bridge Cottage
+LOCATION:Uckfield\, TN22 1AZ
+DESCRIPTION:Uckfield and District Preservation Society\nCheck details on th
+ e organiser's page before travelling.
+URL:https://www.uckfieldheritage.co.uk/
+GEO:50.96887;0.09563
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-19c1d33b9510@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270331T200000
+DTEND;TZID=Europe/London:20270331T213000
+SUMMARY:Gun Founding in the Weald (Jeremy Hodgkinson)
+LOCATION:Scout and Guide Hall\, Mayfield\, Mayfield
+DESCRIPTION:Mayfield Local History Society\nFrom the late 15th century\, gu
+ n-founding became a speciality of some of the region’s furnaces. Hear ab
+ out the development\, technology and the personalities involved in a trade
+  in which the Weald was prominent until the 1760s\nCheck details on the or
+ ganiser's page before travelling.
+URL:http://www.mayfieldlhs.org.uk/MLHS_events.html
+GEO:51.02017;0.259
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-016aba42dbdc@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270406T190000
+DTEND;TZID=Europe/London:20270406T203000
+SUMMARY:A Supreme Eastbourne Architect (Peter Dulvey Stonham)
+LOCATION:Eastbourne
+DESCRIPTION:Eastbourne Local History Society\nCheck details on the organise
+ r's page before travelling.
+URL:https://eastbournehistory.org.uk/events
+GEO:50.76644;0.27813
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d8ea7132d357@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270409T200000
+DTEND;TZID=Europe/London:20270409T213000
+SUMMARY:St Wilfrid - North & South (Melvyn Walmsley)
+LOCATION:Cyprus Hall\, Cyprus Road\, Burgess Hill\, Burgess Hill
+DESCRIPTION:Burgess Hill Heritage and History Association\nUsing recent res
+ earch\, Melvyn Walmsley looks at the lasting influence of Wilfrid\, who br
+ ought Christianity to Sussex in the 680s\nCheck details on the organiser's
+  page before travelling.
+URL:https://burgesshillheritagehistory.org.uk/index.php/talks-and-events/
+GEO:50.95661;-0.13367
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-8158fa6b32f0@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:Radio Warfare from Ashdown Forest (Rob Bright)
+LOCATION:Ashurst Wood
+DESCRIPTION:Ashurst Wood Historians\nCheck details on the organiser's page 
+ before travelling.
+URL:https://awhistorians.wordpress.com/wp-content/uploads/2026/08/programme
+ 2026-27-copy.pdf
+GEO:51.1108;0.02627
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-4b34b02e9e60@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:Recording our Past: Recent finds from the Portable Antiquities Sche
+ me in Sussex (Jane Clarke & Stephanie Bonnici)
+LOCATION:Worthing
+DESCRIPTION:Worthing Archaeological Society\nRecent finds from the Portable
+  Antiquities Scheme in Sussex\nCheck details on the organiser's page befor
+ e travelling.
+URL:https://worthingarchaeological.org/events/
+GEO:50.81426;-0.37122
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-548b39b957b8@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270416T190000
+DTEND;TZID=Europe/London:20270416T203000
+SUMMARY:Flanders and the Somme – Then and Now (Ian Everest)
+LOCATION:Steyning Centre\, Steyning
+DESCRIPTION:Steyning Society\nAn illustrated talk reflecting some of the si
+ gnificant sites on the Western Front and what can be seen today on the 'ol
+ d front line'\nCheck details on the organiser's page before travelling.
+URL:https://steyningsociety.org.uk/wp-content/uploads/2026/05/Programme-26.
+ 27-as-published.pdf
+GEO:50.88886;-0.32978
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-342c0fa99a05@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270416T193000
+DTEND;TZID=Europe/London:20270416T210000
+SUMMARY:Uncovering the Archaeology of Prehistoric Pevensey (Dr Jon Baczkows
+ ki)
+LOCATION:Lecture Room\, Lewes Town Hall\, Fisher Street\, Lewes\, Lewes
+DESCRIPTION:Lewes Archaeological Group\nJon will present the findings from 
+ a large and important site in Westham\, Pevensey\, including notable Neoli
+ thic\, Roman and Saxon activity\nCheck details on the organiser's page bef
+ ore travelling.
+URL:http://www.bryancreer.com/lag/LAGprogramme.php
+GEO:50.87314;0.0104
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-3fa1ce8938de@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270421T140000
+DTEND;TZID=Europe/London:20270421T153000
+SUMMARY:TALK- A Sussex farm during the 1950s
+LOCATION:Samuel Wickens Centre\, Rustington Museum\, Broadmark Parade\, Rus
+ tington\, West Sussex\, BN16 2NW\, United Kingdom\, Rustington\, BN16 2NW
+DESCRIPTION:Rustington Heritage Association\nTo ‘make hay’ and ‘bring
+  in the harvest’ sound like idyllic past times\, but this talk shows jus
+ t how tough life was on a South Down farm during the 1950’s. The war was
+  over\, but the battle was still being fought to feed the nation\nCheck de
+ tails on the organiser's page before travelling.
+URL:https://www.rustingtonmuseum.org/exhibition/talk-a-sussex-farm-during-t
+ he-1950s/
+GEO:50.80942;-0.50504
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-05ec00aa1514@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270421T193000
+DTEND;TZID=Europe/London:20270421T210000
+SUMMARY:The Building Materials That Shaped the Town
+LOCATION:Lewes
+DESCRIPTION:Friends of Lewes\nCheck details on the organiser's page before 
+ travelling.
+URL:https://friends-of-lewes.org.uk/diary/
+GEO:50.87314;0.0104
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-4220d134e877@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270421T193000
+DTEND;TZID=Europe/London:20270421T210000
+SUMMARY:AGM & talk by Simon Machin: Dorothy L. Sayers
+LOCATION:Wesley Hall\, London Road Chapel (formerly known as London Road Me
+ thodist Church)\, Horsham
+DESCRIPTION:Friends of the Horsham Museum\nCheck details on the organiser's
+  page before travelling.
+URL:https://friendsofhorshammuseum.co.uk/friends-calendar-of-events-2024/
+GEO:51.0621;-0.3281
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-9be6861c588a@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270423T193000
+DTEND;TZID=Europe/London:20270423T210000
+SUMMARY:AGM. Speaker TBA
+LOCATION:St Saviour's Church\, Spencer Road\, Eastbourne BN21 4UT\, Meads\,
+  BN21 4UT
+DESCRIPTION:Eastbourne Natural History and Archaeological Society\nAnnual G
+ eneral Meeting\; speaker to be announced\nCheck details on the organiser's
+  page before travelling.
+URL:https://www.eastbournearchaeology.com/programme/friday-23rd-april-agm-s
+ peaker-tba
+GEO:50.7664;0.28089
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-0a50a8d9f77a@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270426T193000
+DTEND;TZID=Europe/London:20270426T210000
+SUMMARY:Notice of the 156th Annual General Meeting of the Eastbourne Natura
+ l History and Archaeological Society
+LOCATION:Meads\, BN21 4PA
+DESCRIPTION:Eastbourne Natural History and Archaeological Society\nCheck de
+ tails on the organiser's page before travelling.
+URL:https://www.eastbournearchaeology.com/
+GEO:50.76516;0.28274
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-b31c24fc1cc3@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:Radio Warfare from Ashdown Forest (Rob Bright)
+LOCATION:Ashurst Wood
+DESCRIPTION:Ashurst Wood Historians\nCheck details on the organiser's page 
+ before travelling.
+URL:https://awhistorians.wordpress.com/wp-content/uploads/2026/08/programme
+ 2026-27-copy.pdf
+GEO:51.1108;0.02627
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-66ffc2c205d4@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270514T200000
+DTEND;TZID=Europe/London:20270514T213000
+SUMMARY:The History of The British Empire at Newtimber Church (Prof. Alan L
+ ester)
+LOCATION:Cyprus Hall\, Cyprus Road\, Burgess Hill\, Burgess Hill
+DESCRIPTION:Burgess Hill Heritage and History Association\nProf. Alan Leste
+ r speaks on the church connection with slavery\, colonialism\, and WW1 at 
+ the Norman Church of St John the Evangelist\, Newtimber\nCheck details on 
+ the organiser's page before travelling.
+URL:https://burgesshillheritagehistory.org.uk/index.php/talks-and-events/
+GEO:50.95661;-0.13367
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-0192e768f9e0@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270519T140000
+DTEND;TZID=Europe/London:20270519T153000
+SUMMARY:TALK- 100 Years of the Menin Gate Memorial
+LOCATION:Samuel Wickens Centre\, Rustington Museum\, Broadmark Parade\, Rus
+ tington\, West Sussex\, BN16 2NW\, United Kingdom\, Rustington\, BN16 2NW
+DESCRIPTION:Rustington Heritage Association\nHe is not missing\, he is here
+ . In 2027 join us for a free talk about the Menin Gate Memorial July 2027 
+ is the centenary of the inauguration of the iconic CWGC Menin Gate Memoria
+ l\, the memorial to the missing in the Ypres Salient\nCheck details on the
+  organiser's page before travelling.
+URL:https://www.rustingtonmuseum.org/exhibition/talk-100-years-of-the-menin
+ -gate-memorial/
+GEO:50.80942;-0.50504
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-0b1e84a20acc@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
+SUMMARY:Radio Warfare from Ashdown Forest (Rob Bright)
+LOCATION:Ashurst Wood
+DESCRIPTION:Ashurst Wood Historians\nCheck details on the organiser's page 
+ before travelling.
+URL:https://awhistorians.wordpress.com/wp-content/uploads/2026/08/programme
+ 2026-27-copy.pdf
+GEO:51.1108;0.02627
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-a23ed56a6688@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270609T193000
+DTEND;TZID=Europe/London:20270609T210000
+SUMMARY:Alan Barwick: Horsham to Shoreham Railway
+LOCATION:Wesley Hall\, London Road Chapel (formerly known as London Road Me
+ thodist Church)\, Horsham
+DESCRIPTION:Friends of the Horsham Museum\nCheck details on the organiser's
+  page before travelling.
+URL:https://friendsofhorshammuseum.co.uk/friends-calendar-of-events-2024/
+GEO:51.0621;-0.3281
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-9e37e4cc6957@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270611T200000
+DTEND;TZID=Europe/London:20270611T213000
+SUMMARY:Sussex Literary Landscapes (Geoffrey Mead)
+LOCATION:Cyprus Hall\, Cyprus Road\, Burgess Hill\, Burgess Hill
+DESCRIPTION:Burgess Hill Heritage and History Association\nGeoffrey Mead wi
+ ll discuss Sussex literature from the Anglo-Saxon Chronicle through to the
+  21st century\nCheck details on the organiser's page before travelling.
+URL:https://burgesshillheritagehistory.org.uk/index.php/talks-and-events/
+GEO:50.95661;-0.13367
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-4b26a7c6b701@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270616T140000
+DTEND;TZID=Europe/London:20270616T153000
+SUMMARY:TALK- The Day that Sussex Died - The Battle of the Boar's Head
+LOCATION:Samuel Wickens Centre\, Rustington Museum\, Broadmark Parade\, Rus
+ tington\, West Sussex\, BN16 2NW\, United Kingdom\, Rustington\, BN16 2NW
+DESCRIPTION:Rustington Heritage Association\nOn the eve of the Battle of th
+ e Somme\, a lesser known battle was fought by the men of the Royal Sussex 
+ Regiment. 11th 12th and 13th Battalions of the Royal Sussex Regiment were 
+ raised from volunteers drawn from East and West Sussex – The Southdowner
+ s also became known as ‘Lowether’s Lambs. The…\nCheck details on the
+  organiser's page before travelling.
+URL:https://www.rustingtonmuseum.org/exhibition/talk-the-day-that-sussex-di
+ ed-the-battle-of-the-boars-head/
+GEO:50.80942;-0.50504
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-3ecc588fa49a@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:1-"rida.y Evening
+LOCATION:Nutley
+DESCRIPTION:Nutley Historical Society\nCheck details on the organiser's pag
+ e before travelling.
+URL:https://www.nutleyhistoricalsociety.org/sites/default/files/2025-07/Nut
+ ley-Museum-Dedication-Program.pdf
+GEO:51.02892;0.056
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ccb92cfe75b6@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270709T200000
+DTEND;TZID=Europe/London:20270709T213000
+SUMMARY:Mysteries of Sussex (Chris Horlock)
+LOCATION:Cyprus Hall\, Cyprus Road\, Burgess Hill\, Burgess Hill
+DESCRIPTION:Burgess Hill Heritage and History Association\nChris Horlock lo
+ oks at mysterious occurrences in Sussex\, including spiritualism\, fairies
+ \, UFOs\, crop circles and ghost tales\nCheck details on the organiser's p
+ age before travelling.
+URL:https://burgesshillheritagehistory.org.uk/index.php/talks-and-events/
+GEO:50.95661;-0.13367
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-942361f00c5d@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270721T140000
+DTEND;TZID=Europe/London:20270721T153000
+SUMMARY:TALK- Out & About with Gideon Mantell 1819-1834
+LOCATION:Samuel Wickens Centre\, Rustington Museum\, Broadmark Parade\, Rus
+ tington\, West Sussex\, BN16 2NW\, United Kingdom\, Rustington\, BN16 2NW
+DESCRIPTION:Rustington Heritage Association\nGideon Mantell was a doctor\, 
+ surgeon and midwife in Lewes in East Sussex. He also had a great passion f
+ or fossil collecting and geology. He is known for discovering the Iguanodo
+ n at Cuckfield and the paper he wrote about this in 1825 was the 2nd paper
+  to be published about a Dinosaur. He also…\nCheck details on the organi
+ ser's page before travelling.
+URL:https://www.rustingtonmuseum.org/exhibition/talk-out-about-with-gideon-
+ mantell-1819-1834/
+GEO:50.80942;-0.50504
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-50f1ea7dbf55@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270818T140000
+DTEND;TZID=Europe/London:20270818T153000
+SUMMARY:Agatha Christie’s Apothecary of Death: An A–Z of Poisons
+LOCATION:Samuel Wickens Centre\, Rustington Museum\, Broadmark Parade\, Rus
+ tington\, West Sussex\, BN16 2NW\, United Kingdom\, Rustington\, BN16 2NW
+DESCRIPTION:Rustington Heritage Association\nDame Agatha Christie is the be
+ st-selling novelist of all time — but she was also a qualified pharmacis
+ t with expert\, hands-on knowledge of toxicology. From common household it
+ ems and garden plants to powerful drugs\, discover how Christie’s expert
+  knowledge\, gained in wartime dispensaries\, made her…\nCheck details o
+ n the organiser's page before travelling.
+URL:https://www.rustingtonmuseum.org/exhibition/agatha-christies-apothecary
+ -of-death-an-a-z-of-poisons/
+GEO:50.80942;-0.50504
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-8718067ee901@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270825T140000
+DTEND;TZID=Europe/London:20270825T153000
+SUMMARY:Dr. Clive Webb: The History of Sussex in the Museums of the UK
+LOCATION:Wesley Hall\, London Road Chapel (formerly known as London Road Me
+ thodist Church)\, Horsham
+DESCRIPTION:Friends of the Horsham Museum\nCheck details on the organiser's
+  page before travelling.
+URL:https://friendsofhorshammuseum.co.uk/friends-calendar-of-events-2024/
+GEO:51.0621;-0.3281
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-16c850166995@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270828T143000
+DTEND;TZID=Europe/London:20270828T160000
+SUMMARY:Discovering Old Bourne Manor (Harriet Tait)
+LOCATION:Eastbourne\, BN21 1HH
+DESCRIPTION:Eastbourne Natural History and Archaeological Society\nCheck de
+ tails on the organiser's page before travelling.
+URL:https://www.eastbournearchaeology.com/
+GEO:50.77273;0.26706
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-1226dada5929@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:Societies Fair – Lewes Town Hall / Corn Exchange
+LOCATION:Lewes
+DESCRIPTION:Friends of Lewes\nCheck details on the organiser's page before 
+ travelling.
+URL:https://friends-of-lewes.org.uk/diary/
+GEO:50.87314;0.0104
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-4dd7d48607c5@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270910T200000
+DTEND;TZID=Europe/London:20270910T213000
+SUMMARY:Gideon Mantell - Dinosaur hunter of Lewes (Ray Hale)
+LOCATION:Cyprus Hall\, Cyprus Road\, Burgess Hill\, Burgess Hill
+DESCRIPTION:Burgess Hill Heritage and History Association\nRay Hale tells h
+ ow a dinosaur tooth discovered near Lewes in 1822 led to Mantell becoming 
+ a famous writer\, lecturer\, and palaeontologist\nCheck details on the org
+ aniser's page before travelling.
+URL:https://burgesshillheritagehistory.org.uk/index.php/talks-and-events/
+GEO:50.95661;-0.13367
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-6d246fc87efa@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:Ceremonial tree planting to mark the 75th Anniversary of Friends of
+  Lewes (Heritage Open Days)
+LOCATION:Lewes
+DESCRIPTION:Friends of Lewes\nCheck details on the organiser's page before 
+ travelling.
+URL:https://friends-of-lewes.org.uk/diary/
+GEO:50.87314;0.0104
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-b96af8de0fd4@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270915T140000
+DTEND;TZID=Europe/London:20270915T153000
+SUMMARY:TALK- Resistance is Futile?
+LOCATION:Samuel Wickens Centre\, Rustington Museum\, Broadmark Parade\, Rus
+ tington\, West Sussex\, BN16 2NW\, United Kingdom\, Rustington\, BN16 2NW
+DESCRIPTION:Rustington Heritage Association\nThe Resistance movement throug
+ hout Europe 1939-1945 What was the Resistance Movement? What did it do? Wh
+ at effect did it have on the Second World War and was it worth it? These a
+ re just a few of the questions I will cover\, as I take you on a journey t
+ hrough Europe and its clandestine war –…\nCheck details on the organis
+ er's page before travelling.
+URL:https://www.rustingtonmuseum.org/exhibition/talk-resistance-is-futile/
+GEO:50.80942;-0.50504
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-6eb04b72a721@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270921
+SUMMARY:Sunday 13th or
+LOCATION:Forest Row\, TN22 3HY
+DESCRIPTION:Uckfield and District Preservation Society\nCheck details on th
+ e organiser's page before travelling.
+URL:https://www.uckfieldheritage.co.uk/
+GEO:51.04077;0.06591
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-bb293b9aa095@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270922T193000
+DTEND;TZID=Europe/London:20270922T210000
+SUMMARY:Richard Shenton: The Wey and Arun Canal Trust
+LOCATION:Wesley Hall\, London Road Chapel (formerly known as London Road Me
+ thodist Church)\, Horsham
+DESCRIPTION:Friends of the Horsham Museum\nCheck details on the organiser's
+  page before travelling.
+URL:https://friendsofhorshammuseum.co.uk/friends-calendar-of-events-2024/
+GEO:51.0621;-0.3281
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-de4febebc2be@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20271008T200000
+DTEND;TZID=Europe/London:20271008T213000
+SUMMARY:A dark little history of Sussex (Kevin Newmans)
+LOCATION:Cyprus Hall\, Cyprus Road\, Burgess Hill\, Burgess Hill
+DESCRIPTION:Burgess Hill Heritage and History Association\nKevin Newman's t
+ alk explores dark episodes in Sussex's past\, including Brighton's 1962 Bl
+ ue Gardenia murder\, with light-hearted highlights\nCheck details on the o
+ rganiser's page before travelling.
+URL:https://burgesshillheritagehistory.org.uk/index.php/talks-and-events/
+GEO:50.95661;-0.13367
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e8f9ecd50c58@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20271020T140000
+DTEND;TZID=Europe/London:20271020T153000
+SUMMARY:TALK- Sussex Witchcraft
+LOCATION:Samuel Wickens Centre\, Rustington Museum\, Broadmark Parade\, Rus
+ tington\, West Sussex\, BN16 2NW\, United Kingdom\, Rustington\, BN16 2NW
+DESCRIPTION:Rustington Heritage Association\nThis talk focuses on the histo
+ rical aspects of Witchcraft in Sussex and looks at what a typical witch (w
+ ise woman) would have done on a day to day basis in her village or communi
+ ty. Period cures and medicines are detailed\, taken from the practice of S
+ uzannah Stacey\, of East Chiltington\, a well…\nCheck details on the org
+ aniser's page before travelling.
+URL:https://www.rustingtonmuseum.org/exhibition/talk-sussex-witchcraft/
+GEO:50.80942;-0.50504
+END:VEVENT
+END:VCALENDAR

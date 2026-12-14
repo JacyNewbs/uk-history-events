@@ -1,0 +1,6945 @@
+{
+ "AL1 1BY": {
+  "district": "St Albans",
+  "lat": 51.74987,
+  "lon": -0.34155,
+  "town": "Verulam"
+ },
+ "AL1 3DH": {
+  "district": "St Albans",
+  "lat": 51.7526,
+  "lon": -0.33907,
+  "town": "St Peters"
+ },
+ "AL10 9BZ": {
+  "district": "Welwyn Hatfield",
+  "lat": 51.74814,
+  "lon": -0.2348,
+  "town": "Hatfield"
+ },
+ "AL3 4SW": {
+  "district": "St Albans",
+  "lat": 51.75313,
+  "lon": -0.35463,
+  "town": "Verulam"
+ },
+ "AL4 8BP": {
+  "district": "St Albans",
+  "lat": 51.81278,
+  "lon": -0.29252,
+  "town": "Wheathampstead"
+ },
+ "AL8 6SZ": {
+  "district": "Welwyn Hatfield",
+  "lat": 51.7961,
+  "lon": -0.2175,
+  "town": "Handside"
+ },
+ "AL9 5ER": {
+  "district": "Welwyn Hatfield",
+  "lat": 51.76446,
+  "lon": -0.21453,
+  "town": "Hatfield"
+ },
+ "BA1 1LZ": {
+  "district": "Bath and North East Somerset",
+  "lat": 51.38112,
+  "lon": -2.3601,
+  "town": "Kingsmead"
+ },
+ "BA1 2HN": {
+  "district": "Bath and North East Somerset",
+  "lat": 51.38306,
+  "lon": -2.36431,
+  "town": "Kingsmead"
+ },
+ "BA1 2RH": {
+  "district": "Bath and North East Somerset",
+  "lat": 51.38791,
+  "lon": -2.36239,
+  "town": "Lansdown"
+ },
+ "BA11 1EB": {
+  "district": "Somerset",
+  "lat": 51.22947,
+  "lon": -2.32399,
+  "town": "Frome"
+ },
+ "BA12 0PP": {
+  "district": "Wiltshire",
+  "lat": 51.15743,
+  "lon": -2.04569,
+  "town": "Codford"
+ },
+ "BA12 9BT": {
+  "district": "Wiltshire",
+  "lat": 51.20524,
+  "lon": -2.18026,
+  "town": "Warminster"
+ },
+ "BA13 4RR": {
+  "district": "Wiltshire",
+  "lat": 51.27068,
+  "lon": -2.12255,
+  "town": "Bratton"
+ },
+ "BA14 7GW": {
+  "district": "Wiltshire",
+  "lat": 51.32375,
+  "lon": -2.18348,
+  "town": "Trowbridge"
+ },
+ "BA14 8PT": {
+  "district": "Wiltshire",
+  "lat": 51.32463,
+  "lon": -2.20481,
+  "town": "Trowbridge"
+ },
+ "BA2 0NL": {
+  "district": "Bath and North East Somerset",
+  "lat": 51.32548,
+  "lon": -2.46128,
+  "town": "Camerton"
+ },
+ "BA20 2BU": {
+  "district": "Somerset",
+  "lat": 50.93331,
+  "lon": -2.65444,
+  "town": "Yeovil"
+ },
+ "BA22 8PY": {
+  "district": "Somerset",
+  "lat": 50.9733,
+  "lon": -2.71312,
+  "town": "Tintinhull"
+ },
+ "BA5 1JD": {
+  "district": "Somerset",
+  "lat": 51.23551,
+  "lon": -2.71505,
+  "town": "Westbury"
+ },
+ "BA5 2UE": {
+  "district": "Somerset",
+  "lat": 51.21076,
+  "lon": -2.64555,
+  "town": "Wells"
+ },
+ "BA9 9HB": {
+  "district": "Somerset",
+  "lat": 51.05476,
+  "lon": -2.40718,
+  "town": "Wincanton"
+ },
+ "BD18 3JZ": {
+  "district": "Bradford",
+  "lat": 53.83745,
+  "lon": -1.78911,
+  "town": "Shipley"
+ },
+ "BH1 3AA": {
+  "district": "Bournemouth, Christchurch and Poole",
+  "lat": 50.71757,
+  "lon": -1.87084,
+  "town": "Bournemouth Central"
+ },
+ "BH1 3NS": {
+  "district": "Bournemouth, Christchurch and Poole",
+  "lat": 50.72223,
+  "lon": -1.85748,
+  "town": "East Cliff & Springbourne"
+ },
+ "BH13 7RE": {
+  "district": "Bournemouth, Christchurch and Poole",
+  "lat": 50.68744,
+  "lon": -1.94642,
+  "town": "Canford Cliffs"
+ },
+ "BH14 9BT": {
+  "district": "Bournemouth, Christchurch and Poole",
+  "lat": 50.72798,
+  "lon": -1.92636,
+  "town": "Penn Hill"
+ },
+ "BH15 3EU": {
+  "district": "Bournemouth, Christchurch and Poole",
+  "lat": 50.73745,
+  "lon": -1.97731,
+  "town": "Oakdale"
+ },
+ "BH19 1AH": {
+  "district": "Dorset",
+  "lat": 50.61161,
+  "lon": -1.95925,
+  "town": "Swanage"
+ },
+ "BH19 3HA": {
+  "district": "Dorset",
+  "lat": 50.6094,
+  "lon": -2.00349,
+  "town": "Langton Matravers"
+ },
+ "BH20 5AR": {
+  "district": "Dorset",
+  "lat": 50.65402,
+  "lon": -2.09862,
+  "town": "Church Knowle"
+ },
+ "BH20 6JG": {
+  "district": "Dorset",
+  "lat": 50.69514,
+  "lon": -2.24339,
+  "town": "Wool"
+ },
+ "BH21 1AS": {
+  "district": "Dorset",
+  "lat": 50.80099,
+  "lon": -1.98487,
+  "town": "Wimborne Minster"
+ },
+ "BH21 1HR": {
+  "district": "Dorset",
+  "lat": 50.79959,
+  "lon": -1.98747,
+  "town": "Wimborne Minster"
+ },
+ "BH21 1LE": {
+  "district": "Dorset",
+  "lat": 50.79848,
+  "lon": -1.98222,
+  "town": "Wimborne Minster"
+ },
+ "BH21 4BU": {
+  "district": "Dorset",
+  "lat": 50.80265,
+  "lon": -2.0707,
+  "town": "Sturminster Marshall"
+ },
+ "BH21 5QB": {
+  "district": "Dorset",
+  "lat": 50.91921,
+  "lon": -1.91965,
+  "town": "Cranborne"
+ },
+ "BH22 9TH": {
+  "district": "Dorset",
+  "lat": 50.80181,
+  "lon": -1.89144,
+  "town": "Ferndown Town"
+ },
+ "BH23 1BU": {
+  "district": "Bournemouth, Christchurch and Poole",
+  "lat": 50.73191,
+  "lon": -1.77574,
+  "town": "Christchurch"
+ },
+ "BH23 2AA": {
+  "district": "Bournemouth, Christchurch and Poole",
+  "lat": 50.73963,
+  "lon": -1.7846,
+  "town": "Christchurch"
+ },
+ "BH25 6QN": {
+  "district": "New Forest",
+  "lat": 50.74874,
+  "lon": -1.66694,
+  "town": "New Milton"
+ },
+ "BN1 1AF": {
+  "district": "Brighton and Hove",
+  "lat": 50.82248,
+  "lon": -0.14143,
+  "town": "Regency"
+ },
+ "BN1 1EE": {
+  "district": "Brighton and Hove",
+  "lat": 50.82199,
+  "lon": -0.13821,
+  "town": "West Hill & North Laine"
+ },
+ "BN1 8TA": {
+  "district": "Brighton and Hove",
+  "lat": 50.864,
+  "lon": -0.14469,
+  "town": "Patcham & Hollingbury"
+ },
+ "BN14 9AA": {
+  "district": "Worthing",
+  "lat": 50.82818,
+  "lon": -0.37354,
+  "town": "Broadwater"
+ },
+ "BN16 2NW": {
+  "district": "Arun",
+  "lat": 50.80942,
+  "lon": -0.50504,
+  "town": "Rustington"
+ },
+ "BN21 1HH": {
+  "district": "Eastbourne",
+  "lat": 50.77273,
+  "lon": 0.26706,
+  "town": "Upperton"
+ },
+ "BN21 4PA": {
+  "district": "Eastbourne",
+  "lat": 50.76516,
+  "lon": 0.28274,
+  "town": "Meads"
+ },
+ "BN21 4UT": {
+  "district": "Eastbourne",
+  "lat": 50.7664,
+  "lon": 0.28089,
+  "town": "Meads"
+ },
+ "BN22 7RT": {
+  "district": "Eastbourne",
+  "lat": 50.7833,
+  "lon": 0.30426,
+  "town": "Devonshire"
+ },
+ "BN27 1BG": {
+  "district": "Wealden",
+  "lat": 50.86372,
+  "lon": 0.25954,
+  "town": "Hailsham"
+ },
+ "BN3 2PJ": {
+  "district": "Brighton and Hove",
+  "lat": 50.82678,
+  "lon": -0.17188,
+  "town": "Central Hove"
+ },
+ "BN3 7LF": {
+  "district": "Brighton and Hove",
+  "lat": 50.84555,
+  "lon": -0.18536,
+  "town": "Hangleton & Knoll"
+ },
+ "BN5 9EQ": {
+  "district": "Horsham",
+  "lat": 50.93064,
+  "lon": -0.2718,
+  "town": "Henfield"
+ },
+ "BN6 8RL": {
+  "district": "Lewes",
+  "lat": 50.91022,
+  "lon": -0.08822,
+  "town": "Westmeston"
+ },
+ "BN6 8TS": {
+  "district": "Lewes",
+  "lat": 50.92109,
+  "lon": -0.11582,
+  "town": "Ditchling"
+ },
+ "BN7 2BY": {
+  "district": "Lewes",
+  "lat": 50.87803,
+  "lon": 0.0167,
+  "town": "Lewes"
+ },
+ "BN7 2QS": {
+  "district": "Lewes",
+  "lat": 50.87354,
+  "lon": 0.01039,
+  "town": "Lewes"
+ },
+ "BR1 2BE": {
+  "district": "Bromley",
+  "lat": 51.40216,
+  "lon": 0.05328,
+  "town": "Bickley & Sundridge"
+ },
+ "BR3 3HN": {
+  "district": "Bromley",
+  "lat": 51.39874,
+  "lon": -0.04033,
+  "town": "Kelsey & Eden Park"
+ },
+ "BR3 3LE": {
+  "district": "Bromley",
+  "lat": 51.40712,
+  "lon": -0.0264,
+  "town": "Beckenham Town & Copers Cope"
+ },
+ "BR5 1LH": {
+  "district": "Bromley",
+  "lat": 51.38879,
+  "lon": 0.07842,
+  "town": "Petts Wood & Knoll"
+ },
+ "BS1 5RR": {
+  "district": "Bristol, City of",
+  "lat": 51.45386,
+  "lon": -2.60328,
+  "town": "Hotwells and Harbourside"
+ },
+ "BS1 6XN": {
+  "district": "Bristol, City of",
+  "lat": 51.4471,
+  "lon": -2.62229,
+  "town": "Hotwells and Harbourside"
+ },
+ "BS1 6ZJ": {
+  "district": "Bristol, City of",
+  "lat": 51.44683,
+  "lon": -2.59857,
+  "town": "Central"
+ },
+ "BS15 3EJ": {
+  "district": "South Gloucestershire",
+  "lat": 51.44848,
+  "lon": -2.51516,
+  "town": "Hanham"
+ },
+ "BS2 8JD": {
+  "district": "Bristol, City of",
+  "lat": 51.46121,
+  "lon": -2.59301,
+  "town": "Central"
+ },
+ "BS20 6PR": {
+  "district": "North Somerset",
+  "lat": 51.48125,
+  "lon": -2.76873,
+  "town": "Portishead"
+ },
+ "BS23 1UA": {
+  "district": "North Somerset",
+  "lat": 51.34494,
+  "lon": -2.97944,
+  "town": "Weston-super-Mare"
+ },
+ "BS30 6LH": {
+  "district": "South Gloucestershire",
+  "lat": 51.42353,
+  "lon": -2.45916,
+  "town": "Bitton"
+ },
+ "BS30 9QN": {
+  "district": "South Gloucestershire",
+  "lat": 51.43946,
+  "lon": -2.47083,
+  "town": "Bitton"
+ },
+ "BS31 1SR": {
+  "district": "Bath and North East Somerset",
+  "lat": 51.41256,
+  "lon": -2.48515,
+  "town": "Keynsham"
+ },
+ "BS35 2BJ": {
+  "district": "South Gloucestershire",
+  "lat": 51.60644,
+  "lon": -2.52562,
+  "town": "Thornbury"
+ },
+ "BS35 3RA": {
+  "district": "South Gloucestershire",
+  "lat": 51.58778,
+  "lon": -2.53368,
+  "town": "Alveston"
+ },
+ "BS35 4DB": {
+  "district": "South Gloucestershire",
+  "lat": 51.58515,
+  "lon": -2.57644,
+  "town": "Olveston"
+ },
+ "BS36 1SE": {
+  "district": "South Gloucestershire",
+  "lat": 51.52638,
+  "lon": -2.51815,
+  "town": "Winterbourne"
+ },
+ "BS36 2QB": {
+  "district": "South Gloucestershire",
+  "lat": 51.52644,
+  "lon": -2.46827,
+  "town": "Westerleigh and Coalpit Heath"
+ },
+ "BS4 2EP": {
+  "district": "Bristol, City of",
+  "lat": 51.43503,
+  "lon": -2.56853,
+  "town": "Knowle"
+ },
+ "BS40 6EB": {
+  "district": "Bath and North East Somerset",
+  "lat": 51.30899,
+  "lon": -2.63204,
+  "town": "West Harptree"
+ },
+ "BS40 6EG": {
+  "district": "Bath and North East Somerset",
+  "lat": 51.30813,
+  "lon": -2.63645,
+  "town": "West Harptree"
+ },
+ "BS41 9DP": {
+  "district": "North Somerset",
+  "lat": 51.4313,
+  "lon": -2.66554,
+  "town": "Long Ashton"
+ },
+ "BS49 4DW": {
+  "district": "North Somerset",
+  "lat": 51.38735,
+  "lon": -2.82174,
+  "town": "Yatton"
+ },
+ "BS8 1TB": {
+  "district": "Bristol, City of",
+  "lat": 51.46079,
+  "lon": -2.60431,
+  "town": "Central"
+ },
+ "CM0 7QJ": {
+  "district": "Maldon",
+  "lat": 51.72371,
+  "lon": 0.90012,
+  "town": "Bradwell-on-Sea"
+ },
+ "CM1 2XB": {
+  "district": "Chelmsford",
+  "lat": 51.73816,
+  "lon": 0.46339,
+  "town": "Marconi"
+ },
+ "CM12 9LD": {
+  "district": "Basildon",
+  "lat": 51.62026,
+  "lon": 0.41528,
+  "town": "Billericay"
+ },
+ "CM16 5SH": null,
+ "CM2 6YT": {
+  "district": "Chelmsford",
+  "lat": 51.73016,
+  "lon": 0.4811,
+  "town": "Moulsham and Central"
+ },
+ "CM2 8PT": {
+  "district": "Chelmsford",
+  "lat": 51.69887,
+  "lon": 0.46884,
+  "town": "Galleywood"
+ },
+ "CM2 9AQ": {
+  "district": "Chelmsford",
+  "lat": 51.72263,
+  "lon": 0.46133,
+  "town": "Moulsham and Central"
+ },
+ "CM20 2LF": {
+  "district": "Harlow",
+  "lat": 51.77873,
+  "lon": 0.12387,
+  "town": "Mark Hall"
+ },
+ "CM21 9BD": {
+  "district": "East Hertfordshire",
+  "lat": 51.81354,
+  "lon": 0.15545,
+  "town": "Sawbridgeworth"
+ },
+ "CM23 2ND": {
+  "district": "East Hertfordshire",
+  "lat": 51.87058,
+  "lon": 0.15572,
+  "town": "Bishop's Stortford Central"
+ },
+ "CM3 5LJ": {
+  "district": "Chelmsford",
+  "lat": 51.64729,
+  "lon": 0.60972,
+  "town": "South Woodham Ferrers"
+ },
+ "CM3 6RN": {
+  "district": "Maldon",
+  "lat": 51.67554,
+  "lon": 0.63005,
+  "town": "Cold Norton"
+ },
+ "CM9 5HD": {
+  "district": "Maldon",
+  "lat": 51.7315,
+  "lon": 0.68193,
+  "town": "Maldon"
+ },
+ "CR0 5LP": {
+  "district": "Croydon",
+  "lat": 51.3742,
+  "lon": -0.0895,
+  "town": "Addiscombe West"
+ },
+ "CR0 6RG": {
+  "district": "Croydon",
+  "lat": 51.38254,
+  "lon": -0.06797,
+  "town": "Addiscombe East"
+ },
+ "CR2 9AB": {
+  "district": "Croydon",
+  "lat": 51.33544,
+  "lon": -0.07457,
+  "town": "Sanderstead"
+ },
+ "CR3 5QS": {
+  "district": "Croydon",
+  "lat": 51.29595,
+  "lon": -0.10884,
+  "town": "Old Coulsdon"
+ },
+ "CR3 6HY": {
+  "district": "Tandridge",
+  "lat": 51.28164,
+  "lon": -0.07837,
+  "town": "Caterham Valley"
+ },
+ "CR4 4LD": {
+  "district": "Merton",
+  "lat": 51.39847,
+  "lon": -0.16408,
+  "town": "Cricket Green"
+ },
+ "CR9 1ET": {
+  "district": "Croydon",
+  "lat": 51.37191,
+  "lon": -0.09951,
+  "town": "Fairfield"
+ },
+ "CT1 1NH": {
+  "district": "Canterbury",
+  "lat": 51.27804,
+  "lon": 1.08587,
+  "town": "Barton"
+ },
+ "CT1 1PH": {
+  "district": "Canterbury",
+  "lat": 51.27669,
+  "lon": 1.09142,
+  "town": "Barton"
+ },
+ "CT1 2EG": {
+  "district": "Canterbury",
+  "lat": 51.27977,
+  "lon": 1.08146,
+  "town": "Westgate"
+ },
+ "CT1 2EH": {
+  "district": "Canterbury",
+  "lat": 51.27881,
+  "lon": 1.08349,
+  "town": "Westgate"
+ },
+ "CT1 2EZ": {
+  "district": "Canterbury",
+  "lat": 51.28192,
+  "lon": 1.08316,
+  "town": "Westgate"
+ },
+ "CT1 2RA": {
+  "district": "Canterbury",
+  "lat": 51.27963,
+  "lon": 1.07923,
+  "town": "Westgate"
+ },
+ "CT13 9AH": {
+  "district": "Dover",
+  "lat": 51.27481,
+  "lon": 1.33862,
+  "town": "Sandwich"
+ },
+ "CT13 9QB": {
+  "district": "Dover",
+  "lat": 51.28422,
+  "lon": 1.37694,
+  "town": "Worth"
+ },
+ "CT15 7NN": {
+  "district": "Dover",
+  "lat": 51.18618,
+  "lon": 1.2293,
+  "town": "Shepherdswell with Coldred"
+ },
+ "CT18 8JA": {
+  "district": "Folkestone and Hythe",
+  "lat": 51.1278,
+  "lon": 1.08779,
+  "town": "Lyminge"
+ },
+ "CT2 7NZ": {
+  "district": "Canterbury",
+  "lat": 51.29851,
+  "lon": 1.071,
+  "town": "Blean Forest"
+ },
+ "CT2 8LS": {
+  "district": "Canterbury",
+  "lat": 51.28344,
+  "lon": 1.06954,
+  "town": "Westgate"
+ },
+ "CT2 9DT": {
+  "district": "Canterbury",
+  "lat": 51.29354,
+  "lon": 1.05537,
+  "town": "Harbledown and Rough Common"
+ },
+ "CT20 2HQ": {
+  "district": "Folkestone and Hythe",
+  "lat": 51.07668,
+  "lon": 1.16599,
+  "town": "Folkestone"
+ },
+ "CT21 6HS": {
+  "district": "Folkestone and Hythe",
+  "lat": 51.06839,
+  "lon": 1.07867,
+  "town": "Hythe"
+ },
+ "CT6 5NY": {
+  "district": "Canterbury",
+  "lat": 51.37097,
+  "lon": 1.12799,
+  "town": "Heron"
+ },
+ "CT6 7HE": {
+  "district": "Canterbury",
+  "lat": 51.35132,
+  "lon": 1.13277,
+  "town": "Herne and Broomfield"
+ },
+ "CT8 8SN": {
+  "district": "Thanet",
+  "lat": 51.38315,
+  "lon": 1.33833,
+  "town": "Westgate-on-Sea"
+ },
+ "CT9 3TN": {
+  "district": "Thanet",
+  "lat": 51.38059,
+  "lon": 1.41363,
+  "town": "Dane Valley"
+ },
+ "CV11 4LU": {
+  "district": "Nuneaton and Bedworth",
+  "lat": 52.51424,
+  "lon": -1.46528,
+  "town": "Chilvers Coton"
+ },
+ "CV36 4AE": {
+  "district": "Stratford-on-Avon",
+  "lat": 52.06297,
+  "lon": -1.62623,
+  "town": "Shipston on Stour"
+ },
+ "DA11 7LL": {
+  "district": "Gravesham",
+  "lat": 51.42929,
+  "lon": 0.36405,
+  "town": "Woodlands"
+ },
+ "DA5 1PQ": {
+  "district": "Bexley",
+  "lat": 51.44797,
+  "lon": 0.1593,
+  "town": "Crayford"
+ },
+ "DT1": null,
+ "DT1 1EE": {
+  "district": "Dorset",
+  "lat": 50.71305,
+  "lon": -2.43648,
+  "town": "Dorchester"
+ },
+ "DT1 1RN": {
+  "district": "Dorset",
+  "lat": 50.71547,
+  "lon": -2.44486,
+  "town": "Dorchester"
+ },
+ "DT1 1RP": {
+  "district": "Dorset",
+  "lat": 50.71462,
+  "lon": -2.44522,
+  "town": "Dorchester"
+ },
+ "DT1 1RR": {
+  "district": "Dorset",
+  "lat": 50.71457,
+  "lon": -2.44235,
+  "town": "Dorchester"
+ },
+ "DT1 1TA": {
+  "district": "Dorset",
+  "lat": 50.71585,
+  "lon": -2.44433,
+  "town": "Dorchester"
+ },
+ "DT1 1XA": {
+  "district": "Dorset",
+  "lat": 50.71568,
+  "lon": -2.43727,
+  "town": "Dorchester"
+ },
+ "DT11 0BN": {
+  "district": "Dorset",
+  "lat": 50.81562,
+  "lon": -2.27631,
+  "town": "Milton Abbas"
+ },
+ "DT11 7AA": {
+  "district": "Dorset",
+  "lat": 50.85726,
+  "lon": -2.16441,
+  "town": "Blandford Forum"
+ },
+ "DT11 7AG": {
+  "district": "",
+  "lat": 50.85633,
+  "lon": -2.16494,
+  "town": ""
+ },
+ "DT11 7AW": {
+  "district": "Dorset",
+  "lat": 50.85523,
+  "lon": -2.16635,
+  "town": "Blandford Forum"
+ },
+ "DT11 7DW": {
+  "district": "Dorset",
+  "lat": 50.85668,
+  "lon": -2.16321,
+  "town": "Blandford Forum"
+ },
+ "DT11 7HQ": {
+  "district": "Dorset",
+  "lat": 50.85547,
+  "lon": -2.16419,
+  "town": "Blandford Forum"
+ },
+ "DT11 7UX": {
+  "district": "Dorset",
+  "lat": 50.86721,
+  "lon": -2.15368,
+  "town": "Blandford Forum"
+ },
+ "DT11 8BJ": {
+  "district": "Dorset",
+  "lat": 50.86978,
+  "lon": -2.11905,
+  "town": "Tarrant Monkton"
+ },
+ "DT11 8RH": {
+  "district": "Dorset",
+  "lat": 50.86829,
+  "lon": -2.1251,
+  "town": "Tarrant Monkton"
+ },
+ "DT2 7GY": {
+  "district": "Dorset",
+  "lat": 50.81191,
+  "lon": -2.47715,
+  "town": "Cerne Abbas"
+ },
+ "DT2 7HT": {
+  "district": "Dorset",
+  "lat": 50.73781,
+  "lon": -2.25784,
+  "town": "Affpuddle and Turnerspuddle"
+ },
+ "DT4 7BG": {
+  "district": "Dorset",
+  "lat": 50.61714,
+  "lon": -2.45753,
+  "town": "Weymouth"
+ },
+ "DT4 8TW": {
+  "district": "Dorset",
+  "lat": 50.60609,
+  "lon": -2.45327,
+  "town": "Weymouth"
+ },
+ "DT4 9ES": {
+  "district": "Dorset",
+  "lat": 50.59802,
+  "lon": -2.47761,
+  "town": "Weymouth"
+ },
+ "DT6 3LJ": {
+  "district": "Dorset",
+  "lat": 50.7331,
+  "lon": -2.75538,
+  "town": "Bridport"
+ },
+ "DT6 3NR": {
+  "district": "Dorset",
+  "lat": 50.73289,
+  "lon": -2.75795,
+  "town": "Bridport"
+ },
+ "DT6 3NZ": {
+  "district": "Dorset",
+  "lat": 50.73069,
+  "lon": -2.75768,
+  "town": "Bridport"
+ },
+ "DT6 4EN": {
+  "district": "Dorset",
+  "lat": 50.71042,
+  "lon": -2.7614,
+  "town": "Bridport"
+ },
+ "DT7 3PG": {
+  "district": "Dorset",
+  "lat": 50.72681,
+  "lon": -2.9357,
+  "town": "Lyme Regis"
+ },
+ "DT7 3PU": {
+  "district": "Dorset",
+  "lat": 50.72575,
+  "lon": -2.93392,
+  "town": "Lyme Regis"
+ },
+ "DT7 3QA": {
+  "district": "Dorset",
+  "lat": 50.72496,
+  "lon": -2.93254,
+  "town": "Lyme Regis"
+ },
+ "DT9 3AA": {
+  "district": "Dorset",
+  "lat": 50.94864,
+  "lon": -2.51402,
+  "town": "Sherborne"
+ },
+ "DT9 3NL": {
+  "district": "Dorset",
+  "lat": 50.94567,
+  "lon": -2.51614,
+  "town": "Sherborne"
+ },
+ "DT9 5AN": {
+  "district": "Somerset",
+  "lat": 50.96478,
+  "lon": -2.46244,
+  "town": "Milborne Port"
+ },
+ "DT9 6LG": {
+  "district": "Dorset",
+  "lat": 50.89396,
+  "lon": -2.5775,
+  "town": "Yetminster"
+ },
+ "E1 6DY": {
+  "district": "Tower Hamlets",
+  "lat": 51.52021,
+  "lon": -0.07831,
+  "town": "Spitalfields & Banglatown"
+ },
+ "E11 1HH": {
+  "district": "Waltham Forest",
+  "lat": 51.56952,
+  "lon": 0.01223,
+  "town": "Leytonstone"
+ },
+ "E14 4AL": {
+  "district": "Tower Hamlets",
+  "lat": 51.50761,
+  "lon": -0.02454,
+  "town": "Canary Wharf"
+ },
+ "E17 4PP": {
+  "district": "Waltham Forest",
+  "lat": 51.59059,
+  "lon": -0.01852,
+  "town": "William Morris"
+ },
+ "E2 8EA": {
+  "district": "Hackney",
+  "lat": 51.53156,
+  "lon": -0.07624,
+  "town": "Haggerston"
+ },
+ "E3 3DU": {
+  "district": "Newham",
+  "lat": 51.52685,
+  "lon": -0.00639,
+  "town": "Stratford"
+ },
+ "E3 4BN": {
+  "district": "Tower Hamlets",
+  "lat": 51.52177,
+  "lon": -0.02582,
+  "town": "Mile End"
+ },
+ "E3 4RR": {
+  "district": "Tower Hamlets",
+  "lat": 51.51946,
+  "lon": -0.03587,
+  "town": "Mile End"
+ },
+ "E4 7EN": {
+  "district": "Waltham Forest",
+  "lat": 51.63164,
+  "lon": 0.00221,
+  "town": "Chingford Green"
+ },
+ "E5 0LY": {
+  "district": "Hackney",
+  "lat": 51.55274,
+  "lon": -0.04978,
+  "town": "Lea Bridge"
+ },
+ "EC1A 9AG": {
+  "district": "City of London",
+  "lat": 51.51798,
+  "lon": -0.10454,
+  "town": "Farringdon Without"
+ },
+ "EC1M 4DA": {
+  "district": "Islington",
+  "lat": 51.52192,
+  "lon": -0.10251,
+  "town": "Clerkenwell"
+ },
+ "EC1M 6EL": {
+  "district": "Islington",
+  "lat": 51.5199,
+  "lon": -0.1034,
+  "town": "Clerkenwell"
+ },
+ "EC1N 2HH": {
+  "district": "City of London",
+  "lat": 51.51759,
+  "lon": -0.10974,
+  "town": "Farringdon Without"
+ },
+ "EC1R 0HB": {
+  "district": "Islington",
+  "lat": 51.52506,
+  "lon": -0.10724,
+  "town": "Clerkenwell"
+ },
+ "EC2V 5AE": {
+  "district": "City of London",
+  "lat": 51.51528,
+  "lon": -0.09191,
+  "town": "Cheap"
+ },
+ "EC3N 4AB": {
+  "district": "Tower Hamlets",
+  "lat": 51.50827,
+  "lon": -0.07625,
+  "town": "St Katharine's & Wapping"
+ },
+ "EC3R 7NB": {
+  "district": "City of London",
+  "lat": 51.51087,
+  "lon": -0.07993,
+  "town": "Tower"
+ },
+ "EC4A 3DE": {
+  "district": "City of London",
+  "lat": 51.51516,
+  "lon": -0.10776,
+  "town": "Castle Baynard"
+ },
+ "EC4N 6AP": {
+  "district": "City of London",
+  "lat": 51.51127,
+  "lon": -0.09026,
+  "town": "Dowgate"
+ },
+ "EN11 8BH": {
+  "district": "Broxbourne",
+  "lat": 51.75521,
+  "lon": -0.01377,
+  "town": "Broxbourne and Hoddesdon South"
+ },
+ "EN2 0AJ": {
+  "district": "Enfield",
+  "lat": 51.65926,
+  "lon": -0.08612,
+  "town": "Town"
+ },
+ "EN2 9HA": {
+  "district": "Enfield",
+  "lat": 51.66979,
+  "lon": -0.06854,
+  "town": "Whitewebbs"
+ },
+ "EN5 4BE": {
+  "district": "Barnet",
+  "lat": 51.65282,
+  "lon": -0.20247,
+  "town": "High Barnet"
+ },
+ "EN5 4BW": {
+  "district": "Barnet",
+  "lat": 51.65331,
+  "lon": -0.20483,
+  "town": "High Barnet"
+ },
+ "EN6 1BZ": {
+  "district": "Hertsmere",
+  "lat": 51.7026,
+  "lon": -0.18659,
+  "town": "Potters Bar Parkfield"
+ },
+ "EX1 1EZ": {
+  "district": "Exeter",
+  "lat": 50.72297,
+  "lon": -3.52897,
+  "town": "St David's"
+ },
+ "EX1 1HS": {
+  "district": "Exeter",
+  "lat": 50.72221,
+  "lon": -3.53057,
+  "town": "St David's"
+ },
+ "EX10 8LY": {
+  "district": "East Devon",
+  "lat": 50.67895,
+  "lon": -3.23916,
+  "town": "Sidmouth"
+ },
+ "EX10 8RP": {
+  "district": "East Devon",
+  "lat": 50.6799,
+  "lon": -3.24282,
+  "town": "Sidmouth"
+ },
+ "EX11 1HH": {
+  "district": "East Devon",
+  "lat": 50.75206,
+  "lon": -3.27395,
+  "town": "Ottery St. Mary"
+ },
+ "EX13 7ET": {
+  "district": "East Devon",
+  "lat": 50.78844,
+  "lon": -3.07607,
+  "town": "Dalwood"
+ },
+ "EX14 9HU": {
+  "district": "East Devon",
+  "lat": 50.83058,
+  "lon": -3.12512,
+  "town": "Cotleigh"
+ },
+ "EX15 1JX": {
+  "district": "Mid Devon",
+  "lat": 50.85597,
+  "lon": -3.39168,
+  "town": "Cullompton"
+ },
+ "EX16 7RA": {
+  "district": "Mid Devon",
+  "lat": 50.92126,
+  "lon": -3.49373,
+  "town": "Tiverton"
+ },
+ "EX16 7RG": {
+  "district": "Mid Devon",
+  "lat": 50.92986,
+  "lon": -3.48144,
+  "town": "Tiverton"
+ },
+ "EX16 9NG": {
+  "district": "Mid Devon",
+  "lat": 50.98894,
+  "lon": -3.48901,
+  "town": "Bampton"
+ },
+ "EX17 1DG": {
+  "district": "Mid Devon",
+  "lat": 50.80297,
+  "lon": -3.62848,
+  "town": "Shobrooke"
+ },
+ "EX17 2AH": {
+  "district": "Mid Devon",
+  "lat": 50.79017,
+  "lon": -3.6519,
+  "town": "Crediton"
+ },
+ "EX17 6HU": {
+  "district": "Mid Devon",
+  "lat": 50.79887,
+  "lon": -3.81428,
+  "town": "Bow"
+ },
+ "EX2 4NP": {
+  "district": "Exeter",
+  "lat": 50.7207,
+  "lon": -3.51151,
+  "town": "Newtown and St Leonard's"
+ },
+ "EX20 2QT": {
+  "district": "West Devon",
+  "lat": 50.71815,
+  "lon": -3.85398,
+  "town": "Drewsteignton"
+ },
+ "EX23 8LD": {
+  "district": "Cornwall",
+  "lat": 50.82805,
+  "lon": -4.54685,
+  "town": "Bude-Stratton"
+ },
+ "EX23 9SL": {
+  "district": "Cornwall",
+  "lat": 50.90436,
+  "lon": -4.52508,
+  "town": "Morwenstow"
+ },
+ "EX24 6JR": {
+  "district": "East Devon",
+  "lat": 50.74072,
+  "lon": -3.07043,
+  "town": "Colyton"
+ },
+ "EX38 8AA": {
+  "district": "Torridge",
+  "lat": 50.95134,
+  "lon": -4.14379,
+  "town": "Great Torrington"
+ },
+ "EX39 2QQ": {
+  "district": "Torridge",
+  "lat": 51.02129,
+  "lon": -4.20397,
+  "town": "Bideford"
+ },
+ "EX4 3AT": {
+  "district": "Exeter",
+  "lat": 50.72151,
+  "lon": -3.53428,
+  "town": "St David's"
+ },
+ "EX4 3BL": {
+  "district": "Exeter",
+  "lat": 50.72182,
+  "lon": -3.53487,
+  "town": "St David's"
+ },
+ "EX4 3RX": {
+  "district": "Exeter",
+  "lat": 50.72528,
+  "lon": -3.53254,
+  "town": "St David's"
+ },
+ "EX5 1AA": {
+  "district": "East Devon",
+  "lat": 50.70942,
+  "lon": -3.45081,
+  "town": "Sowton"
+ },
+ "EX5 1BR": {
+  "district": "East Devon",
+  "lat": 50.70996,
+  "lon": -3.45613,
+  "town": "Clyst St. Mary"
+ },
+ "EX5 5JS": {
+  "district": "Mid Devon",
+  "lat": 50.83138,
+  "lon": -3.53193,
+  "town": "Cadbury"
+ },
+ "EX5 5LT": {
+  "district": "Mid Devon",
+  "lat": 50.80698,
+  "lon": -3.52173,
+  "town": "Thorverton"
+ },
+ "EX6 7WA": {
+  "district": "Teignbridge",
+  "lat": 50.65397,
+  "lon": -3.64654,
+  "town": "Christow"
+ },
+ "EX6 8PR": {
+  "district": "Teignbridge",
+  "lat": 50.62655,
+  "lon": -3.44744,
+  "town": "Starcross"
+ },
+ "G12 9AR": {
+  "district": "Glasgow City",
+  "lat": 55.87689,
+  "lon": -4.2941,
+  "town": "Partick East/Kelvindale"
+ },
+ "GL1 2LX": {
+  "district": "Gloucester",
+  "lat": 51.86747,
+  "lon": -2.24844,
+  "town": "Westgate"
+ },
+ "GL1 3DW": {
+  "district": "Gloucester",
+  "lat": 51.86829,
+  "lon": -2.24076,
+  "town": "Kingsholm and Wotton"
+ },
+ "GL15 6JW": {
+  "district": "Forest of Dean",
+  "lat": 51.75108,
+  "lon": -2.57376,
+  "town": "West Dean"
+ },
+ "GL16 7PD": {
+  "district": "Forest of Dean",
+  "lat": 51.83714,
+  "lon": -2.61141,
+  "town": "English Bicknor"
+ },
+ "GL2 9QA": {
+  "district": "Tewkesbury",
+  "lat": 51.90183,
+  "lon": -2.21131,
+  "town": "Down Hatherley"
+ },
+ "GL20 5DR": {
+  "district": "Tewkesbury",
+  "lat": 51.99513,
+  "lon": -2.15022,
+  "town": "Tewkesbury"
+ },
+ "GL20 5PA": {
+  "district": "Tewkesbury",
+  "lat": 51.99213,
+  "lon": -2.1577,
+  "town": "Tewkesbury"
+ },
+ "GL5 1JL": {
+  "district": "Stroud",
+  "lat": 51.74617,
+  "lon": -2.21501,
+  "town": "Stroud"
+ },
+ "GL50 1SP": {
+  "district": "Cheltenham",
+  "lat": 51.89665,
+  "lon": -2.08149,
+  "town": "Lansdown"
+ },
+ "GL50 4AZ": {
+  "district": "Cheltenham",
+  "lat": 51.90551,
+  "lon": -2.07931,
+  "town": "St Paul's"
+ },
+ "GL52 2AY": {
+  "district": "Cheltenham",
+  "lat": 51.90404,
+  "lon": -2.07075,
+  "town": "Pittville"
+ },
+ "GL52 9ER": {
+  "district": "Tewkesbury",
+  "lat": 51.96525,
+  "lon": -2.05412,
+  "town": "Gotherington"
+ },
+ "GL53 0QJ": {
+  "district": "Cheltenham",
+  "lat": 51.87297,
+  "lon": -2.08701,
+  "town": "Leckhampton with Warden Hill"
+ },
+ "GL53 7HP": {
+  "district": "Cheltenham",
+  "lat": 51.89579,
+  "lon": -2.07261,
+  "town": "College"
+ },
+ "GL53 7LX": {
+  "district": "Cheltenham",
+  "lat": 51.88946,
+  "lon": -2.07932,
+  "town": "Park"
+ },
+ "GL53 7PJ": {
+  "district": "Cheltenham",
+  "lat": 51.88595,
+  "lon": -2.07599,
+  "town": "College"
+ },
+ "GL54 1AF": {
+  "district": "Cotswold",
+  "lat": 51.93042,
+  "lon": -1.72245,
+  "town": "Stow-on-the-Wold"
+ },
+ "GL54 2QW": {
+  "district": "Cotswold",
+  "lat": 51.87469,
+  "lon": -1.70087,
+  "town": "The Rissingtons"
+ },
+ "GL54 3HL": {
+  "district": "Cotswold",
+  "lat": 51.82936,
+  "lon": -1.83973,
+  "town": "Northleach with Eastington"
+ },
+ "GL54 3QJ": {
+  "district": "Cotswold",
+  "lat": 51.82681,
+  "lon": -1.82833,
+  "town": "Northleach with Eastington"
+ },
+ "GL54 5TZ": {
+  "district": "Cotswold",
+  "lat": 51.92126,
+  "lon": -1.86294,
+  "town": "Guiting Power"
+ },
+ "GL6 0BP": {
+  "district": "Stroud",
+  "lat": 51.69455,
+  "lon": -2.21767,
+  "town": "Nailsworth"
+ },
+ "GL6 0DQ": {
+  "district": "Stroud",
+  "lat": 51.6938,
+  "lon": -2.22493,
+  "town": "Nailsworth"
+ },
+ "GL7 1RA": {
+  "district": "Cotswold",
+  "lat": 51.71507,
+  "lon": -1.96781,
+  "town": "Cirencester"
+ },
+ "GL7 5FP": {
+  "district": "Cotswold",
+  "lat": 51.67061,
+  "lon": -1.89892,
+  "town": "South Cerney"
+ },
+ "GU1 4LH": {
+  "district": "Guildford",
+  "lat": 51.23739,
+  "lon": -0.57215,
+  "town": "Stoke"
+ },
+ "GU10 2DL": {
+  "district": "Waverley",
+  "lat": 51.18323,
+  "lon": -0.77223,
+  "town": "Tilford"
+ },
+ "GU2 4AW": {
+  "district": "Guildford",
+  "lat": 51.2341,
+  "lon": -0.57733,
+  "town": "St Nicolas"
+ },
+ "GU21 6ND": {
+  "district": "Woking",
+  "lat": 51.31706,
+  "lon": -0.56935,
+  "town": "St John's"
+ },
+ "GU22 7UH": {
+  "district": "Woking",
+  "lat": 51.31139,
+  "lon": -0.56752,
+  "town": "Mount Hermon"
+ },
+ "GU23 6AF": {
+  "district": "Guildford",
+  "lat": 51.29928,
+  "lon": -0.49411,
+  "town": "Ripley"
+ },
+ "GU24 0BL": {
+  "district": "Woking",
+  "lat": 51.30148,
+  "lon": -0.62966,
+  "town": "Heathlands"
+ },
+ "GU27 2LA": {
+  "district": "Waverley",
+  "lat": 51.08911,
+  "lon": -0.70808,
+  "town": "Haslemere"
+ },
+ "GU28 0AH": {
+  "district": "Chichester",
+  "lat": 50.98652,
+  "lon": -0.61017,
+  "town": "Petworth"
+ },
+ "GU31 4PY": {
+  "district": "East Hampshire",
+  "lat": 51.00521,
+  "lon": -0.92941,
+  "town": "Petersfield"
+ },
+ "GU32 3HX": {
+  "district": "East Hampshire",
+  "lat": 51.00311,
+  "lon": -0.93636,
+  "town": "Petersfield"
+ },
+ "GU32 3JJ": {
+  "district": "East Hampshire",
+  "lat": 51.00404,
+  "lon": -0.93576,
+  "town": "Petersfield"
+ },
+ "GU34 1BA": {
+  "district": "East Hampshire",
+  "lat": 51.14988,
+  "lon": -0.97348,
+  "town": "Alton"
+ },
+ "GU46 6NH": {
+  "district": "Hart",
+  "lat": 51.33962,
+  "lon": -0.83415,
+  "town": "Yateley"
+ },
+ "GU5 9AD": {
+  "district": "Guildford",
+  "lat": 51.22072,
+  "lon": -0.49712,
+  "town": "Albury"
+ },
+ "GU7 1DY": {
+  "district": "Waverley",
+  "lat": 51.18592,
+  "lon": -0.61194,
+  "town": "Godalming"
+ },
+ "HA2 6PX": {
+  "district": "Harrow",
+  "lat": 51.59369,
+  "lon": -0.3527,
+  "town": "Headstone"
+ },
+ "HA4 8DG": {
+  "district": "Hillingdon",
+  "lat": 51.57715,
+  "lon": -0.42521,
+  "town": "Ruislip"
+ },
+ "HA5 1AA": {
+  "district": "Harrow",
+  "lat": 51.59406,
+  "lon": -0.38328,
+  "town": "Pinner"
+ },
+ "HA7 3FB": {
+  "district": "Harrow",
+  "lat": 51.62653,
+  "lon": -0.33345,
+  "town": "Stanmore"
+ },
+ "HP11 1BJ": {
+  "district": "Buckinghamshire",
+  "lat": 51.62691,
+  "lon": -0.74242,
+  "town": "Abbey"
+ },
+ "HP20 2QP": {
+  "district": "Buckinghamshire",
+  "lat": 51.81715,
+  "lon": -0.81473,
+  "town": "Aylesbury"
+ },
+ "HP21 8PD": {
+  "district": "Buckinghamshire",
+  "lat": 51.81386,
+  "lon": -0.82263,
+  "town": "Aylesbury"
+ },
+ "HP23 4AB": {
+  "district": "Dacorum",
+  "lat": 51.79326,
+  "lon": -0.66352,
+  "town": "Tring"
+ },
+ "HP23 4LJ": {
+  "district": "Buckinghamshire",
+  "lat": 51.81819,
+  "lon": -0.66774,
+  "town": "Marsworth"
+ },
+ "HP23 6HA": {
+  "district": "Dacorum",
+  "lat": 51.79418,
+  "lon": -0.65421,
+  "town": "Tring"
+ },
+ "HP27 9AX": {
+  "district": "Buckinghamshire",
+  "lat": 51.72381,
+  "lon": -0.83773,
+  "town": "Princes Risborough"
+ },
+ "HP4 3HD": {
+  "district": "Dacorum",
+  "lat": 51.75997,
+  "lon": -0.56419,
+  "town": "Berkhamsted"
+ },
+ "HP5 1UY": {
+  "district": "Buckinghamshire",
+  "lat": 51.70733,
+  "lon": -0.56932,
+  "town": "Latimer and Ley Hill"
+ },
+ "HP6 5AH": {
+  "district": "Buckinghamshire",
+  "lat": 51.6758,
+  "lon": -0.60281,
+  "town": "Amersham"
+ },
+ "HP7 0DJ": {
+  "district": "Buckinghamshire",
+  "lat": 51.66661,
+  "lon": -0.61841,
+  "town": "Amersham"
+ },
+ "HP7 0DP": {
+  "district": "Buckinghamshire",
+  "lat": 51.66678,
+  "lon": -0.61771,
+  "town": "Amersham"
+ },
+ "HP7 0PX": {
+  "district": "Buckinghamshire",
+  "lat": 51.65313,
+  "lon": -0.66748,
+  "town": "Penn"
+ },
+ "HP8 4JH": {
+  "district": "Buckinghamshire",
+  "lat": 51.63072,
+  "lon": -0.57253,
+  "town": "Chalfont St Giles"
+ },
+ "HU6 7RX": {
+  "district": "Kingston upon Hull, City of",
+  "lat": 53.7718,
+  "lon": -0.36639,
+  "town": "University"
+ },
+ "IG10 1RB": {
+  "district": "Epping Forest",
+  "lat": 51.64959,
+  "lon": 0.05668,
+  "town": "Loughton"
+ },
+ "KT10 0JP": {
+  "district": "Elmbridge",
+  "lat": 51.35854,
+  "lon": -0.3388,
+  "town": "Claygate"
+ },
+ "KT11 2LU": {
+  "district": "Elmbridge",
+  "lat": 51.331,
+  "lon": -0.41284,
+  "town": "Cobham and Downside"
+ },
+ "KT12 1GH": {
+  "district": "Elmbridge",
+  "lat": 51.38511,
+  "lon": -0.42009,
+  "town": "Walton Central"
+ },
+ "KT14 7LZ": {
+  "district": "Woking",
+  "lat": 51.33857,
+  "lon": -0.47956,
+  "town": "Byfleet and West Byfleet"
+ },
+ "KT14 7QN": {
+  "district": "Woking",
+  "lat": 51.33926,
+  "lon": -0.47595,
+  "town": "Byfleet and West Byfleet"
+ },
+ "KT15 2NJ": {
+  "district": "Runnymede",
+  "lat": 51.37087,
+  "lon": -0.4884,
+  "town": "Addlestone South"
+ },
+ "KT16 8AT": {
+  "district": "Runnymede",
+  "lat": 51.3935,
+  "lon": -0.5055,
+  "town": "Chertsey St Ann's"
+ },
+ "KT17 2AY": {
+  "district": "Epsom and Ewell",
+  "lat": 51.35218,
+  "lon": -0.24961,
+  "town": "Ewell Village"
+ },
+ "KT20 5AH": {
+  "district": "Reigate and Banstead",
+  "lat": 51.29042,
+  "lon": -0.23599,
+  "town": "Lower Kingswood, Tadworth & Walton"
+ },
+ "KT6 7SB": {
+  "district": "Kingston upon Thames",
+  "lat": 51.38088,
+  "lon": -0.29403,
+  "town": "Tolworth"
+ },
+ "KT8 9AU": {
+  "district": "Richmond upon Thames",
+  "lat": 51.40381,
+  "lon": -0.33765,
+  "town": "Hampton"
+ },
+ "LN6 7TS": {
+  "district": "Lincoln",
+  "lat": 53.22849,
+  "lon": -0.5478,
+  "town": "Boultham"
+ },
+ "LS10 1LT": {
+  "district": "Leeds",
+  "lat": 53.79188,
+  "lon": -1.53242,
+  "town": "Hunslet & Riverside"
+ },
+ "LU2 7HA": {
+  "district": "Luton",
+  "lat": 51.89467,
+  "lon": -0.41836,
+  "town": "High Town"
+ },
+ "LU6 3HD": {
+  "district": "Central Bedfordshire",
+  "lat": 51.88448,
+  "lon": -0.51943,
+  "town": "Dunstable"
+ },
+ "LU7 2NR": {
+  "district": "Central Bedfordshire",
+  "lat": 51.91493,
+  "lon": -0.67554,
+  "town": "Leighton-Linslade"
+ },
+ "LU7 2SU": {
+  "district": "Central Bedfordshire",
+  "lat": 51.92168,
+  "lon": -0.6708,
+  "town": "Leighton-Linslade"
+ },
+ "LU7 9EY": {
+  "district": "Buckinghamshire",
+  "lat": 51.8278,
+  "lon": -0.63929,
+  "town": "Pitstone"
+ },
+ "M2 5NS": {
+  "district": "Manchester",
+  "lat": 53.47835,
+  "lon": -2.24562,
+  "town": "Deansgate"
+ },
+ "ME1 1EW": {
+  "district": "Medway",
+  "lat": 51.38697,
+  "lon": 0.50649,
+  "town": "Rochester West & Borstal"
+ },
+ "ME1 1RF": {
+  "district": "Medway",
+  "lat": 51.38711,
+  "lon": 0.50515,
+  "town": "Rochester West & Borstal"
+ },
+ "ME1 1SJ": {
+  "district": "Medway",
+  "lat": 51.38917,
+  "lon": 0.50371,
+  "town": "Rochester West & Borstal"
+ },
+ "ME1 1SX": {
+  "district": "Medway",
+  "lat": 51.38792,
+  "lon": 0.50325,
+  "town": "Rochester West & Borstal"
+ },
+ "ME10 4DN": {
+  "district": "Swale",
+  "lat": 51.33782,
+  "lon": 0.73689,
+  "town": "Homewood"
+ },
+ "ME13 7DY": {
+  "district": "Swale",
+  "lat": 51.31697,
+  "lon": 0.8877,
+  "town": "Faversham"
+ },
+ "ME14 1LH": {
+  "district": "Maidstone",
+  "lat": 51.27578,
+  "lon": 0.51956,
+  "town": "High Street"
+ },
+ "ME14 1LQ": {
+  "district": "Maidstone",
+  "lat": 51.27954,
+  "lon": 0.51676,
+  "town": "Ringlestone"
+ },
+ "ME14 1XQ": {
+  "district": "Maidstone",
+  "lat": 51.2786,
+  "lon": 0.52234,
+  "town": "Penenden Heath"
+ },
+ "ME16 9JU": {
+  "district": "Maidstone",
+  "lat": 51.26798,
+  "lon": 0.47725,
+  "town": "Barming"
+ },
+ "ME17 2QT": {
+  "district": "Maidstone",
+  "lat": 51.23799,
+  "lon": 0.72327,
+  "town": "Lenham"
+ },
+ "ME2 1JH": {
+  "district": "Medway",
+  "lat": 51.34886,
+  "lon": 0.42785,
+  "town": "Halling"
+ },
+ "ME2 3EP": {
+  "district": "Medway",
+  "lat": 51.39753,
+  "lon": 0.49068,
+  "town": "Strood North & Frindsbury"
+ },
+ "ME2 4AU": {
+  "district": "Medway",
+  "lat": 51.39393,
+  "lon": 0.49664,
+  "town": "Strood North & Frindsbury"
+ },
+ "ME2 4TR": {
+  "district": "Medway",
+  "lat": 51.3961,
+  "lon": 0.4933,
+  "town": "Strood North & Frindsbury"
+ },
+ "ME3 7DB": {
+  "district": "Gravesham",
+  "lat": 51.41588,
+  "lon": 0.46146,
+  "town": "Higham"
+ },
+ "ME4 4TZ": {
+  "district": "Medway",
+  "lat": 51.39509,
+  "lon": 0.52806,
+  "town": "Chatham Central & Brompton"
+ },
+ "ME4 4UG": {
+  "district": "Medway",
+  "lat": 51.39245,
+  "lon": 0.53321,
+  "town": "Chatham Central & Brompton"
+ },
+ "ME9 7JJ": {
+  "district": "Swale",
+  "lat": 51.35137,
+  "lon": 0.67196,
+  "town": "Newington"
+ },
+ "MK18 1RP": {
+  "district": "Buckinghamshire",
+  "lat": 52.00142,
+  "lon": -0.98407,
+  "town": "Buckingham"
+ },
+ "MK18 3AB": {
+  "district": "Buckinghamshire",
+  "lat": 51.94126,
+  "lon": -0.88216,
+  "town": "Winslow"
+ },
+ "MK18 3PJ": {
+  "district": "Buckinghamshire",
+  "lat": 51.89575,
+  "lon": -0.87302,
+  "town": "North Marston"
+ },
+ "MK2 2DR": {
+  "district": "Milton Keynes",
+  "lat": 51.99466,
+  "lon": -0.73237,
+  "town": "Bletchley and Fenny Stratford"
+ },
+ "MK7 6BZ": {
+  "district": "Milton Keynes",
+  "lat": 52.03019,
+  "lon": -0.7024,
+  "town": "Kents Hill and Monkston"
+ },
+ "MK9 1EJ": {
+  "district": "Milton Keynes",
+  "lat": 52.03875,
+  "lon": -0.76647,
+  "town": "Central Milton Keynes"
+ },
+ "MK9 2BQ": {
+  "district": "Milton Keynes",
+  "lat": 52.03797,
+  "lon": -0.7641,
+  "town": "Central Milton Keynes"
+ },
+ "N1 9RT": {
+  "district": "Islington",
+  "lat": 51.53422,
+  "lon": -0.1203,
+  "town": "Caledonian"
+ },
+ "N17 8NU": {
+  "district": "Haringey",
+  "lat": 51.59915,
+  "lon": -0.07544,
+  "town": "Bruce Castle"
+ },
+ "N3 3QE": {
+  "district": "Barnet",
+  "lat": 51.59687,
+  "lon": -0.19623,
+  "town": "Finchley Church End"
+ },
+ "N6 6BS": {
+  "district": "Camden",
+  "lat": 51.57035,
+  "lon": -0.14822,
+  "town": "Highgate"
+ },
+ "N8 9PX": {
+  "district": "Haringey",
+  "lat": 51.57998,
+  "lon": -0.11763,
+  "town": "Crouch End"
+ },
+ "NP12 2JG": {
+  "district": "Caerphilly",
+  "lat": 51.65588,
+  "lon": -3.18751,
+  "town": "Pontllanfraith"
+ },
+ "NP20 1HG": {
+  "district": "Newport",
+  "lat": 51.5883,
+  "lon": -2.99344,
+  "town": "Stow Hill"
+ },
+ "NR2 1TF": {
+  "district": "Norwich",
+  "lat": 52.62739,
+  "lon": 1.29202,
+  "town": "Mancroft"
+ },
+ "NW10 1QB": {
+  "district": "Brent",
+  "lat": 51.55821,
+  "lon": -0.24913,
+  "town": "Dollis Hill"
+ },
+ "NW10 2TS": {
+  "district": "Brent",
+  "lat": 51.54942,
+  "lon": -0.24876,
+  "town": "Roundwood"
+ },
+ "NW11 6YD": {
+  "district": "Barnet",
+  "lat": 51.58576,
+  "lon": -0.19681,
+  "town": "Garden Suburb"
+ },
+ "NW3 1LT": {
+  "district": "Camden",
+  "lat": 51.55818,
+  "lon": -0.17507,
+  "town": "Hampstead Town"
+ },
+ "NW3 2RR": {
+  "district": "Camden",
+  "lat": 51.55548,
+  "lon": -0.16821,
+  "town": "Hampstead Town"
+ },
+ "NW3 5SX": {
+  "district": "Camden",
+  "lat": 51.54884,
+  "lon": -0.17742,
+  "town": "Belsize"
+ },
+ "NW3 6UU": {
+  "district": "Camden",
+  "lat": 51.55517,
+  "lon": -0.18187,
+  "town": "Frognal"
+ },
+ "NW9 5LL": {
+  "district": "Barnet",
+  "lat": 51.59895,
+  "lon": -0.23816,
+  "town": "Colindale North"
+ },
+ "OX1 1AY": {
+  "district": "Oxford",
+  "lat": 51.75112,
+  "lon": -1.26199,
+  "town": "Osney & St Thomas"
+ },
+ "OX1 1BX": {
+  "district": "Oxford",
+  "lat": 51.75165,
+  "lon": -1.2569,
+  "town": "Holywell"
+ },
+ "OX1 2JA": {
+  "district": "Oxford",
+  "lat": 51.7571,
+  "lon": -1.26204,
+  "town": "Carfax & Jericho"
+ },
+ "OX1 2PH": {
+  "district": "Oxford",
+  "lat": 51.75553,
+  "lon": -1.26045,
+  "town": "Carfax & Jericho"
+ },
+ "OX1 3AZ": {
+  "district": "Oxford",
+  "lat": 51.75437,
+  "lon": -1.25503,
+  "town": "Carfax & Jericho"
+ },
+ "OX1 5LR": {
+  "district": "Vale of White Horse",
+  "lat": 51.71746,
+  "lon": -1.24738,
+  "town": "Kennington"
+ },
+ "OX10 0EG": {
+  "district": "South Oxfordshire",
+  "lat": 51.59985,
+  "lon": -1.12441,
+  "town": "Wallingford"
+ },
+ "OX11 0DE": {
+  "district": "Vale of White Horse",
+  "lat": 51.57372,
+  "lon": -1.31322,
+  "town": "Chilton"
+ },
+ "OX11 7JN": {
+  "district": "South Oxfordshire",
+  "lat": 51.60833,
+  "lon": -1.24934,
+  "town": "Didcot"
+ },
+ "OX11 8DG": {
+  "district": "South Oxfordshire",
+  "lat": 51.60571,
+  "lon": -1.23763,
+  "town": "Didcot"
+ },
+ "OX12 0DX": {
+  "district": "Vale of White Horse",
+  "lat": 51.62344,
+  "lon": -1.45091,
+  "town": "Denchworth"
+ },
+ "OX12 0JL": {
+  "district": "Vale of White Horse",
+  "lat": 51.63305,
+  "lon": -1.40348,
+  "town": "East Hanney"
+ },
+ "OX12 8BL": {
+  "district": "Vale of White Horse",
+  "lat": 51.58782,
+  "lon": -1.42767,
+  "town": "Wantage"
+ },
+ "OX12 8GF": {
+  "district": "Vale of White Horse",
+  "lat": 51.60127,
+  "lon": -1.33492,
+  "town": "East Hendred"
+ },
+ "OX13 5AX": {
+  "district": "Vale of White Horse",
+  "lat": 51.67806,
+  "lon": -1.41187,
+  "town": "Kingston Bagpuize with Southmoor"
+ },
+ "OX13 6JA": {
+  "district": "",
+  "lat": 51.68628,
+  "lon": -1.30381,
+  "town": ""
+ },
+ "OX13 6TY": {
+  "district": "Vale of White Horse",
+  "lat": 51.66762,
+  "lon": -1.33881,
+  "town": "Marcham"
+ },
+ "OX14 1NS": {
+  "district": "Vale of White Horse",
+  "lat": 51.68084,
+  "lon": -1.28066,
+  "town": "Abingdon on Thames"
+ },
+ "OX14 1PL": {
+  "district": "Vale of White Horse",
+  "lat": 51.68172,
+  "lon": -1.27651,
+  "town": "Abingdon on Thames"
+ },
+ "OX14 1TZ": {
+  "district": "Vale of White Horse",
+  "lat": 51.66826,
+  "lon": -1.30491,
+  "town": "Abingdon on Thames"
+ },
+ "OX14 2AH": {
+  "district": "Vale of White Horse",
+  "lat": 51.68148,
+  "lon": -1.2721,
+  "town": "Abingdon on Thames"
+ },
+ "OX14 2JN": {
+  "district": "Vale of White Horse",
+  "lat": 51.69094,
+  "lon": -1.24597,
+  "town": "Radley"
+ },
+ "OX14 3JD": {
+  "district": "Vale of White Horse",
+  "lat": 51.67014,
+  "lon": -1.2793,
+  "town": "Abingdon on Thames"
+ },
+ "OX14 3QT": {
+  "district": "Vale of White Horse",
+  "lat": 51.67116,
+  "lon": -1.2828,
+  "town": "Abingdon on Thames"
+ },
+ "OX14 3RG": {
+  "district": "Vale of White Horse",
+  "lat": 51.67104,
+  "lon": -1.28546,
+  "town": "Abingdon on Thames"
+ },
+ "OX14 4LF": {
+  "district": "Vale of White Horse",
+  "lat": 51.64206,
+  "lon": -1.31554,
+  "town": "Drayton"
+ },
+ "OX14 4LZ": {
+  "district": "South Oxfordshire",
+  "lat": 51.65207,
+  "lon": -1.2759,
+  "town": "Culham"
+ },
+ "OX14 5AX": {
+  "district": "Vale of White Horse",
+  "lat": 51.66996,
+  "lon": -1.28286,
+  "town": "Abingdon on Thames"
+ },
+ "OX14 5BS": {
+  "district": "Vale of White Horse",
+  "lat": 51.66817,
+  "lon": -1.28396,
+  "town": "Abingdon on Thames"
+ },
+ "OX14 5EA": {
+  "district": "Vale of White Horse",
+  "lat": 51.66954,
+  "lon": -1.28165,
+  "town": "Abingdon on Thames"
+ },
+ "OX14 5EB": {
+  "district": "Vale of White Horse",
+  "lat": 51.66837,
+  "lon": -1.28225,
+  "town": "Abingdon on Thames"
+ },
+ "OX14 5GZ": {
+  "district": "Vale of White Horse",
+  "lat": 51.6648,
+  "lon": -1.29179,
+  "town": "Abingdon on Thames"
+ },
+ "OX15 0SH": {
+  "district": "Cherwell",
+  "lat": 51.98247,
+  "lon": -1.32234,
+  "town": "Deddington"
+ },
+ "OX15 4NJ": {
+  "district": "Cherwell",
+  "lat": 52.02186,
+  "lon": -1.37005,
+  "town": "Bloxham"
+ },
+ "OX15 5NJ": {
+  "district": "Cherwell",
+  "lat": 51.99567,
+  "lon": -1.48649,
+  "town": "Hook Norton"
+ },
+ "OX15 5RW": {
+  "district": "Cherwell",
+  "lat": 52.03805,
+  "lon": -1.4857,
+  "town": "Sibford Gower"
+ },
+ "OX16 2PQ": {
+  "district": "Cherwell",
+  "lat": 52.06336,
+  "lon": -1.33363,
+  "town": "Banbury"
+ },
+ "OX18 2DU": {
+  "district": "West Oxfordshire",
+  "lat": 51.7253,
+  "lon": -1.50541,
+  "town": "Aston, Cote, Shifford and Chimney"
+ },
+ "OX18 4SN": {
+  "district": "West Oxfordshire",
+  "lat": 51.80702,
+  "lon": -1.6336,
+  "town": "Burford"
+ },
+ "OX20 1SN": {
+  "district": "West Oxfordshire",
+  "lat": 51.8478,
+  "lon": -1.35718,
+  "town": "Woodstock"
+ },
+ "OX26 2BH": {
+  "district": "Cherwell",
+  "lat": 51.89891,
+  "lon": -1.16677,
+  "town": "Bicester"
+ },
+ "OX26 5HA": {
+  "district": "",
+  "lat": 51.91528,
+  "lon": -1.14286,
+  "town": ""
+ },
+ "OX29 6SA": {
+  "district": "West Oxfordshire",
+  "lat": 51.81357,
+  "lon": -1.43668,
+  "town": "North Leigh"
+ },
+ "OX3 0PZ": {
+  "district": "Oxford",
+  "lat": 51.77699,
+  "lon": -1.24744,
+  "town": "Old Marston"
+ },
+ "OX33 1RU": {
+  "district": "South Oxfordshire",
+  "lat": 51.7396,
+  "lon": -1.17325,
+  "town": "Horspath"
+ },
+ "OX4 2HT": {
+  "district": "Oxford",
+  "lat": 51.73454,
+  "lon": -1.21199,
+  "town": "Temple Cowley"
+ },
+ "OX44 7SS": {
+  "district": "South Oxfordshire",
+  "lat": 51.66814,
+  "lon": -1.08226,
+  "town": "Chalgrove"
+ },
+ "OX5 3AH": {
+  "district": "West Oxfordshire",
+  "lat": 51.88294,
+  "lon": -1.30571,
+  "town": "Tackley"
+ },
+ "OX5 3HJ": {
+  "district": "Cherwell",
+  "lat": 51.87296,
+  "lon": -1.27505,
+  "town": "Kirtlington"
+ },
+ "OX7 3QW": {
+  "district": "West Oxfordshire",
+  "lat": 51.87335,
+  "lon": -1.48191,
+  "town": "Charlbury"
+ },
+ "PL1 2SW": {
+  "district": "Plymouth",
+  "lat": 50.36946,
+  "lon": -4.14588,
+  "town": "St Peter and the Waterfront"
+ },
+ "PL12 4GT": {
+  "district": "Cornwall",
+  "lat": 50.40779,
+  "lon": -4.20573,
+  "town": "Saltash"
+ },
+ "PL12 6AN": {
+  "district": "Cornwall",
+  "lat": 50.40841,
+  "lon": -4.20978,
+  "town": "Saltash"
+ },
+ "PL13 1FA": {
+  "district": "Cornwall",
+  "lat": 50.36616,
+  "lon": -4.44732,
+  "town": "Looe"
+ },
+ "PL15 8BQ": {
+  "district": "Cornwall",
+  "lat": 50.63868,
+  "lon": -4.36086,
+  "town": "Launceston"
+ },
+ "PL158BQ": {
+  "district": "Cornwall",
+  "lat": 50.63868,
+  "lon": -4.36086,
+  "town": "Launceston"
+ },
+ "PL17 7BD": {
+  "district": "",
+  "lat": 50.50024,
+  "lon": -4.31546,
+  "town": ""
+ },
+ "PL17 8NY": {
+  "district": "Cornwall",
+  "lat": 50.5464,
+  "lon": -4.31621,
+  "town": "Stokeclimsland"
+ },
+ "PL18 9EP": {
+  "district": "Cornwall",
+  "lat": 50.51352,
+  "lon": -4.22548,
+  "town": "Calstock"
+ },
+ "PL19 8AU": {
+  "district": "West Devon",
+  "lat": 50.54833,
+  "lon": -4.14612,
+  "town": "Tavistock"
+ },
+ "PL2 3DG": {
+  "district": "Plymouth",
+  "lat": 50.38552,
+  "lon": -4.15173,
+  "town": "Peverell"
+ },
+ "PL20 6SP": {
+  "district": "West Devon",
+  "lat": 50.57599,
+  "lon": -3.93867,
+  "town": "Dartmoor Forest"
+ },
+ "PL22 0BL": {
+  "district": "Cornwall",
+  "lat": 50.40734,
+  "lon": -4.66994,
+  "town": "Lostwithiel"
+ },
+ "PL24 2AF": {
+  "district": "Cornwall",
+  "lat": 50.35104,
+  "lon": -4.70412,
+  "town": "Tywardreath and Par"
+ },
+ "PL25 5ET": {
+  "district": "Cornwall",
+  "lat": 50.3381,
+  "lon": -4.79643,
+  "town": "St Austell"
+ },
+ "PL26 6JP": {
+  "district": "Cornwall",
+  "lat": 50.23971,
+  "lon": -4.78898,
+  "town": "St. Goran"
+ },
+ "PL26 8YT": {
+  "district": "Cornwall",
+  "lat": 50.38374,
+  "lon": -4.77683,
+  "town": "Treverbyn"
+ },
+ "PL28 8DT": {
+  "district": "Cornwall",
+  "lat": 50.53903,
+  "lon": -4.94029,
+  "town": "Padstow"
+ },
+ "PL31 2DQ": {
+  "district": "Cornwall",
+  "lat": 50.47023,
+  "lon": -4.71828,
+  "town": "Bodmin"
+ },
+ "PL4 8AA": {
+  "district": "Plymouth",
+  "lat": 50.37544,
+  "lon": -4.13794,
+  "town": "Drake"
+ },
+ "PL4 8ER": {
+  "district": "Plymouth",
+  "lat": 50.37577,
+  "lon": -4.13725,
+  "town": "Drake"
+ },
+ "PL9 0LF": {
+  "district": "South Hams",
+  "lat": 50.32668,
+  "lon": -4.07042,
+  "town": "Wembury"
+ },
+ "PO1 2BZ": {
+  "district": "Portsmouth",
+  "lat": 50.79697,
+  "lon": -1.09423,
+  "town": "Charles Dickens"
+ },
+ "PO1 2LJ": {
+  "district": "Portsmouth",
+  "lat": 50.79163,
+  "lon": -1.09774,
+  "town": "St Thomas"
+ },
+ "PO10 7BY": {
+  "district": "Havant",
+  "lat": 50.84882,
+  "lon": -0.93686,
+  "town": "Emsworth"
+ },
+ "PO10 7DD": {
+  "district": "Havant",
+  "lat": 50.84839,
+  "lon": -0.93739,
+  "town": "Emsworth"
+ },
+ "PO14 2PL": {
+  "district": "Fareham",
+  "lat": 50.82234,
+  "lon": -1.21557,
+  "town": "Hill Head"
+ },
+ "PO16 9PY": {
+  "district": "Fareham",
+  "lat": 50.8449,
+  "lon": -1.12267,
+  "town": "Portchester Castle"
+ },
+ "PO17 5AL": {
+  "district": "Winchester",
+  "lat": 50.90359,
+  "lon": -1.1866,
+  "town": "Wickham and Knowle"
+ },
+ "PO17 6EJ": {
+  "district": "Winchester",
+  "lat": 50.87565,
+  "lon": -1.10189,
+  "town": "Southwick and Widley"
+ },
+ "PO19 1DD": {
+  "district": "Chichester",
+  "lat": 50.83822,
+  "lon": -0.7844,
+  "town": "Chichester"
+ },
+ "PO19 1LQ": {
+  "district": "Chichester",
+  "lat": 50.83719,
+  "lon": -0.77861,
+  "town": "Chichester"
+ },
+ "PO19 1NX": {
+  "district": "Chichester",
+  "lat": 50.83796,
+  "lon": -0.77538,
+  "town": "Chichester"
+ },
+ "PO19 1QH": {
+  "district": "Chichester",
+  "lat": 50.8373,
+  "lon": -0.78152,
+  "town": "Chichester"
+ },
+ "PO19 7XY": {
+  "district": "Chichester",
+  "lat": 50.83794,
+  "lon": -0.77337,
+  "town": "Chichester"
+ },
+ "PO22 0AY": {
+  "district": "Arun",
+  "lat": 50.82872,
+  "lon": -0.63487,
+  "town": "Barnham and Eastergate"
+ },
+ "PO30 2QR": {
+  "district": "Isle of Wight",
+  "lat": 50.70276,
+  "lon": -1.2903,
+  "town": "Newport and Carisbrooke"
+ },
+ "PO30 3AD": {
+  "district": "Isle of Wight",
+  "lat": 50.67551,
+  "lon": -1.24158,
+  "town": "Arreton"
+ },
+ "PO33 2LG": {
+  "district": "Isle of Wight",
+  "lat": 50.73157,
+  "lon": -1.16205,
+  "town": "Ryde"
+ },
+ "PO36 0PH": {
+  "district": "Isle of Wight",
+  "lat": 50.67302,
+  "lon": -1.15286,
+  "town": "Brading"
+ },
+ "PO37 7LA": {
+  "district": "Isle of Wight",
+  "lat": 50.63119,
+  "lon": -1.17892,
+  "town": "Shanklin"
+ },
+ "PO4 9RF": {
+  "district": "Portsmouth",
+  "lat": 50.78172,
+  "lon": -1.06867,
+  "town": "Eastney and Craneswater"
+ },
+ "PO40 9QE": {
+  "district": "Isle of Wight",
+  "lat": 50.67235,
+  "lon": -1.51613,
+  "town": "Freshwater"
+ },
+ "RG1 1QH": {
+  "district": "Reading",
+  "lat": 51.45712,
+  "lon": -0.96986,
+  "town": "Abbey"
+ },
+ "RG1 3BE": {
+  "district": "Reading",
+  "lat": 51.45573,
+  "lon": -0.96719,
+  "town": "Abbey"
+ },
+ "RG1 4PS": {
+  "district": "Reading",
+  "lat": 51.4526,
+  "lon": -0.96802,
+  "town": "Katesgrove"
+ },
+ "RG1 4RJ": {
+  "district": "Reading",
+  "lat": 51.45287,
+  "lon": -0.9617,
+  "town": "Redlands"
+ },
+ "RG1 5EX": {
+  "district": "Reading",
+  "lat": 51.44859,
+  "lon": -0.95922,
+  "town": "Redlands"
+ },
+ "RG1 5LW": {
+  "district": "Reading",
+  "lat": 51.44838,
+  "lon": -0.95439,
+  "town": "Redlands"
+ },
+ "RG1 6AF": {
+  "district": "Reading",
+  "lat": 51.45039,
+  "lon": -0.9818,
+  "town": "Coley"
+ },
+ "RG1 7RD": {
+  "district": "Reading",
+  "lat": 51.45375,
+  "lon": -0.97479,
+  "town": "Abbey"
+ },
+ "RG10 0TR": {
+  "district": "Wokingham",
+  "lat": 51.43863,
+  "lon": -0.87026,
+  "town": "St. Nicholas, Hurst"
+ },
+ "RG10 8BG": {
+  "district": "Wokingham",
+  "lat": 51.50153,
+  "lon": -0.8583,
+  "town": "Wargrave"
+ },
+ "RG10 9NT": {
+  "district": "Wokingham",
+  "lat": 51.47595,
+  "lon": -0.86498,
+  "town": "Twyford"
+ },
+ "RG14 2DR": {
+  "district": "West Berkshire",
+  "lat": 51.41104,
+  "lon": -1.31692,
+  "town": "Shaw cum Donnington"
+ },
+ "RG14 7PY": {
+  "district": "West Berkshire",
+  "lat": 51.39503,
+  "lon": -1.32479,
+  "town": "Newbury"
+ },
+ "RG19 4LL": {
+  "district": "West Berkshire",
+  "lat": 51.40174,
+  "lon": -1.24866,
+  "town": "Thatcham"
+ },
+ "RG20 5NH": {
+  "district": "Basingstoke and Deane",
+  "lat": 51.32487,
+  "lon": -1.24511,
+  "town": "Kingsclere"
+ },
+ "RG21 7QD": {
+  "district": "Basingstoke and Deane",
+  "lat": 51.26274,
+  "lon": -1.08701,
+  "town": "Brookvale & Kings Furlong"
+ },
+ "RG21 7QW": {
+  "district": "Basingstoke and Deane",
+  "lat": 51.26487,
+  "lon": -1.08929,
+  "town": "Brookvale & Kings Furlong"
+ },
+ "RG4 9SL": {
+  "district": "South Oxfordshire",
+  "lat": 51.51694,
+  "lon": -0.98227,
+  "town": "Sonning Common"
+ },
+ "RG41 3DA": {
+  "district": "Wokingham",
+  "lat": 51.41497,
+  "lon": -0.85365,
+  "town": "Wokingham"
+ },
+ "RG7 4LX": {
+  "district": "West Berkshire",
+  "lat": 51.38394,
+  "lon": -1.15423,
+  "town": "Aldermaston"
+ },
+ "RG7 6PR": {
+  "district": "West Berkshire",
+  "lat": 51.43398,
+  "lon": -1.20657,
+  "town": "Bucklebury"
+ },
+ "RH1 4PA": {
+  "district": "Tandridge",
+  "lat": 51.24083,
+  "lon": -0.10149,
+  "town": "Bletchingley"
+ },
+ "RH16 3RS": {
+  "district": "Mid Sussex",
+  "lat": 50.99565,
+  "lon": -0.08676,
+  "town": "Haywards Heath"
+ },
+ "RH19 2QE": {
+  "district": "Mid Sussex",
+  "lat": 51.13946,
+  "lon": -0.07209,
+  "town": "Worth"
+ },
+ "RH19 4NY": {
+  "district": "Mid Sussex",
+  "lat": 51.07625,
+  "lon": -0.04194,
+  "town": "West Hoathly"
+ },
+ "RH20 4LL": {
+  "district": "Horsham",
+  "lat": 50.91603,
+  "lon": -0.45784,
+  "town": "Storrington and Sullington"
+ },
+ "RH4 1BS": {
+  "district": "Mole Valley",
+  "lat": 51.23172,
+  "lon": -0.3339,
+  "town": "Dorking North"
+ },
+ "RH4 3HB": {
+  "district": "Mole Valley",
+  "lat": 51.231,
+  "lon": -0.33552,
+  "town": "Dorking North"
+ },
+ "RH5 5DA": {
+  "district": "Mole Valley",
+  "lat": 51.16629,
+  "lon": -0.29263,
+  "town": "Newdigate"
+ },
+ "RH5 6JH": {
+  "district": "Mole Valley",
+  "lat": 51.19754,
+  "lon": -0.39914,
+  "town": "Abinger"
+ },
+ "RH6 0AZ": {
+  "district": "Mole Valley",
+  "lat": 51.16653,
+  "lon": -0.18487,
+  "town": "Charlwood"
+ },
+ "RH8 0AA": {
+  "district": "Tandridge",
+  "lat": 51.26036,
+  "lon": -0.00423,
+  "town": "Oxted"
+ },
+ "RM1 1JU": {
+  "district": "Havering",
+  "lat": 51.57808,
+  "lon": 0.17999,
+  "town": "St Edward's"
+ },
+ "RM16 2LP": {
+  "district": "Thurrock",
+  "lat": 51.50209,
+  "lon": 0.33714,
+  "town": "Little Thurrock Blackshots"
+ },
+ "S1 2BX": {
+  "district": "Sheffield",
+  "lat": 53.37706,
+  "lon": -1.46566,
+  "town": "City"
+ },
+ "SA1 3RD": {
+  "district": "Swansea",
+  "lat": 51.61643,
+  "lon": -3.93845,
+  "town": "Waterfront"
+ },
+ "SE1 2UP": {
+  "district": "Southwark",
+  "lat": 51.50338,
+  "lon": -0.07655,
+  "town": "North Bermondsey"
+ },
+ "SE1 6HZ": {
+  "district": "Southwark",
+  "lat": 51.49601,
+  "lon": -0.10833,
+  "town": "St George's"
+ },
+ "SE1 7EP": {
+  "district": "Lambeth",
+  "lat": 51.50037,
+  "lon": -0.11756,
+  "town": "Waterloo & South Bank"
+ },
+ "SE1 7LB": {
+  "district": "Lambeth",
+  "lat": 51.49505,
+  "lon": -0.1202,
+  "town": "Waterloo & South Bank"
+ },
+ "SE1 9RY": {
+  "district": "Southwark",
+  "lat": 51.505,
+  "lon": -0.08823,
+  "town": "London Bridge & West Bermondsey"
+ },
+ "SE11 4TH": {
+  "district": "Lambeth",
+  "lat": 51.49228,
+  "lon": -0.10517,
+  "town": "Kennington"
+ },
+ "SE16 4LF": {
+  "district": "Southwark",
+  "lat": 51.5016,
+  "lon": -0.05294,
+  "town": "Rotherhithe"
+ },
+ "SE19 3AF": {
+  "district": "Croydon",
+  "lat": 51.41743,
+  "lon": -0.08205,
+  "town": "Crystal Palace & Upper Norwood"
+ },
+ "SE23 2NE": {
+  "district": "Lewisham",
+  "lat": 51.43939,
+  "lon": -0.05189,
+  "town": "Perry Vale"
+ },
+ "SE23 3PQ": {
+  "district": "Lewisham",
+  "lat": 51.44113,
+  "lon": -0.06074,
+  "town": "Forest Hill"
+ },
+ "SE5 8AE": {
+  "district": "",
+  "lat": 51.47157,
+  "lon": -0.08929,
+  "town": ""
+ },
+ "SE9 1AA": {
+  "district": "Greenwich",
+  "lat": 51.45035,
+  "lon": 0.06234,
+  "town": "Eltham Town & Avery Hill"
+ },
+ "SG12 8EZ": {
+  "district": "East Hertfordshire",
+  "lat": 51.78794,
+  "lon": 0.0101,
+  "town": "Stanstead Abbots"
+ },
+ "SG12 9AL": {
+  "district": "East Hertfordshire",
+  "lat": 51.811,
+  "lon": -0.03497,
+  "town": "Ware Priory"
+ },
+ "SG14 1DT": {
+  "district": "East Hertfordshire",
+  "lat": 51.79712,
+  "lon": -0.0778,
+  "town": "Hertford Castle"
+ },
+ "SG14 1PG": {
+  "district": "East Hertfordshire",
+  "lat": 51.79774,
+  "lon": -0.0817,
+  "town": "Hertford Bengeo"
+ },
+ "SG5 1HP": {
+  "district": "North Hertfordshire",
+  "lat": 51.94851,
+  "lon": -0.27752,
+  "town": "Hitchin Priory"
+ },
+ "SL2 3UU": {
+  "district": "Buckinghamshire",
+  "lat": 51.57552,
+  "lon": -0.60406,
+  "town": "Hedgerley"
+ },
+ "SL2 4LN": {
+  "district": "Buckinghamshire",
+  "lat": 51.54762,
+  "lon": -0.58737,
+  "town": "Stoke Poges"
+ },
+ "SL7 1DD": {
+  "district": "Buckinghamshire",
+  "lat": 51.57335,
+  "lon": -0.77508,
+  "town": "Marlow"
+ },
+ "SL7 2AE": {
+  "district": "Buckinghamshire",
+  "lat": 51.56774,
+  "lon": -0.77695,
+  "town": "Marlow"
+ },
+ "SM3 8QD": {
+  "district": "Sutton",
+  "lat": 51.35972,
+  "lon": -0.21743,
+  "town": "Cheam"
+ },
+ "SM5 2DL": {
+  "district": "Sutton",
+  "lat": 51.37296,
+  "lon": -0.16621,
+  "town": "The Wrythe"
+ },
+ "SN1 4JE": {
+  "district": "Swindon",
+  "lat": 51.54847,
+  "lon": -1.78704,
+  "town": "South Swindon"
+ },
+ "SN15 1EG": {
+  "district": "Wiltshire",
+  "lat": 51.46092,
+  "lon": -2.1176,
+  "town": "Chippenham"
+ },
+ "SN15 2JB": {
+  "district": "Wiltshire",
+  "lat": 51.38142,
+  "lon": -2.0532,
+  "town": "Bromham"
+ },
+ "SN15 3QN": {
+  "district": "Wiltshire",
+  "lat": 51.46399,
+  "lon": -2.10889,
+  "town": "Chippenham"
+ },
+ "SN16 9AX": {
+  "district": "Wiltshire",
+  "lat": 51.58424,
+  "lon": -2.09683,
+  "town": "Malmesbury"
+ },
+ "SN2 2EY": {
+  "district": "Swindon",
+  "lat": 51.56336,
+  "lon": -1.79542,
+  "town": "Central Swindon North"
+ },
+ "SN4 0NN": {
+  "district": "Swindon",
+  "lat": 51.51931,
+  "lon": -1.72748,
+  "town": "Chiseldon"
+ },
+ "SN6 7NA": {
+  "district": "Swindon",
+  "lat": 51.64032,
+  "lon": -1.70966,
+  "town": "Highworth"
+ },
+ "SN6 8BL": {
+  "district": "Vale of White Horse",
+  "lat": 51.59951,
+  "lon": -1.65992,
+  "town": "Shrivenham"
+ },
+ "SN7 7HL": {
+  "district": "Vale of White Horse",
+  "lat": 51.65863,
+  "lon": -1.58338,
+  "town": "Great Faringdon"
+ },
+ "SN8 2DU": {
+  "district": "Wiltshire",
+  "lat": 51.47905,
+  "lon": -1.62052,
+  "town": "Aldbourne"
+ },
+ "SO14 7FY": {
+  "district": "Southampton",
+  "lat": 50.90803,
+  "lon": -1.40769,
+  "town": "Bargate"
+ },
+ "SO15 2GY": {
+  "district": "Southampton",
+  "lat": 50.91217,
+  "lon": -1.40938,
+  "town": "Banister & Polygon"
+ },
+ "SO21 2RG": {
+  "district": "Winchester",
+  "lat": 51.11334,
+  "lon": -1.32381,
+  "town": "Kings Worthy"
+ },
+ "SO23 8RY": {
+  "district": "Winchester",
+  "lat": 51.06435,
+  "lon": -1.31568,
+  "town": "St Michael"
+ },
+ "SO23 8TH": {
+  "district": "Winchester",
+  "lat": 51.06612,
+  "lon": -1.31818,
+  "town": "St Paul"
+ },
+ "SO23 9NA": {
+  "district": "Winchester",
+  "lat": 51.05837,
+  "lon": -1.31264,
+  "town": "St Michael"
+ },
+ "SO24 9JJ": {
+  "district": "Winchester",
+  "lat": 51.0889,
+  "lon": -1.16389,
+  "town": "New Alresford"
+ },
+ "SO30 3FE": {
+  "district": "Eastleigh",
+  "lat": 50.92916,
+  "lon": -1.33575,
+  "town": "West End"
+ },
+ "SO30 4AF": {
+  "district": "Eastleigh",
+  "lat": 50.91001,
+  "lon": -1.30713,
+  "town": "Hedge End"
+ },
+ "SO31 4JE": {
+  "district": "Eastleigh",
+  "lat": 50.85922,
+  "lon": -1.31827,
+  "town": "Hamble-le-Rice"
+ },
+ "SO31 5FF": {
+  "district": "Eastleigh",
+  "lat": 50.87878,
+  "lon": -1.35341,
+  "town": "Hound"
+ },
+ "SO32 1DN": {
+  "district": "Winchester",
+  "lat": 50.95354,
+  "lon": -1.22042,
+  "town": "Bishops Waltham"
+ },
+ "SO42 7WD": {
+  "district": "New Forest",
+  "lat": 50.80714,
+  "lon": -1.47408,
+  "town": "East Boldre"
+ },
+ "SO50 6DL": {
+  "district": "Eastleigh",
+  "lat": 50.97537,
+  "lon": -1.33589,
+  "town": "Bishopstoke"
+ },
+ "SO50 9AL": {
+  "district": "Eastleigh",
+  "lat": 50.97081,
+  "lon": -1.35431,
+  "town": "Eastleigh Central"
+ },
+ "SO51 6BR": {
+  "district": "Test Valley",
+  "lat": 50.97402,
+  "lon": -1.58081,
+  "town": "Wellow"
+ },
+ "SO51 8YZ": {
+  "district": "Test Valley",
+  "lat": 50.98878,
+  "lon": -1.49994,
+  "town": "Romsey"
+ },
+ "SP1 1EF": {
+  "district": "Wiltshire",
+  "lat": 51.07006,
+  "lon": -1.79199,
+  "town": "Salisbury"
+ },
+ "SP1 1QX": {
+  "district": "Wiltshire",
+  "lat": 51.0782,
+  "lon": -1.77293,
+  "town": "Laverstock"
+ },
+ "SP1 2EJ": {
+  "district": "Wiltshire",
+  "lat": 51.06612,
+  "lon": -1.79752,
+  "town": "Salisbury"
+ },
+ "SP1 2EN": {
+  "district": "Wiltshire",
+  "lat": 51.06382,
+  "lon": -1.8,
+  "town": "Salisbury"
+ },
+ "SP1 2EY": {
+  "district": "Wiltshire",
+  "lat": 51.06486,
+  "lon": -1.80155,
+  "town": "Salisbury"
+ },
+ "SP1 2SD": {
+  "district": "Wiltshire",
+  "lat": 51.06664,
+  "lon": -1.79345,
+  "town": "Salisbury"
+ },
+ "SP5 5DP": {
+  "district": "Wiltshire",
+  "lat": 51.02591,
+  "lon": -1.94335,
+  "town": "Broad Chalke"
+ },
+ "SP6 1JF": {
+  "district": "New Forest",
+  "lat": 50.92664,
+  "lon": -1.79362,
+  "town": "Fordingbridge"
+ },
+ "SP7 8JW": {
+  "district": "Dorset",
+  "lat": 51.00544,
+  "lon": -2.19693,
+  "town": "Shaftesbury"
+ },
+ "SP8 4SH": {
+  "district": "Dorset",
+  "lat": 51.03697,
+  "lon": -2.28726,
+  "town": "Gillingham"
+ },
+ "SP8 4UA": {
+  "district": "Dorset",
+  "lat": 51.03582,
+  "lon": -2.27591,
+  "town": "Gillingham"
+ },
+ "SS16 4UH": {
+  "district": "Basildon",
+  "lat": 51.55713,
+  "lon": 0.50472,
+  "town": "Pitsea South East"
+ },
+ "SW11 3AA": {
+  "district": "Wandsworth",
+  "lat": 51.47261,
+  "lon": -0.1659,
+  "town": "St Mary's"
+ },
+ "SW11 3AX": {
+  "district": "Wandsworth",
+  "lat": 51.47845,
+  "lon": -0.16977,
+  "town": "Battersea Park"
+ },
+ "SW13 9HL": {
+  "district": "Richmond upon Thames",
+  "lat": 51.475,
+  "lon": -0.24187,
+  "town": "Barnes"
+ },
+ "SW14 8AT": {
+  "district": "Richmond upon Thames",
+  "lat": 51.46264,
+  "lon": -0.26262,
+  "town": "East Sheen"
+ },
+ "SW15 2LL": {
+  "district": "Wandsworth",
+  "lat": 51.46205,
+  "lon": -0.21396,
+  "town": "Thamesfield"
+ },
+ "SW15 6TD": {
+  "district": "Wandsworth",
+  "lat": 51.46119,
+  "lon": -0.21782,
+  "town": "West Putney"
+ },
+ "SW16 1HS": {
+  "district": "Lambeth",
+  "lat": 51.42995,
+  "lon": -0.13064,
+  "town": "Streatham St Leonard's"
+ },
+ "SW17 9NQ": {
+  "district": "Wandsworth",
+  "lat": 51.4248,
+  "lon": -0.16548,
+  "town": "Tooting Broadway"
+ },
+ "SW18 2PT": {
+  "district": "Wandsworth",
+  "lat": 51.45658,
+  "lon": -0.1919,
+  "town": "Wandsworth Town"
+ },
+ "SW19 4QN": {
+  "district": "Merton",
+  "lat": 51.42361,
+  "lon": -0.21634,
+  "town": "Village"
+ },
+ "SW19 5NR": {
+  "district": "Merton",
+  "lat": 51.43695,
+  "lon": -0.23189,
+  "town": "Village"
+ },
+ "SW1A 2ER": {
+  "district": "Westminster",
+  "lat": 51.50454,
+  "lon": -0.12593,
+  "town": "St James's"
+ },
+ "SW1P 2DG": {
+  "district": "Westminster",
+  "lat": 51.4974,
+  "lon": -0.13132,
+  "town": "St James's"
+ },
+ "SW1P 3BD": {
+  "district": "Westminster",
+  "lat": 51.50034,
+  "lon": -0.12802,
+  "town": "St James's"
+ },
+ "SW1P 3HA": {
+  "district": "Westminster",
+  "lat": 51.49609,
+  "lon": -0.12694,
+  "town": "St James's"
+ },
+ "SW1P 3JX": {
+  "district": "Westminster",
+  "lat": 51.50001,
+  "lon": -0.12698,
+  "town": "St James's"
+ },
+ "SW1P 3PA": {
+  "district": "Westminster",
+  "lat": 51.49876,
+  "lon": -0.12808,
+  "town": "St James's"
+ },
+ "SW1P 3QE": {
+  "district": "Westminster",
+  "lat": 51.49757,
+  "lon": -0.12832,
+  "town": "St James's"
+ },
+ "SW2 1EP": {
+  "district": "Lambeth",
+  "lat": 51.46017,
+  "lon": -0.11437,
+  "town": "Brixton Windrush"
+ },
+ "SW3 4HT": {
+  "district": "Kensington and Chelsea",
+  "lat": 51.48622,
+  "lon": -0.16034,
+  "town": "Royal Hospital"
+ },
+ "SW3 5EE": {
+  "district": "Kensington and Chelsea",
+  "lat": 51.48747,
+  "lon": -0.16817,
+  "town": "Royal Hospital"
+ },
+ "SW4 0QW": {
+  "district": "Lambeth",
+  "lat": 51.46316,
+  "lon": -0.14294,
+  "town": "Clapham Town"
+ },
+ "SW7 2AR": {
+  "district": "Westminster",
+  "lat": 51.5015,
+  "lon": -0.17524,
+  "town": "Knightsbridge & Belgravia"
+ },
+ "SW9 8PA": {
+  "district": "Lambeth",
+  "lat": 51.46355,
+  "lon": -0.11409,
+  "town": "Brixton Windrush"
+ },
+ "TA1 3DH": {
+  "district": "Somerset",
+  "lat": 51.01387,
+  "lon": -3.0968,
+  "town": "Taunton"
+ },
+ "TA1 4AA": {
+  "district": "Somerset",
+  "lat": 51.01588,
+  "lon": -3.10484,
+  "town": "Taunton"
+ },
+ "TA1 4QS": {
+  "district": "Somerset",
+  "lat": 51.00197,
+  "lon": -3.11668,
+  "town": "Taunton"
+ },
+ "TA10 9RH": {
+  "district": "Somerset",
+  "lat": 51.03799,
+  "lon": -2.82757,
+  "town": "Langport"
+ },
+ "TA11 7NB": {
+  "district": "Somerset",
+  "lat": 51.05407,
+  "lon": -2.72875,
+  "town": "Somerton"
+ },
+ "TA12 6BG": {
+  "district": "Somerset",
+  "lat": 50.99001,
+  "lon": -2.80739,
+  "town": "Kingsbury Episcopi"
+ },
+ "TA12 6JL": {
+  "district": "Somerset",
+  "lat": 50.96969,
+  "lon": -2.76705,
+  "town": "Martock"
+ },
+ "TA13 5AA": {
+  "district": "Somerset",
+  "lat": 50.94888,
+  "lon": -2.80632,
+  "town": "South Petherton"
+ },
+ "TA2 6SF": {
+  "district": "Somerset",
+  "lat": 51.02583,
+  "lon": -3.13785,
+  "town": "Norton Fitzwarren"
+ },
+ "TA20 3BJ": {
+  "district": "Somerset",
+  "lat": 50.89686,
+  "lon": -2.97005,
+  "town": "Combe St Nicholas"
+ },
+ "TA21 8AQ": {
+  "district": "Somerset",
+  "lat": 50.97758,
+  "lon": -3.22819,
+  "town": "Wellington"
+ },
+ "TA22 9EWX": null,
+ "TA24 6RY": {
+  "district": "Somerset",
+  "lat": 51.1842,
+  "lon": -3.44618,
+  "town": "Dunster"
+ },
+ "TA24 7TP": {
+  "district": "Somerset",
+  "lat": 51.16848,
+  "lon": -3.4947,
+  "town": "Timberscombe"
+ },
+ "TA3 6NP": {
+  "district": "Somerset",
+  "lat": 51.02201,
+  "lon": -2.97354,
+  "town": "North Curry"
+ },
+ "TA6 4SF": {
+  "district": "Somerset",
+  "lat": 51.17956,
+  "lon": -3.00371,
+  "town": "Pawlett"
+ },
+ "TA9 3EE": {
+  "district": "Somerset",
+  "lat": 51.22696,
+  "lon": -2.98343,
+  "town": "Burnham-on-Sea and Highbridge"
+ },
+ "TN11 8RL": {
+  "district": "Sevenoaks",
+  "lat": 51.19584,
+  "lon": 0.21259,
+  "town": "Leigh"
+ },
+ "TN11 9HY": {
+  "district": "Tonbridge and Malling",
+  "lat": 51.21773,
+  "lon": 0.24212,
+  "town": "Hildenborough"
+ },
+ "TN12 7LW": {
+  "district": "Tunbridge Wells",
+  "lat": 51.15016,
+  "lon": 0.36897,
+  "town": "Brenchley and Matfield"
+ },
+ "TN13 1XT": {
+  "district": "Sevenoaks",
+  "lat": 51.27415,
+  "lon": 0.18724,
+  "town": "Sevenoaks"
+ },
+ "TN15 0QD": {
+  "district": "Tonbridge and Malling",
+  "lat": 51.25774,
+  "lon": 0.29615,
+  "town": "Plaxtol"
+ },
+ "TN22 1AZ": {
+  "district": "Wealden",
+  "lat": 50.96887,
+  "lon": 0.09563,
+  "town": "Uckfield"
+ },
+ "TN22 3HY": {
+  "district": "Wealden",
+  "lat": 51.04077,
+  "lon": 0.06591,
+  "town": "Maresfield"
+ },
+ "TN27 9NR": {
+  "district": "Maidstone",
+  "lat": 51.16723,
+  "lon": 0.61847,
+  "town": "Headcorn"
+ },
+ "TN5 6AP": {
+  "district": "Wealden",
+  "lat": 51.06174,
+  "lon": 0.3401,
+  "town": "Wadhurst"
+ },
+ "TN7 4AD": {
+  "district": "Wealden",
+  "lat": 51.10216,
+  "lon": 0.10985,
+  "town": "Hartfield"
+ },
+ "TN9 1SE": {
+  "district": "",
+  "lat": 51.19349,
+  "lon": 0.27424,
+  "town": ""
+ },
+ "TQ1 1HG": {
+  "district": "Torbay",
+  "lat": 50.46289,
+  "lon": -3.51796,
+  "town": "Wellswood"
+ },
+ "TQ12 1JQ": {
+  "district": "Teignbridge",
+  "lat": 50.5286,
+  "lon": -3.61497,
+  "town": "Newton Abbot"
+ },
+ "TQ12 2RJ": {
+  "district": "Teignbridge",
+  "lat": 50.53067,
+  "lon": -3.61257,
+  "town": "Newton Abbot"
+ },
+ "TQ13 8DP": {
+  "district": "West Devon",
+  "lat": 50.67202,
+  "lon": -3.8389,
+  "town": "Chagford"
+ },
+ "TQ13 8JU": {
+  "district": "West Devon",
+  "lat": 50.70062,
+  "lon": -3.82846,
+  "town": "Drewsteignton"
+ },
+ "TQ13 8LL": {
+  "district": "Teignbridge",
+  "lat": 50.66101,
+  "lon": -3.76393,
+  "town": "Moretonhampstead"
+ },
+ "TQ13 9AA": {
+  "district": "Teignbridge",
+  "lat": 50.59485,
+  "lon": -3.67286,
+  "town": "Bovey Tracey"
+ },
+ "TQ13 9TA": {
+  "district": "Teignbridge",
+  "lat": 50.61818,
+  "lon": -3.71946,
+  "town": "Lustleigh"
+ },
+ "TQ14 8ST": {
+  "district": "Teignbridge",
+  "lat": 50.54733,
+  "lon": -3.49327,
+  "town": "Teignmouth"
+ },
+ "TQ3 3HF": {
+  "district": "Torbay",
+  "lat": 50.43491,
+  "lon": -3.57053,
+  "town": "Roundham with Hyde"
+ },
+ "TQ7 2LY": {
+  "district": "South Hams",
+  "lat": 50.23599,
+  "lon": -3.70765,
+  "town": "Chivelstone"
+ },
+ "TQ8 8AX": {
+  "district": "South Hams",
+  "lat": 50.23598,
+  "lon": -3.77522,
+  "town": "Salcombe"
+ },
+ "TR1 2AA": {
+  "district": "Cornwall",
+  "lat": 50.26387,
+  "lon": -5.04884,
+  "town": "Truro"
+ },
+ "TR1 2SJ": {
+  "district": "Cornwall",
+  "lat": 50.26366,
+  "lon": -5.05418,
+  "town": "Truro"
+ },
+ "TR11 3EG": {
+  "district": "Cornwall",
+  "lat": 50.1538,
+  "lon": -5.0683,
+  "town": "Falmouth"
+ },
+ "TR11 3PR": {
+  "district": "Cornwall",
+  "lat": 50.15318,
+  "lon": -5.07476,
+  "town": "Falmouth"
+ },
+ "TR12 7BH": {
+  "district": "Cornwall",
+  "lat": 50.0492,
+  "lon": -5.23566,
+  "town": "Cury"
+ },
+ "TR12 7DQ": {
+  "district": "Cornwall",
+  "lat": 50.02545,
+  "lon": -5.24441,
+  "town": "Mullion"
+ },
+ "TR13 8PJ": {
+  "district": "Cornwall",
+  "lat": 50.10371,
+  "lon": -5.26715,
+  "town": "Helston"
+ },
+ "TR13 9HL": {
+  "district": "Cornwall",
+  "lat": 50.08589,
+  "lon": -5.31531,
+  "town": "Porthleven"
+ },
+ "TR14 8EG": {
+  "district": "Cornwall",
+  "lat": 50.21258,
+  "lon": -5.2996,
+  "town": "Camborne"
+ },
+ "TR15 1AS": {
+  "district": "Cornwall",
+  "lat": 50.23561,
+  "lon": -5.23469,
+  "town": "Redruth"
+ },
+ "TR15 2EG": {
+  "district": "Cornwall",
+  "lat": 50.23398,
+  "lon": -5.22319,
+  "town": "Redruth"
+ },
+ "TR18 4BH": {
+  "district": "Cornwall",
+  "lat": 50.11686,
+  "lon": -5.53592,
+  "town": "Penzance"
+ },
+ "TR18 4DL": {
+  "district": "Cornwall",
+  "lat": 50.11443,
+  "lon": -5.53694,
+  "town": "Penzance"
+ },
+ "TR19 7LJ": {
+  "district": "Cornwall",
+  "lat": 50.1232,
+  "lon": -5.67985,
+  "town": "St. Just"
+ },
+ "TR2 4NB": {
+  "district": "Cornwall",
+  "lat": 50.29254,
+  "lon": -4.95479,
+  "town": "Probus"
+ },
+ "TR2 4TS": {
+  "district": "Cornwall",
+  "lat": 50.29241,
+  "lon": -4.95412,
+  "town": "Probus"
+ },
+ "TR2 5EE": {
+  "district": "Cornwall",
+  "lat": 50.17802,
+  "lon": -4.97875,
+  "town": "Gerrans"
+ },
+ "TR20 8SW": {
+  "district": "Cornwall",
+  "lat": 50.13245,
+  "lon": -5.56505,
+  "town": "Madron"
+ },
+ "TR26 2TA": {
+  "district": "Cornwall",
+  "lat": 50.19183,
+  "lon": -5.46156,
+  "town": "St. Ives"
+ },
+ "TR27 4DE": {
+  "district": "Cornwall",
+  "lat": 50.18974,
+  "lon": -5.41652,
+  "town": "Hayle"
+ },
+ "TR3 6ET": {
+  "district": "Cornwall",
+  "lat": 50.23603,
+  "lon": -5.0687,
+  "town": "Kea"
+ },
+ "TR3 6GH": {
+  "district": "Cornwall",
+  "lat": 50.22208,
+  "lon": -5.08501,
+  "town": "Feock"
+ },
+ "TR4 9NW": {
+  "district": "Cornwall",
+  "lat": 50.33836,
+  "lon": -5.10907,
+  "town": "Perranzabuloe"
+ },
+ "TR6 0EY": {
+  "district": "Cornwall",
+  "lat": 50.34437,
+  "lon": -5.15139,
+  "town": "Perranzabuloe"
+ },
+ "TR7 2NE": {
+  "district": "Cornwall",
+  "lat": 50.41561,
+  "lon": -5.07608,
+  "town": "Newquay"
+ },
+ "TR9 6RX": {
+  "district": "Cornwall",
+  "lat": 50.43363,
+  "lon": -4.94156,
+  "town": "St. Columb Major"
+ },
+ "TW1 3DU": {
+  "district": "Richmond upon Thames",
+  "lat": 51.44651,
+  "lon": -0.32611,
+  "town": "Twickenham Riverside"
+ },
+ "TW1 3NJ": {
+  "district": "Richmond upon Thames",
+  "lat": 51.44691,
+  "lon": -0.32706,
+  "town": "Twickenham Riverside"
+ },
+ "TW1 4ST": {
+  "district": "Richmond upon Thames",
+  "lat": 51.439,
+  "lon": -0.33342,
+  "town": "South Twickenham"
+ },
+ "TW11 8PS": {
+  "district": "Richmond upon Thames",
+  "lat": 51.42647,
+  "lon": -0.33588,
+  "town": "Teddington"
+ },
+ "TW12 2JA": {
+  "district": "Richmond upon Thames",
+  "lat": 51.41637,
+  "lon": -0.37112,
+  "town": "Hampton"
+ },
+ "TW18 4SD": {
+  "district": "Spelthorne",
+  "lat": 51.43321,
+  "lon": -0.51282,
+  "town": "Staines"
+ },
+ "TW20 8UD": {
+  "district": "Runnymede",
+  "lat": 51.40731,
+  "lon": -0.53535,
+  "town": "Thorpe"
+ },
+ "TW20 9EX": {
+  "district": "Runnymede",
+  "lat": 51.43215,
+  "lon": -0.54686,
+  "town": "Egham Town"
+ },
+ "TW9 1DH": {
+  "district": "Richmond upon Thames",
+  "lat": 51.46202,
+  "lon": -0.30334,
+  "town": "South Richmond"
+ },
+ "TW9 1TP": {
+  "district": "Richmond upon Thames",
+  "lat": 51.45883,
+  "lon": -0.30651,
+  "town": "South Richmond"
+ },
+ "TW9 3AE": {
+  "district": "Richmond upon Thames",
+  "lat": 51.48527,
+  "lon": -0.29118,
+  "town": "Kew"
+ },
+ "TW9 4DU": {
+  "district": "Richmond upon Thames",
+  "lat": 51.48111,
+  "lon": -0.27954,
+  "town": "Kew"
+ },
+ "W10 4RA": {
+  "district": "Kensington and Chelsea",
+  "lat": 51.52796,
+  "lon": -0.21666,
+  "town": "Dalgarno"
+ },
+ "W1D 6AF": {
+  "district": "Westminster",
+  "lat": 51.51244,
+  "lon": -0.13187,
+  "town": "West End"
+ },
+ "W1J 0BE": {
+  "district": "Westminster",
+  "lat": 51.50873,
+  "lon": -0.13975,
+  "town": "West End"
+ },
+ "W1S 6AF": null,
+ "W1T 5DX": {
+  "district": "Camden",
+  "lat": 51.5234,
+  "lon": -0.13951,
+  "town": "Bloomsbury"
+ },
+ "W4 1TT": {
+  "district": "Hounslow",
+  "lat": 51.49631,
+  "lon": -0.25395,
+  "town": "Chiswick Homefields"
+ },
+ "W4 2DR": {
+  "district": "Hounslow",
+  "lat": 51.49229,
+  "lon": -0.25718,
+  "town": "Chiswick Gunnersbury"
+ },
+ "W5 4NH": {
+  "district": "Hounslow",
+  "lat": 51.50139,
+  "lon": -0.29265,
+  "town": "Chiswick Gunnersbury"
+ },
+ "W5 5EQ": {
+  "district": "Ealing",
+  "lat": 51.51091,
+  "lon": -0.30709,
+  "town": "Walpole"
+ },
+ "W5 5QT": {
+  "district": "Ealing",
+  "lat": 51.50977,
+  "lon": -0.30512,
+  "town": "Ealing Common"
+ },
+ "W5 5RH": {
+  "district": "Ealing",
+  "lat": 51.50421,
+  "lon": -0.30625,
+  "town": "Ealing Common"
+ },
+ "W8 4PX": {
+  "district": "Kensington and Chelsea",
+  "lat": 51.5052,
+  "lon": -0.18802,
+  "town": "Campden"
+ },
+ "WC1A 2TH": {
+  "district": "Camden",
+  "lat": 51.51771,
+  "lon": -0.12324,
+  "town": "Bloomsbury"
+ },
+ "WC1E 6BT": {
+  "district": "Camden",
+  "lat": 51.52357,
+  "lon": -0.1324,
+  "town": "Bloomsbury"
+ },
+ "WC1E 7HU": {
+  "district": "Camden",
+  "lat": 51.52064,
+  "lon": -0.1287,
+  "town": "Bloomsbury"
+ },
+ "WC1H 0PY": {
+  "district": "Camden",
+  "lat": 51.52492,
+  "lon": -0.13162,
+  "town": "Bloomsbury"
+ },
+ "WC1N 1AZ": {
+  "district": "Camden",
+  "lat": 51.52548,
+  "lon": -0.12076,
+  "town": "King's Cross"
+ },
+ "WC1N 2LX": {
+  "district": "Camden",
+  "lat": 51.5236,
+  "lon": -0.11624,
+  "town": "Holborn & Covent Garden"
+ },
+ "WC1X 0DA": {
+  "district": "Camden",
+  "lat": 51.52476,
+  "lon": -0.11406,
+  "town": "Holborn & Covent Garden"
+ },
+ "WC1X 8PA": {
+  "district": "Camden",
+  "lat": 51.52118,
+  "lon": -0.1157,
+  "town": "Holborn & Covent Garden"
+ },
+ "WC2A 3BP": {
+  "district": "Camden",
+  "lat": 51.51696,
+  "lon": -0.11795,
+  "town": "Holborn & Covent Garden"
+ },
+ "WC2A 3PE": {
+  "district": "Westminster",
+  "lat": 51.51528,
+  "lon": -0.11587,
+  "town": "St James's"
+ },
+ "WC2E 7BB": {
+  "district": "Westminster",
+  "lat": 51.51212,
+  "lon": -0.12122,
+  "town": "St James's"
+ },
+ "WC2N 5NF": {
+  "district": "Westminster",
+  "lat": 51.50767,
+  "lon": -0.12498,
+  "town": "St James's"
+ },
+ "WD23 1TT": {
+  "district": "Hertsmere",
+  "lat": 51.64341,
+  "lon": -0.36229,
+  "town": "Bushey St James"
+ },
+ "WD23 3HW": {
+  "district": "Hertsmere",
+  "lat": 51.64552,
+  "lon": -0.36524,
+  "town": "Bushey St James"
+ },
+ "WD25 9JL": {
+  "district": "Watford",
+  "lat": 51.6835,
+  "lon": -0.39226,
+  "town": "Stanborough"
+ },
+ "WD3 1EH": {
+  "district": "Three Rivers",
+  "lat": 51.63916,
+  "lon": -0.46802,
+  "town": "Batchworth"
+ },
+ "WD5 0DD": {
+  "district": "Three Rivers",
+  "lat": 51.70209,
+  "lon": -0.42806,
+  "town": "Abbots Langley"
+ },
+ "WD6 1EB": {
+  "district": "Hertsmere",
+  "lat": 51.65628,
+  "lon": -0.27428,
+  "town": "Elstree and Borehamwood"
+ },
+ "place:Abbey|Berkshire": null,
+ "place:Abbey|Buckinghamshire": null,
+ "place:Abbey|Surrey": null,
+ "place:Abbotsham|Devon": {
+  "district": "Torridge",
+  "lat": 51.01613,
+  "lon": -4.24738,
+  "town": "Abbotsham"
+ },
+ "place:Abingdon on Thames|Berkshire": {
+  "district": "Vale of White Horse",
+  "lat": 51.67014,
+  "lon": -1.28098,
+  "town": "Abingdon-on-Thames"
+ },
+ "place:Abingdon on Thames|Oxfordshire": {
+  "district": "Vale of White Horse",
+  "lat": 51.67014,
+  "lon": -1.28098,
+  "town": "Abingdon-on-Thames"
+ },
+ "place:Addiscombe West|Greater London": {
+  "district": "Croydon",
+  "lat": 51.37731,
+  "lon": -0.07457,
+  "town": "Addiscombe"
+ },
+ "place:Addiscombe|Greater London": {
+  "district": "Croydon",
+  "lat": 51.37731,
+  "lon": -0.07457,
+  "town": "Addiscombe"
+ },
+ "place:Addlestone South|Surrey": {
+  "district": "Runnymede",
+  "lat": 51.37068,
+  "lon": -0.49292,
+  "town": "Addlestone"
+ },
+ "place:Addlestone|Surrey": {
+  "district": "Runnymede",
+  "lat": 51.37068,
+  "lon": -0.49292,
+  "town": "Addlestone"
+ },
+ "place:Albury|Surrey": {
+  "district": "Guildford",
+  "lat": 51.21882,
+  "lon": -0.49699,
+  "town": "Albury"
+ },
+ "place:Aldbourne|Wiltshire": {
+  "district": "",
+  "lat": 51.47884,
+  "lon": -1.62098,
+  "town": "Aldbourne"
+ },
+ "place:Alresford|Hampshire": null,
+ "place:Alveston|Gloucestershire": {
+  "district": "",
+  "lat": 51.58964,
+  "lon": -2.53188,
+  "town": "Alveston"
+ },
+ "place:Amersham|Buckinghamshire": {
+  "district": "",
+  "lat": 51.67686,
+  "lon": -0.60764,
+  "town": "Amersham"
+ },
+ "place:Andover|Hampshire": {
+  "district": "Test Valley",
+  "lat": 51.2075,
+  "lon": -1.47919,
+  "town": "Andover"
+ },
+ "place:Arreton|Isle of Wight": {
+  "district": "",
+  "lat": 50.67307,
+  "lon": -1.23665,
+  "town": "Arreton"
+ },
+ "place:Ashford|Kent": {
+  "district": "Ashford",
+  "lat": 51.14844,
+  "lon": 0.87109,
+  "town": "Ashford"
+ },
+ "place:Ashurst Wood Historians|Sussex": {
+  "district": "Mid Sussex",
+  "lat": 51.1108,
+  "lon": 0.02627,
+  "town": "Ashurst Wood"
+ },
+ "place:Ashurst Wood|Sussex": {
+  "district": "Mid Sussex",
+  "lat": 51.1108,
+  "lon": 0.02627,
+  "town": "Ashurst Wood"
+ },
+ "place:Aston, Cote, Shifford and Chimney|Oxfordshire": null,
+ "place:Aston|Oxfordshire": {
+  "district": "West Oxfordshire",
+  "lat": 51.7248,
+  "lon": -1.50814,
+  "town": "Aston"
+ },
+ "place:Atworth|Wiltshire": {
+  "district": "",
+  "lat": 51.39264,
+  "lon": -2.19692,
+  "town": "Atworth"
+ },
+ "place:Aylesbury|Buckinghamshire": {
+  "district": "",
+  "lat": 51.81711,
+  "lon": -0.81066,
+  "town": "Aylesbury"
+ },
+ "place:Banister & Polygon|Hampshire": null,
+ "place:Banstead|Surrey": {
+  "district": "Reigate and Banstead",
+  "lat": 51.32189,
+  "lon": -0.20459,
+  "town": "Banstead"
+ },
+ "place:Barham Downs|Kent": {
+  "district": "Canterbury",
+  "lat": 51.20698,
+  "lon": 1.15727,
+  "town": "Barham"
+ },
+ "place:Barming|Kent": null,
+ "place:Barnes|Surrey": {
+  "district": "Richmond upon Thames",
+  "lat": 51.47376,
+  "lon": -0.24952,
+  "town": "Barnes"
+ },
+ "place:Barton|Kent": null,
+ "place:Basingstoke|Hampshire": {
+  "district": "Basingstoke and Deane",
+  "lat": 51.26775,
+  "lon": -1.08834,
+  "town": "Basingstoke"
+ },
+ "place:Bath|Somerset": {
+  "district": "",
+  "lat": 51.3828,
+  "lon": -2.35929,
+  "town": "Bath"
+ },
+ "place:Battersea Park|Greater London": {
+  "district": "Wandsworth",
+  "lat": 51.47015,
+  "lon": -0.17142,
+  "town": "Battersea"
+ },
+ "place:Battle|Sussex": {
+  "district": "Rother",
+  "lat": 50.91846,
+  "lon": 0.48229,
+  "town": "Battle"
+ },
+ "place:Bearsted|Kent": {
+  "district": "Maidstone",
+  "lat": 51.26753,
+  "lon": 0.57274,
+  "town": "Bearsted"
+ },
+ "place:Beaulieu|Hampshire": {
+  "district": "New Forest",
+  "lat": 50.81833,
+  "lon": -1.45189,
+  "town": "Beaulieu"
+ },
+ "place:Beckenham Town & Copers Cope|Buckinghamshire": null,
+ "place:Beckenham Town & Copers Cope|Greater London": null,
+ "place:Beckenham Town & Copers Cope|Sussex": null,
+ "place:Bembridge|Isle of Wight": {
+  "district": "",
+  "lat": 50.69036,
+  "lon": -1.08918,
+  "town": "Bembridge"
+ },
+ "place:Berkshire Historic Churches|Berkshire": null,
+ "place:Betchworth|Surrey": {
+  "district": "Mole Valley",
+  "lat": 51.2407,
+  "lon": -0.26867,
+  "town": "Betchworth"
+ },
+ "place:Bickley & Sundridge|Kent": {
+  "district": "Bromley",
+  "lat": 51.40129,
+  "lon": 0.0446,
+  "town": "Bickley"
+ },
+ "place:Birdlip|Gloucestershire": {
+  "district": "Cotswold",
+  "lat": 51.82706,
+  "lon": -2.10623,
+  "town": "Birdlip"
+ },
+ "place:Bishop's Stortford Central|Hertfordshire": null,
+ "place:Bishop's Waltham|Hampshire": {
+  "district": "Winchester",
+  "lat": 50.95506,
+  "lon": -1.21296,
+  "town": "Bishop's Waltham"
+ },
+ "place:Bishopston Horfield|Gloucestershire": {
+  "district": "",
+  "lat": 51.47509,
+  "lon": -2.60052,
+  "town": "Bishopston"
+ },
+ "place:Bitterne|Hampshire": {
+  "district": "",
+  "lat": 50.91773,
+  "lon": -1.359,
+  "town": "Bitterne"
+ },
+ "place:Bitton|Gloucestershire": {
+  "district": "",
+  "lat": 51.42469,
+  "lon": -2.45736,
+  "town": "Bitton"
+ },
+ "place:Blandford|Dorset": null,
+ "place:Bletchingley|Surrey": {
+  "district": "Tandridge",
+  "lat": 51.24064,
+  "lon": -0.09931,
+  "town": "Bletchingley"
+ },
+ "place:Bletchley and Fenny Stratford|Oxfordshire": null,
+ "place:Blockley|Gloucestershire": {
+  "district": "Cotswold",
+  "lat": 52.01151,
+  "lon": -1.76346,
+  "town": "Blockley"
+ },
+ "place:Bloomsbury|Greater London": {
+  "district": "Camden",
+  "lat": 51.52087,
+  "lon": -0.12696,
+  "town": "Bloomsbury"
+ },
+ "place:Bodmin|Cornwall": {
+  "district": "",
+  "lat": 50.4713,
+  "lon": -4.71756,
+  "town": "Bodmin"
+ },
+ "place:Bognor Regis|Sussex": {
+  "district": "Arun",
+  "lat": 50.7844,
+  "lon": -0.67069,
+  "town": "Bognor Regis"
+ },
+ "place:Boultham|Greater London": null,
+ "place:Bourne Hall|Surrey": null,
+ "place:Bourne Valley|Wiltshire": null,
+ "place:Bourne|Surrey": null,
+ "place:Bovey Tracey|Devon": {
+  "district": "Teignbridge",
+  "lat": 50.59389,
+  "lon": -3.67463,
+  "town": "Bovey Tracey"
+ },
+ "place:Bovington|Dorset": null,
+ "place:Bow|Devon": {
+  "district": "Mid Devon",
+  "lat": 50.80107,
+  "lon": -3.815,
+  "town": "Bow"
+ },
+ "place:Bradford on Avon|Wiltshire": {
+  "district": "",
+  "lat": 51.34561,
+  "lon": -2.25189,
+  "town": "Bradford-on-Avon"
+ },
+ "place:Brading Roman Villa|Isle of Wight": {
+  "district": "",
+  "lat": 50.68006,
+  "lon": -1.1438,
+  "town": "Brading"
+ },
+ "place:Bramley|Surrey": {
+  "district": "Waverley",
+  "lat": 51.19263,
+  "lon": -0.55722,
+  "town": "Bramley"
+ },
+ "place:Bratton|Wiltshire": {
+  "district": "",
+  "lat": 51.27057,
+  "lon": -2.12376,
+  "town": "Bratton"
+ },
+ "place:Brenchley and Matfield|Kent": {
+  "district": "Tunbridge Wells",
+  "lat": 51.15061,
+  "lon": 0.3999,
+  "town": "Brenchley"
+ },
+ "place:Brenchley|Kent": {
+  "district": "Tunbridge Wells",
+  "lat": 51.15061,
+  "lon": 0.3999,
+  "town": "Brenchley"
+ },
+ "place:Bridgwater|Somerset": {
+  "district": "",
+  "lat": 51.12778,
+  "lon": -3.00641,
+  "town": "Bridgwater"
+ },
+ "place:Bridport|Dorset": {
+  "district": "",
+  "lat": 50.73364,
+  "lon": -2.75836,
+  "town": "Bridport"
+ },
+ "place:Brighton|Sussex": {
+  "district": "",
+  "lat": 50.82237,
+  "lon": -0.13768,
+  "town": "Brighton"
+ },
+ "place:Brislington|Gloucestershire": {
+  "district": "",
+  "lat": 51.43414,
+  "lon": -2.5481,
+  "town": "Brislington"
+ },
+ "place:Bristol Radical|Gloucestershire": {
+  "district": "",
+  "lat": 51.45313,
+  "lon": -2.60098,
+  "town": "Bristol"
+ },
+ "place:Bristol|Gloucestershire": {
+  "district": "",
+  "lat": 51.45313,
+  "lon": -2.60098,
+  "town": "Bristol"
+ },
+ "place:Brixton Windrush|Surrey": {
+  "district": "Lambeth",
+  "lat": 51.46104,
+  "lon": -0.11115,
+  "town": "Brixton"
+ },
+ "place:Broad Chalke|Wiltshire": {
+  "district": "",
+  "lat": 51.0274,
+  "lon": -1.94223,
+  "town": "Broad Chalke"
+ },
+ "place:Bromley Borough|Kent": {
+  "district": "Bromley",
+  "lat": 51.40375,
+  "lon": 0.01508,
+  "town": "Bromley"
+ },
+ "place:Bromley|Greater London": {
+  "district": "Tower Hamlets",
+  "lat": 51.52506,
+  "lon": -0.01985,
+  "town": "Bromley"
+ },
+ "place:Brookvale & Kings Furlong|Hampshire": null,
+ "place:Broxbourne and Hoddesdon South|Hertfordshire": {
+  "district": "Broxbourne",
+  "lat": 51.74188,
+  "lon": -0.02332,
+  "town": "Broxbourne"
+ },
+ "place:Buckland Brewer|Devon": {
+  "district": "Torridge",
+  "lat": 50.96484,
+  "lon": -4.25195,
+  "town": "Buckland Brewer"
+ },
+ "place:Bucklebury|Berkshire": {
+  "district": "",
+  "lat": 51.43184,
+  "lon": -1.2029,
+  "town": "Bucklebury"
+ },
+ "place:Bude Stratton|Cornwall": {
+  "district": "",
+  "lat": 50.8311,
+  "lon": -4.54535,
+  "town": "Bude"
+ },
+ "place:Bude-Stratton|Cornwall": null,
+ "place:Burgess Hill|Sussex": {
+  "district": "Mid Sussex",
+  "lat": 50.95661,
+  "lon": -0.13367,
+  "town": "Burgess Hill"
+ },
+ "place:Burnham-on-Sea and Highbridge|Somerset": {
+  "district": "",
+  "lat": 51.23852,
+  "lon": -2.99504,
+  "town": "Burnham-on-Sea"
+ },
+ "place:Bushey St James|Hertfordshire": {
+  "district": "Hertsmere",
+  "lat": 51.6446,
+  "lon": -0.36471,
+  "town": "Bushey"
+ },
+ "place:Byfleet and West Byfleet|Surrey": {
+  "district": "Woking",
+  "lat": 51.3384,
+  "lon": -0.47374,
+  "town": "Byfleet"
+ },
+ "place:Byfleet|Surrey": {
+  "district": "Woking",
+  "lat": 51.3384,
+  "lon": -0.47374,
+  "town": "Byfleet"
+ },
+ "place:Callington|Cornwall": {
+  "district": "",
+  "lat": 50.50311,
+  "lon": -4.3158,
+  "town": "Callington"
+ },
+ "place:Calstock|Cornwall": {
+  "district": "",
+  "lat": 50.49608,
+  "lon": -4.20636,
+  "town": "Calstock"
+ },
+ "place:Camberley|Surrey": {
+  "district": "Surrey Heath",
+  "lat": 51.33936,
+  "lon": -0.74377,
+  "town": "Camberley"
+ },
+ "place:Camborne|Cornwall": {
+  "district": "",
+  "lat": 50.21381,
+  "lon": -5.30041,
+  "town": "Camborne"
+ },
+ "place:Canford Cliffs|Dorset": {
+  "district": "",
+  "lat": 50.70475,
+  "lon": -1.92482,
+  "town": "Canford Cliffs"
+ },
+ "place:Canterbury Cathedral|Kent": {
+  "district": "Canterbury",
+  "lat": 51.27968,
+  "lon": 1.07888,
+  "town": "Canterbury"
+ },
+ "place:Canterbury|Kent": {
+  "district": "Canterbury",
+  "lat": 51.27968,
+  "lon": 1.07888,
+  "town": "Canterbury"
+ },
+ "place:Carisbrooke Castle|Isle of Wight": {
+  "district": "",
+  "lat": 50.69161,
+  "lon": -1.31361,
+  "town": "Carisbrooke"
+ },
+ "place:Carnon Downs|Cornwall": {
+  "district": "",
+  "lat": 50.22267,
+  "lon": -5.0851,
+  "town": "Carnon Downs"
+ },
+ "place:Carshalton|Surrey": {
+  "district": "Sutton",
+  "lat": 51.3655,
+  "lon": -0.16004,
+  "town": "Carshalton"
+ },
+ "place:Castle Baynard|Greater London": null,
+ "place:Caterham|Surrey": {
+  "district": "Tandridge",
+  "lat": 51.28191,
+  "lon": -0.07879,
+  "town": "Caterham"
+ },
+ "place:Central Hove|Sussex": null,
+ "place:Central Milton Keynes|Oxfordshire": null,
+ "place:Central|Gloucestershire": null,
+ "place:Central|Greater London": null,
+ "place:Chagford|Devon": {
+  "district": "West Devon",
+  "lat": 50.67284,
+  "lon": -3.8403,
+  "town": "Chagford"
+ },
+ "place:Chalford|Gloucestershire": {
+  "district": "Stroud",
+  "lat": 51.72605,
+  "lon": -2.15052,
+  "town": "Chalford"
+ },
+ "place:Chalke Valley|Wiltshire": null,
+ "place:Chard|Somerset": {
+  "district": "",
+  "lat": 50.87271,
+  "lon": -2.96586,
+  "town": "Chard"
+ },
+ "place:Charing|Kent": {
+  "district": "Ashford",
+  "lat": 51.21072,
+  "lon": 0.79467,
+  "town": "Charing"
+ },
+ "place:Charles Dickens|Gloucestershire": null,
+ "place:Charles Dickens|Greater London": null,
+ "place:Charlwood|Surrey": {
+  "district": "Mole Valley",
+  "lat": 51.15528,
+  "lon": -0.22384,
+  "town": "Charlwood"
+ },
+ "place:Cheltenham|Gloucestershire": {
+  "district": "Cheltenham",
+  "lat": 51.90073,
+  "lon": -2.07669,
+  "town": "Cheltenham"
+ },
+ "place:Chertsey St Ann's|Surrey": {
+  "district": "Runnymede",
+  "lat": 51.39218,
+  "lon": -0.50369,
+  "town": "Chertsey"
+ },
+ "place:Chertsey|Surrey": {
+  "district": "Runnymede",
+  "lat": 51.39218,
+  "lon": -0.50369,
+  "town": "Chertsey"
+ },
+ "place:Chew Valley|Somerset": null,
+ "place:Chichester Women's|Sussex": {
+  "district": "Chichester",
+  "lat": 50.8365,
+  "lon": -0.77902,
+  "town": "Chichester"
+ },
+ "place:Chichester|Sussex": {
+  "district": "Chichester",
+  "lat": 50.8365,
+  "lon": -0.77902,
+  "town": "Chichester"
+ },
+ "place:Chippenham|Wiltshire": {
+  "district": "",
+  "lat": 51.45823,
+  "lon": -2.11394,
+  "town": "Chippenham"
+ },
+ "place:Chiseldon|Wiltshire": {
+  "district": "",
+  "lat": 51.5157,
+  "lon": -1.73166,
+  "town": "Chiseldon"
+ },
+ "place:Chiswick Homefields|Greater London": {
+  "district": "Hounslow",
+  "lat": 51.49244,
+  "lon": -0.2628,
+  "town": "Chiswick"
+ },
+ "place:Chiswick|Greater London": {
+  "district": "Hounslow",
+  "lat": 51.49244,
+  "lon": -0.2628,
+  "town": "Chiswick"
+ },
+ "place:Christchurch|Dorset": {
+  "district": "",
+  "lat": 50.73837,
+  "lon": -1.78181,
+  "town": "Christchurch"
+ },
+ "place:Christow|Devon": {
+  "district": "Teignbridge",
+  "lat": 50.65494,
+  "lon": -3.65332,
+  "town": "Christow"
+ },
+ "place:Chudleigh|Devon": {
+  "district": "Teignbridge",
+  "lat": 50.60498,
+  "lon": -3.60051,
+  "town": "Chudleigh"
+ },
+ "place:Church Enstone|Oxfordshire": {
+  "district": "West Oxfordshire",
+  "lat": 51.92204,
+  "lon": -1.44994,
+  "town": "Church Enstone"
+ },
+ "place:Cirencester|Gloucestershire": {
+  "district": "Cotswold",
+  "lat": 51.717,
+  "lon": -1.96838,
+  "town": "Cirencester"
+ },
+ "place:City|Greater London": null,
+ "place:City|Kent": null,
+ "place:Clapham|Surrey": {
+  "district": "Lambeth",
+  "lat": 51.4631,
+  "lon": -0.13439,
+  "town": "Clapham"
+ },
+ "place:Clarendon Palace|Hampshire": null,
+ "place:Clevedon|Somerset": {
+  "district": "",
+  "lat": 51.43658,
+  "lon": -2.85184,
+  "town": "Clevedon"
+ },
+ "place:Clutton|Somerset": {
+  "district": "",
+  "lat": 51.33096,
+  "lon": -2.54018,
+  "town": "Clutton"
+ },
+ "place:Coalpit Heath|Gloucestershire": {
+  "district": "",
+  "lat": 51.52674,
+  "lon": -2.47045,
+  "town": "Coalpit Heath"
+ },
+ "place:Cobham and Downside|Surrey": {
+  "district": "Elmbridge",
+  "lat": 51.32908,
+  "lon": -0.41105,
+  "town": "Cobham"
+ },
+ "place:Codford|Wiltshire": null,
+ "place:Cold Norton|Essex": {
+  "district": "Maldon",
+  "lat": 51.67207,
+  "lon": 0.66999,
+  "town": "Cold Norton"
+ },
+ "place:College|Gloucestershire": null,
+ "place:Combe St Nicholas|Devon": {
+  "district": "",
+  "lat": 50.89512,
+  "lon": -2.99518,
+  "town": "Combe St Nicholas"
+ },
+ "place:Cotleigh|Devon": {
+  "district": "East Devon",
+  "lat": 50.81371,
+  "lon": -3.13104,
+  "town": "Cotleigh"
+ },
+ "place:Cranbrook|Kent": {
+  "district": "Tunbridge Wells",
+  "lat": 51.09639,
+  "lon": 0.53479,
+  "town": "Cranbrook"
+ },
+ "place:Cranham|Gloucestershire": {
+  "district": "Stroud",
+  "lat": 51.81212,
+  "lon": -2.15461,
+  "town": "Cranham"
+ },
+ "place:Cranleigh|Surrey": {
+  "district": "Waverley",
+  "lat": 51.14132,
+  "lon": -0.49007,
+  "town": "Cranleigh"
+ },
+ "place:Crediton|Devon": {
+  "district": "Mid Devon",
+  "lat": 50.79058,
+  "lon": -3.65828,
+  "town": "Crediton"
+ },
+ "place:Cricket Green|Surrey": null,
+ "place:Crystal Palace & Upper Norwood|Surrey": null,
+ "place:Dalwood|Devon": {
+  "district": "East Devon",
+  "lat": 50.80031,
+  "lon": -3.06628,
+  "town": "Dalwood"
+ },
+ "place:Dane Valley|Kent": null,
+ "place:Dartford|Kent": {
+  "district": "Dartford",
+  "lat": 51.4561,
+  "lon": 0.24675,
+  "town": "Dartford"
+ },
+ "place:Dartmoor Forest|Devon": null,
+ "place:Dartmouth|Devon": {
+  "district": "South Hams",
+  "lat": 50.35155,
+  "lon": -3.57988,
+  "town": "Dartmouth"
+ },
+ "place:Dawlish|Devon": {
+  "district": "Teignbridge",
+  "lat": 50.58192,
+  "lon": -3.46959,
+  "town": "Dawlish"
+ },
+ "place:Deansgate|Greater London": null,
+ "place:Devonshire|Sussex": null,
+ "place:Dimbola|Isle of Wight": null,
+ "place:Dollis Hill|Greater London": {
+  "district": "Brent",
+  "lat": 51.56281,
+  "lon": -0.23012,
+  "town": "Dollis Hill"
+ },
+ "place:Dorchester|Dorset": {
+  "district": "",
+  "lat": 50.71532,
+  "lon": -2.43813,
+  "town": "Dorchester"
+ },
+ "place:Dorking North|Surrey": {
+  "district": "Mole Valley",
+  "lat": 51.23284,
+  "lon": -0.32986,
+  "town": "Dorking"
+ },
+ "place:Dorking|Surrey": {
+  "district": "Mole Valley",
+  "lat": 51.23284,
+  "lon": -0.32986,
+  "town": "Dorking"
+ },
+ "place:Drake|Devon": null,
+ "place:Drake|Greater London": null,
+ "place:Drewsteignton|Devon": {
+  "district": "West Devon",
+  "lat": 50.70342,
+  "lon": -3.78976,
+  "town": "Drewsteignton"
+ },
+ "place:Dunchideock|Devon": {
+  "district": "Teignbridge",
+  "lat": 50.6711,
+  "lon": -3.58676,
+  "town": "Dunchideock"
+ },
+ "place:Dursley|Gloucestershire": {
+  "district": "Stroud",
+  "lat": 51.6814,
+  "lon": -2.35378,
+  "town": "Dursley"
+ },
+ "place:Ealing Common|Buckinghamshire": null,
+ "place:East Boldre|Hampshire": {
+  "district": "New Forest",
+  "lat": 50.80153,
+  "lon": -1.4697,
+  "town": "East Boldre"
+ },
+ "place:East Cowes|Isle of Wight": {
+  "district": "",
+  "lat": 50.7577,
+  "lon": -1.28826,
+  "town": "East Cowes"
+ },
+ "place:East Hanney|Berkshire": {
+  "district": "Vale of White Horse",
+  "lat": 51.63303,
+  "lon": -1.39906,
+  "town": "East Hanney"
+ },
+ "place:East Hendred|Oxfordshire": {
+  "district": "Vale of White Horse",
+  "lat": 51.59546,
+  "lon": -1.33686,
+  "town": "East Hendred"
+ },
+ "place:East Horsley|Surrey": {
+  "district": "Guildford",
+  "lat": 51.26473,
+  "lon": -0.43228,
+  "town": "East Horsley"
+ },
+ "place:East Meon|Hampshire": {
+  "district": "East Hampshire",
+  "lat": 50.99448,
+  "lon": -1.03351,
+  "town": "East Meon"
+ },
+ "place:East Prawle|Devon": {
+  "district": "South Hams",
+  "lat": 50.21574,
+  "lon": -3.71041,
+  "town": "East Prawle"
+ },
+ "place:Eastbourne|Sussex": {
+  "district": "Eastbourne",
+  "lat": 50.76644,
+  "lon": 0.27813,
+  "town": "Eastbourne"
+ },
+ "place:Eastleigh Central|Hampshire": {
+  "district": "Eastleigh",
+  "lat": 50.96938,
+  "lon": -1.35333,
+  "town": "Eastleigh"
+ },
+ "place:Eastleigh|Hampshire": {
+  "district": "Eastleigh",
+  "lat": 50.96938,
+  "lon": -1.35333,
+  "town": "Eastleigh"
+ },
+ "place:Easton Royal|Wiltshire": {
+  "district": "",
+  "lat": 51.34607,
+  "lon": -1.70292,
+  "town": "Easton Royal"
+ },
+ "place:Egham-by-Runnymede|Surrey": null,
+ "place:Elham|Kent": {
+  "district": "Folkestone and Hythe",
+  "lat": 51.15396,
+  "lon": 1.11149,
+  "town": "Elham"
+ },
+ "place:Elstree and Borehamwood|Hertfordshire": {
+  "district": "Hertsmere",
+  "lat": 51.64393,
+  "lon": -0.29883,
+  "town": "Elstree"
+ },
+ "place:Eltham Town & Avery Hill|Greater London": null,
+ "place:English Bicknor|Gloucestershire": {
+  "district": "Forest of Dean",
+  "lat": 51.83396,
+  "lon": -2.61134,
+  "town": "English Bicknor"
+ },
+ "place:Epsom|Surrey": {
+  "district": "Epsom and Ewell",
+  "lat": 51.33317,
+  "lon": -0.26699,
+  "town": "Epsom"
+ },
+ "place:Evercreech|Somerset": {
+  "district": "",
+  "lat": 51.147,
+  "lon": -2.50407,
+  "town": "Evercreech"
+ },
+ "place:Exeter|Devon": {
+  "district": "Exeter",
+  "lat": 50.72258,
+  "lon": -3.5326,
+  "town": "Exeter"
+ },
+ "place:F.W. Harvey|Gloucestershire": null,
+ "place:Fairfield|Greater London": null,
+ "place:Falmouth|Cornwall": {
+  "district": "",
+  "lat": 50.15349,
+  "lon": -5.07403,
+  "town": "Falmouth"
+ },
+ "place:Farnham|Surrey": {
+  "district": "Waverley",
+  "lat": 51.21498,
+  "lon": -0.79895,
+  "town": "Farnham"
+ },
+ "place:Farningham|Kent": {
+  "district": "Sevenoaks",
+  "lat": 51.38194,
+  "lon": 0.21921,
+  "town": "Farningham"
+ },
+ "place:Farringdon Without|Greater London": null,
+ "place:Faversham|Kent": {
+  "district": "Swale",
+  "lat": 51.31527,
+  "lon": 0.89177,
+  "town": "Faversham"
+ },
+ "place:Felbridge|Surrey": {
+  "district": "Tandridge",
+  "lat": 51.13997,
+  "lon": -0.04315,
+  "town": "Felbridge"
+ },
+ "place:Feock|Cornwall": {
+  "district": "",
+  "lat": 50.2066,
+  "lon": -5.05144,
+  "town": "Feock"
+ },
+ "place:Finchley Church End|Greater London": {
+  "district": "Barnet",
+  "lat": 51.60038,
+  "lon": -0.19486,
+  "town": "Finchley"
+ },
+ "place:Finchley|Greater London": {
+  "district": "Barnet",
+  "lat": 51.60038,
+  "lon": -0.19486,
+  "town": "Finchley"
+ },
+ "place:Folkestone|Kent": {
+  "district": "Folkestone and Hythe",
+  "lat": 51.08172,
+  "lon": 1.18028,
+  "town": "Folkestone"
+ },
+ "place:Forde Abbey|Dorset": null,
+ "place:Fordingbridge|Hampshire": {
+  "district": "New Forest",
+  "lat": 50.92753,
+  "lon": -1.78982,
+  "town": "Fordingbridge"
+ },
+ "place:Forest Hill|Greater London": {
+  "district": "Lewisham",
+  "lat": 51.43956,
+  "lon": -0.05212,
+  "town": "Forest Hill"
+ },
+ "place:Forest|Gloucestershire": null,
+ "place:Fowey Harbour|Cornwall": {
+  "district": "",
+  "lat": 50.33524,
+  "lon": -4.63513,
+  "town": "Fowey"
+ },
+ "place:Freshford|Wiltshire": {
+  "district": "",
+  "lat": 51.3394,
+  "lon": -2.30541,
+  "town": "Freshford"
+ },
+ "place:Freshwater Bay|Isle of Wight": {
+  "district": "",
+  "lat": 50.67138,
+  "lon": -1.51343,
+  "town": "Freshwater Bay"
+ },
+ "place:Frittenden|Kent": {
+  "district": "Tunbridge Wells",
+  "lat": 51.14147,
+  "lon": 0.59348,
+  "town": "Frittenden"
+ },
+ "place:Frome|Somerset": {
+  "district": "",
+  "lat": 51.23104,
+  "lon": -2.32177,
+  "town": "Frome"
+ },
+ "place:Fulham|Greater London": {
+  "district": "Hammersmith and Fulham",
+  "lat": 51.47163,
+  "lon": -0.21125,
+  "town": "Fulham"
+ },
+ "place:Galmpton|Devon": {
+  "district": "South Hams",
+  "lat": 50.24955,
+  "lon": -3.84033,
+  "town": "Galmpton"
+ },
+ "place:Garden Suburb|Greater London": null,
+ "place:Glastonbury Antiquarian|Somerset": {
+  "district": "",
+  "lat": 51.14744,
+  "lon": -2.71781,
+  "town": "Glastonbury"
+ },
+ "place:Gloucester|Gloucestershire": {
+  "district": "Gloucester",
+  "lat": 51.86455,
+  "lon": -2.24693,
+  "town": "Gloucester"
+ },
+ "place:Godalming|Surrey": {
+  "district": "Waverley",
+  "lat": 51.18549,
+  "lon": -0.61416,
+  "town": "Godalming"
+ },
+ "place:Gordano|Somerset": null,
+ "place:Goring|Berkshire": {
+  "district": "South Oxfordshire",
+  "lat": 51.52263,
+  "lon": -1.13647,
+  "town": "Goring"
+ },
+ "place:Gosport|Hampshire": {
+  "district": "Gosport",
+  "lat": 50.79446,
+  "lon": -1.12271,
+  "town": "Gosport"
+ },
+ "place:Gotherington|Gloucestershire": {
+  "district": "Tewkesbury",
+  "lat": 51.96454,
+  "lon": -2.05311,
+  "town": "Gotherington"
+ },
+ "place:Goudhurst|Kent": {
+  "district": "Tunbridge Wells",
+  "lat": 51.113,
+  "lon": 0.45893,
+  "town": "Goudhurst"
+ },
+ "place:Gravesend|Kent": {
+  "district": "Gravesham",
+  "lat": 51.44251,
+  "lon": 0.36937,
+  "town": "Gravesend"
+ },
+ "place:Grayshott|Hampshire": {
+  "district": "East Hampshire",
+  "lat": 51.1106,
+  "lon": -0.75427,
+  "town": "Grayshott"
+ },
+ "place:Grayshott|Surrey": {
+  "district": "East Hampshire",
+  "lat": 51.1106,
+  "lon": -0.75427,
+  "town": "Grayshott"
+ },
+ "place:Great Faringdon|Oxfordshire": null,
+ "place:Greenwich|Greater London": {
+  "district": "Greenwich",
+  "lat": 51.47869,
+  "lon": -0.01082,
+  "town": "Greenwich"
+ },
+ "place:Guildford|Surrey": {
+  "district": "Guildford",
+  "lat": 51.23945,
+  "lon": -0.57591,
+  "town": "Guildford"
+ },
+ "place:Haggerston|Greater London": {
+  "district": "Hackney",
+  "lat": 51.53383,
+  "lon": -0.06997,
+  "town": "Haggerston"
+ },
+ "place:Hailsham|Sussex": {
+  "district": "Wealden",
+  "lat": 50.86467,
+  "lon": 0.25787,
+  "town": "Hailsham"
+ },
+ "place:Halberton|Devon": {
+  "district": "Mid Devon",
+  "lat": 50.90588,
+  "lon": -3.41736,
+  "town": "Halberton"
+ },
+ "place:Hale|Surrey": {
+  "district": "Waverley",
+  "lat": 51.22853,
+  "lon": -0.78473,
+  "town": "Hale"
+ },
+ "place:Halling|Kent": {
+  "district": "",
+  "lat": 51.35124,
+  "lon": 0.44534,
+  "town": "Halling"
+ },
+ "place:Hamble-le-Rice|Hampshire": {
+  "district": "Eastleigh",
+  "lat": 50.85898,
+  "lon": -1.31817,
+  "town": "Hamble-le-Rice"
+ },
+ "place:Hamble|Hampshire": null,
+ "place:Hampshire Cultural|Hampshire": null,
+ "place:Hampstead|Greater London": {
+  "district": "Camden",
+  "lat": 51.55667,
+  "lon": -0.17857,
+  "town": "Hampstead"
+ },
+ "place:Hangleton & Knoll|Sussex": {
+  "district": "Arun",
+  "lat": 50.82217,
+  "lon": -0.45568,
+  "town": "Hangleton"
+ },
+ "place:Hanham|Gloucestershire": {
+  "district": "",
+  "lat": 51.44881,
+  "lon": -2.51536,
+  "town": "Hanham"
+ },
+ "place:Harberton|Devon": {
+  "district": "South Hams",
+  "lat": 50.41518,
+  "lon": -3.7273,
+  "town": "Harberton"
+ },
+ "place:Harbledown and Rough Common|Kent": {
+  "district": "Canterbury",
+  "lat": 51.28252,
+  "lon": 1.04469,
+  "town": "Harbledown"
+ },
+ "place:Harbledown|Kent": {
+  "district": "Canterbury",
+  "lat": 51.28252,
+  "lon": 1.04469,
+  "town": "Harbledown"
+ },
+ "place:Harptrees|Gloucestershire": null,
+ "place:Hartfield|Sussex": {
+  "district": "Wealden",
+  "lat": 51.10188,
+  "lon": 0.10983,
+  "town": "Hartfield"
+ },
+ "place:Harwell|Oxfordshire": {
+  "district": "Vale of White Horse",
+  "lat": 51.59885,
+  "lon": -1.29204,
+  "town": "Harwell"
+ },
+ "place:Haslemere Educational|Surrey": {
+  "district": "Waverley",
+  "lat": 51.08766,
+  "lon": -0.70959,
+  "town": "Haslemere"
+ },
+ "place:Headcorn|Kent": {
+  "district": "Maidstone",
+  "lat": 51.16786,
+  "lon": 0.62055,
+  "town": "Headcorn"
+ },
+ "place:Headley|Hampshire": {
+  "district": "Basingstoke and Deane",
+  "lat": 51.35895,
+  "lon": -1.25824,
+  "town": "Headley"
+ },
+ "place:Heathlands|Surrey": null,
+ "place:Heavitree|Devon": {
+  "district": "Exeter",
+  "lat": 50.72008,
+  "lon": -3.49451,
+  "town": "Heavitree"
+ },
+ "place:Hedgerley|Berkshire": {
+  "district": "",
+  "lat": 51.5727,
+  "lon": -0.60398,
+  "town": "Hedgerley"
+ },
+ "place:Helston|Cornwall": {
+  "district": "",
+  "lat": 50.10093,
+  "lon": -5.27447,
+  "town": "Helston"
+ },
+ "place:Henfield|Sussex": {
+  "district": "Horsham",
+  "lat": 50.93192,
+  "lon": -0.27225,
+  "town": "Henfield"
+ },
+ "place:Henley-on-Thames|Berkshire": {
+  "district": "South Oxfordshire",
+  "lat": 51.53755,
+  "lon": -0.90463,
+  "town": "Henley-on-Thames"
+ },
+ "place:Herne Bay|Kent": {
+  "district": "Canterbury",
+  "lat": 51.37127,
+  "lon": 1.1263,
+  "town": "Herne Bay"
+ },
+ "place:Herne and Broomfield|Kent": {
+  "district": "Canterbury",
+  "lat": 51.35023,
+  "lon": 1.13315,
+  "town": "Herne"
+ },
+ "place:Herne|Kent": {
+  "district": "Canterbury",
+  "lat": 51.35023,
+  "lon": 1.13315,
+  "town": "Herne"
+ },
+ "place:Heron|Kent": null,
+ "place:Hertford Castle|Hertfordshire": {
+  "district": "East Hertfordshire",
+  "lat": 51.79697,
+  "lon": -0.07677,
+  "town": "Hertford"
+ },
+ "place:Hertford|Hertfordshire": {
+  "district": "East Hertfordshire",
+  "lat": 51.79697,
+  "lon": -0.07677,
+  "town": "Hertford"
+ },
+ "place:High Street|Kent": {
+  "district": "Tunbridge Wells",
+  "lat": 51.04902,
+  "lon": 0.49398,
+  "town": "High Street"
+ },
+ "place:Higham|Kent": {
+  "district": "Gravesham",
+  "lat": 51.41565,
+  "lon": 0.45956,
+  "town": "Higham"
+ },
+ "place:Highcliffe Castle|Dorset": {
+  "district": "",
+  "lat": 50.74558,
+  "lon": -1.71416,
+  "town": "Highcliffe"
+ },
+ "place:Highcliffe|Dorset": {
+  "district": "",
+  "lat": 50.74558,
+  "lon": -1.71416,
+  "town": "Highcliffe"
+ },
+ "place:Highworth|Wiltshire": {
+  "district": "",
+  "lat": 51.63056,
+  "lon": -1.71201,
+  "town": "Highworth"
+ },
+ "place:Hildenborough|Kent": {
+  "district": "Tonbridge and Malling",
+  "lat": 51.2166,
+  "lon": 0.24049,
+  "town": "Hildenborough"
+ },
+ "place:Hill Head|Hampshire": {
+  "district": "Fareham",
+  "lat": 50.81623,
+  "lon": -1.23111,
+  "town": "Hill Head"
+ },
+ "place:Historic Ryde|Isle of Wight": null,
+ "place:Holborn & Covent Garden|Greater London": {
+  "district": "City and County of the City of London",
+  "lat": 51.51702,
+  "lon": -0.11284,
+  "town": "Holborn"
+ },
+ "place:Holborn|Greater London": {
+  "district": "City and County of the City of London",
+  "lat": 51.51702,
+  "lon": -0.11284,
+  "town": "Holborn"
+ },
+ "place:Holywell|Oxfordshire": null,
+ "place:Homewood|Kent": null,
+ "place:Horrabridge|Devon": {
+  "district": "West Devon",
+  "lat": 50.51029,
+  "lon": -4.09799,
+  "town": "Horrabridge"
+ },
+ "place:Horsham|Sussex": {
+  "district": "Horsham",
+  "lat": 51.0621,
+  "lon": -0.3281,
+  "town": "Horsham"
+ },
+ "place:Hotwells and Harbourside|Dorset": null,
+ "place:Hotwells and Harbourside|Gloucestershire": {
+  "district": "",
+  "lat": 51.45091,
+  "lon": -2.62107,
+  "town": "Hotwells"
+ },
+ "place:Hotwells|Gloucestershire": {
+  "district": "",
+  "lat": 51.45091,
+  "lon": -2.62107,
+  "town": "Hotwells"
+ },
+ "place:Hound|Hampshire": {
+  "district": "Eastleigh",
+  "lat": 50.87638,
+  "lon": -1.33574,
+  "town": "Hound"
+ },
+ "place:Hundred|Dorset": null,
+ "place:Hunslet & Riverside|Greater London": null,
+ "place:Hythe|Kent": {
+  "district": "Folkestone and Hythe",
+  "lat": 51.07142,
+  "lon": 1.08288,
+  "town": "Hythe"
+ },
+ "place:Iffley|Oxfordshire": {
+  "district": "Oxford",
+  "lat": 51.73105,
+  "lon": -1.23618,
+  "town": "Iffley"
+ },
+ "place:Ipplepen|Devon": {
+  "district": "Teignbridge",
+  "lat": 50.48851,
+  "lon": -3.64205,
+  "town": "Ipplepen"
+ },
+ "place:Katesgrove|Berkshire": null,
+ "place:Kea|Cornwall": {
+  "district": "",
+  "lat": 50.24345,
+  "lon": -5.07502,
+  "town": "Kea"
+ },
+ "place:Kelsey & Eden Park|Gloucestershire": null,
+ "place:Kelsey & Eden Park|Greater London": null,
+ "place:Kennington|Oxfordshire": {
+  "district": "Vale of White Horse",
+  "lat": 51.71654,
+  "lon": -1.24511,
+  "town": "Kennington"
+ },
+ "place:Kents Hill and Monkston|Oxfordshire": null,
+ "place:Kew|Greater London": {
+  "district": "Richmond upon Thames",
+  "lat": 51.4773,
+  "lon": -0.28679,
+  "town": "Kew"
+ },
+ "place:Keynsham|Somerset": {
+  "district": "",
+  "lat": 51.41625,
+  "lon": -2.49872,
+  "town": "Keynsham"
+ },
+ "place:King's Cross|Greater London": {
+  "district": "Islington",
+  "lat": 51.53694,
+  "lon": -0.11914,
+  "town": "King's Cross"
+ },
+ "place:Kingsclere|Hampshire": {
+  "district": "Basingstoke and Deane",
+  "lat": 51.32496,
+  "lon": -1.24319,
+  "town": "Kingsclere"
+ },
+ "place:Kingsholm and Wotton|Gloucestershire": {
+  "district": "Gloucester",
+  "lat": 51.87323,
+  "lon": -2.23879,
+  "town": "Kingsholm"
+ },
+ "place:Kingsholm and Wotton|Greater London": null,
+ "place:Kingsholm|Gloucestershire": {
+  "district": "Gloucester",
+  "lat": 51.87323,
+  "lon": -2.23879,
+  "town": "Kingsholm"
+ },
+ "place:Kingsmead|Greater London": null,
+ "place:Kingsmead|Somerset": {
+  "district": "",
+  "lat": 51.38113,
+  "lon": -2.36651,
+  "town": "Kingsmead"
+ },
+ "place:Kingsteignton|Devon": {
+  "district": "Teignbridge",
+  "lat": 50.54637,
+  "lon": -3.59602,
+  "town": "Kingsteignton"
+ },
+ "place:Kingston Bagpuize with Southmoor|Berkshire": {
+  "district": "Vale of White Horse",
+  "lat": 51.6803,
+  "lon": -1.42435,
+  "town": "Kingston Bagpuize"
+ },
+ "place:Kingston Lacy|Dorset": {
+  "district": "",
+  "lat": 50.61603,
+  "lon": -2.06362,
+  "town": "Kingston"
+ },
+ "place:Kingston|Devon": {
+  "district": "South Hams",
+  "lat": 50.31528,
+  "lon": -3.91372,
+  "town": "Kingston"
+ },
+ "place:Kingston|Dorset": {
+  "district": "",
+  "lat": 50.61603,
+  "lon": -2.06362,
+  "town": "Kingston"
+ },
+ "place:Kingswear Historians|Devon": {
+  "district": "South Hams",
+  "lat": 50.34849,
+  "lon": -3.57293,
+  "town": "Kingswear"
+ },
+ "place:Kingswear|Devon": {
+  "district": "South Hams",
+  "lat": 50.34849,
+  "lon": -3.57293,
+  "town": "Kingswear"
+ },
+ "place:Kingswood|Gloucestershire": {
+  "district": "Stroud",
+  "lat": 51.62457,
+  "lon": -2.36782,
+  "town": "Kingswood"
+ },
+ "place:Kirtlington|Oxfordshire": {
+  "district": "Cherwell",
+  "lat": 51.87254,
+  "lon": -1.27673,
+  "town": "Kirtlington"
+ },
+ "place:Knowle|Gloucestershire": {
+  "district": "",
+  "lat": 51.43816,
+  "lon": -2.57523,
+  "town": "Knowle"
+ },
+ "place:Laleham|Surrey": {
+  "district": "Spelthorne",
+  "lat": 51.40962,
+  "lon": -0.48937,
+  "town": "Laleham"
+ },
+ "place:Lamorbey|Kent": null,
+ "place:Landscape Explorers|Kent": null,
+ "place:Langport|Somerset": {
+  "district": "",
+  "lat": 51.03767,
+  "lon": -2.828,
+  "town": "Langport"
+ },
+ "place:Latimer and Ley Hill|Buckinghamshire": {
+  "district": "",
+  "lat": 51.67946,
+  "lon": -0.55037,
+  "town": "Latimer"
+ },
+ "place:Latimer|Buckinghamshire": {
+  "district": "",
+  "lat": 51.67946,
+  "lon": -0.55037,
+  "town": "Latimer"
+ },
+ "place:Launcells|Cornwall": {
+  "district": "",
+  "lat": 50.82427,
+  "lon": -4.4947,
+  "town": "Launcells"
+ },
+ "place:Launceston|Cornwall": {
+  "district": "",
+  "lat": 50.63576,
+  "lon": -4.36118,
+  "town": "Launceston"
+ },
+ "place:Laverstock|Wiltshire": {
+  "district": "",
+  "lat": 51.07744,
+  "lon": -1.77316,
+  "town": "Laverstock"
+ },
+ "place:Lea Bridge|Greater London": {
+  "district": "Hackney",
+  "lat": 51.56025,
+  "lon": -0.04836,
+  "town": "Lea Bridge"
+ },
+ "place:Leckhampton with Warden Hill|Gloucestershire": {
+  "district": "Cheltenham",
+  "lat": 51.87925,
+  "lon": -2.07892,
+  "town": "Leckhampton"
+ },
+ "place:Leckhampton|Gloucestershire": {
+  "district": "Cheltenham",
+  "lat": 51.87925,
+  "lon": -2.07892,
+  "town": "Leckhampton"
+ },
+ "place:Leighton-Linslade|Bedfordshire": null,
+ "place:Leigh|Kent": {
+  "district": "Sevenoaks",
+  "lat": 51.19731,
+  "lon": 0.21621,
+  "town": "Leigh"
+ },
+ "place:Lerryn|Cornwall": {
+  "district": "",
+  "lat": 50.38332,
+  "lon": -4.61753,
+  "town": "Lerryn"
+ },
+ "place:Lewes|Sussex": {
+  "district": "Lewes",
+  "lat": 50.87314,
+  "lon": 0.0104,
+  "town": "Lewes"
+ },
+ "place:Leytonstone|Greater London": {
+  "district": "Waltham Forest",
+  "lat": 51.56954,
+  "lon": 0.00807,
+  "town": "Leytonstone"
+ },
+ "place:Lingfield|Surrey": {
+  "district": "Tandridge",
+  "lat": 51.17445,
+  "lon": -0.01696,
+  "town": "Lingfield"
+ },
+ "place:Linkinhorne|Cornwall": {
+  "district": "",
+  "lat": 50.53825,
+  "lon": -4.37201,
+  "town": "Linkinhorne"
+ },
+ "place:Liskeard|Cornwall": {
+  "district": "",
+  "lat": 50.45527,
+  "lon": -4.465,
+  "town": "Liskeard"
+ },
+ "place:Little Thurrock Blackshots|Essex": {
+  "district": "",
+  "lat": 51.48805,
+  "lon": 0.34498,
+  "town": "Little Thurrock"
+ },
+ "place:Little Thurrock|Essex": {
+  "district": "",
+  "lat": 51.48805,
+  "lon": 0.34498,
+  "town": "Little Thurrock"
+ },
+ "place:Littlehampton|Sussex": {
+  "district": "Arun",
+  "lat": 50.80925,
+  "lon": -0.54061,
+  "town": "Littlehampton"
+ },
+ "place:London|Greater London": null,
+ "place:Long Ashton|Somerset": {
+  "district": "",
+  "lat": 51.4296,
+  "lon": -2.6624,
+  "town": "Long Ashton"
+ },
+ "place:Looe|Cornwall": {
+  "district": "",
+  "lat": 50.35359,
+  "lon": -4.45393,
+  "town": "Looe"
+ },
+ "place:Loose|Kent": {
+  "district": "Maidstone",
+  "lat": 51.24015,
+  "lon": 0.51713,
+  "town": "Loose"
+ },
+ "place:Lostwithiel|Cornwall": {
+  "district": "",
+  "lat": 50.40748,
+  "lon": -4.67059,
+  "town": "Lostwithiel"
+ },
+ "place:Lower Kingswood, Tadworth & Walton|Surrey": null,
+ "place:Lulworth Castle|Dorset": null,
+ "place:Lustleigh|Devon": {
+  "district": "Teignbridge",
+  "lat": 50.61838,
+  "lon": -3.71924,
+  "town": "Lustleigh"
+ },
+ "place:Luxulyan|Cornwall": {
+  "district": "",
+  "lat": 50.39006,
+  "lon": -4.74609,
+  "town": "Luxulyan"
+ },
+ "place:Lyminge|Kent": {
+  "district": "Folkestone and Hythe",
+  "lat": 51.12693,
+  "lon": 1.0876,
+  "town": "Lyminge"
+ },
+ "place:Lymington|Hampshire": {
+  "district": "New Forest",
+  "lat": 50.75829,
+  "lon": -1.54204,
+  "town": "Lymington"
+ },
+ "place:Lympne|Kent": {
+  "district": "Folkestone and Hythe",
+  "lat": 51.07783,
+  "lon": 1.02817,
+  "town": "Lympne"
+ },
+ "place:Lympstone|Devon": {
+  "district": "East Devon",
+  "lat": 50.64748,
+  "lon": -3.43149,
+  "town": "Lympstone"
+ },
+ "place:Lynsted with Kingsdown|Kent": {
+  "district": "Swale",
+  "lat": 51.31325,
+  "lon": 0.78625,
+  "town": "Lynsted"
+ },
+ "place:Lynsted|Kent": {
+  "district": "Swale",
+  "lat": 51.31325,
+  "lon": 0.78625,
+  "town": "Lynsted"
+ },
+ "place:Mackrell|Dorset": null,
+ "place:Madron|Cornwall": {
+  "district": "",
+  "lat": 50.13321,
+  "lon": -5.5676,
+  "town": "Madron"
+ },
+ "place:Maldens|Surrey": null,
+ "place:Maldon|Essex": {
+  "district": "Maldon",
+  "lat": 51.73145,
+  "lon": 0.67845,
+  "town": "Maldon"
+ },
+ "place:Malmesbury|Wiltshire": {
+  "district": "",
+  "lat": 51.58561,
+  "lon": -2.10136,
+  "town": "Malmesbury"
+ },
+ "place:Mancroft|Greater London": null,
+ "place:Mapperton|Dorset": {
+  "district": "",
+  "lat": 50.79617,
+  "lon": -2.70617,
+  "town": "Mapperton"
+ },
+ "place:Marcham|Berkshire": {
+  "district": "Vale of White Horse",
+  "lat": 51.66747,
+  "lon": -1.34414,
+  "town": "Marcham"
+ },
+ "place:Marconi|Greater London": null,
+ "place:Maresfield|Sussex": {
+  "district": "Wealden",
+  "lat": 50.99716,
+  "lon": 0.08781,
+  "town": "Maresfield"
+ },
+ "place:Margate|Kent": {
+  "district": "Thanet",
+  "lat": 51.38744,
+  "lon": 1.38076,
+  "town": "Margate"
+ },
+ "place:Marlborough|Wiltshire": {
+  "district": "",
+  "lat": 51.42147,
+  "lon": -1.72951,
+  "town": "Marlborough"
+ },
+ "place:Marldon|Devon": {
+  "district": "South Hams",
+  "lat": 50.45886,
+  "lon": -3.59527,
+  "town": "Marldon"
+ },
+ "place:Marsworth|Buckinghamshire": {
+  "district": "",
+  "lat": 51.82247,
+  "lon": -0.66615,
+  "town": "Marsworth"
+ },
+ "place:Mayfield|Sussex": {
+  "district": "Wealden",
+  "lat": 51.02017,
+  "lon": 0.259,
+  "town": "Mayfield"
+ },
+ "place:Meads|Sussex": {
+  "district": "Eastbourne",
+  "lat": 50.75829,
+  "lon": 0.27153,
+  "town": "Meads"
+ },
+ "place:Medway|Kent": null,
+ "place:Melksham|Wiltshire": {
+  "district": "",
+  "lat": 51.37285,
+  "lon": -2.1382,
+  "town": "Melksham"
+ },
+ "place:Membury|Devon": {
+  "district": "East Devon",
+  "lat": 50.82365,
+  "lon": -3.0243,
+  "town": "Membury"
+ },
+ "place:Mere|Wiltshire": {
+  "district": "",
+  "lat": 51.09032,
+  "lon": -2.26853,
+  "town": "Mere"
+ },
+ "place:Merton|Surrey": {
+  "district": "Merton",
+  "lat": 51.4139,
+  "lon": -0.18365,
+  "town": "Merton"
+ },
+ "place:Milton-under-Wychwood|Oxfordshire": {
+  "district": "West Oxfordshire",
+  "lat": 51.86287,
+  "lon": -1.61688,
+  "town": "Milton-under-Wychwood"
+ },
+ "place:Minchinhampton|Gloucestershire": {
+  "district": "Stroud",
+  "lat": 51.70538,
+  "lon": -2.18614,
+  "town": "Minchinhampton"
+ },
+ "place:Mitcham|Greater London": {
+  "district": "Merton",
+  "lat": 51.4025,
+  "lon": -0.17053,
+  "town": "Mitcham"
+ },
+ "place:Molesey|Surrey": null,
+ "place:Moreton-in-Marsh|Gloucestershire": {
+  "district": "Cotswold",
+  "lat": 51.98997,
+  "lon": -1.70324,
+  "town": "Moreton-in-Marsh"
+ },
+ "place:Moretonhampstead|Devon": {
+  "district": "Teignbridge",
+  "lat": 50.66103,
+  "lon": -3.76484,
+  "town": "Moretonhampstead"
+ },
+ "place:Moulsham and Central|Essex": {
+  "district": "Chelmsford",
+  "lat": 51.72735,
+  "lon": 0.46827,
+  "town": "Moulsham"
+ },
+ "place:Mount Hermon|Surrey": {
+  "district": "Woking",
+  "lat": 51.31481,
+  "lon": -0.56177,
+  "town": "Mount Hermon"
+ },
+ "place:Mullion|Cornwall": {
+  "district": "",
+  "lat": 50.02798,
+  "lon": -5.24049,
+  "town": "Mullion"
+ },
+ "place:Nailsworth|Gloucestershire": {
+  "district": "Stroud",
+  "lat": 51.69386,
+  "lon": -2.22022,
+  "town": "Nailsworth"
+ },
+ "place:New Alresford|Hampshire": {
+  "district": "Winchester",
+  "lat": 51.09059,
+  "lon": -1.16135,
+  "town": "New Alresford"
+ },
+ "place:New Forest|Hampshire": null,
+ "place:Newbury|Berkshire": {
+  "district": "",
+  "lat": 51.40027,
+  "lon": -1.32305,
+  "town": "Newbury"
+ },
+ "place:Newport and Carisbrooke|Isle of Wight": {
+  "district": "",
+  "lat": 50.70023,
+  "lon": -1.29367,
+  "town": "Newport"
+ },
+ "place:Newquay|Cornwall": {
+  "district": "",
+  "lat": 50.4136,
+  "lon": -5.08215,
+  "town": "Newquay"
+ },
+ "place:Newton Abbot|Devon": {
+  "district": "Teignbridge",
+  "lat": 50.53065,
+  "lon": -3.60949,
+  "town": "Newton Abbot"
+ },
+ "place:Newton St Cyres|Devon": {
+  "district": "Mid Devon",
+  "lat": 50.77197,
+  "lon": -3.59002,
+  "town": "Newton St Cyres"
+ },
+ "place:Newtown and St Leonard's|Devon": null,
+ "place:North Curry|Somerset": {
+  "district": "",
+  "lat": 51.02298,
+  "lon": -2.97233,
+  "town": "North Curry"
+ },
+ "place:North Marston|Buckinghamshire": {
+  "district": "",
+  "lat": 51.89865,
+  "lon": -0.88339,
+  "town": "North Marston"
+ },
+ "place:Northleach with Eastington|Gloucestershire": {
+  "district": "Cotswold",
+  "lat": 51.83027,
+  "lon": -1.83722,
+  "town": "Northleach"
+ },
+ "place:Norwood|Surrey": null,
+ "place:Nutfield|Surrey": {
+  "district": "Tandridge",
+  "lat": 51.23976,
+  "lon": -0.12517,
+  "town": "Nutfield"
+ },
+ "place:Nutley|Sussex": {
+  "district": "Wealden",
+  "lat": 51.02892,
+  "lon": 0.056,
+  "town": "Nutley"
+ },
+ "place:Olveston|Gloucestershire": {
+  "district": "",
+  "lat": 51.58274,
+  "lon": -2.57702,
+  "town": "Olveston"
+ },
+ "place:Orpington|Kent": {
+  "district": "Bromley",
+  "lat": 51.37567,
+  "lon": 0.09924,
+  "town": "Orpington"
+ },
+ "place:Otford|Kent": {
+  "district": "Sevenoaks",
+  "lat": 51.31289,
+  "lon": 0.19008,
+  "town": "Otford"
+ },
+ "place:Otter Valley|Devon": null,
+ "place:Ottery St Mary|Devon": {
+  "district": "East Devon",
+  "lat": 50.75114,
+  "lon": -3.27911,
+  "town": "Ottery St Mary"
+ },
+ "place:Oxford|Oxfordshire": {
+  "district": "Oxford",
+  "lat": 51.75198,
+  "lon": -1.25765,
+  "town": "Oxford"
+ },
+ "place:Oxted|Surrey": {
+  "district": "Tandridge",
+  "lat": 51.25805,
+  "lon": -0.0038,
+  "town": "Oxted"
+ },
+ "place:Padstow|Cornwall": {
+  "district": "",
+  "lat": 50.54177,
+  "lon": -4.9407,
+  "town": "Padstow"
+ },
+ "place:Paignton|Devon": {
+  "district": "",
+  "lat": 50.43603,
+  "lon": -3.56776,
+  "town": "Paignton"
+ },
+ "place:Painswick|Gloucestershire": {
+  "district": "Stroud",
+  "lat": 51.78604,
+  "lon": -2.19501,
+  "town": "Painswick"
+ },
+ "place:Park|Gloucestershire": null,
+ "place:Partick East/Kelvindale|Greater London": null,
+ "place:Par|Cornwall": {
+  "district": "",
+  "lat": 50.35157,
+  "lon": -4.69898,
+  "town": "Par"
+ },
+ "place:Past Participate|Hampshire": null,
+ "place:Patcham & Hollingbury|Sussex": {
+  "district": "",
+  "lat": 50.86328,
+  "lon": -0.14553,
+  "town": "Patcham"
+ },
+ "place:Pawlett|Somerset": {
+  "district": "",
+  "lat": 51.18023,
+  "lon": -3.0023,
+  "town": "Pawlett"
+ },
+ "place:Penenden Heath|Kent": {
+  "district": "Maidstone",
+  "lat": 51.28879,
+  "lon": 0.53594,
+  "town": "Penenden Heath"
+ },
+ "place:Penn|Buckinghamshire": {
+  "district": "",
+  "lat": 51.63553,
+  "lon": -0.69551,
+  "town": "Penn"
+ },
+ "place:Penryn|Cornwall": {
+  "district": "",
+  "lat": 50.1682,
+  "lon": -5.10308,
+  "town": "Penryn"
+ },
+ "place:Pentewan|Cornwall": {
+  "district": "",
+  "lat": 50.29173,
+  "lon": -4.78575,
+  "town": "Pentewan"
+ },
+ "place:Penzance|Cornwall": {
+  "district": "",
+  "lat": 50.11844,
+  "lon": -5.53927,
+  "town": "Penzance"
+ },
+ "place:Perranzabuloe|Cornwall": {
+  "district": "",
+  "lat": 50.32542,
+  "lon": -5.13237,
+  "town": "Perranzabuloe"
+ },
+ "place:Petersfield|Hampshire": {
+  "district": "East Hampshire",
+  "lat": 51.00395,
+  "lon": -0.93771,
+  "town": "Petersfield"
+ },
+ "place:Petts Wood & Knoll|Kent": {
+  "district": "Bromley",
+  "lat": 51.38994,
+  "lon": 0.07165,
+  "town": "Petts Wood"
+ },
+ "place:Petworth|Sussex": {
+  "district": "Chichester",
+  "lat": 50.98559,
+  "lon": -0.60849,
+  "town": "Petworth"
+ },
+ "place:Peverell|Devon": {
+  "district": "",
+  "lat": 50.39146,
+  "lon": -4.14332,
+  "town": "Peverell"
+ },
+ "place:Pilning|Gloucestershire": {
+  "district": "",
+  "lat": 51.56339,
+  "lon": -2.64241,
+  "town": "Pilning"
+ },
+ "place:Plaxtol|Kent": {
+  "district": "Tonbridge and Malling",
+  "lat": 51.25914,
+  "lon": 0.30725,
+  "town": "Plaxtol"
+ },
+ "place:Plymouth|Devon": {
+  "district": "",
+  "lat": 50.37001,
+  "lon": -4.14207,
+  "town": "Plymouth"
+ },
+ "place:Poole|Dorset": {
+  "district": "",
+  "lat": 50.71893,
+  "lon": -1.97983,
+  "town": "Poole"
+ },
+ "place:Portchester Castle|Hampshire": {
+  "district": "Fareham",
+  "lat": 50.8483,
+  "lon": -1.12389,
+  "town": "Portchester"
+ },
+ "place:Portchester|Hampshire": {
+  "district": "Fareham",
+  "lat": 50.8483,
+  "lon": -1.12389,
+  "town": "Portchester"
+ },
+ "place:Porthleven|Cornwall": {
+  "district": "",
+  "lat": 50.08635,
+  "lon": -5.31507,
+  "town": "Porthleven"
+ },
+ "place:Portland Castle|Dorset": null,
+ "place:Portsmouth|Hampshire": {
+  "district": "",
+  "lat": 50.79685,
+  "lon": -1.09117,
+  "town": "Portsmouth"
+ },
+ "place:Potters Bar Parkfield|Hertfordshire": {
+  "district": "Hertsmere",
+  "lat": 51.6951,
+  "lon": -0.19364,
+  "town": "Potters Bar"
+ },
+ "place:Prestbury|Gloucestershire": {
+  "district": "Cheltenham",
+  "lat": 51.91355,
+  "lon": -2.04448,
+  "town": "Prestbury"
+ },
+ "place:Pulborough|Sussex": {
+  "district": "Horsham",
+  "lat": 50.95741,
+  "lon": -0.50195,
+  "town": "Pulborough"
+ },
+ "place:Purleigh|Essex": {
+  "district": "Maldon",
+  "lat": 51.68861,
+  "lon": 0.65731,
+  "town": "Purleigh"
+ },
+ "place:Purton|Wiltshire": {
+  "district": "",
+  "lat": 51.58841,
+  "lon": -1.86636,
+  "town": "Purton"
+ },
+ "place:Putney|Greater London": {
+  "district": "Wandsworth",
+  "lat": 51.46076,
+  "lon": -0.21711,
+  "town": "Putney"
+ },
+ "place:Radstock Midsomer Norton|Somerset": {
+  "district": "",
+  "lat": 51.29202,
+  "lon": -2.44812,
+  "town": "Radstock"
+ },
+ "place:Reading Abbey|Berkshire": {
+  "district": "",
+  "lat": 51.4538,
+  "lon": -0.97376,
+  "town": "Reading"
+ },
+ "place:Reading|Berkshire": {
+  "district": "",
+  "lat": 51.4538,
+  "lon": -0.97376,
+  "town": "Reading"
+ },
+ "place:Red House|Dorset": null,
+ "place:Redlands|Greater London": null,
+ "place:Redlands|Isle of Wight": null,
+ "place:Redruth|Cornwall": {
+  "district": "",
+  "lat": 50.2342,
+  "lon": -5.22508,
+  "town": "Redruth"
+ },
+ "place:Regency|Sussex": null,
+ "place:Remembering Rodborough|Gloucestershire": null,
+ "place:Richmond|Surrey": null,
+ "place:Rissingtons|Gloucestershire": null,
+ "place:Rochester West & Borstal|Kent": {
+  "district": "",
+  "lat": 51.38979,
+  "lon": 0.50363,
+  "town": "Rochester"
+ },
+ "place:Rolvenden|Kent": {
+  "district": "Ashford",
+  "lat": 51.05272,
+  "lon": 0.62988,
+  "town": "Rolvenden"
+ },
+ "place:Romsey|Hampshire": {
+  "district": "Test Valley",
+  "lat": 50.98911,
+  "lon": -1.49976,
+  "town": "Romsey"
+ },
+ "place:Rowlands Castle|Hampshire": {
+  "district": "East Hampshire",
+  "lat": 50.89101,
+  "lon": -0.95875,
+  "town": "Rowlands Castle"
+ },
+ "place:Royal Cornwall|Cornwall": null,
+ "place:Rural Life|Surrey": null,
+ "place:SPAB Dorset|Dorset": null,
+ "place:Salcombe|Devon": {
+  "district": "South Hams",
+  "lat": 50.23768,
+  "lon": -3.76731,
+  "town": "Salcombe"
+ },
+ "place:Salisbury|Wiltshire": {
+  "district": "",
+  "lat": 51.07037,
+  "lon": -1.79643,
+  "town": "Salisbury"
+ },
+ "place:Saltash|Cornwall": {
+  "district": "",
+  "lat": 50.4087,
+  "lon": -4.21179,
+  "town": "Saltash"
+ },
+ "place:Sampford Peverell|Devon": {
+  "district": "Mid Devon",
+  "lat": 50.91986,
+  "lon": -3.3834,
+  "town": "Sampford Peverell"
+ },
+ "place:Sanderstead|Surrey": {
+  "district": "Croydon",
+  "lat": 51.33749,
+  "lon": -0.08263,
+  "town": "Sanderstead"
+ },
+ "place:Sandwich|Kent": {
+  "district": "Dover",
+  "lat": 51.27488,
+  "lon": 1.33965,
+  "town": "Sandwich"
+ },
+ "place:Sevenoaks|Kent": {
+  "district": "Sevenoaks",
+  "lat": 51.27053,
+  "lon": 0.19201,
+  "town": "Sevenoaks"
+ },
+ "place:Shanklin|Isle of Wight": {
+  "district": "",
+  "lat": 50.62759,
+  "lon": -1.17958,
+  "town": "Shanklin"
+ },
+ "place:Shaw cum Donnington|Berkshire": {
+  "district": "",
+  "lat": 51.41339,
+  "lon": -1.31801,
+  "town": "Shaw"
+ },
+ "place:Sheepscombe|Gloucestershire": {
+  "district": "Stroud",
+  "lat": 51.79161,
+  "lon": -2.1579,
+  "town": "Sheepscombe"
+ },
+ "place:Shepherdswell|Kent": null,
+ "place:Sherborne Castle|Dorset": {
+  "district": "",
+  "lat": 50.94824,
+  "lon": -2.51604,
+  "town": "Sherborne"
+ },
+ "place:Shillingford|Devon": {
+  "district": "Mid Devon",
+  "lat": 51.00632,
+  "lon": -3.45168,
+  "town": "Shillingford"
+ },
+ "place:Shinfield|Berkshire": {
+  "district": "",
+  "lat": 51.40556,
+  "lon": -0.94577,
+  "town": "Shinfield"
+ },
+ "place:Shipley|Sussex": {
+  "district": "Horsham",
+  "lat": 50.98535,
+  "lon": -0.37077,
+  "town": "Shipley"
+ },
+ "place:Shobrooke|Devon": {
+  "district": "Mid Devon",
+  "lat": 50.80048,
+  "lon": -3.6144,
+  "town": "Shobrooke"
+ },
+ "place:Shoreham|Kent": {
+  "district": "Sevenoaks",
+  "lat": 51.33337,
+  "lon": 0.17986,
+  "town": "Shoreham"
+ },
+ "place:Sibford Gower|Oxfordshire": {
+  "district": "Cherwell",
+  "lat": 52.03816,
+  "lon": -1.4875,
+  "town": "Sibford Gower"
+ },
+ "place:Sidcup|Kent": {
+  "district": "Bexley",
+  "lat": 51.43557,
+  "lon": 0.10199,
+  "town": "Sidcup"
+ },
+ "place:Sidmouth|Devon": {
+  "district": "East Devon",
+  "lat": 50.68228,
+  "lon": -3.23838,
+  "town": "Sidmouth"
+ },
+ "place:Silverton|Devon": {
+  "district": "Mid Devon",
+  "lat": 50.81701,
+  "lon": -3.48337,
+  "town": "Silverton"
+ },
+ "place:Slimbridge|Gloucestershire": {
+  "district": "Stroud",
+  "lat": 51.72824,
+  "lon": -2.37686,
+  "town": "Slimbridge"
+ },
+ "place:Smarden|Kent": {
+  "district": "Ashford",
+  "lat": 51.14555,
+  "lon": 0.68342,
+  "town": "Smarden"
+ },
+ "place:Snodland|Kent": {
+  "district": "Tonbridge and Malling",
+  "lat": 51.33009,
+  "lon": 0.44248,
+  "town": "Snodland"
+ },
+ "place:Somerset Vernacular Building|Somerset": null,
+ "place:Somerton|Somerset": {
+  "district": "",
+  "lat": 51.05379,
+  "lon": -2.73292,
+  "town": "Somerton"
+ },
+ "place:Sonning|Berkshire": {
+  "district": "",
+  "lat": 51.47369,
+  "lon": -0.91133,
+  "town": "Sonning"
+ },
+ "place:South Brent Storytellers|Devon": {
+  "district": "South Hams",
+  "lat": 50.42651,
+  "lon": -3.83452,
+  "town": "South Brent"
+ },
+ "place:South Gloucestershire Mines|Gloucestershire": null,
+ "place:South Richmond|Greater London": null,
+ "place:South Swindon|Wiltshire": null,
+ "place:South Western Circle|Surrey": null,
+ "place:South Woodham Ferrers|Essex": {
+  "district": "Chelmsford",
+  "lat": 51.64505,
+  "lon": 0.62168,
+  "town": "South Woodham Ferrers"
+ },
+ "place:Southampton|Hampshire": {
+  "district": "",
+  "lat": 50.90489,
+  "lon": -1.40431,
+  "town": "Southampton"
+ },
+ "place:Southend-on-Sea|Essex": {
+  "district": "",
+  "lat": 51.54012,
+  "lon": 0.71137,
+  "town": "Southend-on-Sea"
+ },
+ "place:Southwark|Surrey": null,
+ "place:Sowton|Devon": {
+  "district": "East Devon",
+  "lat": 50.7243,
+  "lon": -3.45075,
+  "town": "Sowton"
+ },
+ "place:Spelthorne|Surrey": null,
+ "place:St Agnes|Cornwall": {
+  "district": "",
+  "lat": 50.31256,
+  "lon": -5.20352,
+  "town": "St Agnes"
+ },
+ "place:St Austell|Cornwall": {
+  "district": "",
+  "lat": 50.33846,
+  "lon": -4.79115,
+  "town": "St Austell"
+ },
+ "place:St Breward|Cornwall": {
+  "district": "",
+  "lat": 50.55649,
+  "lon": -4.69175,
+  "town": "St Breward"
+ },
+ "place:St Buryan|Cornwall": {
+  "district": "",
+  "lat": 50.07418,
+  "lon": -5.62034,
+  "town": "St Buryan"
+ },
+ "place:St Columb Major|Cornwall": {
+  "district": "",
+  "lat": 50.43475,
+  "lon": -4.94054,
+  "town": "St Columb Major"
+ },
+ "place:St David's|Devon": null,
+ "place:St Goran|Cornwall": null,
+ "place:St Helier|Jersey": {
+  "district": "Jersey",
+  "lat": 49.186,
+  "lon": -2.106,
+  "town": "St Helier"
+ },
+ "place:St Ives|Cornwall": {
+  "district": "",
+  "lat": 50.21143,
+  "lon": -5.48078,
+  "town": "St Ives"
+ },
+ "place:St James's|Dorset": null,
+ "place:St James's|Greater London": {
+  "district": "City of Westminster",
+  "lat": 51.50789,
+  "lon": -0.13834,
+  "town": "St James's"
+ },
+ "place:St James's|Surrey": null,
+ "place:St John's|Surrey": null,
+ "place:St Just|Cornwall": {
+  "district": "",
+  "lat": 50.12438,
+  "lon": -5.67976,
+  "town": "St Just"
+ },
+ "place:St Katharine's & Wapping|Greater London": null,
+ "place:St Mary's|Greater London": null,
+ "place:St Michael|Hampshire": null,
+ "place:St Paul's|Gloucestershire": {
+  "district": "Cheltenham",
+  "lat": 51.90726,
+  "lon": -2.07999,
+  "town": "St Paul's"
+ },
+ "place:St Paul|Hampshire": null,
+ "place:St Peter Port|Guernsey": {
+  "district": "Guernsey",
+  "lat": 49.456,
+  "lon": -2.537,
+  "town": "St Peter Port"
+ },
+ "place:St Peter and the Waterfront|Devon": null,
+ "place:St Peters|Hertfordshire": null,
+ "place:St. Columb Major|Cornwall": {
+  "district": "",
+  "lat": 50.43475,
+  "lon": -4.94054,
+  "town": "St Columb Major"
+ },
+ "place:St. Goran|Cornwall": null,
+ "place:St. Nicholas, Hurst|Berkshire": null,
+ "place:Stalbridge|Dorset": {
+  "district": "",
+  "lat": 50.95941,
+  "lon": -2.37833,
+  "town": "Stalbridge"
+ },
+ "place:Stanstead Abbotts|Hertfordshire": {
+  "district": "East Hertfordshire",
+  "lat": 51.78868,
+  "lon": 0.00856,
+  "town": "Stanstead Abbotts"
+ },
+ "place:Steam:|Wiltshire": null,
+ "place:Steyning|Sussex": {
+  "district": "Horsham",
+  "lat": 50.88886,
+  "lon": -0.32978,
+  "town": "Steyning"
+ },
+ "place:Stoke Climsland|Cornwall": {
+  "district": "",
+  "lat": 50.54688,
+  "lon": -4.31434,
+  "town": "Stoke Climsland"
+ },
+ "place:Stokenham|Devon": {
+  "district": "South Hams",
+  "lat": 50.27458,
+  "lon": -3.67656,
+  "town": "Stokenham"
+ },
+ "place:Stoke|Surrey": null,
+ "place:Stonehouse|Gloucestershire": {
+  "district": "Stroud",
+  "lat": 51.74592,
+  "lon": -2.28244,
+  "town": "Stonehouse"
+ },
+ "place:Storrington and Sullington|Sussex": {
+  "district": "Horsham",
+  "lat": 50.9178,
+  "lon": -0.45409,
+  "town": "Storrington"
+ },
+ "place:Storrington|Sussex": {
+  "district": "Horsham",
+  "lat": 50.9178,
+  "lon": -0.45409,
+  "town": "Storrington"
+ },
+ "place:Stow Hill|Gloucestershire": null,
+ "place:Stow|Gloucestershire": null,
+ "place:Streatham St Leonard's|Surrey": {
+  "district": "Lambeth",
+  "lat": 51.43206,
+  "lon": -0.1293,
+  "town": "Streatham"
+ },
+ "place:Streatham|Surrey": {
+  "district": "Lambeth",
+  "lat": 51.43206,
+  "lon": -0.1293,
+  "town": "Streatham"
+ },
+ "place:Stroudwater Textile|Gloucestershire": null,
+ "place:Stroudwater|Gloucestershire": null,
+ "place:Stroud|Gloucestershire": {
+  "district": "Stroud",
+  "lat": 51.7455,
+  "lon": -2.21817,
+  "town": "Stroud"
+ },
+ "place:Stubbington|Hampshire": {
+  "district": "Fareham",
+  "lat": 50.82573,
+  "lon": -1.21381,
+  "town": "Stubbington"
+ },
+ "place:Sturminster Newton|Dorset": {
+  "district": "",
+  "lat": 50.92676,
+  "lon": -2.30516,
+  "town": "Sturminster Newton"
+ },
+ "place:Surbiton|Surrey": {
+  "district": "Kingston upon Thames",
+  "lat": 51.3933,
+  "lon": -0.2987,
+  "town": "Surbiton"
+ },
+ "place:Swallowfield|Berkshire": {
+  "district": "",
+  "lat": 51.37538,
+  "lon": -0.96665,
+  "town": "Swallowfield"
+ },
+ "place:Swindon|Wiltshire": {
+  "district": "",
+  "lat": 51.56153,
+  "lon": -1.78546,
+  "town": "Swindon"
+ },
+ "place:Tackley|Oxfordshire": {
+  "district": "West Oxfordshire",
+  "lat": 51.88406,
+  "lon": -1.30261,
+  "town": "Tackley"
+ },
+ "place:Taunton|Somerset": {
+  "district": "",
+  "lat": 51.01341,
+  "lon": -3.10818,
+  "town": "Taunton"
+ },
+ "place:Teign Valley|Devon": null,
+ "place:Teignbridge|Devon": null,
+ "place:Teign|Devon": null,
+ "place:Tetbury|Gloucestershire": {
+  "district": "Cotswold",
+  "lat": 51.63696,
+  "lon": -2.15942,
+  "town": "Tetbury"
+ },
+ "place:Tewkesbury|Gloucestershire": {
+  "district": "Tewkesbury",
+  "lat": 51.99245,
+  "lon": -2.15758,
+  "town": "Tewkesbury"
+ },
+ "place:The Rissingtons|Gloucestershire": null,
+ "place:Thornbury|Gloucestershire": {
+  "district": "",
+  "lat": 51.60942,
+  "lon": -2.52596,
+  "town": "Thornbury"
+ },
+ "place:Thorpe|Surrey": {
+  "district": "Runnymede",
+  "lat": 51.40648,
+  "lon": -0.53365,
+  "town": "Thorpe"
+ },
+ "place:Tilford|Surrey": {
+  "district": "Waverley",
+  "lat": 51.18568,
+  "lon": -0.74757,
+  "town": "Tilford"
+ },
+ "place:Tintinhull|Somerset": {
+  "district": "",
+  "lat": 50.97498,
+  "lon": -2.71343,
+  "town": "Tintinhull"
+ },
+ "place:Tisbury|Wiltshire": {
+  "district": "",
+  "lat": 51.06321,
+  "lon": -2.08096,
+  "town": "Tisbury"
+ },
+ "place:Tolworth|Surrey": {
+  "district": "Kingston upon Thames",
+  "lat": 51.38235,
+  "lon": -0.28191,
+  "town": "Tolworth"
+ },
+ "place:Tonbridge|Kent": {
+  "district": "Tonbridge and Malling",
+  "lat": 51.19255,
+  "lon": 0.27215,
+  "town": "Tonbridge"
+ },
+ "place:Tooting Broadway|Surrey": null,
+ "place:Tooting|Surrey": null,
+ "place:Topsham|Devon": {
+  "district": "Exeter",
+  "lat": 50.68358,
+  "lon": -3.46559,
+  "town": "Topsham"
+ },
+ "place:Torbay|Devon": null,
+ "place:Torpoint|Cornwall": {
+  "district": "",
+  "lat": 50.37647,
+  "lon": -4.19723,
+  "town": "Torpoint"
+ },
+ "place:Torquay|Devon": {
+  "district": "",
+  "lat": 50.46883,
+  "lon": -3.53141,
+  "town": "Torquay"
+ },
+ "place:Town|Greater London": null,
+ "place:Treverbyn|Cornwall": null,
+ "place:Trevithick|Cornwall": null,
+ "place:Trowbridge|Wiltshire": {
+  "district": "",
+  "lat": 51.32002,
+  "lon": -2.20805,
+  "town": "Trowbridge"
+ },
+ "place:Twyford Waterworks|Hampshire": {
+  "district": "Winchester",
+  "lat": 51.01856,
+  "lon": -1.31528,
+  "town": "Twyford"
+ },
+ "place:Tywardreath and Par|Cornwall": {
+  "district": "",
+  "lat": 50.3578,
+  "lon": -4.69206,
+  "town": "Tywardreath"
+ },
+ "place:Tywardreath|Cornwall": {
+  "district": "",
+  "lat": 50.3578,
+  "lon": -4.69206,
+  "town": "Tywardreath"
+ },
+ "place:Ugborough|Devon": {
+  "district": "South Hams",
+  "lat": 50.38735,
+  "lon": -3.86229,
+  "town": "Ugborough"
+ },
+ "place:Uley|Gloucestershire": {
+  "district": "Stroud",
+  "lat": 51.68402,
+  "lon": -2.30567,
+  "town": "Uley"
+ },
+ "place:Upper Norwood|Surrey": {
+  "district": "Croydon",
+  "lat": 51.41469,
+  "lon": -0.09103,
+  "town": "Upper Norwood"
+ },
+ "place:Upper Rissington|Gloucestershire": {
+  "district": "Cotswold",
+  "lat": 51.87613,
+  "lon": -1.70385,
+  "town": "Upper Rissington"
+ },
+ "place:Upperton|Sussex": {
+  "district": "Chichester",
+  "lat": 50.99629,
+  "lon": -0.6372,
+  "town": "Upperton"
+ },
+ "place:Verulam|Oxfordshire": null,
+ "place:Village|Greater London": null,
+ "place:Village|Surrey": null,
+ "place:Wadebridge|Cornwall": {
+  "district": "",
+  "lat": 50.51626,
+  "lon": -4.83624,
+  "town": "Wadebridge"
+ },
+ "place:Wadhurst|Sussex": {
+  "district": "Wealden",
+  "lat": 51.06634,
+  "lon": 0.32802,
+  "town": "Wadhurst"
+ },
+ "place:Walkern|Hertfordshire": {
+  "district": "East Hertfordshire",
+  "lat": 51.91695,
+  "lon": -0.12853,
+  "town": "Walkern"
+ },
+ "place:Walpole|Greater London": null,
+ "place:Walton Central|Surrey": null,
+ "place:Walton on|Surrey": null,
+ "place:Wandsworth|Surrey": {
+  "district": "Wandsworth",
+  "lat": 51.45677,
+  "lon": -0.19274,
+  "town": "Wandsworth"
+ },
+ "place:Ware Priory|Hertfordshire": {
+  "district": "East Hertfordshire",
+  "lat": 51.81384,
+  "lon": -0.03444,
+  "town": "Ware"
+ },
+ "place:Wareham Town|Dorset": {
+  "district": "",
+  "lat": 50.686,
+  "lon": -2.10989,
+  "town": "Wareham"
+ },
+ "place:Wargrave|Berkshire": {
+  "district": "",
+  "lat": 51.50066,
+  "lon": -0.87016,
+  "town": "Wargrave"
+ },
+ "place:Warleggan|Cornwall": {
+  "district": "",
+  "lat": 50.49148,
+  "lon": -4.60083,
+  "town": "Warleggan"
+ },
+ "place:Warminster|Wiltshire": {
+  "district": "",
+  "lat": 51.20492,
+  "lon": -2.18119,
+  "town": "Warminster"
+ },
+ "place:Warsash|Hampshire": {
+  "district": "Fareham",
+  "lat": 50.85315,
+  "lon": -1.29637,
+  "town": "Warsash"
+ },
+ "place:Waterloo & South Bank|Greater London": null,
+ "place:Wealden|Sussex": null,
+ "place:Weald|Kent": null,
+ "place:Wellington|Somerset": {
+  "district": "",
+  "lat": 50.97857,
+  "lon": -3.22745,
+  "town": "Wellington"
+ },
+ "place:Wellow|Hampshire": null,
+ "place:Wellswood|Devon": {
+  "district": "",
+  "lat": 50.46678,
+  "lon": -3.50744,
+  "town": "Wellswood"
+ },
+ "place:Wells|Somerset": {
+  "district": "",
+  "lat": 51.20864,
+  "lon": -2.64717,
+  "town": "Wells"
+ },
+ "place:Wembury|Devon": {
+  "district": "South Hams",
+  "lat": 50.32727,
+  "lon": -4.07291,
+  "town": "Wembury"
+ },
+ "place:West Bay|Dorset": {
+  "district": "",
+  "lat": 50.71139,
+  "lon": -2.7597,
+  "town": "West Bay"
+ },
+ "place:West Dart|Devon": null,
+ "place:West End|Hampshire": null,
+ "place:West Hoathly|Sussex": {
+  "district": "Mid Sussex",
+  "lat": 51.07661,
+  "lon": -0.0556,
+  "town": "West Hoathly"
+ },
+ "place:West Putney|Greater London": null,
+ "place:Westbourne|Sussex": {
+  "district": "Chichester",
+  "lat": 50.86178,
+  "lon": -0.9255,
+  "town": "Westbourne"
+ },
+ "place:Westbury|Wiltshire": {
+  "district": "",
+  "lat": 51.26082,
+  "lon": -2.18358,
+  "town": "Westbury"
+ },
+ "place:Westcott|Surrey": {
+  "district": "Mole Valley",
+  "lat": 51.22553,
+  "lon": -0.36597,
+  "town": "Westcott"
+ },
+ "place:Westerleigh and Coalpit Heath|Gloucestershire": {
+  "district": "",
+  "lat": 51.51759,
+  "lon": -2.43432,
+  "town": "Westerleigh"
+ },
+ "place:Westerleigh|Gloucestershire": {
+  "district": "",
+  "lat": 51.51759,
+  "lon": -2.43432,
+  "town": "Westerleigh"
+ },
+ "place:Westgate|Greater London": null,
+ "place:Westgate|Kent": null,
+ "place:Weybridge|Surrey": {
+  "district": "Elmbridge",
+  "lat": 51.37244,
+  "lon": -0.45915,
+  "town": "Weybridge"
+ },
+ "place:Whimple|Devon": {
+  "district": "East Devon",
+  "lat": 50.76633,
+  "lon": -3.35688,
+  "town": "Whimple"
+ },
+ "place:Whitchurch|Somerset": {
+  "district": "",
+  "lat": 51.40599,
+  "lon": -2.55889,
+  "town": "Whitchurch"
+ },
+ "place:Whitewebbs|Greater London": null,
+ "place:Wickham and Knowle|Hampshire": {
+  "district": "Winchester",
+  "lat": 50.90009,
+  "lon": -1.18703,
+  "town": "Wickham"
+ },
+ "place:Wickham|Hampshire": {
+  "district": "Winchester",
+  "lat": 50.90009,
+  "lon": -1.18703,
+  "town": "Wickham"
+ },
+ "place:Wiltshire Victoria County|Wiltshire": null,
+ "place:Wimbledon|Surrey": {
+  "district": "Merton",
+  "lat": 51.42029,
+  "lon": -0.20491,
+  "town": "Wimbledon"
+ },
+ "place:Wimborne Minster|Dorset": {
+  "district": "",
+  "lat": 50.79944,
+  "lon": -1.98775,
+  "town": "Wimborne Minster"
+ },
+ "place:Wimborne|Dorset": null,
+ "place:Wincanton|Somerset": {
+  "district": "",
+  "lat": 51.05609,
+  "lon": -2.41132,
+  "town": "Wincanton"
+ },
+ "place:Winchcombe|Gloucestershire": {
+  "district": "Tewkesbury",
+  "lat": 51.95356,
+  "lon": -1.9639,
+  "town": "Winchcombe"
+ },
+ "place:Winchester Catholic|Hampshire": {
+  "district": "Winchester",
+  "lat": 51.06176,
+  "lon": -1.311,
+  "town": "Winchester"
+ },
+ "place:Winchester|Hampshire": {
+  "district": "Winchester",
+  "lat": 51.06176,
+  "lon": -1.311,
+  "town": "Winchester"
+ },
+ "place:Windlesham|Surrey": {
+  "district": "Surrey Heath",
+  "lat": 51.36469,
+  "lon": -0.65429,
+  "town": "Windlesham"
+ },
+ "place:Windsor|Berkshire": {
+  "district": "",
+  "lat": 51.47984,
+  "lon": -0.61048,
+  "town": "Windsor"
+ },
+ "place:Winterbourne Medieval Barn|Gloucestershire": {
+  "district": "",
+  "lat": 51.52289,
+  "lon": -2.50902,
+  "town": "Winterbourne"
+ },
+ "place:Woking|Surrey": {
+  "district": "Woking",
+  "lat": 51.31835,
+  "lon": -0.55813,
+  "town": "Woking"
+ },
+ "place:Wonersh|Surrey": {
+  "district": "Waverley",
+  "lat": 51.19728,
+  "lon": -0.54478,
+  "town": "Wonersh"
+ },
+ "place:Woodbury|Devon": {
+  "district": "East Devon",
+  "lat": 50.67686,
+  "lon": -3.40051,
+  "town": "Woodbury"
+ },
+ "place:Woodlands|Kent": {
+  "district": "Sevenoaks",
+  "lat": 51.32371,
+  "lon": 0.24436,
+  "town": "Woodlands"
+ },
+ "place:Worthing|Sussex": {
+  "district": "Worthing",
+  "lat": 50.81426,
+  "lon": -0.37122,
+  "town": "Worthing"
+ },
+ "place:Worthys|Hampshire": null,
+ "place:Worth|Kent": {
+  "district": "Dover",
+  "lat": 51.25559,
+  "lon": 1.34276,
+  "town": "Worth"
+ },
+ "place:Worth|Surrey": {
+  "district": "Crawley",
+  "lat": 51.11252,
+  "lon": -0.14036,
+  "town": "Worth"
+ },
+ "place:Wotton-under-Edge|Gloucestershire": {
+  "district": "Stroud",
+  "lat": 51.63769,
+  "lon": -2.35164,
+  "town": "Wotton-under-Edge"
+ },
+ "place:Wye|Kent": {
+  "district": "Ashford",
+  "lat": 51.18392,
+  "lon": 0.93771,
+  "town": "Wye"
+ },
+ "place:Yateley|Hampshire": {
+  "district": "Hart",
+  "lat": 51.34025,
+  "lon": -0.81858,
+  "town": "Yateley"
+ },
+ "place:Yatton|Somerset": {
+  "district": "",
+  "lat": 51.38654,
+  "lon": -2.81912,
+  "town": "Yatton"
+ },
+ "place:Yelverton|Devon": {
+  "district": "West Devon",
+  "lat": 50.49152,
+  "lon": -4.08633,
+  "town": "Yelverton"
+ },
+ "place:Yeovil|Somerset": {
+  "district": "",
+  "lat": 50.94077,
+  "lon": -2.63352,
+  "town": "Yeovil"
+ },
+ "place:Yetminster|Dorset": {
+  "district": "",
+  "lat": 50.89563,
+  "lon": -2.57948,
+  "town": "Yetminster"
+ }
+}

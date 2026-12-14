@@ -1,0 +1,2775 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UK history events//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:History talks and events: Cornwall
+X-WR-TIMEZONE:Europe/London
+BEGIN:VTIMEZONE
+TZID:Europe/London
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0000
+TZOFFSETTO:+0100
+TZNAME:BST
+DTSTART:19700329T010000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0000
+TZNAME:GMT
+DTSTART:19701025T020000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ev-0d68185418cc@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20260928
+DTEND;VALUE=DATE:20261220
+SUMMARY:Aprons of Work: Voices of Value
+LOCATION:Cornwall Museum & Art Gallery\, River Street\, Truro\, Truro\, TR1
+  2SJ
+DESCRIPTION:Royal Cornwall Museum / Royal Institution of Cornwall\nA collab
+ orative textile project exploring work\, care\, equality\, heritage and as
+ piration\nCheck details on the organiser's page before travelling.
+URL:https://cornwallmuseum.org/exhibition/aprons-of-work-voices-of-value/
+GEO:50.26366;-5.05418
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-2b2f54ae6d81@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20270131
+SUMMARY:Manor Maps – pop-up exhibition
+LOCATION:Redruth
+DESCRIPTION:Kresen Kernow (Cornwall archives)\nCheck details on the organis
+ er's page before travelling.
+URL:https://kresenkernow.org/event/manor-maps-pop-up-exhibition/
+GEO:50.2342;-5.22508
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-489e56243ff2@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20270124
+SUMMARY:A Portrait of a Cornish Hedge
+LOCATION:Cornwall Museum & Art Gallery\, River Street\, Truro\, Truro\, TR1
+  2SJ
+DESCRIPTION:Royal Cornwall Museum / Royal Institution of Cornwall\nA mixed 
+ media exhibition celebrating the quietly determined plants that survive an
+ d thrive in the traditional Cornish hedge\nCheck details on the organiser'
+ s page before travelling.
+URL:https://cornwallmuseum.org/exhibition/a-portrait-of-a-cornish-hedge/
+GEO:50.26366;-5.05418
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e8b12376b09a@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20270307
+SUMMARY:Re:Collections – exhibition
+LOCATION:Redruth
+DESCRIPTION:Kresen Kernow (Cornwall archives)\nCheck details on the organis
+ er's page before travelling.
+URL:https://kresenkernow.org/event/recollections-exhibition/
+GEO:50.2342;-5.22508
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-f7126904c9a8@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261214T140000
+DTEND;TZID=Europe/London:20261214T153000
+SUMMARY:Sets and Spells No 6 (Roger Radcliffe)
+LOCATION:Kea Community Centre\, Kea
+DESCRIPTION:Kea Old Cornwall Society\nCheck details on the organiser's page
+  before travelling.
+URL:https://kernowgoth.org/member-societies/kea-old-cornwall-society
+GEO:50.24345;-5.07502
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ecfc6777e974@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261214T140000
+DTEND;TZID=Europe/London:20261214T153000
+SUMMARY:Sets and Spells No 6 (Roger Radcliffe)
+LOCATION:Kea Community Centre\, 47 Old Coach Rd\, Playing Place\, Truro\, C
+ ornwall\, TR3 6ET\, United Kingdom\, Kea\, TR3 6ET
+DESCRIPTION:Truro Old Cornwall Society\nCheck details on the organiser's pa
+ ge before travelling.
+URL:https://kernowgoth.org/event/talk-sets-and-spells-no-6-by-roger-radclif
+ fe/
+GEO:50.23603;-5.0687
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-a5cbc7b6855e@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261214T190000
+DTEND;TZID=Europe/London:20261214T203000
+SUMMARY:St Austell OCS Christmas Celebration
+LOCATION:White River Community Church\, West Hill\, St Austell\, Cornwall\,
+  PL25 5ET\, United Kingdom\, St Austell\, PL25 5ET
+DESCRIPTION:Callington Old Cornwall Society\n[PLEASE NOTE 7.00 PM START]\nC
+ heck details on the organiser's page before travelling.
+URL:https://kernowgoth.org/event/st-austell-ocs-christmas-celebration/
+GEO:50.3381;-4.79643
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-fe65bc7ca2b7@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261214T190000
+DTEND;TZID=Europe/London:20261214T203000
+SUMMARY:The History of Storytelling in Cornwall — Mike O'Connor OBE
+LOCATION:Mullion Village Hall
+DESCRIPTION:Cornwall Archaeological Society\nA talk by Mike O'Connor OBE\, 
+ Bard of Gorsedh Kernow\, for Mullion Old Cornwall Society. Venue: Mullion 
+ Village Hall\nCheck details on the organiser's page before travelling.
+URL:https://cornisharchaeology.org.uk/events/the-history-of-storytelling-in
+ -cornwall-mike-oconnor-obe/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-f6e8170fb1d1@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261214T190000
+DTEND;TZID=Europe/London:20261214T203000
+SUMMARY:Christmas Celebration
+LOCATION:St Austell
+DESCRIPTION:St Austell Old Cornwall Society\nChristmas Celebration with a 7
+ .00 pm start\nCheck details on the organiser's page before travelling.
+URL:https://kernowgoth.org/member-societies/st-austell-old-cornwall-society
+GEO:50.33846;-4.79115
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-70ee7001de9f@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261214T193000
+DTEND;TZID=Europe/London:20261214T210000
+SUMMARY:St Columb - Carols in the Market Place
+LOCATION:Bowling Club\, West Street\, St Columb\, Cornwall\, TR9 6RX\, Unit
+ ed Kingdom\, St. Columb Major\, TR9 6RX
+DESCRIPTION:Callington Old Cornwall Society\nPlease join us for Christmas C
+ arols in the Market Place with the St Breward Silver Band. Refreshments af
+ ter at the Columba Centre\nCheck details on the organiser's page before tr
+ avelling.
+URL:https://kernowgoth.org/event/concert-at-the-columba-centre/
+GEO:50.43363;-4.94156
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-bef7a325e2b4@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261214T193000
+DTEND;TZID=Europe/London:20261214T210000
+SUMMARY:The History of Cornish Story Telling (Mike O’Connor)
+LOCATION:Mullion Village Hall\, Mullion
+DESCRIPTION:Mullion Old Cornwall Society\nCheck details on the organiser's 
+ page before travelling.
+URL:https://kernowgoth.org/member-societies/mullion-old-cornwall-society
+GEO:50.02798;-5.24049
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-82de8a93f7e8@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261214T193000
+DTEND;TZID=Europe/London:20261214T210000
+SUMMARY:Cornish Field Patterns (Ann Reynolds)
+LOCATION:Probus Village Hall\, Amelia Close\, Probus\, Probus\, TR2 4TS
+DESCRIPTION:Probus Old Cornwall Society\nCheck details on the organiser's p
+ age before travelling.
+URL:https://kernowgoth.org/member-societies/probus-old-cornwall-society
+GEO:50.29241;-4.95412
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d2e92859e69a@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261214T193000
+DTEND;TZID=Europe/London:20261214T210000
+SUMMARY:Cornish Field Patterns (Ann Reynolds)
+LOCATION:Probus Village Hall\, Amelia Close\, Probus\, Truro\, Cornwall\, T
+ R2 4NB\, United Kingdom\, Probus\, TR2 4NB
+DESCRIPTION:Truro Old Cornwall Society\nCheck details on the organiser's pa
+ ge before travelling.
+URL:https://kernowgoth.org/event/talk-cornish-field-patterns-by-ann-reynold
+ s/
+GEO:50.29254;-4.95479
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-824af46c0039@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261215T190000
+DTEND;TZID=Europe/London:20261215T203000
+SUMMARY:Performance: Cornish Christmas Carols with Boilerhouse at The Lugge
+ r Inn
+LOCATION:The Lugger Inn\, Marine terrace\, Penzance\, Cornwall\, TR18 4DL\,
+  United Kingdom\, Penzance\, TR18 4DL
+DESCRIPTION:Callington Old Cornwall Society\nCheck details on the organiser
+ 's page before travelling.
+URL:https://kernowgoth.org/event/performance-cornish-christmas-carols-with-
+ boilerhouse-at-the-union-hotel/
+GEO:50.11443;-5.53694
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-2a413af30e11@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261215T193000
+DTEND;TZID=Europe/London:20261215T210000
+SUMMARY:The Cornish language/Her Cornish Cookbook (Diana Trudgian)
+LOCATION:Charlestown Village Hall\, Cornwall\, United Kingdom\, Callington
+DESCRIPTION:Callington Old Cornwall Society\nCheck details on the organiser
+ 's page before travelling.
+URL:https://kernowgoth.org/event/talk-the-cornish-language-her-cornish-cook
+ book-by-diana-trudgian/
+GEO:50.50311;-4.3158
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-41e62d4ef772@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261215T193000
+DTEND;TZID=Europe/London:20261215T210000
+SUMMARY:How semiconductors are fueling growth in the stock markets (Gareth 
+ Parry)
+LOCATION:Online
+DESCRIPTION:Trevithick Society\nTin and copper primed the global electronic
+  industry\; a look at how semiconductors are fuelling growth in the stock 
+ markets\nCheck details on the organiser's page before travelling.
+URL:https://trevithicksociety.info/index.php/talks/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-62f9049cb792@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261216T183000
+DTEND;TZID=Europe/London:20261216T200000
+SUMMARY:Kevewi Kernewek (Cornish Language Party)
+LOCATION:Gerrans Parish Memorial Hall\, Gerrans Hill\, Portscatho\, Cornwal
+ l\, TR2 5EE\, United Kingdom\, Gerrans\, TR2 5EE
+DESCRIPTION:Callington Old Cornwall Society\nCome and join us for a party t
+ o celebrate our Cornish language. All Welcome – No Cornish language expe
+ rience required No booking required Faith supper – bring a plate of food
+  to share\nCheck details on the organiser's page before travelling.
+URL:https://kernowgoth.org/event/kevewi-kernewek-cornish-language-party/
+GEO:50.17802;-4.97875
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-c2a012ed4a3c@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261216T193000
+DTEND;TZID=Europe/London:20261216T210000
+SUMMARY:Torpoint OCS Christmas Party
+LOCATION:Torpoint Council Chambers\, Torpoint
+DESCRIPTION:Torpoint Old Cornwall Society\nCheck details on the organiser's
+  page before travelling.
+URL:https://kernowgoth.org/member-societies/torpoint-old-cornwall-society
+GEO:50.37647;-4.19723
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-f8f14fa2eda6@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261219T143000
+DTEND;TZID=Europe/London:20261219T160000
+SUMMARY:Christmas Event at Rescorla
+LOCATION:The Rescorla Centre\, Rescorla\, St Austell\, Cornwall\, PL26 8YT\
+ , United Kingdom\, Bugle\, PL26 8YT
+DESCRIPTION:Callington Old Cornwall Society\nChristmas Event with the Resco
+ rla Centre with seasonal food and singing\, details tbc\nCheck details on 
+ the organiser's page before travelling.
+URL:https://kernowgoth.org/event/christmas-event-at-rescorla/
+GEO:50.38374;-4.77683
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-3c2994613a1d@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261221T191500
+DTEND;TZID=Europe/London:20261221T204500
+SUMMARY:Madron OCS - Christmas Carols\, Raffle\, and Entertainment
+LOCATION:Billiard Room\, Landithy Hall\, Church Road\, Madron\, Cornwall\, 
+ TR20 8SW\, United Kingdom\, Madron\, TR20 8SW
+DESCRIPTION:Madron Old Cornwall Society\nCheck details on the organiser's p
+ age before travelling.
+URL:https://kernowgoth.org/event/madron-ocs-christmas-carols-raffle-and-ent
+ ertainment/
+GEO:50.13245;-5.56505
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-17657e12c839@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261221T193000
+DTEND;TZID=Europe/London:20261221T210000
+SUMMARY:Pentewan OCS Christmas Social Evening
+LOCATION:Pentewan Village Hall\, Glentowan Road\, Pentewan
+DESCRIPTION:Pentewan Old Cornwall Society\nCheck details on the organiser's
+  page before travelling.
+URL:https://kernowgoth.org/member-societies/pentewan-old-cornwall-society
+GEO:50.29173;-4.78575
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-20083cd0a9dd@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270101T110000
+DTEND;TZID=Europe/London:20270101T123000
+SUMMARY:New Year’s Day Walk
+LOCATION:Starting and ending at Warleggan Jubilee Hall\, Mount\, Warleggan
+DESCRIPTION:Warleggan History Group\nNew Year’s Day Walk – followed by 
+ soup and pud – all welcome\nCheck details on the organiser's page before
+  travelling.
+URL:https://warleggan.net/
+GEO:50.49148;-4.60083
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-efbb1e86ea4a@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270101T190000
+DTEND;TZID=Europe/London:20270101T203000
+SUMMARY:Missing the Stays -worse things happen at Sea (Jonathon Rashleigh)
+LOCATION:Red Store\, Lerryn\, Lerryn
+DESCRIPTION:Lerryn History Society\nDate to be confirmed\; month only given
+ \nCheck details on the organiser's page before travelling.
+URL:https://lerrynhistory.co.uk/?page_id=999
+GEO:50.38332;-4.61753
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-91412398266f@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270104T190000
+DTEND;TZID=Europe/London:20270104T203000
+SUMMARY:St Ives OCS Member’s Evening (Local Quiz)
+LOCATION:Carbis Bay Memorial Hall\, 7 Trencrom Lane\, Carbis Bay\,\, St Ive
+ s\, Cornwall\, TR26 2TA\, United Kingdom\, St. Ives\, TR26 2TA
+DESCRIPTION:Callington Old Cornwall Society\nMembers make contributions of 
+ interest to the membership with refreshments for a ‘chat’ time in the 
+ middle. (refreshments after the quiz)\nCheck details on the organiser's pa
+ ge before travelling.
+URL:https://kernowgoth.org/event/st-ives-ocs-members-evening-local-quiz/
+GEO:50.19183;-5.46156
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-2047eb83dd3f@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270104T190000
+DTEND;TZID=Europe/London:20270104T203000
+SUMMARY:Member's Evening (Local Quiz)
+LOCATION:Carbis Bay Memorial Hall\, St Ives
+DESCRIPTION:St Ives Old Cornwall Society\nMembers make contributions of int
+ erest to the membership with refreshments for a 'chat' time in the middle.
+  Refreshments after the quiz\nCheck details on the organiser's page before
+  travelling.
+URL:https://kernowgoth.org/member-societies/st-ives-old-cornwall-society
+GEO:50.21143;-5.48078
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-569b1cd623b0@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270104T193000
+DTEND;TZID=Europe/London:20270104T210000
+SUMMARY:St Buryan OCS Quiz with Pasties (John Pengelly)
+LOCATION:St Buryan Parish Rooms\, St Buryan\, Cornwall\, United Kingdom\, C
+ allington
+DESCRIPTION:Callington Old Cornwall Society\nCheck details on the organiser
+ 's page before travelling.
+URL:https://kernowgoth.org/event/st-buryan-ocs-quiz-with-pasties-by-john-pe
+ ngelly-2/
+GEO:50.50311;-4.3158
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d7ea0b8c797a@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270131
+SUMMARY:The Red Dress
+LOCATION:Cornwall Museum & Art Gallery\, River Street\, Truro\, Truro\, TR1
+  2SJ
+DESCRIPTION:Royal Cornwall Museum / Royal Institution of Cornwall\nThe worl
+ d's largest collaborative embroidery project\, telling stories through sti
+ tch from across the globe\, shown in the Heart of Cornwall Gallery\nCheck 
+ details on the organiser's page before travelling.
+URL:https://cornwallmuseum.org/exhibition/the-red-dress/
+GEO:50.26366;-5.05418
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-b603797ababe@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270105T191500
+DTEND;TZID=Europe/London:20270105T204500
+SUMMARY:Cornwall in 50 Minutes (Frank Argall)
+LOCATION:Carnon Downs Village Hall\, Tregye Road\, Carnon Downs\, Feock\, T
+ R3 6GH
+DESCRIPTION:Carnon Downs Old Cornwall Society\nCheck details on the organis
+ er's page before travelling.
+URL:https://kernowgoth.org/member-societies/carnon-downs-old-cornwall-socie
+ ty
+GEO:50.22208;-5.08501
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-9a23dab1a215@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Gwithian: the buried village (Jean Charman)
+LOCATION:Online
+DESCRIPTION:Trevithick Society\nThe story of Gwithian from the Bronze Age t
+ o the 18th century\, using pictorial interpretations to show how the villa
+ ge may have looked at different times\, including the Bronze Age tin trade
+  and archaeological discoveries by Professor Charles Thomas\nCheck details
+  on the organiser's page before travelling.
+URL:https://trevithicksociety.info/index.php/talks/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-5d51fdbf6c77@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270108T143000
+DTEND;TZID=Europe/London:20270108T160000
+SUMMARY:Albert de Castro Glubb - His Life & Passion for Cornish Heritage (B
+ rian Oldham)
+LOCATION:Emily Hobhouse Room\, Public Buildings\, West Street\, Liskeard\, 
+ Liskeard
+DESCRIPTION:Liskeard Old Cornwall Society\nCheck details on the organiser's
+  page before travelling.
+URL:https://kernowgoth.org/member-societies/liskeard-old-cornwall-society
+GEO:50.45527;-4.465
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-5f76bc5af3d4@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270108T193000
+DTEND;TZID=Europe/London:20270108T210000
+SUMMARY:Far from 'ome' (The Cornish Diaspora) (Proper Job Singers)
+LOCATION:Hayle Day Care Centre\, Commercial Road\, Hayle\, TR27 4DE\, Hayle
+ \, TR27 4DE
+DESCRIPTION:Hayle Old Cornwall Society\nCheck details on the organiser's pa
+ ge before travelling.
+URL:https://kernowgoth.org/member-societies/hayle-old-cornwall-society
+GEO:50.18974;-5.41652
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-bd74fbe76c06@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270109T143000
+DTEND;TZID=Europe/London:20270109T160000
+SUMMARY:Listening to the Enemy (Mike Griffiths)
+LOCATION:St Martin's Hall\, St Martin's Rd\, Looe PL13 1FA\, Looe\, PL13 1F
+ A
+DESCRIPTION:Looe Old Cornwall Society\nCheck details on the organiser's pag
+ e before travelling.
+URL:https://kernowgoth.org/member-societies/looe-old-cornwall-society
+GEO:50.36616;-4.44732
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-5cc6f9f8479c@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270111T140000
+DTEND;TZID=Europe/London:20270111T153000
+SUMMARY:Pentewan in the Past (Rob Evans)
+LOCATION:Kea Community Centre\, Kea
+DESCRIPTION:Kea Old Cornwall Society\nCheck details on the organiser's page
+  before travelling.
+URL:https://kernowgoth.org/member-societies/kea-old-cornwall-society
+GEO:50.24345;-5.07502
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e92090101660@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270111T193000
+DTEND;TZID=Europe/London:20270111T210000
+SUMMARY:A Mullion POW Returns Home (James Woolford)
+LOCATION:Mullion Village Hall\, Mullion
+DESCRIPTION:Mullion Old Cornwall Society\nCheck details on the organiser's 
+ page before travelling.
+URL:https://kernowgoth.org/member-societies/mullion-old-cornwall-society
+GEO:50.02798;-5.24049
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-252b14d318d8@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270111T193000
+DTEND;TZID=Europe/London:20270111T210000
+SUMMARY:Saints in the Cornish Landscape (Dr Joanna Mattingly)
+LOCATION:Probus Village Hall\, Amelia Close\, Probus\, Probus\, TR2 4TS
+DESCRIPTION:Probus Old Cornwall Society\nCheck details on the organiser's p
+ age before travelling.
+URL:https://kernowgoth.org/member-societies/probus-old-cornwall-society
+GEO:50.29241;-4.95412
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-122b53d7e662@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270111T193000
+DTEND;TZID=Europe/London:20270111T210000
+SUMMARY:Prehistoric Cornwall (Michael Bunney)
+LOCATION:White River Community Church (Baptist Church)\, West Hill Road\, S
+ t Austell\, St Austell
+DESCRIPTION:St Austell Old Cornwall Society\nCheck details on the organiser
+ 's page before travelling.
+URL:https://kernowgoth.org/member-societies/st-austell-old-cornwall-society
+GEO:50.33846;-4.79115
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-312d9ced7f78@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Archive Open Evening
+LOCATION:St Just
+DESCRIPTION:St Just and Pendeen Old Cornwall Society\nCheck details on the 
+ organiser's page before travelling.
+URL:https://kernowgoth.org/member-societies/st-just-pendeen-old-cornwall-so
+ ciety
+GEO:50.12438;-5.67976
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-297296036e28@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270112T193000
+DTEND;TZID=Europe/London:20270112T210000
+SUMMARY:Practical Gold Processing (Nigel McDonald)
+LOCATION:Online
+DESCRIPTION:Trevithick Society\nThe lengths some companies will go for the 
+ yellow metal\nCheck details on the organiser's page before travelling.
+URL:https://trevithicksociety.info/index.php/talks/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-02cba7ed7274@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Mediaeval Landscape in Cornwall and on the Roseland Pt3 (Peter Herr
+ ing)
+LOCATION:Gerrans Memorial Hall\, Portscatho\, Gerrans\, TR2 5EE
+DESCRIPTION:St Gerrans and Porthscatho Old Cornwall Society\nCheck details 
+ on the organiser's page before travelling.
+URL:https://kernowgoth.org/member-societies/st-gerrans-porthscatho-old-corn
+ wall-society
+GEO:50.17802;-4.97875
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-2777a7c02801@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270113T150000
+DTEND;TZID=Europe/London:20270113T163000
+SUMMARY:The Looe Island Story (Mark Camp)
+LOCATION:The Shire House Suite\, Priory Park\, Bodmin\, Bodmin
+DESCRIPTION:Bodmin Old Cornwall Society\nCheck details on the organiser's p
+ age before travelling.
+URL:https://kernowgoth.org/member-societies/bodmin-old-cornwall-society
+GEO:50.4713;-4.71756
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-36031432b589@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270113T190000
+DTEND;TZID=Europe/London:20270113T203000
+SUMMARY:Marconi at Mullion (James Woolford)
+LOCATION:St Mary's Catholic Church Hall\, Clodgey Lane\, Helston
+DESCRIPTION:Helston Old Cornwall Society\nAn illustrated talk by James Wool
+ ford\nCheck details on the organiser's page before travelling.
+URL:https://kernowgoth.org/member-societies/helston-old-cornwall-society
+GEO:50.10093;-5.27447
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-963997c972f9@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270113T193000
+DTEND;TZID=Europe/London:20270113T210000
+SUMMARY:Talk: Images of Launceston (John Ellacott)
+LOCATION:Edymead Hall\, Tower Street\, Launceston PL15 8BQ\, Launceston\, P
+ L15 8BQ
+DESCRIPTION:Launceston Old Cornwall Society\nCheck details on the organiser
+ 's page before travelling.
+URL:https://kernowgoth.org/member-societies/launceston-old-cornwall-society
+GEO:50.63868;-4.36086
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-5e318f1abfd8@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270113T193000
+DTEND;TZID=Europe/London:20270113T210000
+SUMMARY:The Passmore Edwards Legacy (Dean Evans)
+LOCATION:Penryn Bowling Club\, Penryn
+DESCRIPTION:Penryn and Falmouth Old Cornwall Society\nTalk: The Passmore Ed
+ wards Legacy by Dean Evans\nCheck details on the organiser's page before t
+ ravelling.
+URL:https://kernowgoth.org/member-societies/penryn-falmouth-old-cornwall-so
+ ciety
+GEO:50.1682;-5.10308
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-8faf00413141@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270113T193000
+DTEND;TZID=Europe/London:20270113T210000
+SUMMARY:Setts and Spells Part 6 (Roger Radcliffe)
+LOCATION:Perranporth Memorial Hall\, Perranzabuloe\, TR6 0EY
+DESCRIPTION:Perranzabuloe Old Cornwall Society\nCheck details on the organi
+ ser's page before travelling.
+URL:https://kernowgoth.org/member-societies/perranzabuloe-old-cornwall-soci
+ ety
+GEO:50.34437;-5.15139
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-15449b11071d@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270116T140000
+DTEND;TZID=Europe/London:20270116T153000
+SUMMARY:The Historical Industrial Treasure of a Hidden Valley
+LOCATION:Fowey Town Hall\, Fowey
+DESCRIPTION:Fowey Harbour Heritage Society\nTregargus Valley's industrial h
+ eritage and its links to Fowey's china clay port\, presented by the Tregar
+ gus Trustees. Free for Members\; non-members £10\nCheck details on the or
+ ganiser's page before travelling.
+URL:https://foweyharbourheritage.org.uk/talks.php
+GEO:50.33524;-4.63513
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-b83ac291a22a@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270116T143000
+DTEND;TZID=Europe/London:20270116T160000
+SUMMARY:Wassail
+LOCATION:Luxulyan Memorial Institute\, Luxulyan
+DESCRIPTION:Luxulyan and District Old Cornwall Society\nMeet at Luxulyan Me
+ morial Institute\nCheck details on the organiser's page before travelling.
+URL:https://kernowgoth.org/member-societies/luxulyan-district-old-cornwall-
+ society
+GEO:50.39006;-4.74609
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-6717223a3672@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270118T190000
+DTEND;TZID=Europe/London:20270118T203000
+SUMMARY:New Year Get-Together
+LOCATION:Merrymoor Inn\, Mawgan Porth\, St Columb Major
+DESCRIPTION:St Columb Major Old Cornwall Society\nNew Year get-together at 
+ the Merrymoor Inn\, Mawgan Porth\nCheck details on the organiser's page be
+ fore travelling.
+URL:https://kernowgoth.org/member-societies/st-columb-major-old-cornwall-so
+ ciety
+GEO:50.43475;-4.94054
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ab8b579064db@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270118T193000
+DTEND;TZID=Europe/London:20270118T210000
+SUMMARY:Highlights of a Cornish Childhood (Anne Keast)
+LOCATION:Pentewan Village Hall\, Glentowan Road\, Pentewan
+DESCRIPTION:Pentewan Old Cornwall Society\nCheck details on the organiser's
+  page before travelling.
+URL:https://kernowgoth.org/member-societies/pentewan-old-cornwall-society
+GEO:50.29173;-4.78575
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-5c4b79cb907d@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270119T191500
+DTEND;TZID=Europe/London:20270119T204500
+SUMMARY:History of Morrab Library (Lisa de Tommaso)
+LOCATION:The Salvation Army Hall\, Queens Street\, Penzance\, Penzance\, TR
+ 18 4BH
+DESCRIPTION:Penzance Old Cornwall Society\nCheck details on the organiser's
+  page before travelling.
+URL:https://kernowgoth.org/member-societies/penzance-old-cornwall-society
+GEO:50.11686;-5.53592
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-50592f774263@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270119T193000
+DTEND;TZID=Europe/London:20270119T210000
+SUMMARY:An Introduction To Cornwall's Medieval Crosses (Andrew Langdon)
+LOCATION:Wesley Centre\, Chapel Street\, Camborne (side entrance to Wesley 
+ Chapel)\, Camborne
+DESCRIPTION:Camborne Old Cornwall Society\nCheck details on the organiser's
+  page before travelling.
+URL:https://kernowgoth.org/member-societies/camborne-old-cornwall-society
+GEO:50.21381;-5.30041
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-cce00d399402@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270119T193000
+DTEND;TZID=Europe/London:20270119T210000
+SUMMARY:The Lucknow Quilt (James Inglis)
+LOCATION:Great Western Hotel\, Newquay
+DESCRIPTION:Newquay Old Cornwall Society\nCheck details on the organiser's 
+ page before travelling.
+URL:https://kernowgoth.org/member-societies/newquay-old-cornwall-society
+GEO:50.4136;-5.08215
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-04c96ad192f9@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270120T193000
+DTEND;TZID=Europe/London:20270120T210000
+SUMMARY:Smuggling (Mark Camp)
+LOCATION:Torpoint Council Chambers\, Torpoint
+DESCRIPTION:Torpoint Old Cornwall Society\nCheck details on the organiser's
+  page before travelling.
+URL:https://kernowgoth.org/member-societies/torpoint-old-cornwall-society
+GEO:50.37647;-4.19723
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-5d60d2da2e31@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270121T140000
+DTEND;TZID=Europe/London:20270121T153000
+SUMMARY:Hard Rock Mining in the Tamar Valley and West Devon (Graham O'Calla
+ ghan)
+LOCATION:Callington Town Hall Community Chamber\, Callington
+DESCRIPTION:Callington Old Cornwall Society\nTold through photographs and s
+ ongs by Graham O'Callaghan\nCheck details on the organiser's page before t
+ ravelling.
+URL:https://kernowgoth.org/member-societies/callington-old-cornwall-society
+GEO:50.50311;-4.3158
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-a45c59bf1971@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270123T190000
+DTEND;TZID=Europe/London:20270123T203000
+SUMMARY:St Buryan OCS Dinner
+LOCATION:Old Success\, St Buryan
+DESCRIPTION:St Buryan Old Cornwall Society\nCheck details on the organiser'
+ s page before travelling.
+URL:https://kernowgoth.org/member-societies/st-buryan-old-cornwall-society
+GEO:50.07418;-5.62034
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-8232d14d8d87@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270125T123000
+DTEND;TZID=Europe/London:20270125T140000
+SUMMARY:Annual Lunch
+LOCATION:The Brendon Arms\, Bude
+DESCRIPTION:Bude\, Stratton and District Old Cornwall Society\nCheck detail
+ s on the organiser's page before travelling.
+URL:https://kernowgoth.org/member-societies/bude-stratton-and-district-old-
+ cornwall-society
+GEO:50.8311;-4.54535
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-420dbc944e5a@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270125T150000
+DTEND;TZID=Europe/London:20270125T163000
+SUMMARY:Talk: TBA by Nick Cole
+LOCATION:Parkhouse Centre\, Bude\, Bude
+DESCRIPTION:Bude\, Stratton and District Old Cornwall Society\nCheck detail
+ s on the organiser's page before travelling.
+URL:https://kernowgoth.org/member-societies/bude-stratton-and-district-old-
+ cornwall-society
+GEO:50.8311;-4.54535
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-1c11d2a95169@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Lecture: Kate Berlewen — The Fabric Type Series Project for Medie
+ val and Post Medieval Pottery in Cornwall
+LOCATION:Nansmellyon Road\, Mullion\, TR12 7DQ
+DESCRIPTION:Cornwall Archaeological Society\nDiary date for a lecture by Ka
+ te Berlewen on the Fabric Type Series Project for medieval and post-mediev
+ al pottery in Cornwall. Further details to follow\nCheck details on the or
+ ganiser's page before travelling.
+URL:https://cornisharchaeology.org.uk/events/lecture-kate-berlewen-the-fabr
+ ic-type-series-project-for-medieval-and-post-medieval-pottery-in-cornwall/
+GEO:50.02545;-5.24441
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-7d6d7581ad5f@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270126T143000
+DTEND;TZID=Europe/London:20270126T160000
+SUMMARY:Famous People of West Cornwall (Trevor Smitheram)
+LOCATION:Porthleven Methodist Church\, Porthleven
+DESCRIPTION:Porthleven Old Cornwall Society\nCheck details on the organiser
+ 's page before travelling.
+URL:https://kernowgoth.org/member-societies/porthleven-old-cornwall-society
+GEO:50.08635;-5.31507
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-bbb7cd8cc3fd@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270127T190000
+DTEND;TZID=Europe/London:20270127T203000
+SUMMARY:Listing\, the List\, and Listed Buildings: an Introduction
+LOCATION:St Breward
+DESCRIPTION:St Breward History Group\nCheck details on the organiser's page
+  before travelling.
+URL:https://stbrewardhistory.co.uk/programme/
+GEO:50.55649;-4.69175
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-76736e7dd24e@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270129T193000
+DTEND;TZID=Europe/London:20270129T210000
+SUMMARY:Discovery\, Repair & Restoration of Cornish Crosses (Andrew Langdon
+ )
+LOCATION:Goonhavern Village Hall\, Perranzabuloe\, TR4 9NW
+DESCRIPTION:Goonhavern and District Old Cornwall Society\nCheck details on 
+ the organiser's page before travelling.
+URL:https://kernowgoth.org/member-societies/goonhavern-district-old-cornwal
+ l-society
+GEO:50.33836;-5.10907
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-f8130e093171@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270130T143000
+DTEND;TZID=Europe/London:20270130T160000
+SUMMARY:The Age of Saints: Exploring Cornwall's Ecclesiastical Wall-paintin
+ gs (Laura Miucci)
+LOCATION:Bishop Gott Memorial Hall\, Par Green\, Par
+DESCRIPTION:Par Old Cornwall Society\nCheck details on the organiser's page
+  before travelling.
+URL:https://kernowgoth.org/member-societies/par-old-cornwall-society
+GEO:50.35157;-4.69898
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-252a8fde40e7@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270130T193000
+DTEND;TZID=Europe/London:20270130T210000
+SUMMARY:Danescombe Paper Mill 1788 to 1861 (Alastair Tinto)
+LOCATION:Tamar Valley Methodist Church\, Albaston\, Calstock\, PL18 9EP
+DESCRIPTION:Calstock Parish Local History Group\nThe well preserved remains
+  of Danescombe Paper Mill which was built in 1788 by a prominent Plymouth 
+ businessman still stand after nearly 250 years. Alastair Tinto will trace 
+ its ownership and the people who worked there and discuss the papermaking 
+ processes that were used\nCheck details on the organiser's page before tra
+ velling.
+URL:https://calstockhistory.org.uk/future-activities.html
+GEO:50.51352;-4.22548
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-fa95dd5dbaf1@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270201T190000
+DTEND;TZID=Europe/London:20270201T203000
+SUMMARY:Romans in Cornwall (Steve Ashby)
+LOCATION:Red Store\, Lerryn\, Lerryn
+DESCRIPTION:Lerryn History Society\nDate to be confirmed\; month only given
+ \nCheck details on the organiser's page before travelling.
+URL:https://lerrynhistory.co.uk/?page_id=999
+GEO:50.38332;-4.61753
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-7970eae72fc9@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270201T190000
+DTEND;TZID=Europe/London:20270201T203000
+SUMMARY:Postcards from his collection depicting local villages to St Ives (
+ Jonathan Warner)
+LOCATION:Carbis Bay Memorial Hall\, St Ives
+DESCRIPTION:St Ives Old Cornwall Society\nCheck details on the organiser's 
+ page before travelling.
+URL:https://kernowgoth.org/member-societies/st-ives-old-cornwall-society
+GEO:50.21143;-5.48078
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-2d9967c5f09c@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270201T193000
+DTEND;TZID=Europe/London:20270201T210000
+SUMMARY:Lanhydrock House and the Robartes Family (Paul Holden)
+LOCATION:Small Hall\, Parish Rooms\, St Buryan\, St Buryan
+DESCRIPTION:St Buryan Old Cornwall Society\nTalk on Lanhydrock House and th
+ e Robartes Family\nCheck details on the organiser's page before travelling
+ .
+URL:https://kernowgoth.org/member-societies/st-buryan-old-cornwall-society
+GEO:50.07418;-5.62034
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d665d3499ae6@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270202T191500
+DTEND;TZID=Europe/London:20270202T204500
+SUMMARY:Carclew Estate (Amanda Tomkinson)
+LOCATION:Carnon Downs Village Hall\, Tregye Road\, Carnon Downs\, Feock\, T
+ R3 6GH
+DESCRIPTION:Carnon Downs Old Cornwall Society\nCheck details on the organis
+ er's page before travelling.
+URL:https://kernowgoth.org/member-societies/carnon-downs-old-cornwall-socie
+ ty
+GEO:50.22208;-5.08501
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-b59962307adb@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270203T190000
+DTEND;TZID=Europe/London:20270203T203000
+SUMMARY:Recollections of family farming (Hayden Jenkin)
+LOCATION:St Mary's Catholic Church Hall\, Clodgey Lane\, Helston
+DESCRIPTION:Helston Old Cornwall Society\nAn illustrated talk by Hayden Jen
+ kin\nCheck details on the organiser's page before travelling.
+URL:https://kernowgoth.org/member-societies/helston-old-cornwall-society
+GEO:50.10093;-5.27447
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-1c4afde954a3@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Penzance Lecture: Lucy Osbourne — St Anthony's Garden\, Penzance 
+ Excavation
+LOCATION:Nansmellyon Road\, Mullion\, TR12 7DQ
+DESCRIPTION:Cornwall Archaeological Society\nDiary date for a Penzance lect
+ ure by Lucy Osbourne on the St Anthony's Garden\, Penzance excavation. Fur
+ ther details to follow\nCheck details on the organiser's page before trave
+ lling.
+URL:https://cornisharchaeology.org.uk/events/penzance-lecture-lucy-osbourne
+ -st-anthonys-garden-penzance-excavation/
+GEO:50.02545;-5.24441
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-bc525b10a179@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270205T140000
+DTEND;TZID=Europe/London:20270205T153000
+SUMMARY:St Euny Feast Entertainment from Richard Trethewey + Refreshments
+LOCATION:Redruth
+DESCRIPTION:Redruth Old Cornwall Society\nSt Euny Feast entertainment from 
+ Richard Trethewey\, with refreshments\nCheck details on the organiser's pa
+ ge before travelling.
+URL:https://kernowgoth.org/member-societies/redruth-old-cornwall-society
+GEO:50.2342;-5.22508
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-86c39d922d2e@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270205T193000
+DTEND;TZID=Europe/London:20270205T210000
+SUMMARY:Cornishmen and Machines in Peru 1815-1839 (Joel Griffett)
+LOCATION:Hayle Day Care Centre\, Commercial Road\, Hayle\, TR27 4DE\, Hayle
+ \, TR27 4DE
+DESCRIPTION:Hayle Old Cornwall Society\nCheck details on the organiser's pa
+ ge before travelling.
+URL:https://kernowgoth.org/member-societies/hayle-old-cornwall-society
+GEO:50.18974;-5.41652
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ef0f88639ddb@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270208T140000
+DTEND;TZID=Europe/London:20270208T153000
+SUMMARY:Cornish Crosses (Andrew Langdon)
+LOCATION:Kea Community Centre\, Kea
+DESCRIPTION:Kea Old Cornwall Society\nCheck details on the organiser's page
+  before travelling.
+URL:https://kernowgoth.org/member-societies/kea-old-cornwall-society
+GEO:50.24345;-5.07502
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-b0b0025bc541@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270208T193000
+DTEND;TZID=Europe/London:20270208T210000
+SUMMARY:Leonard Cheshire in Mullion (Kevin Knowles)
+LOCATION:Mullion Village Hall\, Mullion
+DESCRIPTION:Mullion Old Cornwall Society\nCheck details on the organiser's 
+ page before travelling.
+URL:https://kernowgoth.org/member-societies/mullion-old-cornwall-society
+GEO:50.02798;-5.24049
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ffe509541d9f@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270208T193000
+DTEND;TZID=Europe/London:20270208T210000
+SUMMARY:Two Truro River Houses (Nigel Baker)
+LOCATION:Probus Village Hall\, Amelia Close\, Probus\, Probus\, TR2 4TS
+DESCRIPTION:Probus Old Cornwall Society\nCheck details on the organiser's p
+ age before travelling.
+URL:https://kernowgoth.org/member-societies/probus-old-cornwall-society
+GEO:50.29241;-4.95412
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-7f08a95a0078@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270208T193000
+DTEND;TZID=Europe/London:20270208T210000
+SUMMARY:Objects I Treasure
+LOCATION:White River Community Church (Baptist Church)\, West Hill Road\, S
+ t Austell\, St Austell
+DESCRIPTION:St Austell Old Cornwall Society\nMembers evening\nCheck details
+  on the organiser's page before travelling.
+URL:https://kernowgoth.org/member-societies/st-austell-old-cornwall-society
+GEO:50.33846;-4.79115
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-773663197b4d@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270503
+SUMMARY:Nancy Sharp – Where The Light Falls
+LOCATION:Cornwall Museum & Art Gallery\, River Street\, Truro\, Truro\, TR1
+  2SJ
+DESCRIPTION:Royal Cornwall Museum / Royal Institution of Cornwall\nReveals 
+ the remarkable life and art of Nancy Sharp\, a Cornish artist whose talent
+  and unapologetic spirit took her to the heart of Bri\nCheck details on th
+ e organiser's page before travelling.
+URL:https://cornwallmuseum.org/exhibition/where-the-light-falls/
+GEO:50.26366;-5.05418
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-04e15f03c5f6@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270209T193000
+DTEND;TZID=Europe/London:20270209T210000
+SUMMARY:Global Bal Maidens
+LOCATION:Online
+DESCRIPTION:Trevithick Society\nAn update on the Bal Maidens\, following th
+ ose who took their dressing-floor skills to remote or far-flung places\nCh
+ eck details on the organiser's page before travelling.
+URL:https://trevithicksociety.info/index.php/talks/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-718a0f451eb5@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Perranzabuloe OCS Recorder's Evening
+LOCATION:Perranporth Chapel\, Perranzabuloe
+DESCRIPTION:Perranzabuloe Old Cornwall Society\nRecorder's evening held in 
+ Perranporth Chapel\nCheck details on the organiser's page before travellin
+ g.
+URL:https://kernowgoth.org/member-societies/perranzabuloe-old-cornwall-soci
+ ety
+GEO:50.32542;-5.13237
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d9e5b6a5b9de@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Cornish Giants (Matt Blewett)
+LOCATION:Gerrans Memorial Hall\, Portscatho\, Gerrans\, TR2 5EE
+DESCRIPTION:St Gerrans and Porthscatho Old Cornwall Society\nCheck details 
+ on the organiser's page before travelling.
+URL:https://kernowgoth.org/member-societies/st-gerrans-porthscatho-old-corn
+ wall-society
+GEO:50.17802;-4.97875
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-b8c16936d2e2@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:AGM
+LOCATION:St Just
+DESCRIPTION:St Just and Pendeen Old Cornwall Society\nCheck details on the 
+ organiser's page before travelling.
+URL:https://kernowgoth.org/member-societies/st-just-pendeen-old-cornwall-so
+ ciety
+GEO:50.12438;-5.67976
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-bd7f0fb9a506@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270210T150000
+DTEND;TZID=Europe/London:20270210T163000
+SUMMARY:The Enigma of Left Handedness (Mike Haywood)
+LOCATION:The Shire House Suite\, Priory Park\, Bodmin\, Bodmin
+DESCRIPTION:Bodmin Old Cornwall Society\nCheck details on the organiser's p
+ age before travelling.
+URL:https://kernowgoth.org/member-societies/bodmin-old-cornwall-society
+GEO:50.4713;-4.71756
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-9e1bb01ed18f@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270210T193000
+DTEND;TZID=Europe/London:20270210T210000
+SUMMARY:Talk: History of the Edgecumbe's (Clive Charlton)
+LOCATION:Edymead Hall\, Tower Street\, Launceston PL15 8BQ\, Launceston\, P
+ L15 8BQ
+DESCRIPTION:Launceston Old Cornwall Society\nCheck details on the organiser
+ 's page before travelling.
+URL:https://kernowgoth.org/member-societies/launceston-old-cornwall-society
+GEO:50.63868;-4.36086
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-23c02f1fb2b8@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270210T193000
+DTEND;TZID=Europe/London:20270210T210000
+SUMMARY:Discover\, Repair & Restoration of Cornish Crosses (Andrew Langdon)
+LOCATION:Penryn Bowling Club\, Penryn
+DESCRIPTION:Penryn and Falmouth Old Cornwall Society\nTalk: Discover\, Repa
+ ir & Restoration of Cornish Crosses by Andrew Langdon\nCheck details on th
+ e organiser's page before travelling.
+URL:https://kernowgoth.org/member-societies/penryn-falmouth-old-cornwall-so
+ ciety
+GEO:50.1682;-5.10308
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-5ced7e54fd2f@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Lecture: Duncan Garrow — Islands of Stone
+LOCATION:Nansmellyon Road\, Mullion\, TR12 7DQ
+DESCRIPTION:Cornwall Archaeological Society\nDiary date for a lecture by Du
+ ncan Garrow\, Islands of Stone. Further details to follow\nCheck details o
+ n the organiser's page before travelling.
+URL:https://cornisharchaeology.org.uk/events/lecture-duncan-garrow-islands-
+ of-stone/
+GEO:50.02545;-5.24441
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-6d46efab518b@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:South Crofty Update (Mark Kaczmarek)
+LOCATION:Online
+DESCRIPTION:Trevithick Society\nA presentation and update on the latest hap
+ penings at South Crofty\nCheck details on the organiser's page before trav
+ elling.
+URL:https://trevithicksociety.info/index.php/talks/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e9a1721d228b@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270212T143000
+DTEND;TZID=Europe/London:20270212T160000
+SUMMARY:Americans in Cornwall during WWII (Phil Hadley)
+LOCATION:Emily Hobhouse Room\, Public Buildings\, West Street\, Liskeard\, 
+ Liskeard
+DESCRIPTION:Liskeard Old Cornwall Society\nCheck details on the organiser's
+  page before travelling.
+URL:https://kernowgoth.org/member-societies/liskeard-old-cornwall-society
+GEO:50.45527;-4.465
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-4c0f3e3c53ee@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:The Challenges & Opportunities of Cornish Tourism (Louis Turner)
+LOCATION:St Columb Major
+DESCRIPTION:St Columb Major Old Cornwall Society\nTalk by Louis Turner on h
+ ow tourism fits into debates surrounding Cornish identity\nCheck details o
+ n the organiser's page before travelling.
+URL:https://kernowgoth.org/member-societies/st-columb-major-old-cornwall-so
+ ciety
+GEO:50.43475;-4.94054
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-57ff68b9bfd0@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270215T193000
+DTEND;TZID=Europe/London:20270215T210000
+SUMMARY:The Three Churches of St. Piran (Dick Cole)
+LOCATION:Pentewan Village Hall\, Glentowan Road\, Pentewan
+DESCRIPTION:Pentewan Old Cornwall Society\nCheck details on the organiser's
+  page before travelling.
+URL:https://kernowgoth.org/member-societies/pentewan-old-cornwall-society
+GEO:50.29173;-4.78575
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-0592e6d607fe@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270216T191500
+DTEND;TZID=Europe/London:20270216T204500
+SUMMARY:The Wreck of HMS Colossus (Kevin Camidge)
+LOCATION:The Salvation Army Hall\, Queens Street\, Penzance\, Penzance\, TR
+ 18 4BH
+DESCRIPTION:Penzance Old Cornwall Society\nCheck details on the organiser's
+  page before travelling.
+URL:https://kernowgoth.org/member-societies/penzance-old-cornwall-society
+GEO:50.11686;-5.53592
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-c87f96fb038e@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270216T193000
+DTEND;TZID=Europe/London:20270216T210000
+SUMMARY:Lanhydrock House and the Robartes Family (Paul Holden)
+LOCATION:Great Western Hotel\, Newquay
+DESCRIPTION:Newquay Old Cornwall Society\nCheck details on the organiser's 
+ page before travelling.
+URL:https://kernowgoth.org/member-societies/newquay-old-cornwall-society
+GEO:50.4136;-5.08215
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-67ac1d464742@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270217T193000
+DTEND;TZID=Europe/London:20270217T210000
+SUMMARY:History of the Eddystone Lighthouse (Lyndon Allen)
+LOCATION:Torpoint Council Chambers\, Torpoint
+DESCRIPTION:Torpoint Old Cornwall Society\nCheck details on the organiser's
+  page before travelling.
+URL:https://kernowgoth.org/member-societies/torpoint-old-cornwall-society
+GEO:50.37647;-4.19723
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-b51c4f4645b7@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270220T140000
+DTEND;TZID=Europe/London:20270220T153000
+SUMMARY:King Arthur's Country\, Cornwall. Seeking Arthur\, Mark\, Tristan &
+  Isolde (Jacky Nowakowski FSA)
+LOCATION:Fowey Town Hall\, Fowey
+DESCRIPTION:Fowey Harbour Heritage Society\nIllustrated talk on the legends
+  of Arthur\, Mark\, Tristan and Isolde across the Cornish landscape\, arou
+ nd Golant and Fowey\nCheck details on the organiser's page before travelli
+ ng.
+URL:https://foweyharbourheritage.org.uk/talks.php
+GEO:50.33524;-4.63513
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-9f4996fe492f@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:Lecture: Peter Herring — Landscape Archaeology in Cornwall
+LOCATION:Nansmellyon Road\, Mullion\, TR12 7DQ
+DESCRIPTION:Cornwall Archaeological Society\nDiary date for a lecture by Pe
+ ter Herring on landscape archaeology in Cornwall. Further details to follo
+ w\nCheck details on the organiser's page before travelling.
+URL:https://cornisharchaeology.org.uk/events/lecture-peter-herring-landscap
+ e-archaeology-in-cornwall/
+GEO:50.02545;-5.24441
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-c9f705d6abbd@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270223T143000
+DTEND;TZID=Europe/London:20270223T160000
+SUMMARY:Growing up in Wartime Marazion (Mike Sagar Fenton)
+LOCATION:Porthleven Methodist Church\, Porthleven
+DESCRIPTION:Porthleven Old Cornwall Society\nCheck details on the organiser
+ 's page before travelling.
+URL:https://kernowgoth.org/member-societies/porthleven-old-cornwall-society
+GEO:50.08635;-5.31507
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-7a5f75051a91@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270224T190000
+DTEND;TZID=Europe/London:20270224T203000
+SUMMARY:The History of Submarines (Ian Whitehouse)
+LOCATION:St Breward
+DESCRIPTION:St Breward History Group\nCheck details on the organiser's page
+  before travelling.
+URL:https://stbrewardhistory.co.uk/programme/
+GEO:50.55649;-4.69175
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e5de4708cc20@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270225T190000
+DTEND;TZID=Europe/London:20270225T203000
+SUMMARY:Talk by David Skelhorn\, Quarries in the Luxulyan Valley
+LOCATION:Luxulyan Memorial Institute\, Luxulyan
+DESCRIPTION:Luxulyan and District Old Cornwall Society\nQuarries in the Lux
+ ulyan Valley\nCheck details on the organiser's page before travelling.
+URL:https://kernowgoth.org/member-societies/luxulyan-district-old-cornwall-
+ society
+GEO:50.39006;-4.74609
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-100b1f29b6dc@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270226T193000
+DTEND;TZID=Europe/London:20270226T210000
+SUMMARY:Mount Hawke & Porthtowan (Clive Benney)
+LOCATION:Goonhavern Village Hall\, Perranzabuloe\, TR4 9NW
+DESCRIPTION:Goonhavern and District Old Cornwall Society\nCheck details on 
+ the organiser's page before travelling.
+URL:https://kernowgoth.org/member-societies/goonhavern-district-old-cornwal
+ l-society
+GEO:50.33836;-5.10907
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-b7493dec31ef@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270227T143000
+DTEND;TZID=Europe/London:20270227T160000
+SUMMARY:Listening to the Enemy (Mike Griffiths)
+LOCATION:Bishop Gott Memorial Hall\, Par Green\, Par
+DESCRIPTION:Par Old Cornwall Society\nCheck details on the organiser's page
+  before travelling.
+URL:https://kernowgoth.org/member-societies/par-old-cornwall-society
+GEO:50.35157;-4.69898
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-b8369317e195@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:The St Piran's Dinner
+LOCATION:Mullion Golf Club\, Mullion
+DESCRIPTION:Mullion Old Cornwall Society\nCheck details on the organiser's 
+ page before travelling.
+URL:https://kernowgoth.org/member-societies/mullion-old-cornwall-society
+GEO:50.02798;-5.24049
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-58a117ff6e11@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Beach Walk & Talk - Coffee at End
+LOCATION:Newquay
+DESCRIPTION:Newquay Old Cornwall Society\nDate given only as March 2027\; e
+ xact day not stated\nCheck details on the organiser's page before travelli
+ ng.
+URL:https://kernowgoth.org/member-societies/newquay-old-cornwall-society
+GEO:50.4136;-5.08215
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-588105e6cc3c@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270301T190000
+DTEND;TZID=Europe/London:20270301T203000
+SUMMARY:Rag and Bone (Lisa Woollett)
+LOCATION:Red Store\, Lerryn\, Lerryn
+DESCRIPTION:Lerryn History Society\nDate to be confirmed\; month only given
+ \nCheck details on the organiser's page before travelling.
+URL:https://lerrynhistory.co.uk/?page_id=999
+GEO:50.38332;-4.61753
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-53f4a3af7dfb@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270301T190000
+DTEND;TZID=Europe/London:20270301T203000
+SUMMARY:The Torrey Canyon (Martin Brockman)
+LOCATION:Carbis Bay Memorial Hall\, St Ives
+DESCRIPTION:St Ives Old Cornwall Society\nTalk on the Torrey Canyon\, given
+  in the anniversary month of the shipwreck\nCheck details on the organiser
+ 's page before travelling.
+URL:https://kernowgoth.org/member-societies/st-ives-old-cornwall-society
+GEO:50.21143;-5.48078
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-33654a2214db@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270301T193000
+DTEND;TZID=Europe/London:20270301T210000
+SUMMARY:Cornwall Wildlife Trust (Adrian Langdon)
+LOCATION:White River Community Church (Baptist Church)\, West Hill Road\, S
+ t Austell\, St Austell
+DESCRIPTION:St Austell Old Cornwall Society\nNote: this meeting is one week
+  early\nCheck details on the organiser's page before travelling.
+URL:https://kernowgoth.org/member-societies/st-austell-old-cornwall-society
+GEO:50.33846;-4.79115
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-63301a76eee9@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270301T193000
+DTEND;TZID=Europe/London:20270301T210000
+SUMMARY:Cornish Crosses: Discovery\, Repair and Restoration (Andrew Langdon
+ )
+LOCATION:Small Hall\, Parish Rooms\, St Buryan\, St Buryan
+DESCRIPTION:St Buryan Old Cornwall Society\nTalk on the discovery\, repair 
+ and restoration of Cornish crosses\nCheck details on the organiser's page 
+ before travelling.
+URL:https://kernowgoth.org/member-societies/st-buryan-old-cornwall-society
+GEO:50.07418;-5.62034
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-389d43c9864e@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270302T191500
+DTEND;TZID=Europe/London:20270302T204500
+SUMMARY:Cornish Dialect Stories (Trevor Smitheram)
+LOCATION:Carnon Downs Village Hall\, Tregye Road\, Carnon Downs\, Feock\, T
+ R3 6GH
+DESCRIPTION:Carnon Downs Old Cornwall Society\nCheck details on the organis
+ er's page before travelling.
+URL:https://kernowgoth.org/member-societies/carnon-downs-old-cornwall-socie
+ ty
+GEO:50.22208;-5.08501
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-f619b9d2ad73@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270303T190000
+DTEND;TZID=Europe/London:20270303T203000
+SUMMARY:The Cornish hedge (Ann Reynolds)
+LOCATION:St Mary's Catholic Church Hall\, Clodgey Lane\, Helston
+DESCRIPTION:Helston Old Cornwall Society\nA talk by Ann Reynolds\nCheck det
+ ails on the organiser's page before travelling.
+URL:https://kernowgoth.org/member-societies/helston-old-cornwall-society
+GEO:50.10093;-5.27447
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-5b7b0f51e116@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270303T193000
+DTEND;TZID=Europe/London:20270303T210000
+SUMMARY:There is no such word as can't. A story of survival and creativity 
+ (Kate Doran)
+LOCATION:Upstairs room of Padstow Social Club\, Padstow
+DESCRIPTION:Padstow Old Cornwall Society\nTalk by Kate Doran. Meetings are 
+ held in the upstairs room of Padstow Social Club on the first Wednesday of
+  the month\, starting at 7.30pm unless otherwise notified\nCheck details o
+ n the organiser's page before travelling.
+URL:https://kernowgoth.org/member-societies/padstow-old-cornwall-society
+GEO:50.54177;-4.9407
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-1b747b19b00e@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270305T100000
+DTEND;TZID=Europe/London:20270305T113000
+SUMMARY:St Pirans Day Parade
+LOCATION:The Square Launceston\, Launceston
+DESCRIPTION:Launceston Old Cornwall Society\nCheck details on the organiser
+ 's page before travelling.
+URL:https://kernowgoth.org/member-societies/launceston-old-cornwall-society
+GEO:50.63576;-4.36118
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-6d255078bdb6@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270305T193000
+DTEND;TZID=Europe/London:20270305T210000
+SUMMARY:Early Policing in Cornwall (Clive Benney)
+LOCATION:Hayle Day Care Centre\, Commercial Road\, Hayle\, TR27 4DE\, Hayle
+ \, TR27 4DE
+DESCRIPTION:Hayle Old Cornwall Society\nCheck details on the organiser's pa
+ ge before travelling.
+URL:https://kernowgoth.org/member-societies/hayle-old-cornwall-society
+GEO:50.18974;-5.41652
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-2c0f186c2dc9@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270306T150000
+DTEND;TZID=Europe/London:20270306T163000
+SUMMARY:St Buryan OCS St Piran's Tea
+LOCATION:St Buryan
+DESCRIPTION:St Buryan Old Cornwall Society\nCheck details on the organiser'
+ s page before travelling.
+URL:https://kernowgoth.org/member-societies/st-buryan-old-cornwall-society
+GEO:50.07418;-5.62034
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-3d98653efc33@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270308T140000
+DTEND;TZID=Europe/London:20270308T153000
+SUMMARY:Important People in the West Country (Trevor Smitheram)
+LOCATION:Kea Community Centre\, Kea
+DESCRIPTION:Kea Old Cornwall Society\nCheck details on the organiser's page
+  before travelling.
+URL:https://kernowgoth.org/member-societies/kea-old-cornwall-society
+GEO:50.24345;-5.07502
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-4572c773590c@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270308T193000
+DTEND;TZID=Europe/London:20270308T210000
+SUMMARY:The History of Cornwall in 50 minutes (Frank Argall)
+LOCATION:Probus Village Hall\, Amelia Close\, Probus\, Probus\, TR2 4TS
+DESCRIPTION:Probus Old Cornwall Society\nCheck details on the organiser's p
+ age before travelling.
+URL:https://kernowgoth.org/member-societies/probus-old-cornwall-society
+GEO:50.29241;-4.95412
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-9a26628b537d@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270309T193000
+DTEND;TZID=Europe/London:20270309T210000
+SUMMARY:The Hidden Industrial History of Tregargus Valley
+LOCATION:Online
+DESCRIPTION:Trevithick Society\nThe mills and grinding works of Tregargus V
+ alley and its role in Cornwall's china stone industry\nCheck details on th
+ e organiser's page before travelling.
+URL:https://trevithicksociety.info/index.php/talks/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-2a0033c37766@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:The Lucknow Quilt
+LOCATION:Gerrans Memorial Hall\, Portscatho\, Gerrans\, TR2 5EE
+DESCRIPTION:St Gerrans and Porthscatho Old Cornwall Society\nCheck details 
+ on the organiser's page before travelling.
+URL:https://kernowgoth.org/member-societies/st-gerrans-porthscatho-old-corn
+ wall-society
+GEO:50.17802;-4.97875
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-eac189fb0ddf@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270310T193000
+DTEND;TZID=Europe/London:20270310T210000
+SUMMARY:Talk: I wrote a book in Cornish (Delia Brotherton)
+LOCATION:Edymead Hall\, Tower Street\, Launceston PL15 8BQ\, Launceston\, P
+ L15 8BQ
+DESCRIPTION:Launceston Old Cornwall Society\nCheck details on the organiser
+ 's page before travelling.
+URL:https://kernowgoth.org/member-societies/launceston-old-cornwall-society
+GEO:50.63868;-4.36086
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-6ed3e8d8b5b3@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270310T193000
+DTEND;TZID=Europe/London:20270310T210000
+SUMMARY:Old Photos & Tales (Peter Searle)
+LOCATION:Penryn Bowling Club\, Penryn
+DESCRIPTION:Penryn and Falmouth Old Cornwall Society\nTalk: Old Photos & Ta
+ les by Peter Searle\nCheck details on the organiser's page before travelli
+ ng.
+URL:https://kernowgoth.org/member-societies/penryn-falmouth-old-cornwall-so
+ ciety
+GEO:50.1682;-5.10308
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-5a8d22fd6109@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270310T193000
+DTEND;TZID=Europe/London:20270310T210000
+SUMMARY:Coastwatch St. Ives - Birds and Mammals (Viv Stratton)
+LOCATION:Perranporth Memorial Hall\, Perranzabuloe\, TR6 0EY
+DESCRIPTION:Perranzabuloe Old Cornwall Society\nCheck details on the organi
+ ser's page before travelling.
+URL:https://kernowgoth.org/member-societies/perranzabuloe-old-cornwall-soci
+ ety
+GEO:50.34437;-5.15139
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-701ff13f4382@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:Lecture: Lee Bray — Cut Hill Barrow
+LOCATION:Nansmellyon Road\, Mullion\, TR12 7DQ
+DESCRIPTION:Cornwall Archaeological Society\nDiary date for a lecture by Le
+ e Bray on Cut Hill Barrow. Further details to follow\nCheck details on the
+  organiser's page before travelling.
+URL:https://cornisharchaeology.org.uk/events/lecture-lee-bray-cut-hill-barr
+ ow/
+GEO:50.02545;-5.24441
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ef57dc75118a@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Bungle in the Jungle (Ken McKechnie)
+LOCATION:Online
+DESCRIPTION:Trevithick Society\nThe story of a 1996 $6 billion gold fraud p
+ layed out in the jungles of Borneo and boardrooms of North America\, told 
+ by geologist and ex-gold miner Ken McKechnie\nCheck details on the organis
+ er's page before travelling.
+URL:https://trevithicksociety.info/index.php/talks/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e4b8102aeb4c@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270312T143000
+DTEND;TZID=Europe/London:20270312T160000
+SUMMARY:Medieval Church Paintings in Cornwall (Laura Miucci)
+LOCATION:Emily Hobhouse Room\, Public Buildings\, West Street\, Liskeard\, 
+ Liskeard
+DESCRIPTION:Liskeard Old Cornwall Society\nCheck details on the organiser's
+  page before travelling.
+URL:https://kernowgoth.org/member-societies/liskeard-old-cornwall-society
+GEO:50.45527;-4.465
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ed961570252d@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270313T140000
+DTEND;TZID=Europe/London:20270313T153000
+SUMMARY:More than Deeds & Wills – Surprises from a solicitor's office (Dr
+  Lesley Trotter)
+LOCATION:Fowey Town Hall\, Fowey
+DESCRIPTION:Fowey Harbour Heritage Society\nA visual exploration of documen
+ ts found in archive boxes from a solicitor's practice\, deposited in the C
+ ornwall Record Office\nCheck details on the organiser's page before travel
+ ling.
+URL:https://foweyharbourheritage.org.uk/talks.php
+GEO:50.33524;-4.63513
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-290cb18110dc@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270313T143000
+DTEND;TZID=Europe/London:20270313T160000
+SUMMARY:Looe Development Trust\, with AGM (Justin Spreckley)
+LOCATION:St Martin's Hall\, St Martin's Rd\, Looe PL13 1FA\, Looe\, PL13 1F
+ A
+DESCRIPTION:Looe Old Cornwall Society\nTalk by Justin Spreckley on the Looe
+  Development Trust\, followed by the AGM\nCheck details on the organiser's
+  page before travelling.
+URL:https://kernowgoth.org/member-societies/looe-old-cornwall-society
+GEO:50.36616;-4.44732
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-bf1b749cbd75@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Medieval Wall Paintings (Laura Miucci)
+LOCATION:St Columb Major
+DESCRIPTION:St Columb Major Old Cornwall Society\nTalk by Laura Miucci on m
+ edieval wall paintings\nCheck details on the organiser's page before trave
+ lling.
+URL:https://kernowgoth.org/member-societies/st-columb-major-old-cornwall-so
+ ciety
+GEO:50.43475;-4.94054
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-f2be2565e682@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270315T193000
+DTEND;TZID=Europe/London:20270315T210000
+SUMMARY:Cornwall Before the Normans (Michael Bunney)
+LOCATION:Pentewan Village Hall\, Glentowan Road\, Pentewan
+DESCRIPTION:Pentewan Old Cornwall Society\nCheck details on the organiser's
+  page before travelling.
+URL:https://kernowgoth.org/member-societies/pentewan-old-cornwall-society
+GEO:50.29173;-4.78575
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ec2f22ad5df1@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270316T191500
+DTEND;TZID=Europe/London:20270316T204500
+SUMMARY:Historical Postcards of Penzance (Jonathan Warner)
+LOCATION:The Salvation Army Hall\, Queens Street\, Penzance\, Penzance\, TR
+ 18 4BH
+DESCRIPTION:Penzance Old Cornwall Society\nCheck details on the organiser's
+  page before travelling.
+URL:https://kernowgoth.org/member-societies/penzance-old-cornwall-society
+GEO:50.11686;-5.53592
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-9456636e8c01@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270316T193000
+DTEND;TZID=Europe/London:20270316T210000
+SUMMARY:Meeting – topic to be announced
+LOCATION:Wesley Centre\, Chapel Street\, Camborne (side entrance to Wesley 
+ Chapel)\, Camborne
+DESCRIPTION:Camborne Old Cornwall Society\nCheck details on the organiser's
+  page before travelling.
+URL:https://kernowgoth.org/member-societies/camborne-old-cornwall-society
+GEO:50.21381;-5.30041
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-59467bd45ef6@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270316T193000
+DTEND;TZID=Europe/London:20270316T210000
+SUMMARY:Listing\, The List\, and Listed Buildings (Samantha Barnes)
+LOCATION:Great Western Hotel\, Newquay
+DESCRIPTION:Newquay Old Cornwall Society\nCheck details on the organiser's 
+ page before travelling.
+URL:https://kernowgoth.org/member-societies/newquay-old-cornwall-society
+GEO:50.4136;-5.08215
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-9ab03288e237@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270317T193000
+DTEND;TZID=Europe/London:20270317T210000
+SUMMARY:Cornish Costumes in Art (Mr & Mrs M. Davey)
+LOCATION:Torpoint Council Chambers\, Torpoint
+DESCRIPTION:Torpoint Old Cornwall Society\nCheck details on the organiser's
+  page before travelling.
+URL:https://kernowgoth.org/member-societies/torpoint-old-cornwall-society
+GEO:50.37647;-4.19723
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-c81b276517f6@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Trevellas to Polberro\, the coastline around St Agnes (Roger Radcli
+ ffe)
+LOCATION:Redruth
+DESCRIPTION:Redruth Old Cornwall Society\nCheck details on the organiser's 
+ page before travelling.
+URL:https://kernowgoth.org/member-societies/redruth-old-cornwall-society
+GEO:50.2342;-5.22508
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-2d1a9d39b47b@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270322T140000
+DTEND;TZID=Europe/London:20270322T153000
+SUMMARY:Society Annual Outing - A tour of Place\, Fowey
+LOCATION:Place\, Fowey\, Fowey
+DESCRIPTION:Fowey Harbour Heritage Society\nAnnual society visit to a tour 
+ of Place\, Fowey. Note the tour involves steep steps. There will be a char
+ ge\; details to follow\nCheck details on the organiser's page before trave
+ lling.
+URL:https://foweyharbourheritage.org.uk/talks.php
+GEO:50.33524;-4.63513
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-781f81594488@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270322T190000
+DTEND;TZID=Europe/London:20270322T203000
+SUMMARY:AGM
+LOCATION:St Nicholas Church Room\, Saltash\, Saltash
+DESCRIPTION:Saltash Old Cornwall Society\nCheck details on the organiser's 
+ page before travelling.
+URL:https://kernowgoth.org/member-societies/saltash-old-cornwall-society
+GEO:50.4087;-4.21179
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-bfc6628413a8@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:Lecture: Area Representatives
+LOCATION:Nansmellyon Road\, Mullion\, TR12 7DQ
+DESCRIPTION:Cornwall Archaeological Society\nDiary date for a CAS lecture f
+ eaturing the Area Representatives. Further details to follow\nCheck detail
+ s on the organiser's page before travelling.
+URL:https://cornisharchaeology.org.uk/events/lecture-area-representatives/
+GEO:50.02545;-5.24441
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-192bd79bb0de@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270323T143000
+DTEND;TZID=Europe/London:20270323T160000
+SUMMARY:Sets & Spells" - Part 3 Trevaunance to Polperro
+LOCATION:Porthleven Methodist Church\, Porthleven
+DESCRIPTION:Porthleven Old Cornwall Society\nCheck details on the organiser
+ 's page before travelling.
+URL:https://kernowgoth.org/member-societies/porthleven-old-cornwall-society
+GEO:50.08635;-5.31507
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-747c48624f2e@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270327T143000
+DTEND;TZID=Europe/London:20270327T160000
+SUMMARY:Bodmin Moor's Hidden Industrial Corners (Mark Camp)
+LOCATION:Bishop Gott Memorial Hall\, Par Green\, Par
+DESCRIPTION:Par Old Cornwall Society\nCheck details on the organiser's page
+  before travelling.
+URL:https://kernowgoth.org/member-societies/par-old-cornwall-society
+GEO:50.35157;-4.69898
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-a840e188167b@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270331T190000
+DTEND;TZID=Europe/London:20270331T203000
+SUMMARY:The History of Cornwall Through Song (Richard Trethewey)
+LOCATION:St Breward
+DESCRIPTION:St Breward History Group\nCheck details on the organiser's page
+  before travelling.
+URL:https://stbrewardhistory.co.uk/programme/
+GEO:50.55649;-4.69175
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-0ffd3a617e0a@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270401T190000
+DTEND;TZID=Europe/London:20270401T203000
+SUMMARY:The Remarkable Ramblings of Mary Kelynack (Pamela Vass)
+LOCATION:Red Store\, Lerryn\, Lerryn
+DESCRIPTION:Lerryn History Society\nDate to be confirmed\; month only given
+ \nCheck details on the organiser's page before travelling.
+URL:https://lerrynhistory.co.uk/?page_id=999
+GEO:50.38332;-4.61753
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-626590c7a886@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270402T193000
+DTEND;TZID=Europe/London:20270402T210000
+SUMMARY:Bodmin Moor's Hidden Industrial Corners (Mark Camp)
+LOCATION:Goonhavern Village Hall\, Perranzabuloe\, TR4 9NW
+DESCRIPTION:Goonhavern and District Old Cornwall Society\nCheck details on 
+ the organiser's page before travelling.
+URL:https://kernowgoth.org/member-societies/goonhavern-district-old-cornwal
+ l-society
+GEO:50.33836;-5.10907
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-a23d5690945c@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270402T193000
+DTEND;TZID=Europe/London:20270402T210000
+SUMMARY:Aerial Views Cornwall (Peter Channon)
+LOCATION:Hayle Day Care Centre\, Commercial Road\, Hayle\, TR27 4DE\, Hayle
+ \, TR27 4DE
+DESCRIPTION:Hayle Old Cornwall Society\nCheck details on the organiser's pa
+ ge before travelling.
+URL:https://kernowgoth.org/member-societies/hayle-old-cornwall-society
+GEO:50.18974;-5.41652
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-57c4d7800b46@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270405T190000
+DTEND;TZID=Europe/London:20270405T203000
+SUMMARY:Recorder's Videos (Tony Mason)
+LOCATION:Carbis Bay Memorial Hall\, St Ives
+DESCRIPTION:St Ives Old Cornwall Society\nTony Mason will show a montage of
+  his videos of St Ives events and happenings\nCheck details on the organis
+ er's page before travelling.
+URL:https://kernowgoth.org/member-societies/st-ives-old-cornwall-society
+GEO:50.21143;-5.48078
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-fc3bfef7f51c@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270405T193000
+DTEND;TZID=Europe/London:20270405T210000
+SUMMARY:Bringing Home the Water - The History of the Water Supply to Penzan
+ ce & West Penwith (Robin Knight)
+LOCATION:Small Hall\, Parish Rooms\, St Buryan\, St Buryan
+DESCRIPTION:St Buryan Old Cornwall Society\nTalk on the history of the wate
+ r supply to Penzance and West Penwith\nCheck details on the organiser's pa
+ ge before travelling.
+URL:https://kernowgoth.org/member-societies/st-buryan-old-cornwall-society
+GEO:50.07418;-5.62034
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-bf5c75e659ad@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270406T191500
+DTEND;TZID=Europe/London:20270406T204500
+SUMMARY:AGM and Quiz
+LOCATION:Carnon Downs Village Hall\, Tregye Road\, Carnon Downs\, Feock\, T
+ R3 6GH
+DESCRIPTION:Carnon Downs Old Cornwall Society\nCheck details on the organis
+ er's page before travelling.
+URL:https://kernowgoth.org/member-societies/carnon-downs-old-cornwall-socie
+ ty
+GEO:50.22208;-5.08501
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-8b1652787553@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270407T190000
+DTEND;TZID=Europe/London:20270407T203000
+SUMMARY:Food in Cornish History’ + Members Evening + A.G.M (Garry Tregidg
+ a)
+LOCATION:St Mary's Catholic Church Hall\, Clodgey Lane\, Helston
+DESCRIPTION:Helston Old Cornwall Society\nA talk by Garry Tregidga\, follow
+ ed by a Members Evening and the AGM\nCheck details on the organiser's page
+  before travelling.
+URL:https://kernowgoth.org/member-societies/helston-old-cornwall-society
+GEO:50.10093;-5.27447
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-13670fdb06d0@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270407T193000
+DTEND;TZID=Europe/London:20270407T210000
+SUMMARY:Cornwall in 50 minutes (Frank Argall)
+LOCATION:Upstairs room of Padstow Social Club\, Padstow
+DESCRIPTION:Padstow Old Cornwall Society\nTalk by Frank Argall. Meetings ar
+ e held in the upstairs room of Padstow Social Club on the first Wednesday 
+ of the month\, starting at 7.30pm unless otherwise notified\nCheck details
+  on the organiser's page before travelling.
+URL:https://kernowgoth.org/member-societies/padstow-old-cornwall-society
+GEO:50.54177;-4.9407
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-3e9c11fe58bd@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270409T143000
+DTEND;TZID=Europe/London:20270409T160000
+SUMMARY:An Introduction to the Cornish Language (Emma Jenkin)
+LOCATION:Emily Hobhouse Room\, Public Buildings\, West Street\, Liskeard\, 
+ Liskeard
+DESCRIPTION:Liskeard Old Cornwall Society\nCheck details on the organiser's
+  page before travelling.
+URL:https://kernowgoth.org/member-societies/liskeard-old-cornwall-society
+GEO:50.45527;-4.465
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d035d30879b3@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270410T143000
+DTEND;TZID=Europe/London:20270410T160000
+SUMMARY:History of Cornish Tourism (Louis Turner)
+LOCATION:St Martin's Hall\, St Martin's Rd\, Looe PL13 1FA\, Looe\, PL13 1F
+ A
+DESCRIPTION:Looe Old Cornwall Society\nCheck details on the organiser's pag
+ e before travelling.
+URL:https://kernowgoth.org/member-societies/looe-old-cornwall-society
+GEO:50.36616;-4.44732
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-56b71beec005@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270412T140000
+DTEND;TZID=Europe/London:20270412T153000
+SUMMARY:Dolcoath Mine Pictures from the Past + AGM (Eric Rabjohn)
+LOCATION:Kea Community Centre\, Kea
+DESCRIPTION:Kea Old Cornwall Society\nTalk by Eric Rabjohn followed by the 
+ AGM\nCheck details on the organiser's page before travelling.
+URL:https://kernowgoth.org/member-societies/kea-old-cornwall-society
+GEO:50.24345;-5.07502
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-776634ad9909@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270412T193000
+DTEND;TZID=Europe/London:20270412T210000
+SUMMARY:History of Mullion Cricket Club (Martin Gilbert)
+LOCATION:Mullion Village Hall\, Mullion
+DESCRIPTION:Mullion Old Cornwall Society\nCheck details on the organiser's 
+ page before travelling.
+URL:https://kernowgoth.org/member-societies/mullion-old-cornwall-society
+GEO:50.02798;-5.24049
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-a873a761c644@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270412T193000
+DTEND;TZID=Europe/London:20270412T210000
+SUMMARY:King Arthur's Great Hall\, Tintagel (Samantha Barnes)
+LOCATION:Probus Village Hall\, Amelia Close\, Probus\, Probus\, TR2 4TS
+DESCRIPTION:Probus Old Cornwall Society\nCheck details on the organiser's p
+ age before travelling.
+URL:https://kernowgoth.org/member-societies/probus-old-cornwall-society
+GEO:50.29241;-4.95412
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-5c03568d981c@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270412T193000
+DTEND;TZID=Europe/London:20270412T210000
+SUMMARY:The Life of Thomas Percy - Cornish Chemist (John Husband)
+LOCATION:White River Community Church (Baptist Church)\, West Hill Road\, S
+ t Austell\, St Austell
+DESCRIPTION:St Austell Old Cornwall Society\nCheck details on the organiser
+ 's page before travelling.
+URL:https://kernowgoth.org/member-societies/st-austell-old-cornwall-society
+GEO:50.33846;-4.79115
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-1855536de4e9@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:Summer Traditions (Kathy Wallis)
+LOCATION:Gerrans Memorial Hall\, Portscatho\, Gerrans\, TR2 5EE
+DESCRIPTION:St Gerrans and Porthscatho Old Cornwall Society\nCheck details 
+ on the organiser's page before travelling.
+URL:https://kernowgoth.org/member-societies/st-gerrans-porthscatho-old-corn
+ wall-society
+GEO:50.17802;-4.97875
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-7a49a0378406@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270414T150000
+DTEND;TZID=Europe/London:20270414T163000
+SUMMARY:I wrote a book in Cornish (Delia Brotherton)
+LOCATION:The Shire House Suite\, Priory Park\, Bodmin\, Bodmin
+DESCRIPTION:Bodmin Old Cornwall Society\nCheck details on the organiser's p
+ age before travelling.
+URL:https://kernowgoth.org/member-societies/bodmin-old-cornwall-society
+GEO:50.4713;-4.71756
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-5663a1617430@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270414T183000
+DTEND;TZID=Europe/London:20270414T200000
+SUMMARY:Pilgrimage: St Mabyn and St Tudy Churches
+LOCATION:Launceston
+DESCRIPTION:Launceston Old Cornwall Society\nCheck details on the organiser
+ 's page before travelling.
+URL:https://kernowgoth.org/member-societies/launceston-old-cornwall-society
+GEO:50.63576;-4.36118
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e77bb66f55fe@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270414T193000
+DTEND;TZID=Europe/London:20270414T210000
+SUMMARY:The Torrey Canyon (Martin Brockman)
+LOCATION:Perranporth Memorial Hall\, Perranzabuloe\, TR6 0EY
+DESCRIPTION:Perranzabuloe Old Cornwall Society\nCheck details on the organi
+ ser's page before travelling.
+URL:https://kernowgoth.org/member-societies/perranzabuloe-old-cornwall-soci
+ ety
+GEO:50.34437;-5.15139
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-74b83a9b76a7@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:Cornish Saints (Dr Joanna Mattingly)
+LOCATION:Redruth
+DESCRIPTION:Redruth Old Cornwall Society\nTalk on Cornish Saints by Dr Joan
+ na Mattingly\, followed by the AGM\nCheck details on the organiser's page 
+ before travelling.
+URL:https://kernowgoth.org/member-societies/redruth-old-cornwall-society
+GEO:50.2342;-5.22508
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-a50ed3a232fc@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
+SUMMARY:Talk + AGM
+LOCATION:St Columb Major
+DESCRIPTION:St Columb Major Old Cornwall Society\nA talk followed by the AG
+ M\nCheck details on the organiser's page before travelling.
+URL:https://kernowgoth.org/member-societies/st-columb-major-old-cornwall-so
+ ciety
+GEO:50.43475;-4.94054
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-04fef26ea35f@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270419T193000
+DTEND;TZID=Europe/London:20270419T210000
+SUMMARY:Cornwall’s Literary Heritage (Mark Mitchley)
+LOCATION:Pentewan Village Hall\, Glentowan Road\, Pentewan
+DESCRIPTION:Pentewan Old Cornwall Society\nCheck details on the organiser's
+  page before travelling.
+URL:https://kernowgoth.org/member-societies/pentewan-old-cornwall-society
+GEO:50.29173;-4.78575
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-4ca4f0e03668@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270420T191500
+DTEND;TZID=Europe/London:20270420T204500
+SUMMARY:Where is it?' Penzance Memorial Stones (Robin Knight)
+LOCATION:The Salvation Army Hall\, Queens Street\, Penzance\, Penzance\, TR
+ 18 4BH
+DESCRIPTION:Penzance Old Cornwall Society\nTalk followed by the AGM\nCheck 
+ details on the organiser's page before travelling.
+URL:https://kernowgoth.org/member-societies/penzance-old-cornwall-society
+GEO:50.11686;-5.53592
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-aa217b98fe4c@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270420T193000
+DTEND;TZID=Europe/London:20270420T210000
+SUMMARY:AGM and President's Night
+LOCATION:Wesley Centre\, Chapel Street\, Camborne (side entrance to Wesley 
+ Chapel)\, Camborne
+DESCRIPTION:Camborne Old Cornwall Society\nCheck details on the organiser's
+  page before travelling.
+URL:https://kernowgoth.org/member-societies/camborne-old-cornwall-society
+GEO:50.21381;-5.30041
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-86ba70a4d88f@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270420T193000
+DTEND;TZID=Europe/London:20270420T210000
+SUMMARY:Quiz & Interesting Facts Night + AGM
+LOCATION:Great Western Hotel\, Newquay
+DESCRIPTION:Newquay Old Cornwall Society\nQuiz and interesting facts night 
+ combined with the AGM\nCheck details on the organiser's page before travel
+ ling.
+URL:https://kernowgoth.org/member-societies/newquay-old-cornwall-society
+GEO:50.4136;-5.08215
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-9ed110b0834b@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270421T193000
+DTEND;TZID=Europe/London:20270421T210000
+SUMMARY:Liskeard District Migrates in the Great Cornish Migration (Mr Boldh
+ am)
+LOCATION:Torpoint Council Chambers\, Torpoint
+DESCRIPTION:Torpoint Old Cornwall Society\nAGM also held at this meeting\nC
+ heck details on the organiser's page before travelling.
+URL:https://kernowgoth.org/member-societies/torpoint-old-cornwall-society
+GEO:50.37647;-4.19723
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-1e84ce982cc9@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270422T190000
+DTEND;TZID=Europe/London:20270422T203000
+SUMMARY:Talk\, details tbc
+LOCATION:Luxulyan Memorial Institute\, Luxulyan
+DESCRIPTION:Luxulyan and District Old Cornwall Society\nCheck details on th
+ e organiser's page before travelling.
+URL:https://kernowgoth.org/member-societies/luxulyan-district-old-cornwall-
+ society
+GEO:50.39006;-4.74609
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e01047bdaaf9@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270424T130000
+DTEND;TZID=Europe/London:20270424T143000
+SUMMARY:Annual General Meeting
+LOCATION:Fowey Town Hall\, Fowey
+DESCRIPTION:Fowey Harbour Heritage Society\nSociety AGM held prior to the A
+ llen Toms talk\nCheck details on the organiser's page before travelling.
+URL:https://foweyharbourheritage.org.uk/talks.php
+GEO:50.33524;-4.63513
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ea7598d37601@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270424T140000
+DTEND;TZID=Europe/London:20270424T153000
+SUMMARY:Charlie Toms & His Son Jack - Founders of the Famous Polruan Boatya
+ rd (Allen Toms)
+LOCATION:Fowey Town Hall\, Fowey
+DESCRIPTION:Fowey Harbour Heritage Society\nAllen Toms introduces his seafa
+ ring ancestors and why his grandfather founded the Polruan boatyard busine
+ ss in 1922\nCheck details on the organiser's page before travelling.
+URL:https://foweyharbourheritage.org.uk/talks.php
+GEO:50.33524;-4.63513
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-351fdc23d297@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270424T143000
+DTEND;TZID=Europe/London:20270424T160000
+SUMMARY:History of Cornwall in Song (Richard Trethewey)
+LOCATION:Bishop Gott Memorial Hall\, Par Green\, Par
+DESCRIPTION:Par Old Cornwall Society\nPerformance of songs covering the his
+ tory of Cornwall\nCheck details on the organiser's page before travelling.
+URL:https://kernowgoth.org/member-societies/par-old-cornwall-society
+GEO:50.35157;-4.69898
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-deff0ac93e9d@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270426T190000
+DTEND;TZID=Europe/London:20270426T203000
+SUMMARY:Landulph Parish (Martin Worth)
+LOCATION:St Nicholas Church Room\, Saltash\, Saltash
+DESCRIPTION:Saltash Old Cornwall Society\nFocus on what has been achieved a
+ s a parish\, particularly with the Landulph Orchard Green project near the
+  church with The Duchy & Tamar Valley National Landscape\nCheck details on
+  the organiser's page before travelling.
+URL:https://kernowgoth.org/member-societies/saltash-old-cornwall-society
+GEO:50.4087;-4.21179
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d6e77ed067a0@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270427T143000
+DTEND;TZID=Europe/London:20270427T160000
+SUMMARY:Porthleven OCS Archive + Guide Dogs for the Blind (Liz Hargreaves)
+LOCATION:Porthleven Methodist Church\, Porthleven
+DESCRIPTION:Porthleven Old Cornwall Society\nExhibition of the Porthleven O
+ CS Archive and Guide Dogs for the Blind\, followed by the AGM\nCheck detai
+ ls on the organiser's page before travelling.
+URL:https://kernowgoth.org/member-societies/porthleven-old-cornwall-society
+GEO:50.08635;-5.31507
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-5c009864b7f1@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270428T190000
+DTEND;TZID=Europe/London:20270428T203000
+SUMMARY:The History of Stained Glass – Involving Restoration of church gl
+ ass (Jude Goss (Lucian Glass))
+LOCATION:St Breward
+DESCRIPTION:St Breward History Group\nCheck details on the organiser's page
+  before travelling.
+URL:https://stbrewardhistory.co.uk/programme/
+GEO:50.55649;-4.69175
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-5e3e7a917ca4@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270430T193000
+DTEND;TZID=Europe/London:20270430T210000
+SUMMARY:A Gift Indeed – The Story of St Agnes Miners & Mechanics Institut
+ e (Roger Radcliffe)
+LOCATION:Goonhavern Village Hall\, Perranzabuloe\, TR4 9NW
+DESCRIPTION:Goonhavern and District Old Cornwall Society\nCheck details on 
+ the organiser's page before travelling.
+URL:https://kernowgoth.org/member-societies/goonhavern-district-old-cornwal
+ l-society
+GEO:50.33836;-5.10907
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e6789ac8b900@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Walking the new Newquay Heritage Trail With Its Designer William Em
+ mett
+LOCATION:Newquay
+DESCRIPTION:Newquay Old Cornwall Society\nDate given only as May 2027\; exa
+ ct day not stated\nCheck details on the organiser's page before travelling
+ .
+URL:https://kernowgoth.org/member-societies/newquay-old-cornwall-society
+GEO:50.4136;-5.08215
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-a6c30b6edb98@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270505T193000
+DTEND;TZID=Europe/London:20270505T210000
+SUMMARY:AGM
+LOCATION:Upstairs room of Padstow Social Club\, Padstow
+DESCRIPTION:Padstow Old Cornwall Society\nAnnual general meeting. Meetings 
+ are held in the upstairs room of Padstow Social Club on the first Wednesda
+ y of the month\, starting at 7.30pm unless otherwise notified\nCheck detai
+ ls on the organiser's page before travelling.
+URL:https://kernowgoth.org/member-societies/padstow-old-cornwall-society
+GEO:50.54177;-4.9407
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-486b54d94052@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270507T193000
+DTEND;TZID=Europe/London:20270507T210000
+SUMMARY:Blue Plaques of Hayle (Trevor Smitheram)
+LOCATION:Hayle Day Care Centre\, Commercial Road\, Hayle\, TR27 4DE\, Hayle
+ \, TR27 4DE
+DESCRIPTION:Hayle Old Cornwall Society\nCheck details on the organiser's pa
+ ge before travelling.
+URL:https://kernowgoth.org/member-societies/hayle-old-cornwall-society
+GEO:50.18974;-5.41652
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-9d39d850b002@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270508T143000
+DTEND;TZID=Europe/London:20270508T160000
+SUMMARY:Albert de Castro Glubb: A Passion for Cornish Heritage (Brian Oldha
+ m)
+LOCATION:St Martin's Hall\, St Martin's Rd\, Looe PL13 1FA\, Looe\, PL13 1F
+ A
+DESCRIPTION:Looe Old Cornwall Society\nCheck details on the organiser's pag
+ e before travelling.
+URL:https://kernowgoth.org/member-societies/looe-old-cornwall-society
+GEO:50.36616;-4.44732
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-fde7b682055b@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270510T150000
+DTEND;TZID=Europe/London:20270510T163000
+SUMMARY:We've all life before us - A love story of the 2nd World War (Carol
+ ine Cecil Bose)
+LOCATION:The Shire House Suite\, Priory Park\, Bodmin\, Bodmin
+DESCRIPTION:Bodmin Old Cornwall Society\nCheck details on the organiser's p
+ age before travelling.
+URL:https://kernowgoth.org/member-societies/bodmin-old-cornwall-society
+GEO:50.4713;-4.71756
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-64bb3c2f1217@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270510T190000
+DTEND;TZID=Europe/London:20270510T203000
+SUMMARY:The St Ives Branch Line of the Railway + AGM (Pete Garrett)
+LOCATION:Carbis Bay Memorial Hall\, St Ives
+DESCRIPTION:St Ives Old Cornwall Society\nTalk on the St Ives Branch Line o
+ f the Railway\, followed by the AGM\nCheck details on the organiser's page
+  before travelling.
+URL:https://kernowgoth.org/member-societies/st-ives-old-cornwall-society
+GEO:50.21143;-5.48078
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-048f9a98b266@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270510T193000
+DTEND;TZID=Europe/London:20270510T210000
+SUMMARY:Quiz and AGM
+LOCATION:White River Community Church (Baptist Church)\, West Hill Road\, S
+ t Austell\, St Austell
+DESCRIPTION:St Austell Old Cornwall Society\nQuiz by Brian and Valerie Jaco
+ b\, plus AGM\nCheck details on the organiser's page before travelling.
+URL:https://kernowgoth.org/member-societies/st-austell-old-cornwall-society
+GEO:50.33846;-4.79115
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-87d26679b30b@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270510T193000
+DTEND;TZID=Europe/London:20270510T210000
+SUMMARY:AGM
+LOCATION:Small Hall\, Parish Rooms\, St Buryan\, St Buryan
+DESCRIPTION:St Buryan Old Cornwall Society\nAnnual general meeting\; note i
+ t is on the 2nd Monday of the month\nCheck details on the organiser's page
+  before travelling.
+URL:https://kernowgoth.org/member-societies/st-buryan-old-cornwall-society
+GEO:50.07418;-5.62034
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-9047a133a91c@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270512T183000
+DTEND;TZID=Europe/London:20270512T200000
+SUMMARY:Pilgrimage: St Swithin's Church\, Launcells
+LOCATION:St Swithin's Church\, Launcells\, Launceston
+DESCRIPTION:Launceston Old Cornwall Society\nCheck details on the organiser
+ 's page before travelling.
+URL:https://kernowgoth.org/member-societies/launceston-old-cornwall-society
+GEO:50.63576;-4.36118
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d460bfb39454@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270512T193000
+DTEND;TZID=Europe/London:20270512T210000
+SUMMARY:Perranzabuloe OCS AGM and President's Address
+LOCATION:Perranporth Memorial Hall\, Perranzabuloe\, TR6 0EY
+DESCRIPTION:Perranzabuloe Old Cornwall Society\nAnnual general meeting and 
+ President's address\nCheck details on the organiser's page before travelli
+ ng.
+URL:https://kernowgoth.org/member-societies/perranzabuloe-old-cornwall-soci
+ ety
+GEO:50.34437;-5.15139
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-01f47c4d71f2@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270516T190000
+DTEND;TZID=Europe/London:20270516T203000
+SUMMARY:AGM followed by a Quiz with Quiz Master Robert Wheeler
+LOCATION:Red Store\, Lerryn
+DESCRIPTION:Lerryn History Society\nCheck details on the organiser's page b
+ efore travelling.
+URL:https://lerrynhistory.co.uk/wp-content/uploads/2023/01/Lerryn-History-S
+ ociety-Programme-2019-2020.pdf
+GEO:50.38332;-4.61753
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-879716d3e800@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:Pentewan OCS Society Walk or Visit (TBC)
+LOCATION:Pentewan
+DESCRIPTION:Pentewan Old Cornwall Society\nSociety walk or visit\; details 
+ to be confirmed\nCheck details on the organiser's page before travelling.
+URL:https://kernowgoth.org/member-societies/pentewan-old-cornwall-society
+GEO:50.29173;-4.78575
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-532356d52fce@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270518T193000
+DTEND;TZID=Europe/London:20270518T210000
+SUMMARY:Meeting – topic to be announced
+LOCATION:Wesley Centre\, Chapel Street\, Camborne (side entrance to Wesley 
+ Chapel)\, Camborne
+DESCRIPTION:Camborne Old Cornwall Society\nCheck details on the organiser's
+  page before travelling.
+URL:https://kernowgoth.org/member-societies/camborne-old-cornwall-society
+GEO:50.21381;-5.30041
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-edc5e60e83d9@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270524T190000
+DTEND;TZID=Europe/London:20270524T203000
+SUMMARY:Midsummer in Cornwall (Kathy Wallis)
+LOCATION:St Nicholas Church Room\, Saltash\, Saltash
+DESCRIPTION:Saltash Old Cornwall Society\nCheck details on the organiser's 
+ page before travelling.
+URL:https://kernowgoth.org/member-societies/saltash-old-cornwall-society
+GEO:50.4087;-4.21179
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-249a98615477@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270526T190000
+DTEND;TZID=Europe/London:20270526T203000
+SUMMARY:The History of Costumes – with reference to Cornish Costumes & AG
+ M (Alison Davy)
+LOCATION:St Breward
+DESCRIPTION:St Breward History Group\nTalk combined with the AGM\nCheck det
+ ails on the organiser's page before travelling.
+URL:https://stbrewardhistory.co.uk/programme/
+GEO:50.55649;-4.69175
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-1ce26017c5f6@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270528T193000
+DTEND;TZID=Europe/London:20270528T210000
+SUMMARY:Goonhavern OCS Entertainment & Supper + AGM
+LOCATION:Goonhavern Village Hall\, Perranzabuloe\, TR4 9NW
+DESCRIPTION:Goonhavern and District Old Cornwall Society\nEntertainment and
+  supper combined with the society's AGM\nCheck details on the organiser's 
+ page before travelling.
+URL:https://kernowgoth.org/member-societies/goonhavern-district-old-cornwal
+ l-society
+GEO:50.33836;-5.10907
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-20fbd05e7eb2@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270529T173000
+DTEND;TZID=Europe/London:20270529T190000
+SUMMARY:Oak Apple Day
+LOCATION:St Neots Church\, Launceston
+DESCRIPTION:Launceston Old Cornwall Society\nCheck details on the organiser
+ 's page before travelling.
+URL:https://kernowgoth.org/member-societies/launceston-old-cornwall-society
+GEO:50.63576;-4.36118
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-f51feb220e39@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:History Group update and plans
+LOCATION:Launcells
+DESCRIPTION:Launcells History Group\nCheck details on the organiser's page 
+ before travelling.
+URL:https://launcells.org/launcells-history-group
+GEO:50.82427;-4.4947
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-977a8c2e358f@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:Coronation day
+LOCATION:Launcells
+DESCRIPTION:Launcells History Group\nCheck details on the organiser's page 
+ before travelling.
+URL:https://launcells.org/launcells-history-group
+GEO:50.82427;-4.4947
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-451b0dd6bfc5@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270609T150000
+DTEND;TZID=Europe/London:20270609T163000
+SUMMARY:Haile Selassie: The West Country Years (George Brendon)
+LOCATION:The Shire House Suite\, Priory Park\, Bodmin\, Bodmin
+DESCRIPTION:Bodmin Old Cornwall Society\nCheck details on the organiser's p
+ age before travelling.
+URL:https://kernowgoth.org/member-societies/bodmin-old-cornwall-society
+GEO:50.4713;-4.71756
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-000a4e58e7aa@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270609T183000
+DTEND;TZID=Europe/London:20270609T200000
+SUMMARY:Walk: Tower Street (Rob Tremain)
+LOCATION:Launceston
+DESCRIPTION:Launceston Old Cornwall Society\nCheck details on the organiser
+ 's page before travelling.
+URL:https://kernowgoth.org/member-societies/launceston-old-cornwall-society
+GEO:50.63576;-4.36118
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-38576bee7953@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270613T150000
+DTEND;TZID=Europe/London:20270613T163000
+SUMMARY:Blessing Ceremony at St Cyor's Well followed by cream tea in church
+LOCATION:St Cyor's Well\, Luxulyan\, Luxulyan
+DESCRIPTION:Luxulyan and District Old Cornwall Society\nBlessing Ceremony a
+ t St Cyor's Well followed by cream tea in church\nCheck details on the org
+ aniser's page before travelling.
+URL:https://kernowgoth.org/member-societies/luxulyan-district-old-cornwall-
+ society
+GEO:50.39006;-4.74609
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-4fca50de178f@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270614T150000
+DTEND;TZID=Europe/London:20270614T163000
+SUMMARY:Cornwall's Midsummer Traditions (Kathy Wallis)
+LOCATION:The Shire House Suite\, Priory Park\, Bodmin\, Bodmin
+DESCRIPTION:Bodmin Old Cornwall Society\nCheck details on the organiser's p
+ age before travelling.
+URL:https://kernowgoth.org/member-societies/bodmin-old-cornwall-society
+GEO:50.4713;-4.71756
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-195c46334698@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270624
+SUMMARY:Midsummer Bonfire (TBC)
+LOCATION:Redruth
+DESCRIPTION:Redruth Old Cornwall Society\nMidsummer bonfire\, date to be co
+ nfirmed\nCheck details on the organiser's page before travelling.
+URL:https://kernowgoth.org/member-societies/redruth-old-cornwall-society
+GEO:50.2342;-5.22508
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-7d3668f94d39@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270628T190000
+DTEND;TZID=Europe/London:20270628T203000
+SUMMARY:Emily Hobhouse - Cornwall's Forgotten Heroine - A Woman Who Changed
+  History (Sue Hooper MBE)
+LOCATION:St Nicholas Church Room\, Saltash\, Saltash
+DESCRIPTION:Saltash Old Cornwall Society\nCheck details on the organiser's 
+ page before travelling.
+URL:https://kernowgoth.org/member-societies/saltash-old-cornwall-society
+GEO:50.4087;-4.21179
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-05521c28b1df@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270714T190000
+DTEND;TZID=Europe/London:20270714T203000
+SUMMARY:Walk @ Talk: St Nicholas Church Looe (Mark Camp)
+LOCATION:Launceston
+DESCRIPTION:Launceston Old Cornwall Society\nWalk and talk at St Nicholas C
+ hurch Looe\, guided by Mark Camp\nCheck details on the organiser's page be
+ fore travelling.
+URL:https://kernowgoth.org/member-societies/launceston-old-cornwall-society
+GEO:50.63576;-4.36118
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-8f508d59e31e@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270728T190000
+DTEND;TZID=Europe/London:20270728T203000
+SUMMARY:Flying Through Cornwall’s Past: 30 years of aerial archaeology in
+  Cornwall and the Isles of Scilly (Emma Trevarthen)
+LOCATION:St Breward
+DESCRIPTION:St Breward History Group\nCheck details on the organiser's page
+  before travelling.
+URL:https://stbrewardhistory.co.uk/programme/
+GEO:50.55649;-4.69175
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-23129957a3f6@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270811T090000
+DTEND;TZID=Europe/London:20270811T103000
+SUMMARY:Pilgrimage: Drive & Explore Falmouth with Rev Tim Newcombe
+LOCATION:Meet @ Tower Street\, Launceston
+DESCRIPTION:Launceston Old Cornwall Society\nVisit to Falmouth Art Gallery 
+ with tea in the Council Chambers\, 2:00 pm\, £5:00 per person\nCheck deta
+ ils on the organiser's page before travelling.
+URL:https://kernowgoth.org/member-societies/launceston-old-cornwall-society
+GEO:50.63576;-4.36118
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e07b3f7cc336@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270811T150000
+DTEND;TZID=Europe/London:20270811T163000
+SUMMARY:What John Passmore Edwards did for Liskeard (Brian Oldham)
+LOCATION:The Shire House Suite\, Priory Park\, Bodmin\, Bodmin
+DESCRIPTION:Bodmin Old Cornwall Society\nCheck details on the organiser's p
+ age before travelling.
+URL:https://kernowgoth.org/member-societies/bodmin-old-cornwall-society
+GEO:50.4713;-4.71756
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-cebcd271d69a@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270821
+SUMMARY:Crying the Neck
+LOCATION:Redruth
+DESCRIPTION:Redruth Old Cornwall Society\nCheck details on the organiser's 
+ page before travelling.
+URL:https://kernowgoth.org/member-societies/redruth-old-cornwall-society
+GEO:50.2342;-5.22508
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-55caa1cbf5c8@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270908T150000
+DTEND;TZID=Europe/London:20270908T163000
+SUMMARY:Journeys to the Ukraine with Aid Convoys (Guy English)
+LOCATION:The Shire House Suite\, Priory Park\, Bodmin\, Bodmin
+DESCRIPTION:Bodmin Old Cornwall Society\nCheck details on the organiser's p
+ age before travelling.
+URL:https://kernowgoth.org/member-societies/bodmin-old-cornwall-society
+GEO:50.4713;-4.71756
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-526757918617@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270908T193000
+DTEND;TZID=Europe/London:20270908T210000
+SUMMARY:Talk: The Normans\, Castle\, and Medieval Life + AGM (Rob Tremain)
+LOCATION:Edymead Hall\, Tower Street\, Launceston PL15 8BQ\, Launceston\, P
+ L15 8BQ
+DESCRIPTION:Launceston Old Cornwall Society\nFollowed by the AGM\nCheck det
+ ails on the organiser's page before travelling.
+URL:https://kernowgoth.org/member-societies/launceston-old-cornwall-society
+GEO:50.63868;-4.36086
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-dc2059b4988c@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270920
+SUMMARY:Guy Gibson Memorial Parade
+LOCATION:Porthleven
+DESCRIPTION:Porthleven Old Cornwall Society\nCheck details on the organiser
+ 's page before travelling.
+URL:https://kernowgoth.org/member-societies/porthleven-old-cornwall-society
+GEO:50.08635;-5.31507
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-38dca6746824@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270927T190000
+DTEND;TZID=Europe/London:20270927T203000
+SUMMARY:Fascinating History of St Nicholas and St Faith Church\, Saltash (A
+ ndy Evans)
+LOCATION:St Nicholas Church Room\, Saltash\, Saltash
+DESCRIPTION:Saltash Old Cornwall Society\nCheck details on the organiser's 
+ page before travelling.
+URL:https://kernowgoth.org/member-societies/saltash-old-cornwall-society
+GEO:50.4087;-4.21179
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-74784aeec709@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270929T190000
+DTEND;TZID=Europe/London:20270929T203000
+SUMMARY:Dirty Rotten Boroughs and the Great Reform Act of 1832 (Len Sheppar
+ d)
+LOCATION:St Breward
+DESCRIPTION:St Breward History Group\nIncludes membership renewal\nCheck de
+ tails on the organiser's page before travelling.
+URL:https://stbrewardhistory.co.uk/programme/
+GEO:50.55649;-4.69175
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-fb25309ce494@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20271013T150000
+DTEND;TZID=Europe/London:20271013T163000
+SUMMARY:Barbara Spooner\, John Tregeagle\, & the Folklore of Cornwall (Jaso
+ n Semmens)
+LOCATION:The Shire House Suite\, Priory Park\, Bodmin\, Bodmin
+DESCRIPTION:Bodmin Old Cornwall Society\nCheck details on the organiser's p
+ age before travelling.
+URL:https://kernowgoth.org/member-societies/bodmin-old-cornwall-society
+GEO:50.4713;-4.71756
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-b1d8b7a78583@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20271013T193000
+DTEND;TZID=Europe/London:20271013T210000
+SUMMARY:Talk: Cornwall in the Cold War (Kai Greet)
+LOCATION:Edymead Hall\, Tower Street\, Launceston PL15 8BQ\, Launceston\, P
+ L15 8BQ
+DESCRIPTION:Launceston Old Cornwall Society\nCheck details on the organiser
+ 's page before travelling.
+URL:https://kernowgoth.org/member-societies/launceston-old-cornwall-society
+GEO:50.63868;-4.36086
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-0995370f93e0@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20271025T190000
+DTEND;TZID=Europe/London:20271025T203000
+SUMMARY:The Mysteries of Rillaton Village (Kathy Wallis)
+LOCATION:St Nicholas Church Room\, Saltash\, Saltash
+DESCRIPTION:Saltash Old Cornwall Society\nRillaton consists of 7 Houses\, 2
+  Farms\, 2 Black Dog Stories\, 1 Ghost Story\, 3 Living Traditions\, and 2
+  Bards. Date to be confirmed\nCheck details on the organiser's page before
+  travelling.
+URL:https://kernowgoth.org/member-societies/saltash-old-cornwall-society
+GEO:50.4087;-4.21179
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-260bf22609b4@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20271027T190000
+DTEND;TZID=Europe/London:20271027T203000
+SUMMARY:Cornish Railways 1970-80s – Part 2 (Howard Sprenger)
+LOCATION:St Breward
+DESCRIPTION:St Breward History Group\nCheck details on the organiser's page
+  before travelling.
+URL:https://stbrewardhistory.co.uk/programme/
+GEO:50.55649;-4.69175
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-0ec00bc74d9f@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:St Mary's Festival - crib and trees
+LOCATION:Launceston
+DESCRIPTION:Launceston Old Cornwall Society\nListed as a Nov/Dec event in t
+ he 2027 programme\; exact date not given\nCheck details on the organiser's
+  page before travelling.
+URL:https://kernowgoth.org/member-societies/launceston-old-cornwall-society
+GEO:50.63576;-4.36118
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-4bbcfd9f9cd7@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20271110T150000
+DTEND;TZID=Europe/London:20271110T163000
+SUMMARY:The Field Systems & Boundaries of the Cornish Landscape (Ann Reynol
+ ds)
+LOCATION:The Shire House Suite\, Priory Park\, Bodmin\, Bodmin
+DESCRIPTION:Bodmin Old Cornwall Society\nCheck details on the organiser's p
+ age before travelling.
+URL:https://kernowgoth.org/member-societies/bodmin-old-cornwall-society
+GEO:50.4713;-4.71756
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-7397d814b847@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20271110T193000
+DTEND;TZID=Europe/London:20271110T210000
+SUMMARY:Talk: Thomas Bickle 1837 Chemist from Launceston (John Husband)
+LOCATION:Edymead Hall\, Tower Street\, Launceston PL15 8BQ\, Launceston\, P
+ L15 8BQ
+DESCRIPTION:Launceston Old Cornwall Society\nCheck details on the organiser
+ 's page before travelling.
+URL:https://kernowgoth.org/member-societies/launceston-old-cornwall-society
+GEO:50.63868;-4.36086
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-503d996d909b@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20271122T190000
+DTEND;TZID=Europe/London:20271122T203000
+SUMMARY:West Country Wrestling (George Brendon)
+LOCATION:St Nicholas Church Room\, Saltash\, Saltash
+DESCRIPTION:Saltash Old Cornwall Society\nCheck details on the organiser's 
+ page before travelling.
+URL:https://kernowgoth.org/member-societies/saltash-old-cornwall-society
+GEO:50.4087;-4.21179
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-712e4bc20bcd@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20271124T190000
+DTEND;TZID=Europe/London:20271124T203000
+SUMMARY:Pick & Mix – photos from our archives
+LOCATION:St Breward
+DESCRIPTION:St Breward History Group\nCheck details on the organiser's page
+  before travelling.
+URL:https://stbrewardhistory.co.uk/programme/
+GEO:50.55649;-4.69175
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-edf055ec968b@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20280112T193000
+DTEND;TZID=Europe/London:20280112T210000
+SUMMARY:Talk: Daniel Gumb (or other) (Brian Oldham)
+LOCATION:Edymead Hall\, Tower Street\, Launceston PL15 8BQ\, Launceston\, P
+ L15 8BQ
+DESCRIPTION:Launceston Old Cornwall Society\nCheck details on the organiser
+ 's page before travelling.
+URL:https://kernowgoth.org/member-societies/launceston-old-cornwall-society
+GEO:50.63868;-4.36086
+END:VEVENT
+END:VCALENDAR

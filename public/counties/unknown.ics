@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UK history events//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:History talks and events: Unknown
+X-WR-TIMEZONE:Europe/London
+BEGIN:VTIMEZONE
+TZID:Europe/London
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0000
+TZOFFSETTO:+0100
+TZNAME:BST
+DTSTART:19700329T010000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0000
+TZNAME:GMT
+DTSTART:19701025T020000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ev-290caceca7ea@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270210T190000
+DTEND;TZID=Europe/London:20270210T203000
+SUMMARY:Local Perspectives on the Norman Conquest: William I in Exeter (Lev
+ i Roach)
+LOCATION:Online
+DESCRIPTION:British Association for Local History (BALH)\nLevi Roach explor
+ es Exeter's rebellion against William the Conqueror and reveals how negoti
+ ation\, royal rewards and claims to legitimacy helped secure the Norman ho
+ ld on England
+URL:https://www.balh.org.uk/event-balh-local-perspectives-on-the-norman-con
+ quest-william-i-in-exeter-2027-02-10
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-9af5b2c56ae9@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270223T190000
+DTEND;TZID=Europe/London:20270223T203000
+SUMMARY:Mapping Hertford: Exploring the Town's History Through Place
+LOCATION:Online
+DESCRIPTION:British Association for Local History (BALH)\nRun by BALH in pa
+ rtnership with the Historic Towns Trust\, part of a series of evening lect
+ ures in 2027
+URL:https://www.balh.org.uk/event-balh-mapping-hertford-exploring-the-town-
+ s-history-through-place-2027-02-23
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-232143f30764@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270525T190000
+DTEND;TZID=Europe/London:20270525T203000
+SUMMARY:An Historical Map of Cheltenham: A Layered History of the Town
+LOCATION:Online
+DESCRIPTION:British Association for Local History (BALH)\nRun by BALH in pa
+ rtnership with the Historic Towns Trust\, part of a series of evening lect
+ ures in 2027
+URL:https://www.balh.org.uk/event-balh-an-historical-map-of-cheltenham-a-la
+ yered-history-of-the-town-2027-05-25
+END:VEVENT
+END:VCALENDAR

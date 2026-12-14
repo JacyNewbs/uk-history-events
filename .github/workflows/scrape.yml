@@ -1,0 +1,147 @@
+# Scrapes every region, rebuilds the public files and commits the results back to the repository.
+#
+# Free minutes: a private repository gets 2,000 Actions minutes a month. A full south run is roughly
+# 1.5 to 2 hours of fetching plus the AI budget below, so one run a week (about 4 to 5 runs a month)
+# stays well inside the allowance. Change the schedule or AI_MINUTES with that sum in mind.
+# Public repositories get unlimited minutes on the standard runners.
+name: scrape
+
+on:
+  schedule:
+    - cron: "17 2 * * 1"        # Mondays at 02:17 UTC (a quiet time, off the hour)
+  workflow_dispatch:
+    inputs:
+      region:
+        description: "Region to scrape"
+        default: "south"
+      only:
+        description: "Only organisations whose name contains this text (blank for all)"
+        default: ""
+      limit:
+        description: "Only the first N organisations, for a trial (0 for all)"
+        default: "0"
+      ai:
+        description: "AI reader: local, none (openrouter or claude need a repository secret)"
+        default: "local"
+      ai_minutes:
+        description: "Minutes the AI may spend reading pages"
+        default: "150"
+      commit:
+        description: "Commit the results back to the repository (scheduled runs always do)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: scrape
+  cancel-in-progress: false
+
+env:
+  REGION: ${{ inputs.region || 'south' }}
+  AI: ${{ inputs.ai || 'local' }}
+  AI_MINUTES: ${{ inputs.ai_minutes || '150' }}
+  LIMIT: ${{ inputs.limit || '0' }}
+  ONLY: ${{ inputs.only || '' }}
+  OLLAMA_MODELS: /home/runner/.ollama/models
+  PLAYWRIGHT_BROWSERS_PATH: /home/runner/.cache/ms-playwright
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330          # GitHub stops any job at 6 hours; leave room to commit
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Install Python libraries
+        run: pip install -r requirements.txt
+
+      - name: Read the model name from settings.toml
+        id: model
+        run: |
+          python - <<'PY' >> "$GITHUB_OUTPUT"
+          import tomllib
+          s = tomllib.load(open("settings.toml", "rb"))
+          print("name=" + s.get("ai", {}).get("local", {}).get("model", "qwen3:4b"))
+          PY
+
+      # The hidden browser opens pages built by JavaScript. Cached between runs.
+      - uses: actions/cache@v4
+        with:
+          path: /home/runner/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-${{ hashFiles('requirements.txt') }}
+      - name: Install the hidden browser
+        run: python -m playwright install --with-deps chromium
+
+      # The model is about 2.5 GB. It is kept in the Actions cache so each run doesn't download it again.
+      - uses: actions/cache@v4
+        if: env.AI == 'local'
+        with:
+          path: /home/runner/.ollama/models
+          key: ollama-${{ steps.model.outputs.name }}
+      - name: Start Ollama and fetch the model
+        if: env.AI == 'local'
+        run: |
+          curl -fsSL https://ollama.com/install.sh | sh
+          sudo systemctl stop ollama 2>/dev/null || true     # run our own copy, which uses the cached models folder
+          mkdir -p "$OLLAMA_MODELS"
+          nohup ollama serve > ollama.log 2>&1 &
+          for i in $(seq 1 30); do curl -fs http://127.0.0.1:11434/api/tags >/dev/null && break; sleep 2; done
+          ollama list | grep -q "${{ steps.model.outputs.name }}" || ollama pull "${{ steps.model.outputs.name }}"
+          ollama list
+
+      - name: Scrape
+        env:
+          # only needed if the AI input is openrouter or claude; add them under Settings, Secrets and variables, Actions
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          args=(run --region "$REGION" --ai "$AI" --ai-minutes "$AI_MINUTES")
+          [ "$LIMIT" != "0" ] && args+=(--limit "$LIMIT")
+          [ -n "$ONLY" ] && args+=(--only "$ONLY")
+          python -m ukhe "${args[@]}"
+
+      - name: Build the public files
+        run: python -m ukhe build
+
+      - name: Summary
+        if: always()
+        run: |
+          {
+            echo "## Scrape: $REGION"
+            [ -f "data/$REGION/last_run.json" ] && { echo '```json'; cat "data/$REGION/last_run.json"; echo '```'; }
+            [ -f "data/$REGION/report.md" ] && head -n 12 "data/$REGION/report.md"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Keep the report and Ollama log as downloads
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: scrape-${{ env.REGION }}-${{ github.run_number }}
+          path: |
+            data/${{ env.REGION }}/report.md
+            data/${{ env.REGION }}/sources_status.csv
+            data/${{ env.REGION }}/last_run.json
+            data/${{ env.REGION }}/events.csv
+            public/events.csv
+            ollama.log
+          retention-days: 30
+          if-no-files-found: ignore
+
+      - name: Commit the results
+        if: github.event_name == 'schedule' || inputs.commit
+        run: |
+          git config user.name "uk-history-events bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data public
+          if git diff --cached --quiet; then echo "nothing changed"; exit 0; fi
+          git commit -m "Scrape $REGION $(date -u +%Y-%m-%d)"
+          git pull --rebase
+          git push

@@ -1,0 +1,898 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UK history events//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:History talks and events: Wiltshire
+X-WR-TIMEZONE:Europe/London
+BEGIN:VTIMEZONE
+TZID:Europe/London
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0000
+TZOFFSETTO:+0100
+TZNAME:BST
+DTSTART:19700329T010000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0000
+TZNAME:GMT
+DTSTART:19701025T020000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ev-e23f009399c4@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20260321
+DTEND;VALUE=DATE:20270302
+SUMMARY:Exhibition: The Last Blast – The Closure of Swindon Works
+LOCATION:STEAM - Museum of the Great Western Railway\, Swindon\, Steam:
+DESCRIPTION:Steam: Museum of the Great Western Railway\nCheck details on th
+ e organiser's page before travelling.
+URL:https://www.steam-museum.org.uk/event/exhibition-the-last-blast-the-clo
+ sure-of-swindon-works/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-7431b9455845@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20260502
+DTEND;VALUE=DATE:20270301
+SUMMARY:Exhibition: The General Strike
+LOCATION:STEAM - Museum of the Great Western Railway\, Swindon\, Steam:
+DESCRIPTION:Steam: Museum of the Great Western Railway\nIncluded with admis
+ sion\nCheck details on the organiser's page before travelling.
+URL:https://www.steam-museum.org.uk/event/exhibition-the-general-strike/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-23d48396d748@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261214T103000
+DTEND;TZID=Europe/London:20261214T120000
+SUMMARY:The humanitarian response to the 2024 Tsunami (Roy Beavis)
+LOCATION:The Grove Building\, Mere\, Mere
+DESCRIPTION:Mere Historical Society\nCheck details on the organiser's page 
+ before travelling.
+URL:https://merehistoricalsociety.org.uk/whats-on/
+GEO:51.09032;-2.26853
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-80526e961d49@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Christmas Entertainment
+LOCATION:Aldbourne
+DESCRIPTION:Aldbourne Heritage Group\nCheck details on the organiser's page
+  before travelling.
+URL:https://aldbourneheritage.org.uk/achg/meetings
+GEO:51.47884;-1.62098
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-4ed16cd8b28f@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Chippenham Tales: place-based stories uncovered in creating the Wil
+ tshire Victoria County History\, Volume XX
+LOCATION:Chippenham
+DESCRIPTION:Chippenham Civic Society\nCheck details on the organiser's page
+  before travelling.
+URL:https://www.chippenhamcivicsociety.co.uk/next-society-meeting/
+GEO:51.45823;-2.11394
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-a08ad50ebae9@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Christmas Event at the Cause (Dr Louise Ryland-Epton)
+LOCATION:Chippenham
+DESCRIPTION:Chippenham Civic Society\nCheck details on the organiser's page
+  before travelling.
+URL:https://www.chippenhamcivicsociety.co.uk/social-programme/
+GEO:51.45823;-2.11394
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-717985ee7666@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Exploring Railway History
+LOCATION:Chiseldon
+DESCRIPTION:Chiseldon Local History Group\nCheck details on the organiser's
+  page before travelling.
+URL:https://www.chiseldonlhg.org.uk/copy-of-programme-2025
+GEO:51.5157;-1.73166
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-357e24d5f574@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20261223T180000
+DTEND;TZID=Europe/London:20261223T193000
+SUMMARY:An Old Fashioned Games Evening. Note
+LOCATION:Highworth
+DESCRIPTION:Highworth Historical Society\nCheck details on the organiser's 
+ page before travelling.
+URL:http://highworthhistoricalsociety.org.uk/events/
+GEO:51.63056;-1.71201
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-b0c607b8da66@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270104T193000
+DTEND;TZID=Europe/London:20270104T210000
+SUMMARY:Members Social Evening
+LOCATION:Methodist Church\, St Edmunds Church Street\, Salisbury\, Salisbur
+ y\, SP1 1EF
+DESCRIPTION:South Wiltshire Industrial Archaeology Society\nFood nibbles an
+ d soft drinks\, with members sharing an Industrial Archaeology story suppo
+ rted by small objects\nCheck details on the organiser's page before travel
+ ling.
+URL:http://www.swias.org/WINTER-MEETINGS.htm
+GEO:51.07006;-1.79199
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-2ab7146a701a@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Sir William Hamilton (Sidney Blackmore)
+LOCATION:Warminster
+DESCRIPTION:Warminster Museum and History Society\nCheck details on the org
+ aniser's page before travelling.
+URL:https://warminstermuseum.org.uk/whats%20on.html
+GEO:51.20492;-2.18119
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e9df36e7dfa7@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270109T150000
+DTEND;TZID=Europe/London:20270109T163000
+SUMMARY:New Year Social
+LOCATION:The Silver Threads Hall\, Purton
+DESCRIPTION:Purton Historical Society\nCheck details on the organiser's pag
+ e before travelling.
+URL:https://www.purtonmuseumandhistoricalsociety.com/next-meeting-zoom
+GEO:51.58841;-1.86636
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-77fd365ce46d@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270112T193000
+DTEND;TZID=Europe/London:20270112T210000
+SUMMARY:Shaftesbury Abbey (Deborah Jones)
+LOCATION:The Grove Building\, Mere\, Mere
+DESCRIPTION:Mere Historical Society\nCheck details on the organiser's page 
+ before travelling.
+URL:https://merehistoricalsociety.org.uk/whats-on/
+GEO:51.09032;-2.26853
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-8ef619010cb2@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270112T193000
+DTEND;TZID=Europe/London:20270112T210000
+SUMMARY:New Year Social with Quiz
+LOCATION:Paxcroft Mead Community Centre\, at 7.30 pm\, Trowbridge\, BA14 7G
+ W
+DESCRIPTION:Trowbridge Civic Society\nPlease bring a plate of food (if you 
+ can) – Drink provided. Subs for 2025 may be paid this evening\nCheck det
+ ails on the organiser's page before travelling.
+URL:http://www.trowbridgecivicsociety.org.uk/events.shtml
+GEO:51.32375;-2.18348
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-6665816ad877@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270117T160000
+DTEND;TZID=Europe/London:20270117T173000
+SUMMARY:West Country Dialect: Dead or Alive? (Tony Painter)
+LOCATION:The Church Institute\, Tynings Lane\, Bratton\, BA13 4RR\, Bratton
+ \, BA13 4RR
+DESCRIPTION:Bratton History Association\nCheck details on the organiser's p
+ age before travelling.
+URL:https://www.brattonhistory.co.uk/programmes-Tony_Painter__West_Country_
+ Dialect_Dead_or_Alive.htm
+GEO:51.27068;-2.12255
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ec10de17b3d1@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270120T193000
+DTEND;TZID=Europe/London:20270120T210000
+SUMMARY:Malmesbury 1831 to 1841 and onwards / The Missing Malmesbury Vicar 
+ (David Witt\; Mike Lewis)
+LOCATION:Rausing Building\, Malmesbury\, Malmesbury
+DESCRIPTION:Malmesbury History Society\nTalks on Malmesbury 1831 to 1841 an
+ d The Missing Malmesbury Vicar\nCheck details on the organiser's page befo
+ re travelling.
+URL:https://malmesburyhistorysociety.org.uk/talks
+GEO:51.58561;-2.10136
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-dcd408bf69f1@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270121T193000
+DTEND;TZID=Europe/London:20270121T210000
+SUMMARY:The Story of the Kennet And Avon Canal From Inception Up To Today (
+ David Throup)
+LOCATION:Town Hall\, High Street\, Marlborough\, Marlborough
+DESCRIPTION:Marlborough History Society\nThe first serious attempt to build
+  the 'Western Canal' in 1788 failed for lack of interest. The rise of the 
+ canal secured before opening fully in 1810\nCheck details on the organiser
+ 's page before travelling.
+URL:https://www.marlboroughhistorysociety.co.uk/whats-on/
+GEO:51.42147;-1.72951
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-511e20f6937d@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:The Band of Brothers (Alan Heasman)
+LOCATION:Aldbourne
+DESCRIPTION:Aldbourne Heritage Group\nCheck details on the organiser's page
+  before travelling.
+URL:https://aldbourneheritage.org.uk/achg/meetings
+GEO:51.47884;-1.62098
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-9c3e462dc585@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:SCS Awards Evening (Event Date)
+LOCATION:Salisbury
+DESCRIPTION:Salisbury Civic Society\nCheck details on the organiser's page 
+ before travelling.
+URL:https://www.salisburycivicsociety.org.uk/events/
+GEO:51.07037;-1.79643
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-c282802468cf@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Vernacular Buildings in Wiltshire
+LOCATION:Mere Historical Society
+DESCRIPTION:Wiltshire Buildings Record\nListed as taking place at Mere Hist
+ orical Society\nCheck details on the organiser's page before travelling.
+URL:https://www.wiltshirebuildingsrecord.org.uk/coming-soon/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-bf99be84fe10@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270125T103000
+DTEND;TZID=Europe/London:20270125T120000
+SUMMARY:Vernacular Buildings of Wiltshire – Wiltshire Buildings Record (D
+ orothy Treasure)
+LOCATION:The Grove Building\, Mere\, Mere
+DESCRIPTION:Mere Historical Society\nCheck details on the organiser's page 
+ before travelling.
+URL:https://merehistoricalsociety.org.uk/whats-on/
+GEO:51.09032;-2.26853
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e1a6d753dc26@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270125T184500
+DTEND;TZID=Europe/London:20270125T201500
+SUMMARY:A Card to the Ladies (Tom Corbin)
+LOCATION:Salisbury
+DESCRIPTION:Salisbury Civic Society\nCheck details on the organiser's page 
+ before travelling.
+URL:https://www.salisburycivicsociety.org.uk/events/
+GEO:51.07037;-1.79643
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-c0ffce5ef6f0@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:RAF Brize Norton: 80 years of Flying Operations (Trevor Jackson)
+LOCATION:Highworth
+DESCRIPTION:Highworth Historical Society\nCheck details on the organiser's 
+ page before travelling.
+URL:http://highworthhistoricalsociety.org.uk/events/
+GEO:51.63056;-1.71201
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-bb6c19acb484@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270206T110000
+DTEND;TZID=Europe/London:20270206T123000
+SUMMARY:Creation and History of the Bayeux Tapestry (Where We Meet)
+LOCATION:Chippenham
+DESCRIPTION:Chippenham Civic Society\nCheck details on the organiser's page
+  before travelling.
+URL:https://www.chippenhamcivicsociety.co.uk/social-programme/
+GEO:51.45823;-2.11394
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-0b59dbd1f092@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270209T193000
+DTEND;TZID=Europe/London:20270209T210000
+SUMMARY:Meeting – topic to be announced (Julian Richards)
+LOCATION:The Grove Building\, Mere\, Mere
+DESCRIPTION:Mere Historical Society\nCheck details on the organiser's page 
+ before travelling.
+URL:https://merehistoricalsociety.org.uk/whats-on/
+GEO:51.09032;-2.26853
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-7c7fc9aab9ca@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270210T193000
+DTEND;TZID=Europe/London:20270210T210000
+SUMMARY:Old Town Through The Centuries (Graham Carter)
+LOCATION:The Commonweal School - 6th Form Block\, The Mall\, Old Town\, Swi
+ ndon\, Swindon\, SN1 4JE
+DESCRIPTION:Swindon Society\nPresentation by Graham Carter on Old Town thro
+ ugh the centuries\nCheck details on the organiser's page before travelling
+ .
+URL:https://theswindonsociety.co.uk/Our-Programme.php
+GEO:51.54847;-1.78704
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-b92ffa911521@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Nicholas Shakespeare: That’s Where I Wanted to Go
+LOCATION:The White Hart Hotel\, The White Hart Hotel\, Salisbury\, Salisbur
+ y\, SP1 2SD
+DESCRIPTION:Arundells\nTravels 1986–2026 Drawing on his newly published b
+ ook That's Where I Wanted to Go\, novelist and biographer Nicholas Shakesp
+ eare presents a talk exploring the people\, places and events he encounter
+ ed during decades of travel and reporting around the world. That's Where I
+  Wanted to Go not only…\nCheck details on the organiser's page before tr
+ avelling.
+URL:https://arundells.org/events/nicholas-shakespeare-thats-where-i-wanted-
+ to-go/
+GEO:51.06664;-1.79345
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-6f40783a6686@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270218T193000
+DTEND;TZID=Europe/London:20270218T210000
+SUMMARY:Devizes Assize Court – A new home for the Wiltshire Museum (David
+  Dawson)
+LOCATION:St. Peter's Church\, Marlborough High Street\, Marlborough
+DESCRIPTION:Marlborough History Society\nThe latest news on the project to 
+ revitalise the derelict Assize Court in Devizes as the new home for the Wi
+ ltshire Museum\nCheck details on the organiser's page before travelling.
+URL:https://www.marlboroughhistorysociety.co.uk/whats-on/
+GEO:51.42147;-1.72951
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-8d0576b3b825@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270221T160000
+DTEND;TZID=Europe/London:20270221T173000
+SUMMARY:Testaments in Stone: The Story of Wiltshire's Nonconformist Chapels
+  (James Holden)
+LOCATION:The Church Institute\, Tynings Lane\, Bratton\, BA13 4RR\, Bratton
+ \, BA13 4RR
+DESCRIPTION:Bratton History Association\nCheck details on the organiser's p
+ age before travelling.
+URL:https://www.brattonhistory.co.uk/programmes-James_Holden_Testaments_in_
+ Stone_The_Story_of_Wiltshires_Nonconformist_Chapels.htm
+GEO:51.27068;-2.12255
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-10ed2681b2e2@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270222T103000
+DTEND;TZID=Europe/London:20270222T120000
+SUMMARY:History of Economy (Peter Landymore)
+LOCATION:The Grove Building\, Mere\, Mere
+DESCRIPTION:Mere Historical Society\nCheck details on the organiser's page 
+ before travelling.
+URL:https://merehistoricalsociety.org.uk/whats-on/
+GEO:51.09032;-2.26853
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-809192041ab5@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:Much More than Merely Matchstick Men: The Profound Art of L. S. Low
+ ry
+LOCATION:Arundells\, 59 Cathedral Close\, Salisbury\, Salisbury\, SP1 2EN
+DESCRIPTION:Arundells\nLowry's popularity in Britain is long established an
+ d almost universal\; even those who claim not to like modern art often mak
+ e an exception for this artist's distinctive style. However\, Lowry's ecce
+ ntric characters and unexpected compositions reflect a life lived on the e
+ dge of others' worlds. A…\nCheck details on the organiser's page before 
+ travelling.
+URL:https://arundells.org/events/ls-lowry/
+GEO:51.06382;-1.8
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-a40442045c78@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:The Early Days of Ian Flemming and Bond (Dr Christopher Moran)
+LOCATION:Highworth
+DESCRIPTION:Highworth Historical Society\nCheck details on the organiser's 
+ page before travelling.
+URL:http://highworthhistoricalsociety.org.uk/events/
+GEO:51.63056;-1.71201
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-3199e9226705@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270301T193000
+DTEND;TZID=Europe/London:20270301T210000
+SUMMARY:Salisbury's bottled waters (Rod Poynting)
+LOCATION:Methodist Church\, St Edmunds Church Street\, Salisbury\, Salisbur
+ y\, SP1 1EF
+DESCRIPTION:South Wiltshire Industrial Archaeology Society\nRod has been co
+ llecting and researching containers for Salisbury's bottled waters and bee
+ rs\nCheck details on the organiser's page before travelling.
+URL:http://www.swias.org/WINTER-MEETINGS.htm
+GEO:51.07006;-1.79199
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-3ba3fcc1a4e3@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270317T193000
+DTEND;TZID=Europe/London:20270317T210000
+SUMMARY:AGM and Malmesbury's Lost Church - a presentation on recent St. Pau
+ l's research
+LOCATION:Rausing Building\, Malmesbury\, Malmesbury
+DESCRIPTION:Malmesbury History Society\nAGM followed by a presentation on r
+ ecent St. Paul's research into Malmesbury's lost church\nCheck details on 
+ the organiser's page before travelling.
+URL:https://malmesburyhistorysociety.org.uk/talks
+GEO:51.58561;-2.10136
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d581ed88b69f@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270318T193000
+DTEND;TZID=Europe/London:20270318T210000
+SUMMARY:Sir George Dowty and his part in the Aviation Industry (Martin Robi
+ ns)
+LOCATION:St. Peter's Church\, Marlborough High Street\, Marlborough
+DESCRIPTION:Marlborough History Society\nSir George Dowty (1901-1975) was a
+  prolific engineering designer who established the Dowty Group in 1931\nCh
+ eck details on the organiser's page before travelling.
+URL:https://www.marlboroughhistorysociety.co.uk/whats-on/
+GEO:51.42147;-1.72951
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-960cf99a8bd6@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270321T160000
+DTEND;TZID=Europe/London:20270321T173000
+SUMMARY:Durrington 68: A Neolithic Hall at Stonehenge (Luke Winter)
+LOCATION:The Church Institute\, Tynings Lane\, Bratton\, BA13 4RR\, Bratton
+ \, BA13 4RR
+DESCRIPTION:Bratton History Association\nCheck details on the organiser's p
+ age before travelling.
+URL:https://www.brattonhistory.co.uk/programmes-Luke_Winter_Durrington_68_A
+ _Neolithic_Hall_at_Stonehenge_.htm
+GEO:51.27068;-2.12255
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-27ab0eaaf994@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:A History of Thatching (Richard Metters)
+LOCATION:Aldbourne
+DESCRIPTION:Aldbourne Heritage Group\nCheck details on the organiser's page
+  before travelling.
+URL:https://aldbourneheritage.org.uk/achg/meetings
+GEO:51.47884;-1.62098
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-335b5441faa2@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270323T193000
+DTEND;TZID=Europe/London:20270323T210000
+SUMMARY:Trowbridge Civic Society - AGM and TALK
+LOCATION:Paxcroft Mead Community Centre\, at 7.30 pm\, Trowbridge\, BA14 7G
+ W
+DESCRIPTION:Trowbridge Civic Society\nSpeaker to be announced\nCheck detail
+ s on the organiser's page before travelling.
+URL:http://www.trowbridgecivicsociety.org.uk/events.shtml
+GEO:51.32375;-2.18348
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e200af0082a7@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:The Fortification and later Siege of St Michael’s Church\, Highwo
+ rth\, 1644 to 1645 (Clive Hollick)
+LOCATION:Highworth
+DESCRIPTION:Highworth Historical Society\nCheck details on the organiser's 
+ page before travelling.
+URL:http://highworthhistoricalsociety.org.uk/events/
+GEO:51.63056;-1.71201
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-11bb366898c4@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270325T140000
+DTEND;TZID=Europe/London:20270325T153000
+SUMMARY:Student vs Legionary! (Theo Evans)
+LOCATION:Laverstock
+DESCRIPTION:Laverstock and Ford History Group\nCheck details on the organis
+ er's page before travelling.
+URL:https://laverstocklocalhistorygroup.wordpress.com/events/
+GEO:51.07744;-1.77316
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-7d55d3f795c2@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:An Aldbourne Ghost Story (Recent Posts)
+LOCATION:Aldbourne
+DESCRIPTION:Aldbourne Heritage Group\nCheck details on the organiser's page
+  before travelling.
+URL:https://aldbourneheritage.org.uk/achg/meetings
+GEO:51.47884;-1.62098
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-018a2ccbb0c9@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270405T193000
+DTEND;TZID=Europe/London:20270405T210000
+SUMMARY:Annual General Meeting followed by exciting videos and discussions
+LOCATION:Methodist Church\, St Edmunds Church Street\, Salisbury\, Salisbur
+ y\, SP1 1EF
+DESCRIPTION:South Wiltshire Industrial Archaeology Society\nAnnual report\,
+  committee elections\, followed by a presentation yet to be decided\nCheck
+  details on the organiser's page before travelling.
+URL:http://www.swias.org/WINTER-MEETINGS.htm
+GEO:51.07006;-1.79199
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-73aeb6862e1f@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:Refurbishment of Salisbury Playhouse: Speaker Matt Watts (Event Dat
+ e)
+LOCATION:Salisbury
+DESCRIPTION:Salisbury Civic Society\nCheck details on the organiser's page 
+ before travelling.
+URL:https://www.salisburycivicsociety.org.uk/events/
+GEO:51.07037;-1.79643
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-44be9db2e5da@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270414T193000
+DTEND;TZID=Europe/London:20270414T210000
+SUMMARY:Kingsdown: A Lost House\, Its Heraldry\, And The Landscape Past And
+  Present (Debra Melsom)
+LOCATION:The Commonweal School - 6th Form Block\, The Mall\, Old Town\, Swi
+ ndon\, Swindon\, SN1 4JE
+DESCRIPTION:Swindon Society\nPresentation by Debra Melsom on Kingsdown\, a 
+ lost house\, its heraldry and the landscape past and present\nCheck detail
+ s on the organiser's page before travelling.
+URL:https://theswindonsociety.co.uk/Our-Programme.php
+GEO:51.54847;-1.78704
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-c8893532eec7@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270415T193000
+DTEND;TZID=Europe/London:20270415T210000
+SUMMARY:Selections from the Vicars' Library of St Mary's Marlborough (Nick 
+ Baxter (MA))
+LOCATION:St. Peter's Church\, Marlborough High Street\, Marlborough
+DESCRIPTION:Marlborough History Society\nIn 1678 William White bequeathed h
+ is library to Cornelius Yeate Vicar of St Mary's to pass down to successiv
+ e vicars\nCheck details on the organiser's page before travelling.
+URL:https://www.marlboroughhistorysociety.co.uk/whats-on/
+GEO:51.42147;-1.72951
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-72f5c6cbc783@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270418T170000
+DTEND;TZID=Europe/London:20270418T183000
+SUMMARY:The Battle of Ethandun and the Unexpected Creation of England (Amya
+ s Godfrey)
+LOCATION:The Church Institute\, Tynings Lane\, Bratton\, BA13 4RR\, Bratton
+ \, BA13 4RR
+DESCRIPTION:Bratton History Association\nCheck details on the organiser's p
+ age before travelling.
+URL:https://www.brattonhistory.co.uk/programmes-Amyas_Godfrey_The_Battle_of
+ _Ethandun_and_the_Unexpected_Creation_of_England.htm
+GEO:51.27068;-2.12255
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-0f17d26c2e2e@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:AGM followed by talk by Carolyn Kirby
+LOCATION:Easton Royal
+DESCRIPTION:Easton Royal Heritage Group\nAGM followed by a talk by Carolyn 
+ Kirby\nCheck details on the organiser's page before travelling.
+URL:https://eastonheritage.uk/meetings
+GEO:51.34607;-1.70292
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-0ac09f7def8e@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:Fakes and Forgeries: case study in the investigation of Antiques (P
+ rofessor Andrew Shortland)
+LOCATION:Highworth
+DESCRIPTION:Highworth Historical Society\nCheck details on the organiser's 
+ page before travelling.
+URL:http://highworthhistoricalsociety.org.uk/events/
+GEO:51.63056;-1.71201
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-4fe018e849c1@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270512T193000
+DTEND;TZID=Europe/London:20270512T210000
+SUMMARY:Mini Talks - Preceded by the AGM (Various Speakers)
+LOCATION:The Commonweal School - 6th Form Block\, The Mall\, Old Town\, Swi
+ ndon\, Swindon\, SN1 4JE
+DESCRIPTION:Swindon Society\nMini talks preceded by the AGM\nCheck details 
+ on the organiser's page before travelling.
+URL:https://theswindonsociety.co.uk/Our-Programme.php
+GEO:51.54847;-1.78704
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-37edeac2e359@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270516T170000
+DTEND;TZID=Europe/London:20270516T183000
+SUMMARY:The Buildings Archaeologist: Discovering the Secrets of Britain's A
+ ncient Buildings … in Wiltshire (James Wright)
+LOCATION:The Church Institute\, Tynings Lane\, Bratton\, BA13 4RR\, Bratton
+ \, BA13 4RR
+DESCRIPTION:Bratton History Association\nCheck details on the organiser's p
+ age before travelling.
+URL:https://www.brattonhistory.co.uk/programmes-James_Wright_The_Buildings_
+ Archaeologist_Discovering_the_Secrets_of_Britains_Ancient_Buildings__in_Wi
+ ltshire.htm
+GEO:51.27068;-2.12255
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-2c3b9eaa7aad@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270520T193000
+DTEND;TZID=Europe/London:20270520T210000
+SUMMARY:The Invention of Leisurewear (Patrick Hickman-Robertson\, OBE)
+LOCATION:St. Peter's Church\, Marlborough High Street\, Marlborough
+DESCRIPTION:Marlborough History Society\nPatrick Hickman-Robertson discover
+ ed that there has never been a history of casual clothing\, and traces how
+  workwear and sportswear became leisurewear\nCheck details on the organise
+ r's page before travelling.
+URL:https://www.marlboroughhistorysociety.co.uk/whats-on/
+GEO:51.42147;-1.72951
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-fae52f471705@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270525
+SUMMARY:AGM + Aldbourne’s link to Oswald Mosely (Pete West)
+LOCATION:Aldbourne
+DESCRIPTION:Aldbourne Heritage Group\nCheck details on the organiser's page
+  before travelling.
+URL:https://aldbourneheritage.org.uk/achg/meetings
+GEO:51.47884;-1.62098
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-9b8c48a265e0@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270527
+SUMMARY:The Women of Bletchley (Bill King)
+LOCATION:Highworth
+DESCRIPTION:Highworth Historical Society\nCheck details on the organiser's 
+ page before travelling.
+URL:http://highworthhistoricalsociety.org.uk/events/
+GEO:51.63056;-1.71201
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-f52813e843bb@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+SUMMARY:Wiltshire Family History Society Sessions
+LOCATION:Online
+DESCRIPTION:Wiltshire Local History Network\nCheck details on the organiser
+ 's page before travelling.
+URL:https://wshc.org.uk/events/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-3c02cb1d8ba1@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:Summer Outing (TBA)
+LOCATION:Swindon
+DESCRIPTION:Swindon Society\nSummer outing\, details to be announced\nCheck
+  details on the organiser's page before travelling.
+URL:https://theswindonsociety.co.uk/Our-Programme.php
+GEO:51.56153;-1.78546
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-1946dc11b2f2@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:Salisbury Civic Society AGM (Event Date)
+LOCATION:Salisbury
+DESCRIPTION:Salisbury Civic Society\nCheck details on the organiser's page 
+ before travelling.
+URL:https://www.salisburycivicsociety.org.uk/events/
+GEO:51.07037;-1.79643
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-a834280f7eb4@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270628
+SUMMARY:Chalke History Festival 2027
+LOCATION:Church Farm\, Bury Lane\, Broad Chalke\, SP5 5DP
+DESCRIPTION:Chalke Valley History Festival\nWeek-long history festival in B
+ road Chalke. The 2027 line-up has not been announced yet.
+URL:https://www.chalkefestival.com/tickets/
+GEO:51.02591;-1.94335
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-940e59da57b7@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270623T193000
+DTEND;TZID=Europe/London:20270623T210000
+SUMMARY:Crop Circles of Wiltshire (Location of Monthly Lectures)
+LOCATION:St Michael’s Church\, Highworth\, SN6\, Highworth\, SN6 7NA
+DESCRIPTION:Highworth Historical Society\nCheck details on the organiser's 
+ page before travelling.
+URL:http://highworthhistoricalsociety.org.uk/events/
+GEO:51.64032;-1.70966
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-f14b65d9857b@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:All enquiries please contact
+LOCATION:Tisbury
+DESCRIPTION:Tisbury History Society\nCheck details on the organiser's page 
+ before travelling.
+URL:https://www.tisburyhistory.co.uk/blog
+GEO:51.06321;-2.08096
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-5216302e0119@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270722
+SUMMARY:The Boy Slade: The Youngest Bomber Pilot
+LOCATION:Tisbury
+DESCRIPTION:Tisbury History Society\nCheck details on the organiser's page 
+ before travelling.
+URL:https://www.tisburyhistory.co.uk/blog
+GEO:51.06321;-2.08096
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-c806abdc394c@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:William Morris
+LOCATION:Tisbury
+DESCRIPTION:Tisbury History Society\nCheck details on the organiser's page 
+ before travelling.
+URL:https://www.tisburyhistory.co.uk/blog
+GEO:51.06321;-2.08096
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-6c3e8b3fdef2@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270916T193000
+DTEND;TZID=Europe/London:20270916T210000
+SUMMARY:Fowler\, Lancaster and The Country House Style
+LOCATION:Marlborough
+DESCRIPTION:Marlborough History Society\nCheck details on the organiser's p
+ age before travelling.
+URL:https://www.marlboroughhistorysociety.co.uk/whats-on/
+GEO:51.42147;-1.72951
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-c96c0bad90a1@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20270919T170000
+DTEND;TZID=Europe/London:20270919T183000
+SUMMARY:Moonrakers\, Magic and Mead: Contemporary Paganism in Wiltshire's S
+ acred Landscape (Claire Stack)
+LOCATION:The Church Institute\, Tynings Lane\, Bratton\, BA13 4RR\, Bratton
+ \, BA13 4RR
+DESCRIPTION:Bratton History Association\nCheck details on the organiser's p
+ age before travelling.
+URL:https://www.brattonhistory.co.uk/programmes-Claire_Stack_Moonrakers_Mag
+ ic_and_Mead_Contemporary_Paganism_in_Wiltshires_Sacred_Landscape.htm
+GEO:51.27068;-2.12255
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-9003f01b7bbb@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20270928
+SUMMARY:Band of Brothers 25th Anniversary Conference
+LOCATION:Aldbourne
+DESCRIPTION:Aldbourne Heritage Group\nCheck details on the organiser's page
+  before travelling.
+URL:https://aldbourneheritage.org.uk/achg/meetings
+GEO:51.47884;-1.62098
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-7351e2116143@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20271017T160000
+DTEND;TZID=Europe/London:20271017T173000
+SUMMARY:The Mystery of Littlestoke: The Origins\, People and Abandonment of
+  Bratton's Medieval Settlement (Shaun Cove & David Brown)
+LOCATION:The Church Institute\, Tynings Lane\, Bratton\, BA13 4RR\, Bratton
+ \, BA13 4RR
+DESCRIPTION:Bratton History Association\nCheck details on the organiser's p
+ age before travelling.
+URL:https://www.brattonhistory.co.uk/programmes-Shaun_Cove__David_Brown_The
+ _Mystery_of_Littlestoke_The_Origins_People_and_Abandonment_of_Brattons_Med
+ ieval_Settlement_.htm
+GEO:51.27068;-2.12255
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-73b794482664@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20271021T193000
+DTEND;TZID=Europe/London:20271021T210000
+SUMMARY:Ten Days That Shook The World: the Russian Revolution of October 19
+ 17
+LOCATION:Marlborough
+DESCRIPTION:Marlborough History Society\nCheck details on the organiser's p
+ age before travelling.
+URL:https://www.marlboroughhistorysociety.co.uk/whats-on/
+GEO:51.42147;-1.72951
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-9f0539d92abc@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20271121T160000
+DTEND;TZID=Europe/London:20271121T173000
+SUMMARY:Institutions Behind the Gates: The Many Lives of Erlestoke (Susanna
+ h Walker)
+LOCATION:The Church Institute\, Tynings Lane\, Bratton\, BA13 4RR\, Bratton
+ \, BA13 4RR
+DESCRIPTION:Bratton History Association\nCheck details on the organiser's p
+ age before travelling.
+URL:https://www.brattonhistory.co.uk/programmes-Susannah_Walker_Institution
+ s_Behind_the_Gates_The_Many_Lives_of_Erlestoke
+GEO:51.27068;-2.12255
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d3e4349d7076@uk-history-events
+DTSTAMP:20261214T005952Z
+DTSTART;TZID=Europe/London:20271126T193000
+DTEND;TZID=Europe/London:20271126T210000
+SUMMARY:Last Orders! A History of Westbury’s hostelries (Related Posts)
+LOCATION:Dilton Marsh Memorial Hall\, Westbury
+DESCRIPTION:Westbury Heritage Society\nCheck details on the organiser's pag
+ e before travelling.
+URL:https://westburyheritagesociety.org.uk/the-westbury-quakers-talk-by-sal
+ ly-hendry/
+GEO:51.26082;-2.18358
+END:VEVENT
+END:VCALENDAR
