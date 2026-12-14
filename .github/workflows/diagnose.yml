@@ -44,6 +44,8 @@ jobs:
                   for blk in s.find_all("script", type="application/ld+json")[:2]:
                       print("      raw:", re.sub(r"\s+", " ", blk.get_text())[:400])
                   print(f"   text: {text}")
+                  if len(r.text) < 3000:
+                      print("   raw:", r.text[:600])
               except Exception as e:
                   print(f"== {u}\n   failed: {e}")
           PY
