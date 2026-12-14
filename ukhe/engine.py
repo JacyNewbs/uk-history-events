@@ -917,6 +917,7 @@ def find_ical_links(soup: BeautifulSoup, page_url: str) -> list[str]:
     path = urllib.parse.urlsplit(page_url).path.lower()
     if soup.find(class_=re.compile(r"tribe-events|tribe_events")) and re.search(r"event|calendar|what.?s|diary", path):
         links.append(urllib.parse.urljoin(page_url, "/events/?ical=1"))
+    links += google_calendar_feeds(soup)
     seen, out = set(), []
     for l in links:
         if l not in seen:
@@ -927,6 +928,60 @@ def find_ical_links(soup: BeautifulSoup, page_url: str) -> list[str]:
 def ical_unescape(v: str) -> str:
     """iCalendar text escapes: \\n newline, \\, \\; \\\\ (RFC 5545 3.3.11)."""
     return re.sub(r"\\([nN,;\\])", lambda m: "\n" if m.group(1) in "nN" else m.group(1), v or "")
+
+
+def google_calendar_feeds(soup: BeautifulSoup) -> list[str]:
+    """A Google Calendar shown in the page (an embed, or a link to one) has a public .ics feed at a fixed address."""
+    out = []
+    for tag in soup.find_all(["iframe", "a"]):
+        u = tag.get("src") or tag.get("href") or ""
+        if "calendar.google.com/calendar" not in u:
+            continue
+        q = urllib.parse.parse_qs(urllib.parse.urlsplit(html_lib.unescape(u)).query)
+        for cal in q.get("src", []) + q.get("cid", []):
+            cal = cal.strip()
+            if cal and "@" not in cal and "." not in cal:      # a cid can be base64 of the address
+                try:
+                    import base64
+                    cal = base64.b64decode(cal + "=" * (-len(cal) % 4)).decode("utf-8")
+                except Exception:
+                    continue
+            if cal:
+                out.append(f"https://calendar.google.com/calendar/ical/{urllib.parse.quote(cal, safe='')}/public/basic.ics")
+    return out
+
+
+def tribe_rest_url(soup: BeautifulSoup, page_url: str) -> Optional[str]:
+    """The Events Calendar (WordPress) also offers its events as JSON, used when its .ics feed gives nothing."""
+    if not soup.find(class_=re.compile(r"tribe-events|tribe_events")):
+        return None
+    if not re.search(r"event|calendar|what.?s|diary", urllib.parse.urlsplit(page_url).path.lower()):
+        return None
+    return urllib.parse.urljoin(page_url, f"/wp-json/tribe/events/v1/events?per_page=50&start_date={TODAY.isoformat()}")
+
+
+def parse_tribe_json(text: str, src: Source, feed_url: str) -> list[Event]:
+    try:
+        data = json.loads(text)
+    except (json.JSONDecodeError, TypeError):
+        return []
+    out = []
+    for ev in (data.get("events") or []) if isinstance(data, dict) else []:
+        start = str(ev.get("start_date") or "").replace(" ", "T")
+        d, title = _iso_date(start), clean(html_lib.unescape(str(ev.get("title") or "")))
+        if not d or not title:
+            continue
+        end = _iso_date(str(ev.get("end_date") or ""))
+        v = ev.get("venue") if isinstance(ev.get("venue"), dict) else {}
+        venue = clean(", ".join(str(v.get(k)) for k in ("venue", "address", "city") if v.get(k)))
+        desc = clean(BeautifulSoup(str(ev.get("description") or ""), "lxml").get_text(" "))
+        out.append(Event(org=src, date=d, title=title, end_date=end if end and end != d else None,
+                         start_time="" if ev.get("all_day") else _iso_time(start), speaker=speaker_from(desc),
+                         description=desc[:400], venue=venue,
+                         postcode=str(v.get("zip") or "").upper().strip() or find_postcode(venue + " " + desc),
+                         url=str(ev.get("url") or ""), source_url=feed_url, method="ical", confidence=3,
+                         uid=f"tribe-{ev.get('id')}" if ev.get("id") else "", context=f"Events Calendar feed {feed_url}"))
+    return out
 
 
 def parse_ical(text: str, src: Source, feed_url: str) -> list[Event]:
@@ -1546,6 +1601,7 @@ def scrape_source(src: Source, fetcher: Fetcher) -> tuple[list[Event], list[str]
     pdfs_done = 0
     pages = 0
     used_browser = False
+    have_feed = False        # once the society's own calendar feed has given events, it overrides reading pages
     site_ctx = None          # fetched the first time a page goes to the AI
     def site() -> str:
         nonlocal site_ctx
@@ -1556,14 +1612,14 @@ def scrape_source(src: Source, fetcher: Fetcher) -> tuple[list[Event], list[str]
                 log.info("  couldn't read the home page: %s", e)
                 site_ctx = ""
         return site_ctx
-    while queue and pages < MAX_PAGES_PER_SOURCE:
+    while queue and pages < MAX_PAGES_PER_SOURCE and not have_feed:
         url = queue.pop(0)
         if url in visited:
             continue
         visited.add(url)
         pages += 1
         if url.lower().endswith(".pdf"):
-            if pdfs_done >= MAX_PDFS_PER_SOURCE:
+            if pdfs_done >= MAX_PDFS_PER_SOURCE or have_feed:
                 continue
             pdfs_done += 1
             data = fetcher.get(url, binary=True)
@@ -1602,10 +1658,22 @@ def scrape_source(src: Source, fetcher: Fetcher) -> tuple[list[Event], list[str]
         got: list[Event] = []
         got += extract_jsonld(soup, src, url)
         for feed in find_ical_links(soup, url):
+            if feed in visited:
+                continue
+            visited.add(feed)
             txt = fetcher.get(feed)
             if txt and "BEGIN:VEVENT" in txt:
                 got += parse_ical(txt, src, feed)
-        structured = bool(got)
+        rest = tribe_rest_url(soup, url)
+        if rest and not any(e.method == "ical" for e in got) and rest not in visited:
+            visited.add(rest)
+            txt = fetcher.get(rest)
+            got += parse_tribe_json(txt, src, rest) if txt else []
+        if any(e.method == "ical" and within_window(e.date, e.end_date) for e in got):
+            if not have_feed:
+                notes.append(f"{url}: calendar feed found, so other pages of this society are not read")
+            have_feed = True
+        structured = bool(got) or have_feed
         if not got:
             got += extract_time_tags(soup, src, url)
             structured = len(got) >= 2          # a page with several marked-up dates is reliable too
@@ -1619,7 +1687,7 @@ def scrape_source(src: Source, fetcher: Fetcher) -> tuple[list[Event], list[str]
         notes.append(f"{url}: {len(got)} dated items")
         found += got
         # Follow likely programme/events links on the same site when this page gave little
-        if len([e for e in got if e.confidence >= 2]) < 2:
+        if not have_feed and len([e for e in got if e.confidence >= 2]) < 2:
             for a in soup.find_all("a", href=True):
                 label = (a.get_text(" ") + " " + a["href"]).strip()
                 target = urllib.parse.urljoin(url, a["href"].split("#")[0])
@@ -1638,6 +1706,8 @@ def scrape_source(src: Source, fetcher: Fetcher) -> tuple[list[Event], list[str]
     src.how = how_published(found, used_browser, blocked, notes)
     sdays = {e.date for e in found if e.method in ("jsonld", "ical")}
     found = [e for e in found if not (e.method in ("text", "pdf", "time-tag", "ai", "ai-pdf") and e.date in sdays)]
+    if have_feed:      # the society's own calendar feed overrides what was read from its pages
+        found = [e for e in found if e.method in ("ical", "jsonld")]
     found = dedupe(found)
     # A tour or drop-in repeated every week would swamp the map: keep the next four of each
     seen_titles: dict = defaultdict(int)

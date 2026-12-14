@@ -104,3 +104,9 @@ OriginalScraper, in G:\SiteScraper, keeps running the website until this repo is
 - Trial 1 (first 25 sources, local AI for 30 minutes): ran without errors in 42 minutes. Found 52 forthcoming events against OriginalScraper's 66 for the same sources. Matched or beat it for most Berkshire societies, found nothing for the four Bedfordshire groups (Caddington, Dunstable, Leighton Buzzard, Luton).
 - **Problem:** the local model on GitHub's 2 core private runner read only 5 pages in 35 minutes (about 7 minutes a page). At that speed a weekly run reads 10 to 15 pages. Fetching alone takes about 12 seconds a source, so about 3 hours for the full list.
 - Still to do in step 1: decide how to make AI reading fast enough, find out why the Bedfordshire sources gave nothing, then a full trial against OriginalScraper.
+
+### Later the same night
+
+- The repository is now public, with an "under construction" notice at the top of the README.
+- The local model is now `qwen3:1.7b` (faster). The AI budget per run is 100 minutes.
+- Structured data first (roadmap step 2): Google Calendar embeds and The Events Calendar's JSON feed are now read as calendar feeds. When a society has a calendar feed, its other pages aren't read and anything read from them is dropped. New `survey` command and workflow count which sources offer structured data.

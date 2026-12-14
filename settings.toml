@@ -21,7 +21,9 @@ max_minutes = 240             # ... or after this many minutes; the rest are rea
 cache_days = 90               # re-read a page this often even if it hasn't changed
 
 [ai.local]
-model = "qwen3:4b"            # small open model, Apache 2.0 licence. "phi4-mini" (MIT) is the alternative.
+model = "qwen3:1.7b"          # small open model, Apache 2.0 licence. About 2 to 3 times faster than qwen3:4b on
+                              # GitHub's processors, a little less accurate. Every event must still quote the page.
+                              # Alternatives: "qwen3:4b" (slower, better), "phi4-mini" (MIT licence).
 num_ctx = 8192                # how much text the model holds at once, in tokens
 max_chars = 12000             # longer pages are read in pieces of this many characters
 timeout = 900                 # seconds to wait for one answer

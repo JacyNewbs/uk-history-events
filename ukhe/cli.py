@@ -4,6 +4,8 @@
          scrape a region and update data/<region>/events.csv
   build  rebuild the public files in public/ from every region's events.csv
   check  check the sources files for mistakes (missing addresses, duplicates, bad values)
+  survey --region south [--limit N]
+         count which sources publish structured event data (calendar feeds, schema.org)
 """
 from __future__ import annotations
 
@@ -18,7 +20,7 @@ try:
 except ImportError:  # Python 3.10
     import tomli as tomllib
 
-from . import engine, outputs
+from . import engine, outputs, survey
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -49,6 +51,15 @@ def cmd_run(a, cfg) -> int:
 def cmd_build(a, cfg) -> int:
     idx = outputs.build(os.path.join(ROOT, "data"), os.path.join(ROOT, "public"))
     logging.getLogger("scrape").info("built public files: %d events", idx["total"])
+    return 0
+
+
+def cmd_survey(a, cfg) -> int:
+    reg = cfg.get("regions", {}).get(a.region)
+    if not reg:
+        sys.exit(f"Unknown region '{a.region}'.")
+    survey.run_survey(os.path.join(ROOT, reg["sources"]), os.path.join(ROOT, "data", a.region), limit=a.limit,
+                      only=a.only, delay=float(cfg.get("run", {}).get("delay_per_site", engine.DELAY_PER_HOST)))
     return 0
 
 
@@ -99,7 +110,11 @@ def main(argv=None) -> int:
     r.add_argument("--no-browser", action="store_true")
     sub.add_parser("build", help="rebuild the public files")
     sub.add_parser("check", help="check the sources files")
+    sv = sub.add_parser("survey", help="count sources with structured event data")
+    sv.add_argument("--region", required=True)
+    sv.add_argument("--limit", type=int, default=0)
+    sv.add_argument("--only", default="")
     a = ap.parse_args(argv)
     logging.basicConfig(level=logging.WARNING if a.quiet else logging.INFO, format="%(message)s")
     cfg = settings(a.settings)
-    return {"run": cmd_run, "build": cmd_build, "check": cmd_check}[a.cmd](a, cfg)
+    return {"run": cmd_run, "build": cmd_build, "check": cmd_check, "survey": cmd_survey}[a.cmd](a, cfg)

@@ -1,0 +1,36 @@
+# Counts which sources already publish structured event data: calendar feeds (including Google Calendar and
+# The Events Calendar for WordPress), schema.org event data and <time> tags. No AI, no browser, so it's quick.
+# Run it by hand from the Actions tab. The summary appears on the run's page and at the end of the log.
+name: survey
+
+on:
+  workflow_dispatch:
+    inputs:
+      region:
+        description: "Region"
+        default: "south"
+      limit:
+        description: "Only the first N organisations (0 for all)"
+        default: "0"
+
+permissions:
+  contents: read
+
+jobs:
+  survey:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - run: pip install -r requirements.txt
+      - name: Survey
+        run: |
+          python -m ukhe survey --region "${{ inputs.region }}" --limit "${{ inputs.limit }}" | tee survey.txt
+          { echo '```'; cat survey.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+      - name: Print the full survey into the log
+        run: cat "data/${{ inputs.region }}/structured_survey.csv"

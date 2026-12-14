@@ -8,7 +8,7 @@ Gathers local history talks and events from society websites and publishes them 
 
 ## How it reads a society's events, best first
 
-1. The society's own calendar feed (.ics), if it has one.
+1. The society's own calendar feed, if it has one: an .ics link, an embedded Google Calendar, or The Events Calendar's feed on WordPress sites. When a society has one, its other pages aren't read.
 2. Event data built into the page (schema.org).
 3. `<time>` tags on events pages.
 4. A small open AI model (run by Ollama inside GitHub Actions), which must quote the page for every event it finds.
@@ -21,6 +21,7 @@ Every event records where it came from and keeps a stable ID, so a better source
 ```
 pip install -r requirements.txt
 python -m ukhe check                              # look for problems in the sources files
+python -m ukhe survey --region south              # count sources with calendar feeds or other structured data
 python -m ukhe run --region south --limit 10      # trial run on the first 10 sources
 python -m ukhe run --region south --ai none       # full run without AI
 python -m ukhe build                              # rebuild public/
@@ -35,7 +36,7 @@ python -m pytest -q                               # tests (pip install -r requir
 | `data/south/` | Working events file, caches, last report. |
 | `public/` | The published files. |
 | `settings.toml` | Settings. Keys never go here, they go in GitHub secrets. |
-| `.github/workflows/` | `tests` on every code change, `scrape` weekly on Mondays (or by hand from the Actions tab). |
+| `.github/workflows/` | `tests` on every code change, `scrape` weekly on Mondays (or by hand), `survey` by hand from the Actions tab. |
 
 ## Running it
 

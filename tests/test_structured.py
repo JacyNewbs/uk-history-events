@@ -1,0 +1,71 @@
+"""Structured data first: Google Calendar embeds, The Events Calendar's JSON feed, and feeds overriding page reading."""
+import datetime as dt
+
+from bs4 import BeautifulSoup
+
+from ukhe import engine as E, survey
+from conftest import fixture_text, soup
+
+
+def test_google_calendar_embed_gives_public_feed():
+    assert E.find_ical_links(soup("google_embed.html"), "https://example.org/whats-on/") == [
+        "https://calendar.google.com/calendar/ical/abcsociety%40gmail.com/public/basic.ics"]
+
+
+def test_google_calendar_cid_link():
+    import base64
+    cid = base64.b64encode(b"history@group.calendar.google.com").decode().rstrip("=")
+    s = BeautifulSoup(f'<a href="https://calendar.google.com/calendar/u/0?cid={cid}">Add to Google</a>', "lxml")
+    assert E.google_calendar_feeds(s) == [
+        "https://calendar.google.com/calendar/ical/history%40group.calendar.google.com/public/basic.ics"]
+
+
+def test_events_calendar_json(src):
+    evs = E.parse_tribe_json(fixture_text("tribe.json"), src, "https://example.org/wp-json/tribe/events/v1/events")
+    talk, day = evs
+    assert talk.title == "The Turnpike Roads of Dorset – a talk" and talk.start_time == "19:30"
+    assert talk.postcode == "DT1 1HF" and "Corn Exchange" in talk.venue and talk.speaker == "Dr Ann Smith"
+    assert talk.uid == "tribe-412" and E.source_type(talk.method) == "calendar"
+    assert day.start_time == "" and day.end_date is None
+
+
+def test_events_calendar_json_only_on_listing_pages():
+    page = soup("jsonld.html")                        # has a tribe-events block
+    assert E.tribe_rest_url(page, "https://example.org/events/").startswith(
+        "https://example.org/wp-json/tribe/events/v1/events?")
+    assert E.tribe_rest_url(page, "https://example.org/about/") is None
+
+
+class FakeFetcher:
+    """Serves fixture pages by address, so scrape_source can be tested without going online."""
+    use_browser = False
+
+    def __init__(self, pages):
+        self.pages, self.asked = pages, []
+
+    def get(self, url, binary=False):
+        self.asked.append(url)
+        return self.pages.get(url)
+
+
+def test_calendar_feed_overrides_page_reading(src, today, monkeypatch):
+    monkeypatch.setattr(E, "AI", None)
+    feed = "https://calendar.google.com/calendar/ical/abcsociety%40gmail.com/public/basic.ics"
+    page = fixture_text("google_embed.html") + fixture_text("text.html")   # a feed plus a hand-written programme
+    f = FakeFetcher({"https://example.org/whats-on/": page, feed: fixture_text("feed_uid.ics"),
+                     "https://example.org/programme/": fixture_text("text.html")})
+    src.Events_URL = "https://example.org/whats-on/ | https://example.org/programme/"
+    evs, notes = E.scrape_source(src, f)
+    assert [e.title for e in evs] == ["Turnpike roads of Dorset"]      # only the feed's events
+    assert "https://example.org/programme/" not in f.asked            # the other page wasn't needed
+    assert any("calendar feed found" in n for n in notes)
+
+
+def test_survey_counts(src, today):
+    feed = "https://calendar.google.com/calendar/ical/abcsociety%40gmail.com/public/basic.ics"
+    src.Events_URL = "https://example.org/whats-on/"
+    f = FakeFetcher({"https://example.org/whats-on/": fixture_text("google_embed.html"), feed: fixture_text("feed_uid.ics")})
+    r = survey.survey_source(src, f)
+    assert r["Best"] == "google calendar" and r["Feed_events"] == 1
+    out = survey.summary([r, {"Best": "none", "Notes": "could not read x"}])
+    assert "offer a calendar feed:   1" in out
