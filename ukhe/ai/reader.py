@@ -92,8 +92,9 @@ class OllamaBackend(Backend):
     name = "local"
 
     def __init__(self, model: str, url: str = "http://127.0.0.1:11434", num_ctx: int = 8192,
-                 max_chars: int = 12000, timeout: int = 900, threads: int = 0):
+                 max_chars: int = 12000, timeout: int = 900, threads: int = 0, max_tokens: int = 2048):
         self.model, self.url, self.num_ctx, self.max_chars, self.timeout = model, url.rstrip("/"), num_ctx, max_chars, timeout
+        self.max_tokens = max_tokens      # cap on the answer's length, so a model that starts repeating itself stops
         self.threads = threads
         self.lite = True
         self.tokens_in = self.tokens_out = 0
@@ -111,7 +112,7 @@ class OllamaBackend(Backend):
             raise AIKeyError(f"The model {self.model} isn't downloaded. Run 'ollama pull {self.model}'.")
 
     def call(self, system: str, user: str, schema: dict) -> Optional[dict]:
-        opts = {"temperature": 0, "num_ctx": self.num_ctx}
+        opts = {"temperature": 0, "num_ctx": self.num_ctx, "num_predict": self.max_tokens}
         if self.threads:
             opts["num_thread"] = self.threads
         body = {"model": self.model, "stream": False, "format": schema, "options": opts, "think": False,
@@ -123,6 +124,9 @@ class OllamaBackend(Backend):
                 r = requests.post(self.url + "/api/chat", json=body, timeout=self.timeout)
             except requests.RequestException as e:
                 log.warning("  local model request failed (%s)", e)
+                if isinstance(e, requests.Timeout):
+                    self.seconds += time.time() - t0      # count the wait against the time budget, and don't retry
+                    return None
                 if attempt == 0 and "think" in body:
                     continue
                 return None
@@ -277,7 +281,8 @@ class AIReader:
             return False
         if self.calls >= self.max_pages:
             self.spent = f"page limit of {self.max_pages} reached"
-        elif self.max_minutes and (time.time() - self.started) / 60 >= self.max_minutes:
+        elif self.max_minutes and getattr(self.backend, "seconds", time.time() - self.started) / 60 >= self.max_minutes:
+            # counts the model's own time, not time spent fetching pages between readings
             self.spent = f"time limit of {self.max_minutes:.0f} minutes reached"
         return not self.spent
 
@@ -372,7 +377,7 @@ def make_reader(cfg: dict, cache_path: str) -> Optional[AIReader]:
         b = OllamaBackend(os.environ.get("UKHE_LOCAL_MODEL") or lc.get("model", "qwen3:4b"),
                           url=lc.get("url", "http://127.0.0.1:11434"), num_ctx=int(lc.get("num_ctx", 8192)),
                           max_chars=int(lc.get("max_chars", 12000)), timeout=int(lc.get("timeout", 900)),
-                          threads=int(lc.get("threads", 0)))
+                          threads=int(lc.get("threads", 0)), max_tokens=int(lc.get("max_tokens", 2048)))
         b.check()
         return AIReader(b, cache_path, **budget)
     if provider == "openrouter":

@@ -1590,6 +1590,11 @@ def read_with_ai(text: str, soup, src: Source, url: str, notes: list[str], metho
                 notes.append(f"{url}: re-read with {AI.strong_model}")
     if note:
         notes.append(f"AI: {note}")
+    if not evs and rule_n >= 1:
+        # A small model sometimes says a page lists events and then returns none. Don't let an empty answer
+        # hide what the ordinary rules can see: use their reading instead.
+        notes.append(f"{url}: the AI found nothing but the rules found {rule_n} dated item(s), so the rules' reading was used")
+        return None
     return evs
 
 
@@ -2535,7 +2540,7 @@ def write_status(path: str, per_source) -> None:
 
 def run_region(sources_path: str, region_dir: str, ai_cfg: dict, only: str = "", dry_run: bool = False,
                no_geocode: bool = False, keep_past: bool = False, delay: float = DELAY_PER_HOST,
-               use_browser: bool = True, limit: int = 0) -> dict:
+               use_browser: bool = True, limit: int = 0, max_minutes: float = 0) -> dict:
     """Scrape one region's sources and merge the results into <region_dir>/events.csv.
     Returns a small summary dict (also written to <region_dir>/last_run.json)."""
     global AI, ai_summary, REGION_NAME
@@ -2564,7 +2569,13 @@ def run_region(sources_path: str, region_dir: str, ai_cfg: dict, only: str = "",
         log.info("AI reading is on (%s: %s)", AI.backend.name, AI.model)
     fetcher = Fetcher(delay=delay, use_browser=use_browser)
     per_source: list[tuple[Source, list[Event], list[str]]] = []
+    skipped = 0
     for i, s in enumerate(sources, 1):
+        if max_minutes and (time.time() - started) / 60 >= max_minutes:
+            skipped = len(sources) - i + 1
+            log.warning("time limit of %.0f minutes reached: %d sources left for the next run (their events are kept)",
+                        max_minutes, skipped)
+            break
         log.info("[%d/%d] %s", i, len(sources), s.Organisation)
         try:
             evs, notes = scrape_source(s, fetcher)
@@ -2601,6 +2612,7 @@ def run_region(sources_path: str, region_dir: str, ai_cfg: dict, only: str = "",
     summary = {"date": TODAY.isoformat(), "sources": len(sources), "events_found": len(found), "new": len(new_rows),
                "updated": len(updated), "archived": len(archived), "rows": len(rows),
                "minutes": round((time.time() - started) / 60, 1), "ai": ai_summary or "AI reading off",
+               "not_reached": skipped,
                "unreadable": sum(1 for _, evs, notes in per_source if not evs and any(n.startswith("could not read") for n in notes))}
     if not dry_run:
         write_csv(path("events.csv"), rows, CSV_COLUMNS)

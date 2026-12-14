@@ -69,3 +69,19 @@ def test_survey_counts(src, today):
     assert r["Best"] == "google calendar" and r["Feed_events"] == 1
     out = survey.summary([r, {"Best": "none", "Notes": "could not read x"}])
     assert "offer a calendar feed:   1" in out
+
+
+class EmptyAI:
+    """A model that says the page lists events, then returns none."""
+    strong_model = None
+
+    def read(self, *a, **k):
+        return [], "The page lists events for 2026 and 2027."
+
+
+def test_empty_ai_answer_falls_back_to_rules(src, today, monkeypatch):
+    monkeypatch.setattr(E, "AI", EmptyAI())
+    text = E.visible_text(soup("text.html"))
+    notes = []
+    assert E.read_with_ai(text, None, src, "https://example.org/programme/", notes) is None
+    assert any("rules' reading was used" in n for n in notes)

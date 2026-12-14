@@ -44,7 +44,8 @@ def cmd_run(a, cfg) -> int:
     engine.run_region(os.path.join(ROOT, reg["sources"]), os.path.join(ROOT, "data", a.region), ai_cfg,
                       only=a.only, dry_run=a.dry_run, no_geocode=a.no_geocode,
                       delay=float(run.get("delay_per_site", engine.DELAY_PER_HOST)),
-                      use_browser=bool(run.get("use_browser", True)) and not a.no_browser, limit=a.limit)
+                      use_browser=bool(run.get("use_browser", True)) and not a.no_browser, limit=a.limit,
+                      max_minutes=a.max_minutes)
     return 0
 
 
@@ -105,6 +106,7 @@ def main(argv=None) -> int:
     r.add_argument("--limit", type=int, default=0, help="only the first N organisations (for testing)")
     r.add_argument("--ai", choices=["local", "openrouter", "claude", "none"], help="override the AI provider")
     r.add_argument("--ai-minutes", type=float, default=None, help="override the AI time budget")
+    r.add_argument("--max-minutes", type=float, default=0, help="stop starting new sources after this long, and save")
     r.add_argument("--dry-run", action="store_true")
     r.add_argument("--no-geocode", action="store_true")
     r.add_argument("--no-browser", action="store_true")

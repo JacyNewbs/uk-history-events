@@ -102,7 +102,8 @@ jobs:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: |
-          args=(run --region "$REGION" --ai "$AI" --ai-minutes "$AI_MINUTES")
+          # stop starting new sources after 290 minutes, so the results are saved before GitHub's 6 hour limit
+          args=(run --region "$REGION" --ai "$AI" --ai-minutes "$AI_MINUTES" --max-minutes 290)
           [ "$LIMIT" != "0" ] && args+=(--limit "$LIMIT")
           [ -n "$ONLY" ] && args+=(--only "$ONLY")
           python -m ukhe "${args[@]}"
