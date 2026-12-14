@@ -17,7 +17,7 @@ These column names are stable. Anyone using the data can rely on them.
 | `checked` | `true` if a person has looked at the event, `false` if it is still the scraper's own reading. |
 | `confidence` | `high`, `medium` or `low`, how far to trust an unchecked event. |
 | `notes` | Plain warnings, such as "year assumed" or "location approximate". |
-| `source_type` | Where it came from, best first: `confirmed` (by the society), `submitted` (sent in by the society), `calendar` (the society's .ics feed), `structured` (schema.org event data in the page), `ai` (read by the AI model, with a quote checked against the page), `page` (read from the page by rules), `carried-over` (from OriginalScraper, method not recorded). |
+| `source_type` | Where it came from, best first: `confirmed` (by the society), `submitted` (sent in by the society), `calendar` (the society's .ics feed), `structured` (schema.org event data in the page), `ai` (read by the AI model, with a quote checked against the page), `page` (read from the page by rules), `carried-over` (from OriginalScraper, method not recorded, ranked with `ai` because OriginalScraper read many pages with AI). |
 | `source_url` | The page or feed the event was read from. |
 | `first_seen`, `last_seen` | When the scraper first and most recently found it. |
 
@@ -34,4 +34,4 @@ The working columns of OriginalScraper, plus:
 
 ## Which source wins
 
-When the same event is found again, an unchecked row is replaced by the new reading only if the new source is at least as good (`ai` or better). Its `Event_ID`, `id` and `First_seen` are kept. A row a person has checked is never replaced, only its empty cells are filled in.
+When the same event is found again, an unchecked row is replaced by the new reading only if the new source is at least as good (`ai` or better). Its `Event_ID`, `id` and `First_seen` are kept. A row a person has checked is never replaced, only its empty cells are filled in. An unchecked row that isn't found again is removed only when this run read the society by an equal or better method.

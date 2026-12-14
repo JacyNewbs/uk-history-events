@@ -91,3 +91,19 @@ def test_carried_over_rows_get_ids(today):
     assert rows[0]["Source_type"] == "carried-over" and rows[0]["Region"] == "south"
     assert rows[1]["Event_ID"] == rows[0]["Event_ID"] + "-2"          # IDs stay unique
     assert E.ensure_provenance(rows, "south") == 0                      # and are kept on the next load
+
+
+def test_rules_reading_does_not_remove_better_rows(src, today, geo):
+    rows, _, _, _ = E.merge([ev(src, "Turnpike roads", method="ical", date=dt.date(2026, 11, 20))], [], geo)
+    rows, _, _, _ = E.merge([ev(src, "Cerne Giant", method="text")], rows, geo)   # the feed row isn't found this time
+    assert len(rows) == 2 and E.MERGE_STATS["stale"] == 0
+    rows, _, _, _ = E.merge([ev(src, "Cerne Giant", method="ical")], rows, geo)   # a feed reading can remove it
+    assert E.MERGE_STATS["stale"] == 1
+
+
+def test_carried_over_rows_kept_by_rules_reading(src, today, geo):
+    old = [{"id": "1", "Organisation": "Test Society", "Event_date": "2026-11-20", "Event_title": "Old AI-read talk",
+            "Still_to_confirm": "New – check (scraped 2026-12-06)", "County": "Dorset"}]
+    E.ensure_provenance(old, "south")
+    rows, _, _, _ = E.merge([ev(src, "Cerne Giant", method="text")], old, geo)
+    assert any(r["Event_title"] == "Old AI-read talk" for r in rows)

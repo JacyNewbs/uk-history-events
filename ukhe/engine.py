@@ -44,7 +44,7 @@ import sys
 import time
 import urllib.parse
 import urllib.robotparser
-from collections import defaultdict
+from collections import Counter, defaultdict
 from dataclasses import dataclass, field, asdict
 from typing import Iterable, Optional
 
@@ -94,7 +94,7 @@ SOURCE_RANK = {"confirmed": 6,    # confirmed by the society itself
                "structured": 3,   # schema.org event data in the page
                "ai": 2,           # read by the AI model, with a quote checked against the page
                "page": 1,         # read from the page by the text rules, <time> tags or a PDF
-               "carried-over": 1} # carried over from OriginalScraper; how it was read isn't known
+               "carried-over": 2} # carried over from OriginalScraper: often read by its AI, so treated as an AI reading
 METHOD_TO_SOURCE = {"ical": "calendar", "jsonld": "structured", "ai": "ai", "ai-pdf": "ai",
                     "time-tag": "page", "text": "page", "pdf": "page", "submitted": "submitted",
                     "confirmed": "confirmed"}
@@ -320,6 +320,24 @@ def within_window(d: dt.date, end: Optional[dt.date] = None) -> bool:
     """Forthcoming, or still running (an exhibition that opened last month), and not absurdly far off."""
     last = end if (end and end > d) else d
     return last >= TODAY and d <= TODAY + dt.timedelta(days=30 * LOOKAHEAD_MONTHS)
+
+
+SHARED_HOSTS: set[str] = set()   # hosts with more than one source on them (a parent body's site), set by run_region
+RE_BRANCH_PATH = re.compile(r"/(?:branch(?:es)?|member-societies|members?|groups?|societies|affiliates?)/", re.I)
+
+
+def host_of(url: str) -> str:
+    return urllib.parse.urlsplit(url).netloc.lower().replace("www.", "")
+
+
+def link_scope(start_url: str) -> Optional[str]:
+    """For a branch or member society whose page sits on a parent body's site, the path its links must stay under,
+    so the scraper doesn't wander onto the parent's site-wide calendar. None means any page on the site will do."""
+    parts = urllib.parse.urlsplit(start_url)
+    if host_of(start_url) not in SHARED_HOSTS and not RE_BRANCH_PATH.search(parts.path):
+        return None
+    path = parts.path if parts.path.endswith("/") else parts.path.rsplit("/", 1)[0] + "/"
+    return path if path.count("/") >= 3 else parts.path.rstrip("/") + "/"
 
 
 def same_host(a: str, b: str) -> bool:
@@ -1617,6 +1635,7 @@ def scrape_source(src: Source, fetcher: Fetcher) -> tuple[list[Event], list[str]
     notes: list[str] = []
     found: list[Event] = []
     queue = src.event_urls()
+    start_urls = list(queue)
     visited: set[str] = set()
     pdfs_done = 0
     pages = 0
@@ -1712,10 +1731,15 @@ def scrape_source(src: Source, fetcher: Fetcher) -> tuple[list[Event], list[str]
         found += got
         # Follow likely programme/events links on the same site when this page gave little
         if not have_feed and len([e for e in got if e.confidence >= 2]) < 2:
+            scope = link_scope(start_urls[0]) if start_urls else None
             for a in soup.find_all("a", href=True):
                 label = (a.get_text(" ") + " " + a["href"]).strip()
                 target = urllib.parse.urljoin(url, a["href"].split("#")[0])
                 if not target.startswith("http") or target in visited or not same_host(target, url):
+                    continue
+                if scope and not urllib.parse.urlsplit(target).path.startswith(scope):
+                    continue          # stay inside the branch's own section of the parent body's site
+                if re.search(r"/(?:sso|login|log-in|signin|sign-in|account|basket|cart|checkout)\b", target, re.I):
                     continue
                 if target.lower().endswith(".pdf"):
                     if PDF_WORDS.search(label) and target not in queue:
@@ -1832,6 +1856,40 @@ def _is_org_name(text: str, org: str) -> bool:
     return bool(t) and t <= o
 
 
+# Titles that the text rules pick up from page furniture rather than events (built from the second full
+# trial's results). Only applied to events read by the rules (text, pdf, time-tag): feeds and the AI are trusted more.
+RE_JUNK_TITLE = re.compile(
+    # navigation, page furniture and site notices
+    r"older entries|newer entries|^click |\bclick on\b|^browse |view (?:past )?(?:details|events)|^past events?(?: archive)?$|"
+    r"^(?:coming|indoor|future|recent|external) (?:events|meetings)|news (?:and|&) events|^events\s*[—–-]|^home\s*›|"
+    r"follow us on|website (?:created|designed)|^\(c\)|©|\bmfp image\b|^\d+ events? found|^no items$|leave feedback|"
+    r"to have an event included|^clubs (?:&|and) societies$|^meet us|^welcome to |^serving the |^where is it\??$|^recent even$|^see (?:also\b|\w+[’']s talk)|\bprogramme\s*[-–]|\bprepare calendar$|"
+    # placeholders
+    r"^information to be added|^to be (?:advised|announced|confirmed)$|^further (?:details|information)\b|save the date|"
+    r"date for your diary|^(?:meeting|talk)\W+topic to be|^the talk: \d|"
+    # admin, contact details and things that aren't events
+    r"account number|sort code|\b0\d{3,4} ?\d{6}\b|bin collection|youth club|parish meeting|planning application|in planning\b|^•? ?\d+/\d+/[A-Z]+|"
+    r"price of tickets|^status:|^cancelled|no further bookings|now sold out|^added by public demand|staff training|"
+    r"trustee meeting|^ec meeting|payments will|^to receive |van parking|"
+    # a whole programme or page heading rather than one event
+    r"^(?:the )?(?:\w+ )?(?:\d{4} )?(?:season of )?(?:programme|talks|calendar|events)(?: (?:and|&) visits)?(?: \d{4})?$|"
+    r"(?:programme|talks|calendar|newsbrief)\b.*\b20\d\d\b(?!.*\b(?:talk|lecture) on)|\b20\d\d\b.*\b(?:programme|calendar)$|"
+    r"calendar (?:of|for) (?:forthcoming|the week)|^planned visits|^(?:spring|summer|autumn|winter) talks$|"
+    r"^(?:[A-Z] ){4,}|"
+    # sentences from the page rather than titles
+    r"^(?:enjoy|explore|take a|learn |go back|celebrate|wishing|everyone is|all (?:society )?members|walks will|following the|"
+    r"they will|the walk starts|guided tours will|maybe you|further information|open to all|for anyone|a look at how|"
+    r"as well as|the property was|her talk will|the talk looks|everyone welcome)\b.{25,}|"
+    # fragments: trailing ellipsis or a word that can't end a title, unbalanced brackets, leading time
+    r"…$|\.\.\.$|\b(?:and|of|the|their|by|see|with|for|to|from|on|in|at|dr|prof)\.?$|^[^(]*\)$|^[^)]*\([^)]*$|^@|"
+    r"^\d{1,2}(?:[.:]\d{2})? ?[ap]m\b|"
+    # another organisation's name, not an event
+    r"^(?:[\w&'’.-]+ ){0,5}(?:society|group|trust|association|club|branch|museum|centre|center|archive|ocs|"
+    r"ambulance|singers|scout group|network)$",
+    re.I)
+RULE_METHODS = ("text", "pdf", "time-tag")
+
+
 def keep_event(e: Event) -> bool:
     src = e.org
     if e.confidence <= 0:
@@ -1843,6 +1901,8 @@ def keep_event(e: Event) -> bool:
     if e.method in ("text", "pdf") and e.date > TODAY + dt.timedelta(days=400) and str(e.date.year) not in e.context:
         return False
     if RE_BAD_TITLE.match(e.title or ""):
+        return False
+    if e.method in RULE_METHODS and (RE_JUNK_TITLE.search(e.title or "") or len(e.title or "") > 130):
         return False
     if _is_org_name(e.title, src.Organisation):
         return False
@@ -2439,6 +2499,10 @@ def merge(found: list[Event], existing: list[dict], geo: Geocoder) -> tuple[list
     new_rows, updated, touched = [], [], set()
     MERGE_STATS.update(replaced=0, stale=0)
     found_orgs = {norm(e.org.Organisation) for e in found}
+    best_rank: dict[str, int] = {}      # the best method each society was read by this run
+    for e in found:
+        k = norm(e.org.Organisation)
+        best_rank[k] = max(best_rank.get(k, 0), source_rank(source_type(e.method)))
     for e in sorted(found, key=lambda x: (x.org.Organisation, x.date, -x.confidence)):
         r = match_existing(e, [x for x in live if id(x) not in touched])
         if r is None and e.method in ("ai", "ai-pdf"):
@@ -2482,8 +2546,11 @@ def merge(found: list[Event], existing: list[dict], geo: Geocoder) -> tuple[list
         new_rows.append(row)
         live.append(row)
         touched.add(id(row))
+    # An unchecked row no longer found is removed only if this run read its society by an equal or better method
+    # (a page read by the text rules doesn't overrule what a calendar feed or the AI found there before).
     stale = [r for r in live if id(r) not in touched and unreviewed(r) and norm(r.get("Organisation")) in found_orgs
-             and norm(r.get("Organisation")) not in PARTLY_UNREAD]
+             and norm(r.get("Organisation")) not in PARTLY_UNREAD
+             and source_rank(r.get("Source_type")) <= best_rank.get(norm(r.get("Organisation")), 0)]
     MERGE_STATS["stale"] = len(stale)
     stale_ids = {id(r) for r in stale}
     live = [r for r in live if id(r) not in stale_ids]
@@ -2591,6 +2658,9 @@ def run_region(sources_path: str, region_dir: str, ai_cfg: dict, only: str = "",
     fetcher = Fetcher(delay=delay, use_browser=use_browser)
     per_source: list[tuple[Source, list[Event], list[str]]] = []
     PARTLY_UNREAD.clear()
+    SHARED_HOSTS.clear()
+    hosts = Counter(host_of(u) for src in sources for u in src.event_urls()[:1])
+    SHARED_HOSTS.update(h for h, k in hosts.items() if k > 1 and h not in ("facebook.com", "eventbrite.co.uk", "ticketsource.co.uk"))
     skipped = 0
     for i, s in enumerate(sources, 1):
         if max_minutes and (time.time() - started) / 60 >= max_minutes:

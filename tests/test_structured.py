@@ -116,3 +116,49 @@ def test_partly_unread_society_keeps_its_rows(src, today, geo, monkeypatch):
 
 def ev_(src, title, date=dt.date(2026, 11, 11)):
     return E.Event(org=src, date=date, title=title, method="text", confidence=2)
+
+
+JUNK = ["Information to be added", "Click on a talk title (or the + sign) for more details of the talk", "« Older Entries",
+        "Account number: 56913297 sort code: 23 05 80", "Bridport History Society talks 2026", "Presidential Lecture by Dr",
+        "Chris Littledale (Founder", "Thames Valley branch", "Locke King Road – Amazon van parking", "Winter 2027 Programme",
+        "Black Bin Collection - see link for full collection details and dates", "T O R B A Y C I V I C S O C I E T Y",
+        "Enjoy an early morning walk in our wildlife areas in the company of experienced guides", "Follow us on Facebook",
+        "7 pm, this online…", "Save the date. More details to follow soon", "See also: Post an event • Key events • Newsletter"]
+REAL = ["Visit to the London Mithraeum", "Talk by Antonia Thomas", "The Battle of Great Torrington 1646 (Bideford & N Devon Branch)",
+        "Arsenic in the Tamar Valley by Rick Stewart", "Members' Christmas Social -details to be advised", "Town planning in Victorian Bath",
+        "Kernow to the Crystal Palace. The Remarkable Ramblings of a Cornish Fishwife: Mary Kelynack and the Great Exhibition",
+        "Diary date for a lecture by Duncan Garrow, Islands of Stone. Further details to follow", "AGM and President’s Address",
+        "Explaining the draft Programme of Study for history", "Tudor festivities at Anne of Cleves House this Christmas",
+        "Society AGM, followed by Pipe Line Under The Ocean (P.L.U.T.O.)", "Margaret Lloyd George - her political life and welfare work"]
+
+
+def test_junk_titles_from_the_rules_are_dropped(src):
+    for t in JUNK:
+        assert not E.keep_event(E.Event(org=src, date=dt.date(2027, 1, 20), title=t, method="text", confidence=2)), t
+    for t in REAL:
+        assert E.keep_event(E.Event(org=src, date=dt.date(2027, 1, 20), title=t, method="text", confidence=2)), t
+
+
+def test_junk_rules_leave_feeds_alone(src):
+    assert E.keep_event(E.Event(org=src, date=dt.date(2027, 1, 20), title="Winter 2027 Programme", method="ical", confidence=3))
+
+
+def test_branch_links_stay_in_their_section(monkeypatch):
+    monkeypatch.setattr(E, "SHARED_HOSTS", {"history.org.uk"})
+    assert E.link_scope("https://www.history.org.uk/branches/resource/1193/buckinghamshire-branch-programme") == "/branches/resource/1193/"
+    assert E.link_scope("https://www.westernfrontassociation.com/branches/united-kingdom/southend-on-sea/events/") == \
+        "/branches/united-kingdom/southend-on-sea/events/"
+    assert E.link_scope("https://www.mysociety.org.uk/whats-on/") is None
+
+
+def test_branch_page_does_not_follow_to_national_calendar(src, today, monkeypatch):
+    monkeypatch.setattr(E, "AI", None)
+    monkeypatch.setattr(E, "SHARED_HOSTS", {"history.org.uk"})
+    start = "https://www.history.org.uk/branches/resource/1193/bucks-branch-programme"
+    page = ('<html><body><h1>Branch programme</h1><a href="/events/calendar">Events calendar</a>'
+            '<a href="/branches/resource/1193/bucks-branch-programme/talks">Our talks programme</a></body></html>')
+    f = FakeFetcher({start: page})
+    src.Events_URL = start
+    E.scrape_source(src, f)
+    assert "https://www.history.org.uk/events/calendar" not in f.asked
+    assert "https://www.history.org.uk/branches/resource/1193/bucks-branch-programme/talks" in f.asked
