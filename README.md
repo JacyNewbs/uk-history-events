@@ -2,7 +2,7 @@
 
 > **🚧 Under construction.** This project is being built and tested, and isn't in use yet. The event data here is unchecked and may be wrong or out of date, so please don't rely on it or reuse it for now. Always check details on the organiser's own website.
 >
-> If you run a society or are a speaker and want an event changed or removed, email secretary@southernhistorysociety.org.uk.
+> If you run a society or are a speaker and want an event changed or removed, please [raise an issue](https://github.com/JacyNewbs/uk-history-events/issues/new/choose) here on GitHub.
 
 Gathers local history talks and events from society websites and publishes them as open data, one set per county, in CSV, JSON and calendar (.ics) form. It feeds the Southern History Society talks map.
 

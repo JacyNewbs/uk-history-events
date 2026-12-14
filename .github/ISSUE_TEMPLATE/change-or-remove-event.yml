@@ -1,0 +1,34 @@
+name: Change or remove an event
+description: For societies, speakers and venues. Tell us about an event that is wrong, or that you want taken off.
+labels: ["event change"]
+body:
+  - type: input
+    id: organisation
+    attributes:
+      label: Organisation
+      description: The society or venue that runs the event.
+    validations:
+      required: true
+  - type: input
+    id: event
+    attributes:
+      label: Event
+      description: Its title and date, as listed.
+    validations:
+      required: true
+  - type: dropdown
+    id: request
+    attributes:
+      label: What would you like?
+      options:
+        - Correct the details
+        - Remove this event
+        - Remove all of our events
+        - Use our calendar feed instead
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: What is wrong, or the correct details. Please don't include anyone's personal contact details, as issues are public.

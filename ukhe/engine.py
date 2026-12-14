@@ -69,7 +69,7 @@ except ImportError:  # pragma: no cover
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 USER_AGENT = ("UKHistoryEventsBot/0.1 (history talks listing; "
-              "+https://southernhistorysociety.org.uk; secretary@southernhistorysociety.org.uk)")
+              "+https://github.com/JacyNewbs/uk-history-events/issues)")
 REQUEST_TIMEOUT = 25          # seconds
 DELAY_PER_HOST = 1.5          # polite pause between requests to one site
 MAX_PAGES_PER_SOURCE = 6      # events page + follow-on pages
