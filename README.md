@@ -1,5 +1,9 @@
 # UK history events
 
+> **🚧 Under construction.** This project is being built and tested, and isn't in use yet. The event data here is unchecked and may be wrong or out of date, so please don't rely on it or reuse it for now. Always check details on the organiser's own website.
+>
+> If you run a society or are a speaker and want an event changed or removed, email secretary@southernhistorysociety.org.uk.
+
 Gathers local history talks and events from society websites and publishes them as open data, one set per county, in CSV, JSON and calendar (.ics) form. It feeds the Southern History Society talks map.
 
 ## How it reads a society's events, best first
@@ -37,4 +41,4 @@ python -m pytest -q                               # tests (pip install -r requir
 
 The scrape runs every Monday. To run it by hand, open the Actions tab, choose **scrape**, then **Run workflow**. For a trial, set a limit such as 20 and leave "Commit the results" unticked: the report and events file are kept as a download on the run's page.
 
-A private repository gets 2,000 free Actions minutes a month. Each weekly run uses roughly 270 to 300, so about 1,200 to 1,400 a month.
+The repository is public, so GitHub Actions minutes on the standard runners are free and unlimited. A single run must still finish within 6 hours.
