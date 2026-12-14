@@ -27,7 +27,7 @@ model = "qwen3:1.7b"          # small open model, Apache 2.0 licence. About 2 to
 num_ctx = 8192                # how much text the model holds at once, in tokens
 max_chars = 12000             # longer pages are read in pieces of this many characters
 timeout = 420                 # seconds to wait for one answer (a page normally takes 1 to 3 minutes)
-max_tokens = 2048             # longest answer allowed; stops a model that starts repeating itself
+max_tokens = 3072             # longest answer allowed; stops a model that starts repeating itself
 
 [ai.openrouter]
 model = "nvidia/nemotron-3-ultra-550b-a55b:free"
