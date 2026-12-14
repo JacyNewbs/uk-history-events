@@ -125,3 +125,11 @@ OriginalScraper, in G:\SiteScraper, keeps running the website until this repo is
 - The AI read only 29 pages in its 100 minutes during the full run (about 3.5 minutes a page, slower than the trials).
 - Contact for societies is now GitHub issues (form in .github/ISSUE_TEMPLATE), not email. The email is still in older commits.
 - To decide: where the weekly scrape runs. A self-hosted Actions runner on Jacob's PC would use his home connection (no bot checks) and his own processor for the AI.
+
+## Second full trial, 14 December 2026 (after the bot check fix)
+
+- 4 hours 15 minutes, no errors. 2,440 events against OriginalScraper's 2,432 for the same sources. 674 societies match exactly, 158 have more, 147 fewer, 71 gave nothing where OriginalScraper had events (215 events). Only 5 sources met a bot check this time (run 1, at 3.30am, met far more), so bot checks come and go with the time of day.
+- The AI read 49 pages in its 100 minutes. 1,742 pages were left to the text rules.
+- Quality is the problem now, not quantity. Of 672 new events about 14% have junk titles ("Information to be added", "« Older Entries", "Click on a talk title"), and spot checks show more: events belonging to other groups on shared sites (Western Front Association branches, Old Cornwall societies), a national calendar picked up by a branch (Historical Association Buckinghamshire, 57 events, by following links to history.org.uk/events), and notices that aren't events (Weybridge Society "Amazon van parking").
+- 427 unchecked OriginalScraper rows were removed as "no longer found". With the rules doing most of the reading this may be losing better rows than it adds.
+- Not ready to replace OriginalScraper. Next: tighten the junk title rules, stop following links off a branch page onto a parent body's site-wide calendar, only remove an old row when this run read the society by an equal or better method, then trial again.
