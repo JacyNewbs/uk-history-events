@@ -162,3 +162,14 @@ def test_branch_page_does_not_follow_to_national_calendar(src, today, monkeypatc
     E.scrape_source(src, f)
     assert "https://www.history.org.uk/events/calendar" not in f.asked
     assert "https://www.history.org.uk/branches/resource/1193/bucks-branch-programme/talks" in f.asked
+
+
+def test_login_links_are_not_followed(src, today, monkeypatch):
+    monkeypatch.setattr(E, "AI", None)
+    start = "https://hahg.org.uk/lectures-coming/"
+    page = ('<html><body><h1>Lectures</h1><a href="/wp-login.php?redirect_to=%2Flectures-coming%2F">Log in to see events</a>'
+            '<a href="/lectures-recent">Lecture programme</a></body></html>')
+    f = FakeFetcher({start: page})
+    src.Events_URL = start
+    E.scrape_source(src, f)
+    assert not any("login" in u for u in f.asked)

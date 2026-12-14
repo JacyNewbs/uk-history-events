@@ -134,3 +134,12 @@ OriginalScraper, in G:\SiteScraper, keeps running the website until this repo is
 - 427 unchecked OriginalScraper rows were removed as "no longer found". With the rules doing most of the reading this may be losing better rows than it adds.
 - Not ready to replace OriginalScraper. Next: tighten the junk title rules, stop following links off a branch page onto a parent body's site-wide calendar, only remove an old row when this run read the society by an equal or better method, then trial again.
 - Fixes after the second trial: (1) new junk-title rules for events read by the text rules (built from the trial's 672 new titles, with tests for real titles that must survive), and titles over 130 characters dropped; (2) a branch or member society on a parent body's site (a site with more than one source, or a /branches/ style address) only follows links inside its own section, and login pages are never followed; (3) an unchecked row that isn't found again is removed only if this run read the society by an equal or better method. Rows carried over from OriginalScraper now rank with AI readings, so the text rules alone can't remove them.
+
+## Third full trial, 14 December 2026 (after the junk, branch and removal fixes)
+
+- Started 15:19, 4 hours 38 minutes. 1,996 events against OriginalScraper's 2,432. 649 societies match exactly, 99 have more, 231 fewer.
+- Quality much better: 423 new events, of which about 4% still look like junk (run 2: 672 new, about 10 to 14%). Only 7 old rows removed (run 2: 427).
+- The fall in total is mostly bot checks and junk now dropped. 52 sources were blocked by bot checks this afternoon (run 2: 4, run 1 at 3.30am: many). 32 societies gave nothing because of that, holding 155 of OriginalScraper's events, which are now kept rather than removed. Spot checks of other drops show correct results: Whitchurch & Goring's 11 run 2 "events" were the village diary (bins, youth club), the Western Front Association page listed every branch's events, and Bude's 19 were the Old Cornwall federation's whole calendar.
+- Fixed after: WordPress login links (wp-login.php) were still being followed.
+- The AI read 28 pages in its 100 minutes. It adds little at this speed.
+- Bot checks vary a lot from run to run, which is the strongest argument for a self-hosted runner on Jacob's PC.

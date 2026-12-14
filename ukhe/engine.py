@@ -1739,7 +1739,7 @@ def scrape_source(src: Source, fetcher: Fetcher) -> tuple[list[Event], list[str]
                     continue
                 if scope and not urllib.parse.urlsplit(target).path.startswith(scope):
                     continue          # stay inside the branch's own section of the parent body's site
-                if re.search(r"/(?:sso|login|log-in|signin|sign-in|account|basket|cart|checkout)\b", target, re.I):
+                if re.search(r"/(?:sso|account|basket|cart|checkout)\b|log-?in|sign-?in|redirect_to=", target, re.I):
                     continue
                 if target.lower().endswith(".pdf"):
                     if PDF_WORDS.search(label) and target not in queue:
