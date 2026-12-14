@@ -15,7 +15,7 @@ boundary = "south"
 [ai]
 # Which model reads hand-written pages: "local" (a small open model via Ollama, free),
 # "openrouter" (needs the OPENROUTER_API_KEY secret), "claude" (needs ANTHROPIC_API_KEY) or "none".
-provider = "local"
+provider = "none"            # AI off for now (Dec 2026): it read under 50 pages a run on GitHub and added under 1% of events
 max_pages = 400               # stop sending pages to the model after this many in one run
 max_minutes = 240             # ... or after this many minutes; the rest are read by the ordinary rules
 cache_days = 90               # re-read a page this often even if it hasn't changed

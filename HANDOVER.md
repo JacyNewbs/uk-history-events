@@ -143,3 +143,10 @@ OriginalScraper, in G:\SiteScraper, keeps running the website until this repo is
 - Fixed after: WordPress login links (wp-login.php) were still being followed.
 - The AI read 28 pages in its 100 minutes. It adds little at this speed.
 - Bot checks vary a lot from run to run, which is the strongest argument for a self-hosted runner on Jacob's PC.
+
+## 14 December 2026, late
+
+- Cancelled the scheduled Monday run (it started late, at 17:27, and would have committed to main).
+- AI turned off (settings.toml provider = "none", and the workflow's default). Across three full runs it read 28 to 49 pages and supplied under 1% of events. In OriginalScraper on Jacob's PC its AI read 152 societies and 736 events (27%), so those societies are the ones that suffer without it.
+- New `sample` command: picks random events from the latest run and tests each against the page it came from (title, date, time, and title and date close together). Writes data/<region>/sample_check.csv with columns for checking by eye.
+- The scrape workflow can now save to a `trial` branch instead of main ("Where to save the results"), and then runs the 50-event check.

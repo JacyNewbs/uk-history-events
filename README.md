@@ -22,6 +22,7 @@ Every event records where it came from and keeps a stable ID, so a better source
 pip install -r requirements.txt
 python -m ukhe check                              # look for problems in the sources files
 python -m ukhe survey --region south              # count sources with calendar feeds or other structured data
+python -m ukhe sample --region south --n 50       # reliability check: random events tested against their pages
 python -m ukhe run --region south --limit 10      # trial run on the first 10 sources
 python -m ukhe run --region south --ai none       # full run without AI
 python -m ukhe build                              # rebuild public/
@@ -40,6 +41,6 @@ python -m pytest -q                               # tests (pip install -r requir
 
 ## Running it
 
-The scrape runs every Monday. To run it by hand, open the Actions tab, choose **scrape**, then **Run workflow**. For a trial, set a limit such as 20 and leave "Commit the results" unticked: the report and events file are kept as a download on the run's page.
+The scrape runs every Monday. To run it by hand, open the Actions tab, choose **scrape**, then **Run workflow**. For a trial, choose "trial branch" under "Where to save the results": the results go to the `trial` branch, `main` is left alone, and 50 random events are checked against their pages.
 
 The repository is public, so GitHub Actions minutes on the standard runners are free and unlimited. A single run must still finish within 6 hours.

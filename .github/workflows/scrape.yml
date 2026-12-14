@@ -20,15 +20,16 @@ on:
         description: "Only the first N organisations, for a trial (0 for all)"
         default: "0"
       ai:
-        description: "AI reader: local, none (openrouter or claude need a repository secret)"
-        default: "local"
+        description: "AI reader: none, local (openrouter or claude need a repository secret)"
+        default: "none"
       ai_minutes:
         description: "Minutes the AI may spend reading pages"
         default: "100"
-      commit:
-        description: "Commit the results back to the repository (scheduled runs always do)"
-        type: boolean
-        default: false
+      save_to:
+        description: "Where to save the results (scheduled runs save to main)"
+        type: choice
+        options: ["nowhere", "trial branch", "main"]
+        default: "nowhere"
 
 permissions:
   contents: write
@@ -39,7 +40,7 @@ concurrency:
 
 env:
   REGION: ${{ inputs.region || 'south' }}
-  AI: ${{ inputs.ai || 'local' }}
+  AI: ${{ inputs.ai || 'none' }}
   AI_MINUTES: ${{ inputs.ai_minutes || '100' }}
   LIMIT: ${{ inputs.limit || '0' }}
   ONLY: ${{ inputs.only || '' }}
@@ -111,6 +112,13 @@ jobs:
       - name: Build the public files
         run: python -m ukhe build
 
+      - name: Reliability check of 50 random events (trial runs only)
+        if: inputs.save_to == 'trial branch'
+        run: |
+          python -m ukhe sample --region "$REGION" --n 50 | tee sample.txt
+          { echo '## Reliability check'; echo '```'; cat sample.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          echo "----- sample_check.csv -----"; cat "data/$REGION/sample_check.csv"
+
       - name: Summary
         if: always()
         run: |
@@ -139,13 +147,19 @@ jobs:
           retention-days: 30
           if-no-files-found: ignore
 
-      - name: Commit the results
-        if: github.event_name == 'schedule' || inputs.commit
+      - name: Save the results
+        if: github.event_name == 'schedule' || inputs.save_to != 'nowhere'
+        env:
+          SAVE_TO: ${{ github.event_name == 'schedule' && 'main' || inputs.save_to }}
         run: |
           git config user.name "uk-history-events bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data public
           if git diff --cached --quiet; then echo "nothing changed"; exit 0; fi
           git commit -m "Scrape $REGION $(date -u +%Y-%m-%d)"
-          git pull --rebase
-          git push
+          if [ "$SAVE_TO" = "main" ]; then
+            git pull --rebase && git push
+          else
+            # a trial: replace the trial branch with this run's results, leaving main untouched
+            git push --force origin HEAD:refs/heads/trial
+          fi

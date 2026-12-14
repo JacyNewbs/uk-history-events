@@ -4,6 +4,8 @@
          scrape a region and update data/<region>/events.csv
   build  rebuild the public files in public/ from every region's events.csv
   check  check the sources files for mistakes (missing addresses, duplicates, bad values)
+  sample --region south [--n 50]
+         reliability check: a random sample of events tested against the pages they came from
   survey --region south [--limit N]
          count which sources publish structured event data (calendar feeds, schema.org)
 """
@@ -20,7 +22,7 @@ try:
 except ImportError:  # Python 3.10
     import tomli as tomllib
 
-from . import engine, outputs, survey
+from . import engine, outputs, sample, survey
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -61,6 +63,15 @@ def cmd_survey(a, cfg) -> int:
         sys.exit(f"Unknown region '{a.region}'.")
     survey.run_survey(os.path.join(ROOT, reg["sources"]), os.path.join(ROOT, "data", a.region), limit=a.limit,
                       only=a.only, delay=float(cfg.get("run", {}).get("delay_per_site", engine.DELAY_PER_HOST)))
+    return 0
+
+
+def cmd_sample(a, cfg) -> int:
+    reg = cfg.get("regions", {}).get(a.region)
+    if not reg:
+        sys.exit(f"Unknown region '{a.region}'.")
+    sample.run_sample(os.path.join(ROOT, "data", a.region), os.path.join(ROOT, reg["sources"]), n=a.n, seed=a.seed,
+                      use_browser=not a.no_browser)
     return 0
 
 
@@ -112,6 +123,11 @@ def main(argv=None) -> int:
     r.add_argument("--no-browser", action="store_true")
     sub.add_parser("build", help="rebuild the public files")
     sub.add_parser("check", help="check the sources files")
+    sp = sub.add_parser("sample", help="check a random sample of events against their pages")
+    sp.add_argument("--region", required=True)
+    sp.add_argument("--n", type=int, default=50)
+    sp.add_argument("--seed", type=int, default=0)
+    sp.add_argument("--no-browser", action="store_true")
     sv = sub.add_parser("survey", help="count sources with structured event data")
     sv.add_argument("--region", required=True)
     sv.add_argument("--limit", type=int, default=0)
@@ -119,4 +135,4 @@ def main(argv=None) -> int:
     a = ap.parse_args(argv)
     logging.basicConfig(level=logging.WARNING if a.quiet else logging.INFO, format="%(message)s")
     cfg = settings(a.settings)
-    return {"run": cmd_run, "build": cmd_build, "check": cmd_check, "survey": cmd_survey}[a.cmd](a, cfg)
+    return {"run": cmd_run, "build": cmd_build, "check": cmd_check, "survey": cmd_survey, "sample": cmd_sample}[a.cmd](a, cfg)
