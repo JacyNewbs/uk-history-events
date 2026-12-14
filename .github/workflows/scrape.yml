@@ -1,8 +1,9 @@
 # Scrapes every region, rebuilds the public files and commits the results back to the repository.
 #
 # Free minutes: a private repository gets 2,000 Actions minutes a month. A full south run is roughly
-# 1.5 to 2 hours of fetching plus the AI budget below, so one run a week (about 4 to 5 runs a month)
-# stays well inside the allowance. Change the schedule or AI_MINUTES with that sum in mind.
+# 3 hours of fetching (about 12 seconds a source in the first trial) plus the AI budget below, so one run
+# a week (about 4 to 5 runs a month, roughly 1,200 to 1,400 minutes) stays inside the allowance, and one run
+# stays under GitHub's 6 hour limit. Change the schedule or AI_MINUTES with that sum in mind.
 # Public repositories get unlimited minutes on the standard runners.
 name: scrape
 
@@ -25,7 +26,7 @@ on:
         default: "local"
       ai_minutes:
         description: "Minutes the AI may spend reading pages"
-        default: "150"
+        default: "90"
       commit:
         description: "Commit the results back to the repository (scheduled runs always do)"
         type: boolean
@@ -41,7 +42,7 @@ concurrency:
 env:
   REGION: ${{ inputs.region || 'south' }}
   AI: ${{ inputs.ai || 'local' }}
-  AI_MINUTES: ${{ inputs.ai_minutes || '150' }}
+  AI_MINUTES: ${{ inputs.ai_minutes || '90' }}
   LIMIT: ${{ inputs.limit || '0' }}
   ONLY: ${{ inputs.only || '' }}
   OLLAMA_MODELS: /home/runner/.ollama/models
@@ -119,6 +120,10 @@ jobs:
             [ -f "data/$REGION/last_run.json" ] && { echo '```json'; cat "data/$REGION/last_run.json"; echo '```'; }
             [ -f "data/$REGION/report.md" ] && head -n 12 "data/$REGION/report.md"
           } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Print the report into the log (readable even where downloads aren't)
+        if: always()
+        run: cat "data/$REGION/report.md" 2>/dev/null || true
 
       - name: Keep the report and Ollama log as downloads
         if: always()

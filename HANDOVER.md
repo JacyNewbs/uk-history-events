@@ -93,3 +93,14 @@ OriginalScraper, in G:\SiteScraper, keeps running the website until this repo is
 - Treat downloaded files as untrusted, and don't run code from downloaded repositories.
 - Keys and passwords never go in chat or in files. They go in GitHub secrets or a key file on his PC.
 - In writing for him, avoid semicolons and dashes, and prefer commas.
+
+## Progress, 14 December 2026 (step 1)
+
+- Done: provenance fields and stable IDs (`Event_ID`, `Source_type` and friends, see docs/data-dictionary.md). The 2,704 carried-over events were given IDs.
+- Done: 21 tests plus 2 known gaps marked as expected failures (the text rules don't carry a programme's general time or venue postcode to its table rows). Fixed a bug found by the tests: `\;` in calendar feeds wasn't unescaped.
+- Done: workflows `tests` (every code change) and `scrape` (Mondays 02:17 UTC, or by hand). Ollama installs and the model is cached between runs.
+- Done: sources/south.csv is now Jacob's live list. `scripts/sync-sources.ps1` copies it in again.
+- Done: pushed to JacyNewbs/uk-history-events (private, branch main).
+- Trial 1 (first 25 sources, local AI for 30 minutes): ran without errors in 42 minutes. Found 52 forthcoming events against OriginalScraper's 66 for the same sources. Matched or beat it for most Berkshire societies, found nothing for the four Bedfordshire groups (Caddington, Dunstable, Leighton Buzzard, Luton).
+- **Problem:** the local model on GitHub's 2 core private runner read only 5 pages in 35 minutes (about 7 minutes a page). At that speed a weekly run reads 10 to 15 pages. Fetching alone takes about 12 seconds a source, so about 3 hours for the full list.
+- Still to do in step 1: decide how to make AI reading fast enough, find out why the Bedfordshire sources gave nothing, then a full trial against OriginalScraper.

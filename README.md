@@ -37,4 +37,4 @@ python -m pytest -q                               # tests (pip install -r requir
 
 The scrape runs every Monday. To run it by hand, open the Actions tab, choose **scrape**, then **Run workflow**. For a trial, set a limit such as 20 and leave "Commit the results" unticked: the report and events file are kept as a download on the run's page.
 
-A private repository gets 2,000 free Actions minutes a month. Each weekly run uses roughly 250 to 300, so about 1,000 to 1,500 a month.
+A private repository gets 2,000 free Actions minutes a month. Each weekly run uses roughly 270 to 300, so about 1,200 to 1,400 a month.
