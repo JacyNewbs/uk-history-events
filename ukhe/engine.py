@@ -690,6 +690,7 @@ class Fetcher:
         self.robots: dict[str, Optional[urllib.robotparser.RobotFileParser]] = {}
         self.delay = delay
         self.use_browser = use_browser
+        self.bot_checked: set[str] = set()     # pages that answered with a bot check instead of the page
 
     def allowed(self, url: str) -> bool:
         host = urllib.parse.urlsplit(url).netloc
@@ -721,6 +722,10 @@ class Fetcher:
                 self.last[host] = time.time()
                 if r.status_code >= 400:
                     log.info("  HTTP %s for %s", r.status_code, url)
+                    return None
+                if not binary and is_bot_check(r.text, r.status_code):
+                    log.info("  bot check (HTTP %s) for %s", r.status_code, url)
+                    self.bot_checked.add(url)
                     return None
                 if binary:
                     return r.content
@@ -789,6 +794,16 @@ class Fetcher:
                 cls._pw.stop()
         except Exception:
             pass
+
+
+# A bot check served instead of the page: SiteGround's "sgcaptcha" redirect, Cloudflare's challenge and the like.
+# Sites tend to show these to data-centre addresses (such as GitHub's), rarely to home connections.
+BOT_CHECK = re.compile(r"sgcaptcha|/\.well-known/[a-z]*captcha|cf-chl|challenge-platform|just a moment\.\.\.|"
+                       r"checking your browser|ray id|access denied|attention required", re.I)
+
+
+def is_bot_check(html: str, status: int = 200) -> bool:
+    return bool(html) and len(html) < 6000 and (status == 202 or bool(BOT_CHECK.search(html)))
 
 
 def needs_browser(html: str) -> bool:
@@ -1639,6 +1654,10 @@ def scrape_source(src: Source, fetcher: Fetcher) -> tuple[list[Event], list[str]
             continue
         read = src.Read.lower()
         html = None if read == "browser" else fetcher.get(url)
+        if url in getattr(fetcher, "bot_checked", ()):
+            # Don't try to get past it: report it, and keep this society's existing events.
+            notes.append(f"{url}: blocked by the site's bot protection – check by hand")
+            continue
         # If the site refused the normal request (an error such as 403, or no answer), try the hidden browser,
         # which some sites accept when they block simple requests.
         refused = read != "browser" and not html and fetcher.use_browser
@@ -1656,7 +1675,7 @@ def scrape_source(src: Source, fetcher: Fetcher) -> tuple[list[Event], list[str]
         if not html:
             notes.append(f"could not read {url}")
             continue
-        if len(html) < 4000 and re.search(r"cloudflare|ray id|just a moment|checking your browser|access denied|enable javascript", html, re.I):
+        if is_bot_check(html) or (len(html) < 4000 and re.search(r"cloudflare|enable javascript", html, re.I)):
             notes.append(f"{url}: blocked by the site's bot protection – check by hand")
             continue
         soup = BeautifulSoup(html, "lxml")
@@ -2399,6 +2418,7 @@ def unreviewed(r: dict) -> bool:
 
 
 MERGE_STATS = {"replaced": 0, "stale": 0}
+PARTLY_UNREAD: set[str] = set()   # societies with a page that couldn't be read this run (blocked, failed): rows kept
 
 
 def merge(found: list[Event], existing: list[dict], geo: Geocoder) -> tuple[list[dict], list[dict], list[dict], list[dict]]:
@@ -2462,7 +2482,8 @@ def merge(found: list[Event], existing: list[dict], geo: Geocoder) -> tuple[list
         new_rows.append(row)
         live.append(row)
         touched.add(id(row))
-    stale = [r for r in live if id(r) not in touched and unreviewed(r) and norm(r.get("Organisation")) in found_orgs]
+    stale = [r for r in live if id(r) not in touched and unreviewed(r) and norm(r.get("Organisation")) in found_orgs
+             and norm(r.get("Organisation")) not in PARTLY_UNREAD]
     MERGE_STATS["stale"] = len(stale)
     stale_ids = {id(r) for r in stale}
     live = [r for r in live if id(r) not in stale_ids]
@@ -2569,6 +2590,7 @@ def run_region(sources_path: str, region_dir: str, ai_cfg: dict, only: str = "",
         log.info("AI reading is on (%s: %s)", AI.backend.name, AI.model)
     fetcher = Fetcher(delay=delay, use_browser=use_browser)
     per_source: list[tuple[Source, list[Event], list[str]]] = []
+    PARTLY_UNREAD.clear()
     skipped = 0
     for i, s in enumerate(sources, 1):
         if max_minutes and (time.time() - started) / 60 >= max_minutes:
@@ -2583,6 +2605,8 @@ def run_region(sources_path: str, region_dir: str, ai_cfg: dict, only: str = "",
             log.warning("  error on %s: %s", s.Organisation, e)
             evs, notes = [], [f"error: {e}"]
         log.info("  %d events", len(evs))
+        if any("bot protection" in n or n.startswith(("could not read", "error")) for n in notes):
+            PARTLY_UNREAD.add(norm(s.Organisation))
         per_source.append((s, evs, notes))
     Fetcher.close()
     if AI is not None:
@@ -2613,7 +2637,8 @@ def run_region(sources_path: str, region_dir: str, ai_cfg: dict, only: str = "",
                "updated": len(updated), "archived": len(archived), "rows": len(rows),
                "minutes": round((time.time() - started) / 60, 1), "ai": ai_summary or "AI reading off",
                "not_reached": skipped,
-               "unreadable": sum(1 for _, evs, notes in per_source if not evs and any(n.startswith("could not read") for n in notes))}
+               "unreadable": sum(1 for _, evs, notes in per_source if not evs and any(n.startswith("could not read") for n in notes)),
+               "blocked_by_bot_check": sum(1 for _, evs, notes in per_source if any("bot protection" in n for n in notes))}
     if not dry_run:
         write_csv(path("events.csv"), rows, CSV_COLUMNS)
         if archived:

@@ -116,3 +116,12 @@ OriginalScraper, in G:\SiteScraper, keeps running the website until this repo is
 - Trial 3 (same 25 sources, after the fixes): 68 events against OriginalScraper's 66 (trial 1: 52, trial 2: 57). 22 pages read by the AI in 30 minutes, no hangs, run took 35 minutes. Dunstable, Leighton Buzzard and Luton now come through (by the rules, after the AI returned nothing). Still behind OriginalScraper for Marcham Society (3 against 10) and Mid Thames (3 against 6). Five AI answers were cut short, so max_tokens went up to 3072.
 - The small model often answers "the page lists events" and then gives none. The rules fallback covers it, but it means the AI is adding less than hoped. Worth watching in the full trial.
 - Next: full trial of all sources without committing, then compare with OriginalScraper in detail (titles as well as counts).
+
+## Full trial, 14 December 2026
+
+- All 980 sources in 4 hours 9 minutes, without errors. Found 1,869 forthcoming events against OriginalScraper's 2,432 for the same sources. 205 societies gave nothing where OriginalScraper had events (801 events between them).
+- Cause: many society sites are hosted by SiteGround, which answers some visitors from data-centre addresses (GitHub's) with a bot check (HTTP 202, a redirect to `/.well-known/sgcaptcha/`) instead of the page. It comes and goes. The scraper was treating the check as a page with no events. OriginalScraper runs from a home connection, so it rarely meets it.
+- Fixed: bot checks are now recognised and reported as "Blocked by bot protection, check by hand", the page isn't opened in the browser, and the society's existing events are kept (also when only one of its pages was blocked). We don't try to get past bot checks.
+- The AI read only 29 pages in its 100 minutes during the full run (about 3.5 minutes a page, slower than the trials).
+- Contact for societies is now GitHub issues (form in .github/ISSUE_TEMPLATE), not email. The email is still in older commits.
+- To decide: where the weekly scrape runs. A self-hosted Actions runner on Jacob's PC would use his home connection (no bot checks) and his own processor for the AI.

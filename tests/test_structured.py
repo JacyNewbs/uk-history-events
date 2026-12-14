@@ -85,3 +85,34 @@ def test_empty_ai_answer_falls_back_to_rules(src, today, monkeypatch):
     notes = []
     assert E.read_with_ai(text, None, src, "https://example.org/programme/", notes) is None
     assert any("rules' reading was used" in n for n in notes)
+
+
+SGCAPTCHA = ('<html><head><link rel="icon" href="data:;"><meta http-equiv="refresh" '
+             'content="0;/.well-known/sgcaptcha/?r=%2Fevents%2F&y=ipr:1.2.3.4:1797240303.624"></meta></head></html>')
+
+
+def test_bot_check_is_recognised():
+    assert E.is_bot_check(SGCAPTCHA, 202) and E.is_bot_check(SGCAPTCHA, 200)
+    assert E.is_bot_check("<html><body>tiny</body></html>", 202)
+    assert not E.is_bot_check(fixture_text("jsonld.html"), 200)
+
+
+def test_bot_checked_page_is_reported_not_read(src, today, monkeypatch):
+    monkeypatch.setattr(E, "AI", None)
+    f = FakeFetcher({})
+    f.bot_checked = {"https://example.org/events/"}
+    src.Events_URL = "https://example.org/events/"
+    evs, notes = E.scrape_source(src, f)
+    assert evs == [] and any("bot protection" in n for n in notes)
+    assert src.how.startswith("Blocked by bot protection")
+
+
+def test_partly_unread_society_keeps_its_rows(src, today, geo, monkeypatch):
+    rows, _, _, _ = E.merge([ev_(src, "Talk A"), ev_(src, "Talk B", date=dt.date(2026, 11, 20))], [], geo)
+    monkeypatch.setattr(E, "PARTLY_UNREAD", {E.norm(src.Organisation)})
+    rows, _, _, _ = E.merge([ev_(src, "Talk A")], rows, geo)          # Talk B's page was blocked this time
+    assert len(rows) == 2 and E.MERGE_STATS["stale"] == 0
+
+
+def ev_(src, title, date=dt.date(2026, 11, 11)):
+    return E.Event(org=src, date=date, title=title, method="text", confidence=2)
