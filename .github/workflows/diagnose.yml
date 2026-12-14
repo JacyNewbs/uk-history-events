@@ -37,7 +37,12 @@ jobs:
                   title = (s.title.get_text(strip=True) if s.title else "")[:100]
                   text = re.sub(r"\s+", " ", s.get_text(" "))[:300]
                   print(f"== {u}\n   status {r.status_code}, {len(r.text)} chars, server={r.headers.get('server')}, title={title!r}")
-                  print(f"   jsonld events: {len(E.extract_jsonld(s, E.Source(Organisation='x'), u))}, ical links: {E.find_ical_links(s, u)}")
+                  evs = E.extract_jsonld(s, E.Source(Organisation='x'), u)
+                  print(f"   jsonld events: {len(evs)}, ical links: {E.find_ical_links(s, u)}")
+                  for e in evs[:6]:
+                      print(f"      {e.date} {e.end_date} in_window={E.within_window(e.date, e.end_date)} {e.title[:60]!r}")
+                  for blk in s.find_all("script", type="application/ld+json")[:2]:
+                      print("      raw:", re.sub(r"\s+", " ", blk.get_text())[:400])
                   print(f"   text: {text}")
               except Exception as e:
                   print(f"== {u}\n   failed: {e}")
