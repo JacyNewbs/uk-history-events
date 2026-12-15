@@ -36,6 +36,7 @@ python -m pytest -q                               # tests (pip install -r requir
 | `sources/south.csv` | Sources for the south. Copied from `G:\SiteScraper\sources.csv` with `scripts/sync-sources.ps1`. |
 | `data/south/` | Working events file, caches, last report. |
 | `public/` | The published files. |
+| `tools/sources-and-events-editor.html` | Offline editor for the sources and events files: open it in Chrome or Edge, open a CSV, edit, save. |
 | `settings.toml` | Settings. Keys never go here, they go in GitHub secrets. |
 | `.github/workflows/` | `tests` on every code change, `scrape` weekly on Mondays (or by hand), `survey` by hand from the Actions tab. |
 
