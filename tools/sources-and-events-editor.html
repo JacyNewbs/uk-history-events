@@ -87,6 +87,7 @@
   <button id="btn-open" class="primary">Open a file…</button>
   <button id="btn-undo" disabled title="Undo (Ctrl+Z)">Undo</button>
   <button id="btn-save" disabled title="Save (Ctrl+S)">Save</button>
+  <button id="btn-list" hidden title="Save sources-list.json, the list of organisations the website's sources page shows">Save list for website…</button>
 </header>
 
 <main id="app" hidden>
@@ -218,7 +219,7 @@ function load(text, name, handle, lastModified) {
   S = { kind, name, handle, lastModified, cols, rows, bom, eol, nextId: rows.length, original: null, deleted: [] };
   S.original = new Map(rows.map(r => [r.__id, JSON.stringify(rowData(r))]));
   undo = []; sel = -1; shown = 200;
-  $("welcome").hidden = true; $("app").hidden = false; $("btn-add").hidden = kind !== "sources";
+  $("welcome").hidden = true; $("app").hidden = false; $("btn-add").hidden = kind !== "sources"; $("btn-list").hidden = kind !== "sources";
   $("btn-add").textContent = kind === "sources" ? "+ Add a society" : "+ Add a row";
   if (kind === "other") { $("btn-add").hidden = false; }
   buildFilters(); refresh(); renderForm(); updateHeader();
@@ -490,10 +491,36 @@ function download(text, name) {
   document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 2000);
 }
 
+// ---------- the list of organisations for the website's talks-map sources page ----------
+// Same as the scraper writes beside events.csv: enabled sources, name, web address, county, museum or society.
+function sourcesList() {
+  const seen = new Set(), items = [];
+  S.rows.forEach(r => {
+    const n = (r.Organisation || "").trim();
+    if (!n || /^(no|n|0|false)$/i.test((r.Enabled || "").trim()) || seen.has(n.toLowerCase())) return;
+    seen.add(n.toLowerCase());
+    items.push({ n, u: (r.Organisation_URL || "").trim() || (r.Events_URL || "").split("|")[0].trim(), c: (r.County || "").trim(),
+                 k: (r.Kind || "").trim().toLowerCase() === "museum" ? "m" : "s" });
+  });
+  items.sort((a, b) => a.n.toLowerCase().localeCompare(b.n.toLowerCase()));
+  return JSON.stringify({ updated: today, sources: items });
+}
+async function saveList() {
+  const text = sourcesList(), n = JSON.parse(text).sources.length;
+  if (window.showSaveFilePicker) {
+    try {
+      const h = await showSaveFilePicker({ suggestedName: "sources-list.json", types: [{ description: "JSON", accept: { "application/json": [".json"] } }] });
+      const w = await h.createWritable(); await w.write(text); await w.close();
+      toast(`Saved sources-list.json: ${n} organisations. Put it in the website folder beside events.csv.`);
+    } catch (e) { if (e.name !== "AbortError") toast("Couldn't save: " + e.message); }
+  } else { download(text, "sources-list.json"); toast(`Downloaded sources-list.json: ${n} organisations`); }
+}
+
 // ---------- wiring ----------
 $("btn-open").onclick = openFile; $("btn-open2").onclick = openFile;
 $("btn-save").onclick = save; $("btn-undo").onclick = doUndo;
 $("btn-add").onclick = () => addRow();
+$("btn-list").onclick = saveList;
 document.addEventListener("keydown", e => {
   if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "s") { e.preventDefault(); save(); }
   else if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "z" && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) { e.preventDefault(); doUndo(); }
