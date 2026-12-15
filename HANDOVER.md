@@ -150,3 +150,11 @@ OriginalScraper, in G:\SiteScraper, keeps running the website until this repo is
 - AI turned off (settings.toml provider = "none", and the workflow's default). Across three full runs it read 28 to 49 pages and supplied under 1% of events. In OriginalScraper on Jacob's PC its AI read 152 societies and 736 events (27%), so those societies are the ones that suffer without it.
 - New `sample` command: picks random events from the latest run and tests each against the page it came from (title, date, time, and title and date close together). Writes data/<region>/sample_check.csv with columns for checking by eye.
 - The scrape workflow can now save to a `trial` branch instead of main ("Where to save the results"), and then runs the 50-event check.
+
+## Fourth full trial and reliability check, 15 December 2026 (AI off)
+
+- Started 23:51, 2 hours 2 minutes. 2,172 events found, 497 new, 8 old rows removed, only 4 sources blocked by bot checks (night run). Results on the `trial` branch.
+- Check of 50 random events against their pages: 41 confirmed automatically (title and date close together on the page). All 34 start times checked were on the page. 4 of 4 calendar-feed events confirmed.
+- The other 9 by eye: 4 look fine (Soane and Southampton tours with several dates on one page, Langton Matravers "Meeting, topic to be announced"), 1 uncertain (Uckfield, Battle of Lewes talk, date not on the page checked), 4 wrong: Sibfords "He is the Patron" (from a 2024 quiz booklet PDF), Devon & Exeter Institution "Heritage Open Days 2024" given a 2027 date, Moretonhampstead "Christmas Event TBC" dated 15 September 2027 (from a PDF), London Topographical Society "Account (see insert) payment method as" (from a newsletter PDF).
+- So roughly 9 in 10 right, about 1 in 12 clearly wrong. Three of the four wrong ones came from PDFs, and two were carried over from OriginalScraper (the new junk rules only judge new readings, not old rows).
+- Next ideas: apply the junk rules to carried-over rows too, be stricter with PDFs (skip documents that aren't programmes: quiz booklets, newsletters), and reject titles naming an earlier year than the event's date.
