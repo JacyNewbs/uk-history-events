@@ -228,3 +228,12 @@ def test_carried_over_judging_is_not_too_blunt():
             ("12:00 pm (6) Book Now", "2027-09-05"), ("Christmas Miscellany & Mulled Wine Reception", "2027-06-30"), ("2PM TBC", "2027-04-07")]
     for t, d in drop:
         assert E.title_problem(t, dt.date.fromisoformat(d), strict=False), t
+
+
+def test_society_name_prefix_is_removed(src):
+    for before, after in [("Purbeck Society Talk: “Local Marine Archaeology", "Local Marine Archaeology"),
+                          ("Purbeck Society Outing: “Children’s memories of Studland", "Children’s memories of Studland"),
+                          ("Wessex Group Visit – Corfe Castle", "Corfe Castle"),
+                          ("Society AGM, followed by Pipe Line Under The Ocean (P.L.U.T.O.)", "Society AGM, followed by Pipe Line Under The Ocean (P.L.U.T.O.)"),
+                          ("The Fire Society Talk Series", "The Fire Society Talk Series")]:
+        assert E.polish(E.Event(org=src, date=dt.date(2027, 1, 8), title=before)).title == after

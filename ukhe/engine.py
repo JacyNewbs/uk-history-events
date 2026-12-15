@@ -1806,6 +1806,11 @@ def polish(e: Event) -> Event:
     e.title = clean(e.title)
     e.title = re.sub(r"\s*\((?:please note|note)[^)]*\)", "", e.title, flags=re.I).strip()
     e.title = e.title.strip("“”\"'‘’ ")
+    # 'Purbeck Society Talk: “Local Marine Archaeology' – the society's name and the kind of event go; the type is kept
+    m = re.match(r"^(?:the\s+)?[\w&'’.\- ]{0,50}?\b(?:society|group|association|club|trust|museum)\s+"
+                 r"(talk|lecture|outing|visit|walk|meeting|event|excursion)s?\s*[:–-]\s*(?=\S)", e.title, re.I)
+    if m:
+        e.title = e.title[m.end():].strip("“”\"'‘’ ")
     e.title = re.sub(r"^\d{1,2}[.:]\d{2}\s*(?:[ap]m)?(?:\s*for\s*\d{1,2}[.:]\d{2}\s*(?:[ap]m)?)?\s*(?:20\d\d\s+)?[,–-]\s*|"
                      r"^\d{1,2}[.:]\d{2}\s*[ap]m\s+(?:20\d\d\s+)?(?=[A-Z])", "", e.title, flags=re.I).strip()
     # 'Title to be confirmed', 'Subject and speaker, arranged by…' – the meeting is real, the topic isn't out yet
