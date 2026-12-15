@@ -107,6 +107,10 @@ SOURCE_COLUMNS = ["Organisation", "Organisation_URL", "Events_URL", "County",
 FOLLOW_WORDS = re.compile(r"programme|program\b|talks?\b|lectures?\b|events?\b|what'?s[\s-]*on|"
                           r"diary|meetings?\b|calendar|forthcoming|coming up|whats-on", re.I)
 PDF_WORDS = re.compile(r"programme|program|talks|events|diary|calendar|season|\d{4}", re.I)
+# PDFs that aren't programmes, even when their link mentions a year or events
+PDF_SKIP = re.compile(r"quiz|newsletter|bulletin|magazine|journal|minutes|agenda|accounts|annual.?report|report|"
+                      r"membership|application|booking.?form|\bform\b|constitution|policy|privacy|gift.?aid|"
+                      r"risk|trail|walk.?leaflet|\bmap\b|menu|price.?list", re.I)
 
 MONTHS = {m: i + 1 for i, m in enumerate(
     ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"])}
@@ -1742,7 +1746,9 @@ def scrape_source(src: Source, fetcher: Fetcher) -> tuple[list[Event], list[str]
                 if re.search(r"/(?:sso|account|basket|cart|checkout)\b|log-?in|sign-?in|redirect_to=", target, re.I):
                     continue
                 if target.lower().endswith(".pdf"):
-                    if PDF_WORDS.search(label) and target not in queue:
+                    fname = urllib.parse.unquote(target.rsplit("/", 1)[-1])
+                    if PDF_WORDS.search(label) and target not in queue and not PDF_SKIP.search(label + " " + fname) \
+                            and not old_year_in(label) and not old_year_in(fname):
                         queue.append(target)
                 elif FOLLOW_WORDS.search(label) and target not in queue \
                         and not re.search(r"past|archive|previous|\d{4}/\d{2}/\d{2}|[?&](?:jsf|tax|filter|action~)|/action~", target, re.I) \
@@ -1863,10 +1869,10 @@ RE_JUNK_TITLE = re.compile(
     r"older entries|newer entries|^click |\bclick on\b|^browse |view (?:past )?(?:details|events)|^past events?(?: archive)?$|"
     r"^(?:coming|indoor|future|recent|external) (?:events|meetings)|news (?:and|&) events|^events\s*[—–-]|^home\s*›|"
     r"follow us on|website (?:created|designed)|^\(c\)|©|\bmfp image\b|^\d+ events? found|^no items$|leave feedback|"
-    r"to have an event included|^clubs (?:&|and) societies$|^meet us|^welcome to |^serving the |^where is it\??$|^recent even$|^see (?:also\b|\w+[’']s talk)|\bprogramme\s*[-–]|\bprepare calendar$|"
+    r"to have an event included|^clubs (?:&|and) societies$|^meet us|^welcome to |^serving the |^where is it\??$|^recent even$|^download\b|booking form|^(?:annual )?membership\b|^join us$|^(?:he|she|they|we|you) (?:is|are|was|were|will|has|have)\b|^this is\b|^see (?:also\b|\w+[’']s talk)|\bprogramme\s*[-–]|\bprepare calendar$|"
     # placeholders
     r"^information to be added|^to be (?:advised|announced|confirmed)$|^further (?:details|information)\b|save the date|"
-    r"date for your diary|^(?:meeting|talk)\W+topic to be|^the talk: \d|"
+    r"date for your diary|^the talk: \d|"
     # admin, contact details and things that aren't events
     r"account number|sort code|\b0\d{3,4} ?\d{6}\b|bin collection|youth club|parish meeting|planning application|in planning\b|^•? ?\d+/\d+/[A-Z]+|"
     r"price of tickets|^status:|^cancelled|no further bookings|now sold out|^added by public demand|staff training|"
@@ -1881,13 +1887,40 @@ RE_JUNK_TITLE = re.compile(
     r"they will|the walk starts|guided tours will|maybe you|further information|open to all|for anyone|a look at how|"
     r"as well as|the property was|her talk will|the talk looks|everyone welcome)\b.{25,}|"
     # fragments: trailing ellipsis or a word that can't end a title, unbalanced brackets, leading time
-    r"…$|\.\.\.$|\b(?:and|of|the|their|by|see|with|for|to|from|on|in|at|dr|prof)\.?$|^[^(]*\)$|^[^)]*\([^)]*$|^@|"
-    r"^\d{1,2}(?:[.:]\d{2})? ?[ap]m\b|"
-    # another organisation's name, not an event
-    r"^(?:[\w&'’.-]+ ){0,5}(?:society|group|trust|association|club|branch|museum|centre|center|archive|ocs|"
-    r"ambulance|singers|scout group|network)$",
+    r"^.{60,}(?:…|\.\.\.)$|\b(?:and|of|the|their|by|see|with|for|to|from|as)\.?$|\bby (?:dr|prof|mr|mrs|ms)\.?$|^[^(]*\)$|^[^)]*\([^)]*$|^@|"
+    r"^\d{1,2}(?:[.:]\d{2})? ?[ap]\.?m\b(?!,\s*(?-i:[A-Z]))|"
+    r"^\b$",          # (placeholder: keeps the pattern above well formed)
     re.I)
+# another organisation's name rather than an event (only for new readings: an old row titled with a speaker's
+# organisation, such as "Cornwall Wildlife Trust", is usually a real talk with a poor title)
+RE_ORG_TITLE = re.compile(
+    r"^(?!.*\b(?:of|at|to|around|tour|visit|behind|meets?|talk|by)\b)(?!.+\sthe\s)(?:[\w&'’.-]+ ){0,5}"
+    r"(?:society|group|trust|association|club|branch|museum|centre|center|archive|ocs|ambulance|singers|"
+    r"scout group|network)$", re.I)
 RULE_METHODS = ("text", "pdf", "time-tag")
+RE_CHRISTMAS = re.compile(r"\b(?:christmas|xmas|carols?|festive|yule)\b", re.I)
+RE_RECURRING = re.compile(r"open days?|festival|\bfair\b|programme|program\b|calendar|diary|season|christmas|"
+                          r"\bshow\b|week(?:end)?\b|trips?\b|talks\b", re.I)
+
+
+def title_problem(title: str, date: dt.date, strict: bool = True) -> str:
+    """Why a title read by the rules can't be a real event on this date, or "" if it looks fine.
+    strict is for new readings; old rows carried over are judged a little more gently."""
+    t = title or ""
+    if RE_JUNK_TITLE.search(t) or RE_BAD_TITLE.match(t) or (strict and RE_ORG_TITLE.search(t)):
+        return "title looks like page text, not an event"
+    if len(t) > (130 if strict else 220):
+        return "title too long to be an event title"
+    # a recent past year on its own, as in "Heritage Open Days 2024" dated 2027 or "Programme 2026" in 2027.
+    # Not a year in a range ("1939 to 2013"), a length ("2000 years") or "rescheduled from October 2026".
+    years = [int(m.group(1)) for m in re.finditer(r"(?<![\d/–-])(?<!to )(?<!from )(?<!since )(20\d\d)(?![\d/–-])(?! years?)", t)
+             if not re.search(r"(?:from|rescheduled|postponed)\s+(?:\w+\s+)?$", t[:m.start()], re.I)]
+    years = [y for y in years if date and date.year - 5 <= y < date.year]
+    if years and RE_RECURRING.search(t) and not re.search(rf"\b{date.year}\b", t):
+        return f"title names an earlier year ({max(years)}) than the event's date"
+    if date and RE_CHRISTMAS.search(t) and date.month not in (11, 12, 1):
+        return "Christmas event on a date outside the Christmas season"
+    return ""
 
 
 def keep_event(e: Event) -> bool:
@@ -1902,7 +1935,7 @@ def keep_event(e: Event) -> bool:
         return False
     if RE_BAD_TITLE.match(e.title or ""):
         return False
-    if e.method in RULE_METHODS and (RE_JUNK_TITLE.search(e.title or "") or len(e.title or "") > 130):
+    if e.method in RULE_METHODS and title_problem(e.title, e.date):
         return False
     if _is_org_name(e.title, src.Organisation):
         return False
@@ -2236,6 +2269,35 @@ def make_event_id(region: str, org: str, date: str, title: str, uid: str = "") -
     return "ev-" + hashlib.sha1(key.encode("utf-8")).hexdigest()[:12]
 
 
+def reject_bad_carried_over(rows: list[dict]) -> int:
+    """Rows carried over from OriginalScraper were never judged by the newer title checks. Judge the unchecked,
+    forthcoming ones now. A failed row is kept in events.csv but marked Rejected, so it leaves the public files
+    and the map; clearing the note brings it back."""
+    n = 0
+    for r in rows:
+        if r.get("Source_type") != "carried-over" or not unreviewed(r):
+            continue
+        try:
+            d = dt.date.fromisoformat(r.get("Event_date", ""))
+        except ValueError:
+            continue
+        if (r.get("End_date") or r.get("Event_date", "")) < TODAY.isoformat():
+            continue
+        title = r.get("Event_title", "")
+        # tidy what OriginalScraper cut short: "History of Tea (30 minute" -> "History of Tea"
+        tidy = re.sub(r"\s*\([^)]*$", "", title).rstrip(" ….").strip() or title
+        if tidy != title and not title_problem(tidy, d, strict=False):
+            r["Event_title"] = tidy
+            continue
+        why = title_problem(title, d, strict=False)
+        if why:
+            r["Still_to_confirm"] = f"Rejected (automatic, {TODAY.isoformat()}): {why}"
+            r["Shown_on_map"] = "No"
+            n += 1
+    MERGE_STATS["set_aside"] = n
+    return n
+
+
 def ensure_provenance(rows: list[dict], region: str = "") -> int:
     """Give rows from older files (OriginalScraper) an Event_ID and the source fields. Returns how many changed."""
     n, seen = 0, set()
@@ -2477,7 +2539,7 @@ def unreviewed(r: dict) -> bool:
     return bool(re.match(r"New\s*[–-]\s*check", r.get("Still_to_confirm", "") or ""))
 
 
-MERGE_STATS = {"replaced": 0, "stale": 0}
+MERGE_STATS = {"replaced": 0, "stale": 0, "set_aside": 0}
 PARTLY_UNREAD: set[str] = set()   # societies with a page that couldn't be read this run (blocked, failed): rows kept
 
 
@@ -2579,7 +2641,8 @@ def write_report(path: str, per_source: list[tuple[Source, list[Event], list[str
     L.append(f"{'DRY RUN – nothing written. ' if dry_run else ''}Sources tried: {len(per_source)}. "
              f"New events: {len(new_rows)}. Existing rows filled in or improved: {len(updated)} "
              f"(of which unchecked rows re-read: {MERGE_STATS['replaced']}). "
-             f"Unchecked rows no longer found and removed: {MERGE_STATS['stale']}. Past events archived: {len(archived)}.")
+             f"Unchecked rows no longer found and removed: {MERGE_STATS['stale']}. "
+             f"Carried-over rows set aside as not events: {MERGE_STATS.get('set_aside', 0)}. Past events archived: {len(archived)}.")
     if AI is not None or ai_summary:
         L += ["", ai_summary or AI.summary()]
     L += ["", "## New events to check", "",
@@ -2648,6 +2711,9 @@ def run_region(sources_path: str, region_dir: str, ai_cfg: dict, only: str = "",
     n = ensure_provenance(existing, REGION_NAME)
     if n:
         log.info("%d existing rows given an Event_ID and source fields", n)
+    set_aside = reject_bad_carried_over(existing)
+    if set_aside:
+        log.info("%d unchecked rows carried over from OriginalScraper set aside as not events", set_aside)
     AI, ai_summary = None, ""
     try:
         AI = ai_reader.make_reader(ai_cfg or {}, path("ai_cache.json"))
@@ -2708,7 +2774,8 @@ def run_region(sources_path: str, region_dir: str, ai_cfg: dict, only: str = "",
                "minutes": round((time.time() - started) / 60, 1), "ai": ai_summary or "AI reading off",
                "not_reached": skipped,
                "unreadable": sum(1 for _, evs, notes in per_source if not evs and any(n.startswith("could not read") for n in notes)),
-               "blocked_by_bot_check": sum(1 for _, evs, notes in per_source if any("bot protection" in n for n in notes))}
+               "blocked_by_bot_check": sum(1 for _, evs, notes in per_source if any("bot protection" in n for n in notes)),
+               "carried_over_set_aside": MERGE_STATS.get("set_aside", 0)}
     if not dry_run:
         write_csv(path("events.csv"), rows, CSV_COLUMNS)
         if archived:

@@ -173,3 +173,58 @@ def test_login_links_are_not_followed(src, today, monkeypatch):
     src.Events_URL = start
     E.scrape_source(src, f)
     assert not any("login" in u for u in f.asked)
+
+
+def test_title_problems_from_the_reliability_check():
+    d = dt.date(2027, 9, 6)
+    assert E.title_problem("Heritage Open Days 2024 ( )", d)
+    assert E.title_problem("Christmas Event TBC", dt.date(2027, 9, 15))
+    assert E.title_problem("He is the Patron", dt.date(2027, 2, 3))
+    assert E.title_problem("Account (see insert) payment method as", dt.date(2027, 1, 4))
+    assert not E.title_problem("Christmas social", dt.date(2026, 12, 10))
+    assert not E.title_problem("The Battle of Lewes, 1264", dt.date(2027, 4, 1))
+    assert not E.title_problem("King Henry III and the Battle of Lewes", dt.date(2027, 4, 1))
+    assert not E.title_problem("Heritage Open Days 2027", d)
+
+
+def test_carried_over_rows_are_judged(today):
+    rows = [{"Organisation": "Sibfords History Society", "Event_date": "2027-02-03", "Event_title": "He is the Patron",
+             "Still_to_confirm": "New – check (scraped 2026-12-06)"},
+            {"Organisation": "X", "Event_date": "2027-02-03", "Event_title": "Tithe maps of Oxfordshire",
+             "Still_to_confirm": "New – check (scraped 2026-12-06)"},
+            {"Organisation": "Y", "Event_date": "2027-02-03", "Event_title": "He is the Patron", "Still_to_confirm": ""}]
+    E.ensure_provenance(rows, "south")
+    assert E.reject_bad_carried_over(rows) == 1
+    assert rows[0]["Still_to_confirm"].startswith("Rejected (automatic") and rows[0]["Shown_on_map"] == "No"
+    assert rows[1]["Still_to_confirm"].startswith("New")
+    assert rows[2]["Still_to_confirm"] == ""            # checked by a person: left alone
+
+
+def test_pdfs_that_are_not_programmes_are_skipped(src, today, monkeypatch):
+    monkeypatch.setattr(E, "AI", None)
+    start = "https://thesibfords.uk/clubs/shs"
+    page = ('<html><body><h1>History Society</h1>'
+            '<a href="/wp-content/uploads/2024/03/2024-quiz-booklet.pdf">2024 quiz</a>'
+            '<a href="/wp-content/uploads/2026/12/Newsletter-No-103.pdf">Newsletter 103</a>'
+            '<a href="/wp-content/uploads/2026/12/Talks-programme-2027.pdf">Talks programme 2027</a></body></html>')
+    f = FakeFetcher({start: page})
+    src.Events_URL = start
+    E.scrape_source(src, f)
+    assert not any("quiz" in u or "Newsletter" in u for u in f.asked)
+    assert any("Talks-programme-2027" in u for u in f.asked)
+
+
+def test_carried_over_judging_is_not_too_blunt():
+    keep = [("The Admiralty in Bath 1939 to 2013", "2027-01-18"), ("The 2000 year history of London in 12 Secret Places", "2027-02-24"),
+            ("It’s Hell on Wheels being a Driving Instructor", "2027-03-25"), ("We've all life before us - A love story", "2027-05-10"),
+            ("A Kiwi Drops In", "2027-05-07"), ("History of Mullion Cricket Club", "2027-04-12"), ("Meeting – topic to be announced", "2027-03-18"),
+            ("AGM followed by talk by Carolyn Kirby", "2027-04-21"), ("Petersfield Big Dig 2026", "2027-02-17"),
+            ("9pm, Records of the Poor", "2027-01-22"), ("Cornwall Wildlife Trust", "2027-03-01"), ("The Centenary of the RH & DR", "2027-05-17"),
+            ("Stories from the Victorian era - Tony Conder (talk rescheduled from October 2026)", "2027-02-23"),
+            ("Brimscombe Mill 1086-2025 – A history in pictures", "2027-03-18")]
+    for t, d in keep:
+        assert not E.title_problem(t, dt.date.fromisoformat(d), strict=False), t
+    drop = [("Dates for your diary 2026", "2027-09-14"), ("Storyboat Trips Christmas 2026", "2027-12-31"), ("6pm Note earlier time", "2027-05-10"),
+            ("12:00 pm (6) Book Now", "2027-09-05"), ("Christmas Miscellany & Mulled Wine Reception", "2027-06-30"), ("2PM TBC", "2027-04-07")]
+    for t, d in drop:
+        assert E.title_problem(t, dt.date.fromisoformat(d), strict=False), t

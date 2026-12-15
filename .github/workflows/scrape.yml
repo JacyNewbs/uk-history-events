@@ -6,8 +6,9 @@
 name: scrape
 
 on:
-  schedule:
-    - cron: "17 2 * * 1"        # Mondays at 02:17 UTC (a quiet time, off the hour)
+  # Weekly schedule paused while the scraper is tested (15 December 2026). To restart it, remove the # from both lines:
+  # schedule:
+  #   - cron: "17 2 * * 1"      # Mondays at 02:17 UTC (a quiet time, off the hour)
   workflow_dispatch:
     inputs:
       region:
