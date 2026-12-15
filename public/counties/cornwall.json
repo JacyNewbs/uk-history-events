@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-14T00:59:52+00:00",
+ "generated": "2026-12-15T13:18:36+00:00",
  "licence": "See LICENCE-DATA.md",
  "source": "Scraped from the organisations' own websites. Always check details on the organiser's page.",
  "county": "Cornwall",
- "count": 212,
+ "count": 265,
  "events": [
   {
    "id": "ev-0d68185418cc",
@@ -122,267 +122,6 @@
    "last_seen": null
   },
   {
-   "id": "ev-f7126904c9a8",
-   "title": "Sets and Spells No 6",
-   "event_type": "Talk",
-   "date": "2026-12-14",
-   "end_date": null,
-   "start_time": "14:00",
-   "speaker": "Roger Radcliffe",
-   "description": null,
-   "attendance": "in_person",
-   "access": null,
-   "venue": "Kea Community Centre",
-   "town": "Kea",
-   "county": "Cornwall",
-   "postcode": null,
-   "latitude": 50.24345,
-   "longitude": -5.07502,
-   "event_url": "https://kernowgoth.org/member-societies/kea-old-cornwall-society",
-   "organisation": "Kea Old Cornwall Society",
-   "organisation_url": "https://kernowgoth.org/member-societies/kea-old-cornwall-society",
-   "region": "south",
-   "checked": false,
-   "confidence": "high",
-   "notes": "location approximate",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-ecfc6777e974",
-   "title": "Sets and Spells No 6",
-   "event_type": "Talk",
-   "date": "2026-12-14",
-   "end_date": null,
-   "start_time": "14:00",
-   "speaker": "Roger Radcliffe",
-   "description": null,
-   "attendance": "in_person",
-   "access": null,
-   "venue": "Kea Community Centre, 47 Old Coach Rd, Playing Place, Truro, Cornwall, TR3 6ET, United Kingdom",
-   "town": "Kea",
-   "county": "Cornwall",
-   "postcode": "TR3 6ET",
-   "latitude": 50.23603,
-   "longitude": -5.0687,
-   "event_url": "https://kernowgoth.org/event/talk-sets-and-spells-no-6-by-roger-radcliffe/",
-   "organisation": "Truro Old Cornwall Society",
-   "organisation_url": "https://kernowgoth.org/member-societies/truro-old-cornwall-society",
-   "region": "south",
-   "checked": false,
-   "confidence": "high",
-   "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-a5cbc7b6855e",
-   "title": "St Austell OCS Christmas Celebration",
-   "event_type": "Talk",
-   "date": "2026-12-14",
-   "end_date": null,
-   "start_time": "19:00",
-   "speaker": null,
-   "description": "[PLEASE NOTE 7.00 PM START]",
-   "attendance": "in_person",
-   "access": null,
-   "venue": "White River Community Church, West Hill, St Austell, Cornwall, PL25 5ET, United Kingdom",
-   "town": "St Austell",
-   "county": "Cornwall",
-   "postcode": "PL25 5ET",
-   "latitude": 50.3381,
-   "longitude": -4.79643,
-   "event_url": "https://kernowgoth.org/event/st-austell-ocs-christmas-celebration/",
-   "organisation": "Callington Old Cornwall Society",
-   "organisation_url": "https://kernowgoth.org/member-societies/callington-old-cornwall-society",
-   "region": "south",
-   "checked": false,
-   "confidence": "high",
-   "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-fe65bc7ca2b7",
-   "title": "The History of Storytelling in Cornwall — Mike O'Connor OBE",
-   "event_type": "Talk",
-   "date": "2026-12-14",
-   "end_date": null,
-   "start_time": "19:00",
-   "speaker": "Mike O'Connor OBE",
-   "description": "A talk by Mike O'Connor OBE, Bard of Gorsedh Kernow, for Mullion Old Cornwall Society. Venue: Mullion Village Hall",
-   "attendance": "in_person",
-   "access": null,
-   "venue": "Mullion Village Hall",
-   "town": null,
-   "county": "Cornwall",
-   "postcode": null,
-   "latitude": null,
-   "longitude": null,
-   "event_url": "https://cornisharchaeology.org.uk/events/the-history-of-storytelling-in-cornwall-mike-oconnor-obe/",
-   "organisation": "Cornwall Archaeological Society",
-   "organisation_url": "https://cornisharchaeology.org.uk",
-   "region": "south",
-   "checked": false,
-   "confidence": "high",
-   "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-f6e8170fb1d1",
-   "title": "Christmas Celebration",
-   "event_type": "Social",
-   "date": "2026-12-14",
-   "end_date": null,
-   "start_time": "19:00",
-   "speaker": null,
-   "description": "Christmas Celebration with a 7.00 pm start",
-   "attendance": "in_person",
-   "access": null,
-   "venue": null,
-   "town": "St Austell",
-   "county": "Cornwall",
-   "postcode": null,
-   "latitude": 50.33846,
-   "longitude": -4.79115,
-   "event_url": "https://kernowgoth.org/member-societies/st-austell-old-cornwall-society",
-   "organisation": "St Austell Old Cornwall Society",
-   "organisation_url": "https://kernowgoth.org/member-societies/st-austell-old-cornwall-society",
-   "region": "south",
-   "checked": false,
-   "confidence": "high",
-   "notes": "location approximate",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-70ee7001de9f",
-   "title": "St Columb - Carols in the Market Place",
-   "event_type": "Talk",
-   "date": "2026-12-14",
-   "end_date": null,
-   "start_time": "19:30",
-   "speaker": null,
-   "description": "Please join us for Christmas Carols in the Market Place with the St Breward Silver Band. Refreshments after at the Columba Centre",
-   "attendance": "in_person",
-   "access": null,
-   "venue": "Bowling Club, West Street, St Columb, Cornwall, TR9 6RX, United Kingdom",
-   "town": "St. Columb Major",
-   "county": "Cornwall",
-   "postcode": "TR9 6RX",
-   "latitude": 50.43363,
-   "longitude": -4.94156,
-   "event_url": "https://kernowgoth.org/event/concert-at-the-columba-centre/",
-   "organisation": "Callington Old Cornwall Society",
-   "organisation_url": "https://kernowgoth.org/member-societies/callington-old-cornwall-society",
-   "region": "south",
-   "checked": false,
-   "confidence": "high",
-   "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-bef7a325e2b4",
-   "title": "The History of Cornish Story Telling",
-   "event_type": "Talk",
-   "date": "2026-12-14",
-   "end_date": null,
-   "start_time": "19:30",
-   "speaker": "Mike O’Connor",
-   "description": null,
-   "attendance": "in_person",
-   "access": null,
-   "venue": "Mullion Village Hall",
-   "town": "Mullion",
-   "county": "Cornwall",
-   "postcode": null,
-   "latitude": 50.02798,
-   "longitude": -5.24049,
-   "event_url": "https://kernowgoth.org/member-societies/mullion-old-cornwall-society",
-   "organisation": "Mullion Old Cornwall Society",
-   "organisation_url": "https://kernowgoth.org/member-societies/mullion-old-cornwall-society",
-   "region": "south",
-   "checked": false,
-   "confidence": "high",
-   "notes": "location approximate",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-82de8a93f7e8",
-   "title": "Cornish Field Patterns",
-   "event_type": "Talk",
-   "date": "2026-12-14",
-   "end_date": null,
-   "start_time": "19:30",
-   "speaker": "Ann Reynolds",
-   "description": null,
-   "attendance": "in_person",
-   "access": null,
-   "venue": "Probus Village Hall, Amelia Close, Probus",
-   "town": "Probus",
-   "county": "Cornwall",
-   "postcode": "TR2 4TS",
-   "latitude": 50.29241,
-   "longitude": -4.95412,
-   "event_url": "https://kernowgoth.org/member-societies/probus-old-cornwall-society",
-   "organisation": "Probus Old Cornwall Society",
-   "organisation_url": "https://kernowgoth.org/member-societies/probus-old-cornwall-society",
-   "region": "south",
-   "checked": false,
-   "confidence": "high",
-   "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-d2e92859e69a",
-   "title": "Cornish Field Patterns",
-   "event_type": "Talk",
-   "date": "2026-12-14",
-   "end_date": null,
-   "start_time": "19:30",
-   "speaker": "Ann Reynolds",
-   "description": null,
-   "attendance": "in_person",
-   "access": null,
-   "venue": "Probus Village Hall, Amelia Close, Probus, Truro, Cornwall, TR2 4NB, United Kingdom",
-   "town": "Probus",
-   "county": "Cornwall",
-   "postcode": "TR2 4NB",
-   "latitude": 50.29254,
-   "longitude": -4.95479,
-   "event_url": "https://kernowgoth.org/event/talk-cornish-field-patterns-by-ann-reynolds/",
-   "organisation": "Truro Old Cornwall Society",
-   "organisation_url": "https://kernowgoth.org/member-societies/truro-old-cornwall-society",
-   "region": "south",
-   "checked": false,
-   "confidence": "high",
-   "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
    "id": "ev-824af46c0039",
    "title": "Performance: Cornish Christmas Carols with Boilerhouse at The Lugger Inn",
    "event_type": "Talk",
@@ -410,6 +149,64 @@
    "source_url": null,
    "first_seen": null,
    "last_seen": null
+  },
+  {
+   "id": "ev-097766cafb85",
+   "title": "Performance: HUP! (Cornish music trio)at The Lugger Inn",
+   "event_type": "Talk",
+   "date": "2026-12-15",
+   "end_date": null,
+   "start_time": "19:15",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "The Lugger Inn, Marine terrace, Penzance",
+   "town": "Penzance",
+   "county": "Cornwall",
+   "postcode": "TR18 4DL",
+   "latitude": 50.11443,
+   "longitude": -5.53694,
+   "event_url": "https://kernowgoth.org/event/performance-cornish-christmas-carols-with-boilerhouse-at-the-union-hotel/",
+   "organisation": "Federation of Old Cornwall Societies (Kernow Goth)",
+   "organisation_url": "https://kernowgoth.org",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "structured",
+   "source_url": "https://kernowgoth.org/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-66cdd2054eda",
+   "title": "HUP! (Cornish music trio)",
+   "event_type": "Talk",
+   "date": "2026-12-15",
+   "end_date": null,
+   "start_time": "19:15",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "The Lugger Inn",
+   "town": "Penzance",
+   "county": "Cornwall",
+   "postcode": null,
+   "latitude": 50.11844,
+   "longitude": -5.53927,
+   "event_url": "https://kernowgoth.org/member-societies/penzance-old-cornwall-society",
+   "organisation": "Penzance Old Cornwall Society",
+   "organisation_url": "https://kernowgoth.org/member-societies/penzance-old-cornwall-society",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate",
+   "source_type": "page",
+   "source_url": "https://kernowgoth.org/member-societies/penzance-old-cornwall-society",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-2a413af30e11",
@@ -441,6 +238,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-9f5aaff57aec",
+   "title": "The Cornish language/Her Cornish Cookbook",
+   "event_type": "Talk",
+   "date": "2026-12-15",
+   "end_date": null,
+   "start_time": "19:30",
+   "speaker": "Diana Trudgian",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Charlestown Village Hall",
+   "town": "Helland",
+   "county": "Cornwall",
+   "postcode": null,
+   "latitude": 50.5036299,
+   "longitude": -4.6524982,
+   "event_url": "https://kernowgoth.org/event/talk-the-cornish-language-her-cornish-cookbook-by-diana-trudgian/",
+   "organisation": "Federation of Old Cornwall Societies (Kernow Goth)",
+   "organisation_url": "https://kernowgoth.org",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "structured",
+   "source_url": "https://kernowgoth.org/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-41e62d4ef772",
    "title": "How semiconductors are fueling growth in the stock markets",
    "event_type": "Talk",
@@ -468,6 +294,35 @@
    "source_url": null,
    "first_seen": null,
    "last_seen": null
+  },
+  {
+   "id": "ev-6dc42cb02259",
+   "title": "Cornish Language Party",
+   "event_type": "Talk",
+   "date": "2026-12-16",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Kevewi Kernewek",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "St Gerrans",
+   "county": "Cornwall",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://kernowgoth.org/member-societies/st-gerrans-porthscatho-old-cornwall-society",
+   "organisation": "St Gerrans and Porthscatho Old Cornwall Society",
+   "organisation_url": "https://kernowgoth.org/member-societies/st-gerrans-porthscatho-old-cornwall-society",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; time not given",
+   "source_type": "page",
+   "source_url": "https://kernowgoth.org/member-societies/st-gerrans-porthscatho-old-cornwall-society",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-62f9049cb792",
@@ -525,7 +380,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-0860ecc1177f",
+   "title": "A collaborative textile project exploring work, care, equality, heritage and aspiration",
+   "event_type": "Talk",
+   "date": "2026-12-19",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Royal Cornwall",
+   "county": "Cornwall",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://royalcornwallmuseum.org.uk",
+   "organisation": "Royal Cornwall Museum / Royal Institution of Cornwall",
+   "organisation_url": "https://royalcornwallmuseum.org.uk",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://royalcornwallmuseum.org.uk",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-f8f14fa2eda6",
@@ -557,6 +441,64 @@
    "last_seen": null
   },
   {
+   "id": "ev-40d9c6a9e9ce",
+   "title": "Christmas Event with the Rescorla Centre with seasonal food and singing, details tbc",
+   "event_type": "Talk",
+   "date": "2026-12-19",
+   "end_date": null,
+   "start_time": "14:30",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Luxulyan",
+   "county": "Cornwall",
+   "postcode": null,
+   "latitude": 50.39006,
+   "longitude": -4.74609,
+   "event_url": "https://kernowgoth.org/member-societies/luxulyan-district-old-cornwall-society",
+   "organisation": "Luxulyan and District Old Cornwall Society",
+   "organisation_url": "https://kernowgoth.org/member-societies/luxulyan-district-old-cornwall-society",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate",
+   "source_type": "page",
+   "source_url": "https://kernowgoth.org/member-societies/luxulyan-district-old-cornwall-society",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-0fa43e6758c4",
+   "title": "Pop Up Pub – open to all, come for a drink and/or snacks at the licensed bar run by the Reading Room",
+   "event_type": "Talk",
+   "date": "2026-12-19",
+   "end_date": null,
+   "start_time": "19:30",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Warleggan",
+   "county": "Cornwall",
+   "postcode": null,
+   "latitude": 50.49148,
+   "longitude": -4.60083,
+   "event_url": "https://warleggan.net/",
+   "organisation": "Warleggan History Group",
+   "organisation_url": "https://warleggan.wordpress.com/history-club",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate",
+   "source_type": "page",
+   "source_url": "https://warleggan.net/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-3c2994613a1d",
    "title": "Madron OCS - Christmas Carols, Raffle, and Entertainment",
    "event_type": "Talk",
@@ -583,7 +525,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-17657e12c839",
@@ -612,7 +554,65 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-575511e9fb06",
+   "title": "THE LAST DAY of 2026. Catch up and swap stories and celebrate together with Linda and the team",
+   "event_type": "Talk",
+   "date": "2026-12-31",
+   "end_date": null,
+   "start_time": "10:30",
+   "speaker": "Coffee Meet Up",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Linkinhorne",
+   "county": "Cornwall",
+   "postcode": null,
+   "latitude": 50.53825,
+   "longitude": -4.37201,
+   "event_url": "https://south-hill.co.uk/wp-content/uploads/2026/12/upcoming-eventsNov-1.pdf",
+   "organisation": "Linkinhorne History and Community Archive Group",
+   "organisation_url": "https://south-hill.co.uk/linkinhorne-history-group/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate",
+   "source_type": "page",
+   "source_url": "https://south-hill.co.uk/wp-content/uploads/2026/12/upcoming-eventsNov-1.pdf",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-bc29c9cd7543",
+   "title": "Candlelit Christmas Carols Service, followed by mince pies – see below",
+   "event_type": "Talk",
+   "date": "2026-12-31",
+   "end_date": null,
+   "start_time": "19:30",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Warleggan",
+   "county": "Cornwall",
+   "postcode": null,
+   "latitude": 50.49148,
+   "longitude": -4.60083,
+   "event_url": "https://warleggan.net/",
+   "organisation": "Warleggan History Group",
+   "organisation_url": "https://warleggan.wordpress.com/history-club",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate",
+   "source_type": "page",
+   "source_url": "https://warleggan.net/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-20083cd0a9dd",
@@ -671,6 +671,35 @@
    "source_url": null,
    "first_seen": null,
    "last_seen": null
+  },
+  {
+   "id": "ev-f2212e09eaf5",
+   "title": "St Buryan OCS Quiz with Pasties",
+   "event_type": "Talk",
+   "date": "2027-01-04",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "John Pengelly",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "St Buryan",
+   "county": "Cornwall",
+   "postcode": null,
+   "latitude": 50.07418,
+   "longitude": -5.62034,
+   "event_url": "https://kernowgoth.org/member-societies/st-buryan-old-cornwall-society",
+   "organisation": "St Buryan Old Cornwall Society",
+   "organisation_url": "https://kernowgoth.org/member-societies/st-buryan-old-cornwall-society",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://kernowgoth.org/member-societies/st-buryan-old-cornwall-society",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-91412398266f",
@@ -760,6 +789,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-c256deb91dc9",
+   "title": "St Just & Pendeen OCS",
+   "event_type": "Talk",
+   "date": "2027-01-05",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Christmas Lunch",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": null,
+   "county": "Cornwall",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://kernowgoth.org/event/st-just-pendeen-ocs-christmas-lunch-2/",
+   "organisation": "Federation of Old Cornwall Societies (Kernow Goth)",
+   "organisation_url": "https://kernowgoth.org",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": "time not given",
+   "source_type": "structured",
+   "source_url": "https://kernowgoth.org/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-d7ea0b8c797a",
    "title": "The Red Dress",
    "event_type": "Exhibition",
@@ -789,6 +847,64 @@
    "last_seen": null
   },
   {
+   "id": "ev-855dff8a978b",
+   "title": "Christmas Lunch",
+   "event_type": "Talk",
+   "date": "2027-01-05",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "St Just",
+   "county": "Cornwall",
+   "postcode": null,
+   "latitude": 50.12438,
+   "longitude": -5.67976,
+   "event_url": "https://kernowgoth.org/member-societies/st-just-pendeen-old-cornwall-society",
+   "organisation": "St Just and Pendeen Old Cornwall Society",
+   "organisation_url": "https://kernowgoth.org/member-societies/st-just-pendeen-old-cornwall-society",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://kernowgoth.org/member-societies/st-just-pendeen-old-cornwall-society",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-4d5796e2352e",
+   "title": "SHARE South Hill Association for Renewable Energy",
+   "event_type": "Talk",
+   "date": "2027-01-05",
+   "end_date": null,
+   "start_time": "19:00",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Linkinhorne",
+   "county": "Cornwall",
+   "postcode": null,
+   "latitude": 50.53825,
+   "longitude": -4.37201,
+   "event_url": "https://south-hill.co.uk/wp-content/uploads/2026/12/upcoming-eventsNov-1.pdf",
+   "organisation": "Linkinhorne History and Community Archive Group",
+   "organisation_url": "https://south-hill.co.uk/linkinhorne-history-group/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate",
+   "source_type": "page",
+   "source_url": "https://south-hill.co.uk/wp-content/uploads/2026/12/upcoming-eventsNov-1.pdf",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-b603797ababe",
    "title": "Cornwall in 50 Minutes",
    "event_type": "Talk",
@@ -815,7 +931,65 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-469f4e49106c",
+   "title": "Cornwall in Fifty Minutes",
+   "event_type": "Talk",
+   "date": "2027-01-05",
+   "end_date": null,
+   "start_time": "19:15",
+   "speaker": "Frank Argall",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Carnon Downs Village Hall, Tregye Road, Carnon Downs",
+   "town": "Feock",
+   "county": "Cornwall",
+   "postcode": "TR3 6GH",
+   "latitude": 50.22243,
+   "longitude": -5.0846859,
+   "event_url": "https://kernowgoth.org/event/talk-cornwall-in-fifty-minutes-by-frank-argall-3/",
+   "organisation": "Federation of Old Cornwall Societies (Kernow Goth)",
+   "organisation_url": "https://kernowgoth.org",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "structured",
+   "source_url": "https://kernowgoth.org/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-d59270684781",
+   "title": "Mount Hawke & Porthtowan",
+   "event_type": "Talk",
+   "date": "2027-01-05",
+   "end_date": null,
+   "start_time": "19:30",
+   "speaker": "Clive Benney",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "St Agnes Methodist Church Hall, British Road, St Agnes, Cornwall, TR5 0UA, United Kingdom",
+   "town": "St. Agnes",
+   "county": "Cornwall",
+   "postcode": "TR5 0UA",
+   "latitude": 50.31035,
+   "longitude": -5.20164,
+   "event_url": "https://kernowgoth.org/event/talk-mount-hawke-porthtowan-by-clive-benney-2/",
+   "organisation": "Truro Old Cornwall Society",
+   "organisation_url": "https://kernowgoth.org/member-societies/truro-old-cornwall-society",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "calendar",
+   "source_url": "https://kernowgoth.org/events/?ical=1",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-9a23dab1a215",
@@ -847,6 +1021,93 @@
    "last_seen": null
   },
   {
+   "id": "ev-83ed2c95b84b",
+   "title": "Portreath by Postcard c1900-1960",
+   "event_type": "Talk",
+   "date": "2027-01-08",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Jean Charman",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Trevithick",
+   "county": "Cornwall",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://trevithicksociety.info/index.php/talks/",
+   "organisation": "Trevithick Society",
+   "organisation_url": "https://trevithicksociety.info",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": "year assumed; time not given",
+   "source_type": "page",
+   "source_url": "https://trevithicksociety.info/index.php/talks/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-6b4aa304b2ab",
+   "title": "Tales of the Tides - Talk: Commercial Boats on the Tamar",
+   "event_type": "Talk",
+   "date": "2027-01-08",
+   "end_date": null,
+   "start_time": "14:00",
+   "speaker": "Clive Charlton",
+   "description": "Refreshments Free Entry All welcome",
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Maker with Rame Community Hall, Fore Street, Kingsand, Cornwall, PL10 1NB, United Kingdom",
+   "town": "Maker-with-Rame",
+   "county": "Cornwall",
+   "postcode": "PL10 1NB",
+   "latitude": 50.33487,
+   "longitude": -4.20187,
+   "event_url": "https://kernowgoth.org/event/tales-of-the-tides-talk-commercial-boats-on-the-tamar-by-clive-charlton/",
+   "organisation": "Federation of Old Cornwall Societies (Kernow Goth)",
+   "organisation_url": "https://kernowgoth.org",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "calendar",
+   "source_url": "https://kernowgoth.org/events/?ical=1",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-50b63a3dc09f",
+   "title": "Albert de Castro Glubb - His Life & Passion for Cornish Heritage",
+   "event_type": "Talk",
+   "date": "2027-01-08",
+   "end_date": null,
+   "start_time": "14:30",
+   "speaker": "Brian Oldham",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Emily Hobhouse Room, The Public Hall, West Street, Liskeard, Cornwall, PL14 6BW, United Kingdom",
+   "town": "Liskeard",
+   "county": "Cornwall",
+   "postcode": "PL14 6BW",
+   "latitude": 50.4557,
+   "longitude": -4.46618,
+   "event_url": "https://kernowgoth.org/event/talk-albert-de-castro-glubb-his-life-passion-for-cornish-heritage-by-brian-oldham/",
+   "organisation": "Federation of Old Cornwall Societies (Kernow Goth)",
+   "organisation_url": "https://kernowgoth.org",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "calendar",
+   "source_url": "https://kernowgoth.org/events/?ical=1",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-5d51fdbf6c77",
    "title": "Albert de Castro Glubb - His Life & Passion for Cornish Heritage",
    "event_type": "Talk",
@@ -873,7 +1134,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-5f76bc5af3d4",
@@ -902,7 +1163,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-bd74fbe76c06",
@@ -963,6 +1224,64 @@
    "last_seen": null
   },
   {
+   "id": "ev-7421c29f1288",
+   "title": "Pentewan in the Past",
+   "event_type": "Talk",
+   "date": "2027-01-11",
+   "end_date": null,
+   "start_time": "14:00",
+   "speaker": "Rob Evans",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Kea Community Centre, 47 Old Coach Rd, Playing Place, Truro, Cornwall, TR3 6ET, United Kingdom",
+   "town": "Kea",
+   "county": "Cornwall",
+   "postcode": "TR3 6ET",
+   "latitude": 50.23603,
+   "longitude": -5.0687,
+   "event_url": "https://kernowgoth.org/event/talk-pentewan-in-the-past-by-rob-evans/",
+   "organisation": "Truro Old Cornwall Society",
+   "organisation_url": "https://kernowgoth.org/member-societies/truro-old-cornwall-society",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "calendar",
+   "source_url": "https://kernowgoth.org/events/?ical=1",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-2686c0ef866b",
+   "title": "Prehistoric Cornwall",
+   "event_type": "Talk",
+   "date": "2027-01-11",
+   "end_date": null,
+   "start_time": "19:30",
+   "speaker": "Michael Bunney",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "White River Community Church, West Hill, St Austell, Cornwall, PL25 5ET, United Kingdom",
+   "town": "St Austell",
+   "county": "Cornwall",
+   "postcode": "PL25 5ET",
+   "latitude": 50.3381,
+   "longitude": -4.79643,
+   "event_url": "https://kernowgoth.org/event/talk-prehistoric-cornwall-by-michael-bunney/",
+   "organisation": "Federation of Old Cornwall Societies (Kernow Goth)",
+   "organisation_url": "https://kernowgoth.org",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "calendar",
+   "source_url": "https://kernowgoth.org/events/?ical=1",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-e92090101660",
    "title": "A Mullion POW Returns Home",
    "event_type": "Talk",
@@ -989,7 +1308,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-252b14d318d8",
@@ -1076,7 +1395,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-1263398aad73",
+   "title": "St Just & Pendeen OCS - Archive Open Evening",
+   "event_type": "Talk",
+   "date": "2027-01-12",
+   "end_date": null,
+   "start_time": "19:30",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Age Concern Centre, 7 Fore Street, St Just, Cornwall, TR19 7LJ, United Kingdom",
+   "town": "St. Just",
+   "county": "Cornwall",
+   "postcode": "TR19 7LJ",
+   "latitude": 50.1232,
+   "longitude": -5.67985,
+   "event_url": "https://kernowgoth.org/event/st-just-pendeen-ocs-archive-open-evening/",
+   "organisation": "Federation of Old Cornwall Societies (Kernow Goth)",
+   "organisation_url": "https://kernowgoth.org",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "calendar",
+   "source_url": "https://kernowgoth.org/events/?ical=1",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-297296036e28",
@@ -1108,6 +1456,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-890c4c259b2a",
+   "title": "Gather up the fragments that remain that nothing be lost",
+   "event_type": "Talk",
+   "date": "2027-01-13",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Mark Camp",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Bodmin",
+   "county": "Cornwall",
+   "postcode": null,
+   "latitude": 50.4713,
+   "longitude": -4.71756,
+   "event_url": "https://kernowgoth.org/member-societies/bodmin-old-cornwall-society",
+   "organisation": "Bodmin Old Cornwall Society",
+   "organisation_url": "https://kernowgoth.org/member-societies/bodmin-old-cornwall-society",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://kernowgoth.org/member-societies/bodmin-old-cornwall-society",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-02cba7ed7274",
    "title": "Mediaeval Landscape in Cornwall and on the Roseland Pt3",
    "event_type": "Talk",
@@ -1134,7 +1511,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-2777a7c02801",
@@ -1166,6 +1543,64 @@
    "last_seen": null
   },
   {
+   "id": "ev-de0925877a70",
+   "title": "The Looe Island Story",
+   "event_type": "Talk",
+   "date": "2027-01-13",
+   "end_date": null,
+   "start_time": "15:00",
+   "speaker": "Mark Camp",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "The Shire House Suite, Priory Park, Bodmin, Cornwall, PL31 2DQ, United Kingdom",
+   "town": "Bodmin",
+   "county": "Cornwall",
+   "postcode": "PL31 2DQ",
+   "latitude": 50.47023,
+   "longitude": -4.71828,
+   "event_url": "https://kernowgoth.org/event/talk-the-looe-island-story-by-mark-camp/",
+   "organisation": "Federation of Old Cornwall Societies (Kernow Goth)",
+   "organisation_url": "https://kernowgoth.org",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "calendar",
+   "source_url": "https://kernowgoth.org/events/?ical=1",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-5ecaea3f01cc",
+   "title": "Marconi at Mullion' - an illustrated talk",
+   "event_type": "Talk",
+   "date": "2027-01-13",
+   "end_date": null,
+   "start_time": "19:00",
+   "speaker": "James Woolford",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "St Mary’s Church Hall, Clodgey Lane, Helston, Cornwall, TR13 8PJ, United Kingdom",
+   "town": "Helston",
+   "county": "Cornwall",
+   "postcode": "TR13 8PJ",
+   "latitude": 50.10371,
+   "longitude": -5.26715,
+   "event_url": "https://kernowgoth.org/event/marconi-at-mullion-an-illustrated-talk-by-james-woolford/",
+   "organisation": "Federation of Old Cornwall Societies (Kernow Goth)",
+   "organisation_url": "https://kernowgoth.org",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "calendar",
+   "source_url": "https://kernowgoth.org/events/?ical=1",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-36031432b589",
    "title": "Marconi at Mullion",
    "event_type": "Talk",
@@ -1192,7 +1627,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-fe259bbea7c3",
+   "title": "Historic Landscape in Cornwall and on the Roseland Pt3",
+   "event_type": "Talk",
+   "date": "2027-01-13",
+   "end_date": null,
+   "start_time": "19:30",
+   "speaker": "Peter Herring",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Gerrans Parish Memorial Hall, Gerrans Hill, Portscatho, Cornwall, TR2 5EE, United Kingdom",
+   "town": "Gerrans",
+   "county": "Cornwall",
+   "postcode": "TR2 5EE",
+   "latitude": 50.17802,
+   "longitude": -4.97875,
+   "event_url": "https://kernowgoth.org/event/mediaeval-landscape-in-cornwall-and-on-the-roseland-pt3-by-peter-herring/",
+   "organisation": "Federation of Old Cornwall Societies (Kernow Goth)",
+   "organisation_url": "https://kernowgoth.org",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "calendar",
+   "source_url": "https://kernowgoth.org/events/?ical=1",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-963997c972f9",
@@ -1250,7 +1714,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-8faf00413141",
@@ -1288,7 +1752,7 @@
    "date": "2027-01-16",
    "end_date": null,
    "start_time": "14:00",
-   "speaker": null,
+   "speaker": "Andy Barclay",
    "description": "Tregargus Valley's industrial heritage and its links to Fowey's china clay port, presented by the Tregargus Trustees. Free for Members; non-members £10",
    "attendance": "in_person",
    "access": null,
@@ -1308,7 +1772,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-b83ac291a22a",
@@ -1340,6 +1804,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-e18a4523f154",
+   "title": "St Columb OCS",
+   "event_type": "Talk",
+   "date": "2027-01-18",
+   "end_date": null,
+   "start_time": "19:00",
+   "speaker": "New Year Get Together",
+   "description": "Times: 6.30pm for 7pm start",
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Merrymoor Inn, Mawgan Porth, Newquay, Cornwall, TR8 4BA, United Kingdom",
+   "town": "Newquay",
+   "county": "Cornwall",
+   "postcode": "TR8 4BA",
+   "latitude": 50.46472,
+   "longitude": -5.03151,
+   "event_url": "https://kernowgoth.org/event/st-columb-ocs-new-year-get-together/",
+   "organisation": "Federation of Old Cornwall Societies (Kernow Goth)",
+   "organisation_url": "https://kernowgoth.org",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "calendar",
+   "source_url": "https://kernowgoth.org/events/?ical=1",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-6717223a3672",
    "title": "New Year Get-Together",
    "event_type": "Social",
@@ -1367,6 +1860,35 @@
    "source_url": null,
    "first_seen": null,
    "last_seen": null
+  },
+  {
+   "id": "ev-fab58ec45582",
+   "title": "Highlights of a Cornish Childhood",
+   "event_type": "Talk",
+   "date": "2027-01-18",
+   "end_date": null,
+   "start_time": "19:30",
+   "speaker": "Anne Keast",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Pentewan Village Hall, 16 Glentowan Road, Pentewan, Cornwall, PL26 6DB, United Kingdom",
+   "town": "Pentewan",
+   "county": "Cornwall",
+   "postcode": "PL26 6DB",
+   "latitude": 50.29308,
+   "longitude": -4.78204,
+   "event_url": "https://kernowgoth.org/event/talk-highlights-of-a-cornish-childhood-by-anne-keast/",
+   "organisation": "Federation of Old Cornwall Societies (Kernow Goth)",
+   "organisation_url": "https://kernowgoth.org",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "calendar",
+   "source_url": "https://kernowgoth.org/events/?ical=1",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-ab8b579064db",
@@ -1424,7 +1946,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-50592f774263",
@@ -1453,7 +1975,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-cce00d399402",
@@ -1482,7 +2004,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-04c96ad192f9",
@@ -1540,7 +2062,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-a45c59bf1971",
@@ -1569,7 +2091,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-8232d14d8d87",
@@ -1656,7 +2178,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-7d6d7581ad5f",
@@ -1685,7 +2207,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-bbb7cd8cc3fd",
@@ -1694,7 +2216,7 @@
    "date": "2027-01-27",
    "end_date": null,
    "start_time": "19:00",
-   "speaker": null,
+   "speaker": "Sam Barnes Knight",
    "description": null,
    "attendance": "in_person",
    "access": null,
@@ -1714,7 +2236,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-76736e7dd24e",
@@ -1743,7 +2265,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-fcf76a6b9c85",
+   "title": "The Age of Saints",
+   "event_type": "Talk",
+   "date": "2027-01-30",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Laura Miucci",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Par",
+   "county": "Cornwall",
+   "postcode": null,
+   "latitude": 50.35157,
+   "longitude": -4.69898,
+   "event_url": "https://kernowgoth.org/member-societies/par-old-cornwall-society",
+   "organisation": "Par Old Cornwall Society",
+   "organisation_url": "https://kernowgoth.org/member-societies/par-old-cornwall-society",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://kernowgoth.org/member-societies/par-old-cornwall-society",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-f8130e093171",
@@ -1801,7 +2352,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-fa95dd5dbaf1",
@@ -1888,7 +2439,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-098d3f493ffc",
+   "title": "Holy Wells of Cornwall",
+   "event_type": "Talk",
+   "date": "2027-02-02",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Guy English",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "St Agnes",
+   "county": "Cornwall",
+   "postcode": null,
+   "latitude": 50.31256,
+   "longitude": -5.20352,
+   "event_url": "https://kernowgoth.org/member-societies/st-agnes-old-cornwall-society",
+   "organisation": "St Agnes Old Cornwall Society",
+   "organisation_url": "https://kernowgoth.org/member-societies/st-agnes-old-cornwall-society",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://kernowgoth.org/member-societies/st-agnes-old-cornwall-society",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-d665d3499ae6",
@@ -1946,7 +2526,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-1c4afde954a3",
@@ -1975,7 +2555,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-bc525b10a179",
@@ -2004,7 +2584,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-86c39d922d2e",
@@ -2033,7 +2613,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-ef0f88639ddb",
@@ -2091,7 +2671,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-ffe509541d9f",
@@ -2149,7 +2729,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-773663197b4d",
@@ -2236,7 +2816,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-d9e5b6a5b9de",
@@ -2323,7 +2903,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-9e1bb01ed18f",
@@ -2352,7 +2932,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-23c02f1fb2b8",
@@ -2381,7 +2961,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-d9d21d43bc56",
+   "title": "Diary date for a lecture by Duncan Garrow, Islands of Stone. Further details to follow",
+   "event_type": "Lecture",
+   "date": "2027-02-11",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Nansmellyon Road",
+   "town": "Mullion",
+   "county": "Cornwall",
+   "postcode": "TR12 7DQ",
+   "latitude": 50.02545,
+   "longitude": -5.24441,
+   "event_url": "https://cornisharchaeology.org.uk/events/",
+   "organisation": "Cornwall Archaeological Society",
+   "organisation_url": "https://cornisharchaeology.org.uk",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://cornisharchaeology.org.uk/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-5ced7e54fd2f",
@@ -2410,7 +3019,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-ae883c5df1df",
+   "title": "A presentation and update on the latest happenings at South Crofty",
+   "event_type": "Talk",
+   "date": "2027-02-12",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Mark Kaczmarek",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Trevithick",
+   "county": "Cornwall",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://trevithicksociety.info/index.php/talks/",
+   "organisation": "Trevithick Society",
+   "organisation_url": "https://trevithicksociety.info",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; time not given",
+   "source_type": "page",
+   "source_url": "https://trevithicksociety.info/index.php/talks/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-6d46efab518b",
@@ -2468,7 +3106,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-7c5c3a4a0bba",
+   "title": "Looe Event (TBC)",
+   "event_type": "Talk",
+   "date": "2027-02-13",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Looe",
+   "county": "Cornwall",
+   "postcode": null,
+   "latitude": 50.35359,
+   "longitude": -4.45393,
+   "event_url": "https://kernowgoth.org/member-societies/looe-old-cornwall-society",
+   "organisation": "Looe Old Cornwall Society",
+   "organisation_url": "https://kernowgoth.org/member-societies/looe-old-cornwall-society",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://kernowgoth.org/member-societies/looe-old-cornwall-society",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-4c0f3e3c53ee",
@@ -2497,7 +3164,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-57ff68b9bfd0",
@@ -2526,7 +3193,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-1fbc32669b91",
+   "title": "Cornish Quiz Night",
+   "event_type": "Talk",
+   "date": "2027-02-16",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Camborne",
+   "county": "Cornwall",
+   "postcode": null,
+   "latitude": 50.21381,
+   "longitude": -5.30041,
+   "event_url": "https://kernowgoth.org/member-societies/camborne-old-cornwall-society",
+   "organisation": "Camborne Old Cornwall Society",
+   "organisation_url": "https://kernowgoth.org/member-societies/camborne-old-cornwall-society",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://kernowgoth.org/member-societies/camborne-old-cornwall-society",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-0592e6d607fe",
@@ -2555,7 +3251,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-c87f96fb038e",
@@ -2584,7 +3280,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-67ac1d464742",
@@ -2613,7 +3309,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-b51c4f4645b7",
@@ -2642,7 +3338,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-c97c21a2c0b3",
+   "title": "Wassail at the Orchard … Mark your calendars Sunday afternoon",
+   "event_type": "Talk",
+   "date": "2027-02-21",
+   "end_date": null,
+   "start_time": "14:00",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Linkinhorne",
+   "county": "Cornwall",
+   "postcode": null,
+   "latitude": 50.53825,
+   "longitude": -4.37201,
+   "event_url": "https://south-hill.co.uk/wp-content/uploads/2026/12/upcoming-eventsNov-1.pdf",
+   "organisation": "Linkinhorne History and Community Archive Group",
+   "organisation_url": "https://south-hill.co.uk/linkinhorne-history-group/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate",
+   "source_type": "page",
+   "source_url": "https://south-hill.co.uk/wp-content/uploads/2026/12/upcoming-eventsNov-1.pdf",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-9f4996fe492f",
@@ -2671,7 +3396,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-c9f705d6abbd",
@@ -2700,7 +3425,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-7a5f75051a91",
@@ -2729,7 +3454,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-e5de4708cc20",
@@ -2787,7 +3512,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-b7493dec31ef",
@@ -2816,7 +3541,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-b8369317e195",
@@ -2845,7 +3570,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-58a117ff6e11",
@@ -2932,7 +3657,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-33654a2214db",
@@ -2990,7 +3715,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-5b1fa600b009",
+   "title": "Cornish Entertainment with David Oates & Proper Job",
+   "event_type": "Talk",
+   "date": "2027-03-02",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "David Oates",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "St Agnes",
+   "county": "Cornwall",
+   "postcode": null,
+   "latitude": 50.31256,
+   "longitude": -5.20352,
+   "event_url": "https://kernowgoth.org/member-societies/st-agnes-old-cornwall-society",
+   "organisation": "St Agnes Old Cornwall Society",
+   "organisation_url": "https://kernowgoth.org/member-societies/st-agnes-old-cornwall-society",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://kernowgoth.org/member-societies/st-agnes-old-cornwall-society",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-389d43c9864e",
@@ -3022,6 +3776,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-158d1f5745a1",
+   "title": "Talk by Kate Doran",
+   "event_type": "Talk",
+   "date": "2027-03-03",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Kate Doran",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Padstow",
+   "county": "Cornwall",
+   "postcode": null,
+   "latitude": 50.54177,
+   "longitude": -4.9407,
+   "event_url": "https://kernowgoth.org/member-societies/padstow-old-cornwall-society",
+   "organisation": "Padstow Old Cornwall Society",
+   "organisation_url": "https://kernowgoth.org/member-societies/padstow-old-cornwall-society",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://kernowgoth.org/member-societies/padstow-old-cornwall-society",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-f619b9d2ad73",
    "title": "The Cornish hedge",
    "event_type": "Talk",
@@ -3048,7 +3831,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-5b7b0f51e116",
@@ -3135,7 +3918,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-2c0f186c2dc9",
@@ -3164,7 +3947,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-3d98653efc33",
@@ -3193,7 +3976,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-4572c773590c",
@@ -3222,7 +4005,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-9a26628b537d",
@@ -3283,6 +4066,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-e1631b0cad1d",
+   "title": "The Lucknow Quilt by James Inglis & Val Marshall",
+   "event_type": "Talk",
+   "date": "2027-03-10",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "James Inglis",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "St Gerrans",
+   "county": "Cornwall",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://kernowgoth.org/member-societies/st-gerrans-porthscatho-old-cornwall-society",
+   "organisation": "St Gerrans and Porthscatho Old Cornwall Society",
+   "organisation_url": "https://kernowgoth.org/member-societies/st-gerrans-porthscatho-old-cornwall-society",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; time not given",
+   "source_type": "page",
+   "source_url": "https://kernowgoth.org/member-societies/st-gerrans-porthscatho-old-cornwall-society",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-eac189fb0ddf",
    "title": "Talk: I wrote a book in Cornish",
    "event_type": "Talk",
@@ -3309,7 +4121,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-6ed3e8d8b5b3",
@@ -3325,7 +4137,7 @@
    "venue": "Penryn Bowling Club",
    "town": "Penryn",
    "county": "Cornwall",
-   "postcode": null,
+   "postcode": "TR2 5AF",
    "latitude": 50.1682,
    "longitude": -5.10308,
    "event_url": "https://kernowgoth.org/member-societies/penryn-falmouth-old-cornwall-society",
@@ -3338,7 +4150,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-5a8d22fd6109",
@@ -3367,7 +4179,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-6e509b24b56b",
+   "title": "Diary date for a lecture by Lee Bray on Cut Hill Barrow. Further details to follow",
+   "event_type": "Lecture",
+   "date": "2027-03-11",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Nansmellyon Road",
+   "town": "Mullion",
+   "county": "Cornwall",
+   "postcode": "TR12 7DQ",
+   "latitude": 50.02545,
+   "longitude": -5.24441,
+   "event_url": "https://cornisharchaeology.org.uk/events/",
+   "organisation": "Cornwall Archaeological Society",
+   "organisation_url": "https://cornisharchaeology.org.uk",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://cornisharchaeology.org.uk/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-701ff13f4382",
@@ -3396,7 +4237,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-32ba4589eb39",
+   "title": "6 Billion Dollar Gold Scam",
+   "event_type": "Talk",
+   "date": "2027-03-12",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Ken McKechnie",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Trevithick",
+   "county": "Cornwall",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://trevithicksociety.info/index.php/talks/",
+   "organisation": "Trevithick Society",
+   "organisation_url": "https://trevithicksociety.info",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; time not given",
+   "source_type": "page",
+   "source_url": "https://trevithicksociety.info/index.php/talks/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-ef57dc75118a",
@@ -3483,7 +4353,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-290cb18110dc",
@@ -3512,7 +4382,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-bf1b749cbd75",
@@ -3541,7 +4411,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-f2be2565e682",
@@ -3570,7 +4440,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-ec2f22ad5df1",
@@ -3657,7 +4527,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-9ab03288e237",
@@ -3686,7 +4556,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-c81b276517f6",
@@ -3715,7 +4585,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-2d1a9d39b47b",
@@ -3744,7 +4614,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-781f81594488",
@@ -3776,6 +4646,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-8b9624ef0705",
+   "title": "Diary date for a CAS lecture featuring the Area Representatives. Further details to follow",
+   "event_type": "Lecture",
+   "date": "2027-03-23",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Nansmellyon Road",
+   "town": "Mullion",
+   "county": "Cornwall",
+   "postcode": "TR12 7DQ",
+   "latitude": 50.02545,
+   "longitude": -5.24441,
+   "event_url": "https://cornisharchaeology.org.uk/events/",
+   "organisation": "Cornwall Archaeological Society",
+   "organisation_url": "https://cornisharchaeology.org.uk",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://cornisharchaeology.org.uk/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-bfc6628413a8",
    "title": "Lecture: Area Representatives",
    "event_type": "Talk",
@@ -3803,6 +4702,35 @@
    "source_url": null,
    "first_seen": null,
    "last_seen": null
+  },
+  {
+   "id": "ev-4bd5994fe761",
+   "title": "Sets & Spells",
+   "event_type": "Talk",
+   "date": "2027-03-23",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Porthleven",
+   "county": "Cornwall",
+   "postcode": null,
+   "latitude": 50.08635,
+   "longitude": -5.31507,
+   "event_url": "https://kernowgoth.org/member-societies/porthleven-old-cornwall-society",
+   "organisation": "Porthleven Old Cornwall Society",
+   "organisation_url": "https://kernowgoth.org/member-societies/porthleven-old-cornwall-society",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://kernowgoth.org/member-societies/porthleven-old-cornwall-society",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-192bd79bb0de",
@@ -3889,7 +4817,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-0ffd3a617e0a",
@@ -3976,7 +4904,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-cf09edd6113d",
+   "title": "Bringing Home the Water",
+   "event_type": "Talk",
+   "date": "2027-04-05",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Robin Knight",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "St Buryan",
+   "county": "Cornwall",
+   "postcode": null,
+   "latitude": 50.07418,
+   "longitude": -5.62034,
+   "event_url": "https://kernowgoth.org/member-societies/st-buryan-old-cornwall-society",
+   "organisation": "St Buryan Old Cornwall Society",
+   "organisation_url": "https://kernowgoth.org/member-societies/st-buryan-old-cornwall-society",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://kernowgoth.org/member-societies/st-buryan-old-cornwall-society",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-57c4d7800b46",
@@ -4037,6 +4994,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-79a2ce38f00b",
+   "title": "St Lawrence's Hospital (Asylum)",
+   "event_type": "Talk",
+   "date": "2027-04-06",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Bruce Ritchie",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "St Agnes",
+   "county": "Cornwall",
+   "postcode": null,
+   "latitude": 50.31256,
+   "longitude": -5.20352,
+   "event_url": "https://kernowgoth.org/member-societies/st-agnes-old-cornwall-society",
+   "organisation": "St Agnes Old Cornwall Society",
+   "organisation_url": "https://kernowgoth.org/member-societies/st-agnes-old-cornwall-society",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://kernowgoth.org/member-societies/st-agnes-old-cornwall-society",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-bf5c75e659ad",
    "title": "AGM and Quiz",
    "event_type": "AGM",
@@ -4063,7 +5049,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-8b1652787553",
@@ -4079,7 +5065,7 @@
    "venue": "St Mary's Catholic Church Hall, Clodgey Lane",
    "town": "Helston",
    "county": "Cornwall",
-   "postcode": null,
+   "postcode": "TR2 5AF",
    "latitude": 50.10093,
    "longitude": -5.27447,
    "event_url": "https://kernowgoth.org/member-societies/helston-old-cornwall-society",
@@ -4092,7 +5078,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-13670fdb06d0",
@@ -4121,7 +5107,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-3e9c11fe58bd",
@@ -4150,7 +5136,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-d035d30879b3",
@@ -4179,7 +5165,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-56b71beec005",
@@ -4195,7 +5181,7 @@
    "venue": "Kea Community Centre",
    "town": "Kea",
    "county": "Cornwall",
-   "postcode": null,
+   "postcode": "TR2 5AF",
    "latitude": 50.24345,
    "longitude": -5.07502,
    "event_url": "https://kernowgoth.org/member-societies/kea-old-cornwall-society",
@@ -4208,7 +5194,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-776634ad9909",
@@ -4224,7 +5210,7 @@
    "venue": "Mullion Village Hall",
    "town": "Mullion",
    "county": "Cornwall",
-   "postcode": null,
+   "postcode": "TR2 5AF",
    "latitude": 50.02798,
    "longitude": -5.24049,
    "event_url": "https://kernowgoth.org/member-societies/mullion-old-cornwall-society",
@@ -4237,7 +5223,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-a873a761c644",
@@ -4295,7 +5281,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-f18436731208",
+   "title": "Objectives of the St Gerrans and Porthscatho Old Cornwall Society",
+   "event_type": "Talk",
+   "date": "2027-04-14",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Kathy Wallis",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "St Gerrans",
+   "county": "Cornwall",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://kernowgoth.org/member-societies/st-gerrans-porthscatho-old-cornwall-society",
+   "organisation": "St Gerrans and Porthscatho Old Cornwall Society",
+   "organisation_url": "https://kernowgoth.org/member-societies/st-gerrans-porthscatho-old-cornwall-society",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; time not given",
+   "source_type": "page",
+   "source_url": "https://kernowgoth.org/member-societies/st-gerrans-porthscatho-old-cornwall-society",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-1855536de4e9",
@@ -4353,7 +5368,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-5663a1617430",
@@ -4382,7 +5397,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-e77bb66f55fe",
@@ -4411,7 +5426,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-74b83a9b76a7",
@@ -4440,7 +5455,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-0630330f679b",
+   "title": "Cornwall Archaeological Society Annual General Meeting. Further details to follow",
+   "event_type": "AGM",
+   "date": "2027-04-17",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Nansmellyon Road",
+   "town": "Mullion",
+   "county": "Cornwall",
+   "postcode": "TR12 7DQ",
+   "latitude": 50.02545,
+   "longitude": -5.24441,
+   "event_url": "https://cornisharchaeology.org.uk/events/",
+   "organisation": "Cornwall Archaeological Society",
+   "organisation_url": "https://cornisharchaeology.org.uk",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://cornisharchaeology.org.uk/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-a50ed3a232fc",
@@ -4469,7 +5513,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-04fef26ea35f",
@@ -4556,7 +5600,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-86ba70a4d88f",
@@ -4565,7 +5609,7 @@
    "date": "2027-04-20",
    "end_date": null,
    "start_time": "19:30",
-   "speaker": null,
+   "speaker": "Its Designer William Emmett",
    "description": "Quiz and interesting facts night combined with the AGM",
    "attendance": "in_person",
    "access": null,
@@ -4585,7 +5629,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-9ed110b0834b",
@@ -4614,7 +5658,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-1e84ce982cc9",
@@ -4643,7 +5687,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-b145cfb7c946",
+   "title": "As part of St Sampson’s Church Spirit of Place Festival",
+   "event_type": "Talk",
+   "date": "2027-04-24",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Linkinhorne",
+   "county": "Cornwall",
+   "postcode": null,
+   "latitude": 50.53825,
+   "longitude": -4.37201,
+   "event_url": "https://south-hill.co.uk/wp-content/uploads/2026/12/upcoming-eventsNov-1.pdf",
+   "organisation": "Linkinhorne History and Community Archive Group",
+   "organisation_url": "https://south-hill.co.uk/linkinhorne-history-group/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://south-hill.co.uk/wp-content/uploads/2026/12/upcoming-eventsNov-1.pdf",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-e01047bdaaf9",
@@ -4701,7 +5774,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-351fdc23d297",
@@ -4730,7 +5803,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-deff0ac93e9d",
@@ -4788,7 +5861,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-5c009864b7f1",
@@ -4817,7 +5890,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-abd7f5dbf353",
+   "title": "A Gift Indeed",
+   "event_type": "Talk",
+   "date": "2027-04-30",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Roger Radcliffe",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Goonhavern",
+   "county": "Cornwall",
+   "postcode": null,
+   "latitude": 50.34055,
+   "longitude": -5.10923,
+   "event_url": "https://kernowgoth.org/member-societies/goonhavern-district-old-cornwall-society",
+   "organisation": "Goonhavern and District Old Cornwall Society",
+   "organisation_url": "https://kernowgoth.org/member-societies/goonhavern-district-old-cornwall-society",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://kernowgoth.org/member-societies/goonhavern-district-old-cornwall-society",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-5e3e7a917ca4",
@@ -4876,6 +5978,35 @@
    "source_url": null,
    "first_seen": null,
    "last_seen": null
+  },
+  {
+   "id": "ev-7cd24c2a50c4",
+   "title": "Titanic and her Cornish Connections",
+   "event_type": "Talk",
+   "date": "2027-05-04",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Lyndon Allen",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "St Agnes",
+   "county": "Cornwall",
+   "postcode": null,
+   "latitude": 50.31256,
+   "longitude": -5.20352,
+   "event_url": "https://kernowgoth.org/member-societies/st-agnes-old-cornwall-society",
+   "organisation": "St Agnes Old Cornwall Society",
+   "organisation_url": "https://kernowgoth.org/member-societies/st-agnes-old-cornwall-society",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://kernowgoth.org/member-societies/st-agnes-old-cornwall-society",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-a6c30b6edb98",
@@ -4962,7 +6093,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-7424f0aae59f",
+   "title": "+ QUIZ by Brian and Valerie Jacob + AGM",
+   "event_type": "AGM",
+   "date": "2027-05-10",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Gerrans",
+   "county": "Cornwall",
+   "postcode": "TR2 5AF",
+   "latitude": 50.1796,
+   "longitude": -4.9781,
+   "event_url": "https://kernowgoth.org/member-societies/st-austell-old-cornwall-society",
+   "organisation": "St Austell Old Cornwall Society",
+   "organisation_url": "https://kernowgoth.org/member-societies/st-austell-old-cornwall-society",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; time not given",
+   "source_type": "page",
+   "source_url": "https://kernowgoth.org/member-societies/st-austell-old-cornwall-society",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-fde7b682055b",
@@ -5020,7 +6180,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-048f9a98b266",
@@ -5181,7 +6341,7 @@
    "venue": null,
    "town": "Pentewan",
    "county": "Cornwall",
-   "postcode": null,
+   "postcode": "TR2 5AF",
    "latitude": 50.29173,
    "longitude": -4.78575,
    "event_url": "https://kernowgoth.org/member-societies/pentewan-old-cornwall-society",
@@ -5194,7 +6354,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-3bce66b6afdb",
+   "title": "31 Gwarak Gwel An Mor",
+   "event_type": "Talk",
+   "date": "2027-05-18",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Camborne OCS",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Gerrans",
+   "county": "Cornwall",
+   "postcode": "TR2 5AF",
+   "latitude": 50.1796,
+   "longitude": -4.9781,
+   "event_url": "https://kernowgoth.org/member-societies/camborne-old-cornwall-society",
+   "organisation": "Camborne Old Cornwall Society",
+   "organisation_url": "https://kernowgoth.org/member-societies/camborne-old-cornwall-society",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; time not given",
+   "source_type": "page",
+   "source_url": "https://kernowgoth.org/member-societies/camborne-old-cornwall-society",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-532356d52fce",
@@ -5252,7 +6441,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-249a98615477",
@@ -5281,7 +6470,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-1ce26017c5f6",
@@ -5310,7 +6499,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-20fbd05e7eb2",
@@ -5339,7 +6528,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-f51feb220e39",
@@ -5368,7 +6557,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-977a8c2e358f",
@@ -5397,7 +6586,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-451b0dd6bfc5",
@@ -5426,7 +6615,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-000a4e58e7aa",
@@ -5455,7 +6644,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-38576bee7953",
@@ -5471,7 +6660,7 @@
    "venue": "St Cyor's Well, Luxulyan",
    "town": "Luxulyan",
    "county": "Cornwall",
-   "postcode": null,
+   "postcode": "TR2 5AF",
    "latitude": 50.39006,
    "longitude": -4.74609,
    "event_url": "https://kernowgoth.org/member-societies/luxulyan-district-old-cornwall-society",
@@ -5484,7 +6673,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-4fca50de178f",
@@ -5542,7 +6731,123 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-b2ba66a2ca03",
+   "title": "Midsummer Bonfires. Various venues TBA",
+   "event_type": "Talk",
+   "date": "2027-06-23",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "St Agnes",
+   "county": "Cornwall",
+   "postcode": null,
+   "latitude": 50.31256,
+   "longitude": -5.20352,
+   "event_url": "https://kernowgoth.org/member-societies/st-agnes-old-cornwall-society",
+   "organisation": "St Agnes Old Cornwall Society",
+   "organisation_url": "https://kernowgoth.org/member-societies/st-agnes-old-cornwall-society",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://kernowgoth.org/member-societies/st-agnes-old-cornwall-society",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-0f17928c9eb6",
+   "title": "Midsummer Eve Bonfire on Carnstabba Hill",
+   "event_type": "Talk",
+   "date": "2027-06-23",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "St Ives",
+   "county": "Cornwall",
+   "postcode": null,
+   "latitude": 50.21143,
+   "longitude": -5.48078,
+   "event_url": "https://kernowgoth.org/member-societies/st-ives-old-cornwall-society",
+   "organisation": "St Ives Old Cornwall Society",
+   "organisation_url": "https://kernowgoth.org/member-societies/st-ives-old-cornwall-society",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://kernowgoth.org/member-societies/st-ives-old-cornwall-society",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-7ad691f4469c",
+   "title": "Mid-Summer Bonfire @ Kit Hill",
+   "event_type": "Talk",
+   "date": "2027-06-23",
+   "end_date": null,
+   "start_time": "21:00",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Launceston",
+   "county": "Cornwall",
+   "postcode": null,
+   "latitude": 50.63576,
+   "longitude": -4.36118,
+   "event_url": "https://kernowgoth.org/member-societies/launceston-old-cornwall-society",
+   "organisation": "Launceston Old Cornwall Society",
+   "organisation_url": "https://kernowgoth.org/member-societies/launceston-old-cornwall-society",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate",
+   "source_type": "page",
+   "source_url": "https://kernowgoth.org/member-societies/launceston-old-cornwall-society",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-d1b3881830fe",
+   "title": "A Woman Who Changed History by President",
+   "event_type": "Talk",
+   "date": "2027-06-28",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Emily Hobhouse",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Saltash",
+   "county": "Cornwall",
+   "postcode": null,
+   "latitude": 50.4087,
+   "longitude": -4.21179,
+   "event_url": "https://kernowgoth.org/member-societies/saltash-old-cornwall-society",
+   "organisation": "Saltash Old Cornwall Society",
+   "organisation_url": "https://kernowgoth.org/member-societies/saltash-old-cornwall-society",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://kernowgoth.org/member-societies/saltash-old-cornwall-society",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-7d3668f94d39",
@@ -5574,6 +6879,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-ecb5137652ad",
+   "title": "West Kitty Mine led",
+   "event_type": "Walk",
+   "date": "2027-06-29",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Roger Radcliffe",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "St Agnes",
+   "county": "Cornwall",
+   "postcode": null,
+   "latitude": 50.31256,
+   "longitude": -5.20352,
+   "event_url": "https://kernowgoth.org/member-societies/st-agnes-old-cornwall-society",
+   "organisation": "St Agnes Old Cornwall Society",
+   "organisation_url": "https://kernowgoth.org/member-societies/st-agnes-old-cornwall-society",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://kernowgoth.org/member-societies/st-agnes-old-cornwall-society",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-05521c28b1df",
    "title": "Walk @ Talk: St Nicholas Church Looe",
    "event_type": "Walk",
@@ -5600,7 +6934,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-8f508d59e31e",
@@ -5629,7 +6963,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-23129957a3f6",
@@ -5658,7 +6992,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-e07b3f7cc336",
@@ -5687,7 +7021,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-cebcd271d69a",
@@ -5703,7 +7037,7 @@
    "venue": null,
    "town": "Redruth",
    "county": "Cornwall",
-   "postcode": null,
+   "postcode": "TR2 5AF",
    "latitude": 50.2342,
    "longitude": -5.22508,
    "event_url": "https://kernowgoth.org/member-societies/redruth-old-cornwall-society",
@@ -5716,7 +7050,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-7526016e0067",
+   "title": "31 Gwarak Gwel An Mor",
+   "event_type": "Talk",
+   "date": "2027-09-07",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Next Indoor Meeting",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Gerrans",
+   "county": "Cornwall",
+   "postcode": "TR2 5AF",
+   "latitude": 50.1796,
+   "longitude": -4.9781,
+   "event_url": "https://kernowgoth.org/member-societies/carnon-downs-old-cornwall-society",
+   "organisation": "Carnon Downs Old Cornwall Society",
+   "organisation_url": "https://kernowgoth.org/member-societies/carnon-downs-old-cornwall-society",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://kernowgoth.org/member-societies/carnon-downs-old-cornwall-society",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-55caa1cbf5c8",
@@ -5745,7 +7108,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-526757918617",
@@ -5774,7 +7137,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-dc2059b4988c",
@@ -5806,6 +7169,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-51e1d77cf037",
+   "title": "Murder at Rough Tor: The life and death of Charlotte Dymond",
+   "event_type": "Talk",
+   "date": "2027-09-22",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Chris Batters",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Linkinhorne",
+   "county": "Cornwall",
+   "postcode": null,
+   "latitude": 50.53825,
+   "longitude": -4.37201,
+   "event_url": "https://south-hill.co.uk/linkinhorne-history-group/",
+   "organisation": "Linkinhorne History and Community Archive Group",
+   "organisation_url": "https://south-hill.co.uk/linkinhorne-history-group/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://south-hill.co.uk/linkinhorne-history-group/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-38dca6746824",
    "title": "Fascinating History of St Nicholas and St Faith Church, Saltash",
    "event_type": "Talk",
@@ -5832,7 +7224,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-74784aeec709",
@@ -5861,7 +7253,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-9335ae91f65b",
+   "title": "Cornwall in the Cold War",
+   "event_type": "Talk",
+   "date": "2027-10-05",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Kai Greet",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "St Agnes",
+   "county": "Cornwall",
+   "postcode": null,
+   "latitude": 50.31256,
+   "longitude": -5.20352,
+   "event_url": "https://kernowgoth.org/member-societies/st-agnes-old-cornwall-society",
+   "organisation": "St Agnes Old Cornwall Society",
+   "organisation_url": "https://kernowgoth.org/member-societies/st-agnes-old-cornwall-society",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://kernowgoth.org/member-societies/st-agnes-old-cornwall-society",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-fb25309ce494",
@@ -5919,7 +7340,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-0995370f93e0",
@@ -5948,7 +7369,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-260bf22609b4",
@@ -5977,7 +7398,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-0ec00bc74d9f",
@@ -6009,6 +7430,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-2b71dcbbbfc9",
+   "title": "West Kitty Mine by Roger Radcliffe + AGM",
+   "event_type": "AGM",
+   "date": "2027-11-02",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Roger Radcliffe",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "St Agnes",
+   "county": "Cornwall",
+   "postcode": null,
+   "latitude": 50.31256,
+   "longitude": -5.20352,
+   "event_url": "https://kernowgoth.org/member-societies/st-agnes-old-cornwall-society",
+   "organisation": "St Agnes Old Cornwall Society",
+   "organisation_url": "https://kernowgoth.org/member-societies/st-agnes-old-cornwall-society",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://kernowgoth.org/member-societies/st-agnes-old-cornwall-society",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-4bbcfd9f9cd7",
    "title": "The Field Systems & Boundaries of the Cornish Landscape",
    "event_type": "Talk",
@@ -6022,7 +7472,7 @@
    "venue": "The Shire House Suite, Priory Park, Bodmin",
    "town": "Bodmin",
    "county": "Cornwall",
-   "postcode": null,
+   "postcode": "TR2 5AF",
    "latitude": 50.4713,
    "longitude": -4.71756,
    "event_url": "https://kernowgoth.org/member-societies/bodmin-old-cornwall-society",
@@ -6035,7 +7485,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-7397d814b847",
@@ -6064,7 +7514,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-f191fc9b1af6",
+   "title": "December - (date tba) Christmas gathering for members and guests",
+   "event_type": "Talk",
+   "date": "2027-11-22",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "George Brendon",
+   "description": null,
+   "attendance": "in_person",
+   "access": "Members & guests",
+   "venue": null,
+   "town": "Gerrans",
+   "county": "Cornwall",
+   "postcode": "TR2 5AF",
+   "latitude": 50.1796,
+   "longitude": -4.9781,
+   "event_url": "https://kernowgoth.org/member-societies/saltash-old-cornwall-society",
+   "organisation": "Saltash Old Cornwall Society",
+   "organisation_url": "https://kernowgoth.org/member-societies/saltash-old-cornwall-society",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; time not given",
+   "source_type": "page",
+   "source_url": "https://kernowgoth.org/member-societies/saltash-old-cornwall-society",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-503d996d909b",
@@ -6122,7 +7601,65 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-420a7ad60425",
+   "title": "31 Gwarak Gwel An Mor",
+   "event_type": "Talk",
+   "date": "2027-12-01",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Gerrans",
+   "county": "Cornwall",
+   "postcode": "TR2 5AF",
+   "latitude": 50.1796,
+   "longitude": -4.9781,
+   "event_url": "https://kernowgoth.org/member-societies/padstow-old-cornwall-society",
+   "organisation": "Padstow Old Cornwall Society",
+   "organisation_url": "https://kernowgoth.org/member-societies/padstow-old-cornwall-society",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; time not given",
+   "source_type": "page",
+   "source_url": "https://kernowgoth.org/member-societies/padstow-old-cornwall-society",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-f19f0800cc0f",
+   "title": "Christmas Entertainment",
+   "event_type": "Talk",
+   "date": "2027-12-07",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Details TBA",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Gerrans",
+   "county": "Cornwall",
+   "postcode": "TR2 5AF",
+   "latitude": 50.1796,
+   "longitude": -4.9781,
+   "event_url": "https://kernowgoth.org/member-societies/st-agnes-old-cornwall-society",
+   "organisation": "St Agnes Old Cornwall Society",
+   "organisation_url": "https://kernowgoth.org/member-societies/st-agnes-old-cornwall-society",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; time not given",
+   "source_type": "page",
+   "source_url": "https://kernowgoth.org/member-societies/st-agnes-old-cornwall-society",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-edf055ec968b",
@@ -6151,7 +7688,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   }
  ]
 }

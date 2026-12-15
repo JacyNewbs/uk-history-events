@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-14T00:59:52+00:00",
+ "generated": "2026-12-15T13:18:36+00:00",
  "licence": "See LICENCE-DATA.md",
  "source": "Scraped from the organisations' own websites. Always check details on the organiser's page.",
  "county": "Wiltshire",
- "count": 67,
+ "count": 77,
  "events": [
   {
    "id": "ev-e23f009399c4",
@@ -64,35 +64,6 @@
    "last_seen": null
   },
   {
-   "id": "ev-23d48396d748",
-   "title": "The humanitarian response to the 2024 Tsunami",
-   "event_type": "Talk",
-   "date": "2026-12-14",
-   "end_date": null,
-   "start_time": "10:30",
-   "speaker": "Roy Beavis",
-   "description": null,
-   "attendance": "in_person",
-   "access": null,
-   "venue": "The Grove Building, Mere",
-   "town": "Mere",
-   "county": "Wiltshire",
-   "postcode": null,
-   "latitude": 51.09032,
-   "longitude": -2.26853,
-   "event_url": "https://merehistoricalsociety.org.uk/whats-on/",
-   "organisation": "Mere Historical Society",
-   "organisation_url": "https://merehistoricalsociety.org.uk",
-   "region": "south",
-   "checked": false,
-   "confidence": "high",
-   "notes": "location approximate",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
    "id": "ev-80526e961d49",
    "title": "Christmas Entertainment",
    "event_type": "Talk",
@@ -119,7 +90,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-4ed16cd8b28f",
@@ -148,7 +119,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-a08ad50ebae9",
@@ -177,7 +148,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-f6ceb0758db4",
+   "title": "Twilight Tower Tour",
+   "event_type": "Talk",
+   "date": "2026-12-15",
+   "end_date": null,
+   "start_time": "15:15",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Salisbury Cathedral, 6 The Close, Salisbury",
+   "town": "Salisbury",
+   "county": "Wiltshire",
+   "postcode": "SP1 2EJ",
+   "latitude": 51.06612,
+   "longitude": -1.79752,
+   "event_url": "https://www.salisburycathedral.org.uk/event-type/talks/",
+   "organisation": "Salisbury Cathedral",
+   "organisation_url": "https://www.salisburycathedral.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": null,
+   "source_type": "page",
+   "source_url": "https://www.salisburycathedral.org.uk/event-type/talks/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-717985ee7666",
@@ -206,7 +206,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-2ce7765305df",
+   "title": "Twilight Tower Tour",
+   "event_type": "Talk",
+   "date": "2026-12-17",
+   "end_date": null,
+   "start_time": "15:15",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Salisbury Cathedral, 6 The Close, Salisbury",
+   "town": "Salisbury",
+   "county": "Wiltshire",
+   "postcode": "SP1 2EJ",
+   "latitude": 51.06612,
+   "longitude": -1.79752,
+   "event_url": "https://www.salisburycathedral.org.uk/event-type/talks/",
+   "organisation": "Salisbury Cathedral",
+   "organisation_url": "https://www.salisburycathedral.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": null,
+   "source_type": "page",
+   "source_url": "https://www.salisburycathedral.org.uk/event-type/talks/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-357e24d5f574",
@@ -235,7 +264,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-f4f49228ecd0",
+   "title": "Behind the Scenes Tour: January",
+   "event_type": "Talk",
+   "date": "2027-01-02",
+   "end_date": null,
+   "start_time": "14:30",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Salisbury",
+   "county": "Wiltshire",
+   "postcode": null,
+   "latitude": 51.07037,
+   "longitude": -1.79643,
+   "event_url": "https://salisburymuseum.org.uk/whats-on/",
+   "organisation": "Salisbury Museum",
+   "organisation_url": "https://salisburymuseum.org.uk",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": "location approximate",
+   "source_type": "page",
+   "source_url": "https://salisburymuseum.org.uk/whats-on/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-b0c607b8da66",
@@ -264,7 +322,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-2ab7146a701a",
@@ -293,7 +351,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-e9df36e7dfa7",
@@ -351,7 +409,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-8ef619010cb2",
@@ -380,7 +438,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-6665816ad877",
@@ -409,7 +467,65 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-df41a6b2a8bb",
+   "title": "Strategists & Strategy",
+   "event_type": "Talk",
+   "date": "2027-01-19",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "online",
+   "access": null,
+   "venue": "Bury Lane",
+   "town": "Broad Chalke",
+   "county": "Wiltshire",
+   "postcode": "SP5 5DP",
+   "latitude": 51.02591,
+   "longitude": -1.94335,
+   "event_url": "https://www.chalkefestival.com/chalke-talks-live/",
+   "organisation": "Chalke Valley History Festival",
+   "organisation_url": "https://www.chalkefestival.com/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; time not given",
+   "source_type": "page",
+   "source_url": "https://www.chalkefestival.com/chalke-talks-live/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-0aee3dbcf59d",
+   "title": "From Wagons to Cars",
+   "event_type": "Talk",
+   "date": "2027-01-19",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Mike Stone",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Chippenham",
+   "county": "Wiltshire",
+   "postcode": null,
+   "latitude": 51.45823,
+   "longitude": -2.11394,
+   "event_url": "https://www.chippenhamcivicsociety.co.uk/social-programme/",
+   "organisation": "Chippenham Civic Society",
+   "organisation_url": "https://chippenhamcivicsociety.co.uk",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://www.chippenhamcivicsociety.co.uk/social-programme/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-ec10de17b3d1",
@@ -467,7 +583,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-511e20f6937d",
@@ -496,7 +612,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-9c3e462dc585",
@@ -525,7 +641,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-c282802468cf",
@@ -554,7 +670,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-bf99be84fe10",
@@ -583,7 +699,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-e1a6d753dc26",
@@ -612,7 +728,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-c0ffce5ef6f0",
@@ -641,7 +757,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-bb6c19acb484",
@@ -670,7 +786,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-0b59dbd1f092",
@@ -699,7 +815,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-7c7fc9aab9ca",
@@ -728,7 +844,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-8681bf0a7d98",
+   "title": "Unity & Loyalty",
+   "event_type": "Talk",
+   "date": "2027-02-16",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Wiltshire’s Military Past",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Chippenham",
+   "county": "Wiltshire",
+   "postcode": null,
+   "latitude": 51.45823,
+   "longitude": -2.11394,
+   "event_url": "https://www.chippenhamcivicsociety.co.uk/social-programme/",
+   "organisation": "Chippenham Civic Society",
+   "organisation_url": "https://chippenhamcivicsociety.co.uk",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://www.chippenhamcivicsociety.co.uk/social-programme/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-b92ffa911521",
@@ -754,10 +899,10 @@
    "checked": false,
    "confidence": "high",
    "notes": "time not given",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://arundells.org/events-at-arundells/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-6f40783a6686",
@@ -786,7 +931,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-8d0576b3b825",
@@ -815,7 +960,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-10ed2681b2e2",
@@ -844,7 +989,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-809192041ab5",
@@ -870,10 +1015,10 @@
    "checked": false,
    "confidence": "high",
    "notes": "time not given",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://arundells.org/events-at-arundells/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-a40442045c78",
@@ -902,7 +1047,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-6ec4f65a6b55",
+   "title": "Full Circle – From Appeasement to Brexit",
+   "event_type": "Talk",
+   "date": "2027-02-25",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Sir Anthony Seldon",
+   "description": "In this talk, Clive Watson discusses the arguments and research behind his recent book, Full Circle: From Appeasement to Brexit, an examination of the Conservative Party's complex relationship with Europe over the past eighty years. Drawing on the themes of the book, Watson traces the story from…",
+   "attendance": "in_person",
+   "access": null,
+   "venue": "The White Hart Hotel, The White Hart Hotel, Salisbury",
+   "town": "Salisbury",
+   "county": "Wiltshire",
+   "postcode": "SP1 2SD",
+   "latitude": 51.06664,
+   "longitude": -1.79345,
+   "event_url": "https://arundells.org/events/full-circle-from-appeasement-to-brexit/",
+   "organisation": "Arundells",
+   "organisation_url": "https://arundells.org/",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": "time not given",
+   "source_type": "structured",
+   "source_url": "https://arundells.org/events-at-arundells/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-3199e9226705",
@@ -931,7 +1105,65 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-7bba82d8aa6e",
+   "title": "The story of money in England",
+   "event_type": "Talk",
+   "date": "2027-03-09",
+   "end_date": null,
+   "start_time": "19:30",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Mere",
+   "county": "Wiltshire",
+   "postcode": null,
+   "latitude": 51.09032,
+   "longitude": -2.26853,
+   "event_url": "https://merehistoricalsociety.org.uk/whats-on/",
+   "organisation": "Mere Historical Society",
+   "organisation_url": "https://merehistoricalsociety.org.uk",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate",
+   "source_type": "page",
+   "source_url": "https://merehistoricalsociety.org.uk/whats-on/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-aff25715d212",
+   "title": "The Life and Times of Edward Newall Tuck",
+   "event_type": "Talk",
+   "date": "2027-03-16",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Chris Dallimore",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Chippenham",
+   "county": "Wiltshire",
+   "postcode": null,
+   "latitude": 51.45823,
+   "longitude": -2.11394,
+   "event_url": "https://www.chippenhamcivicsociety.co.uk/social-programme/",
+   "organisation": "Chippenham Civic Society",
+   "organisation_url": "https://chippenhamcivicsociety.co.uk",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://www.chippenhamcivicsociety.co.uk/social-programme/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-3ba3fcc1a4e3",
@@ -989,7 +1221,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-960cf99a8bd6",
@@ -1018,7 +1250,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-27ab0eaaf994",
@@ -1047,7 +1279,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-335b5441faa2",
@@ -1076,7 +1308,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-e200af0082a7",
@@ -1105,7 +1337,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-11bb366898c4",
@@ -1134,7 +1366,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-7d55d3f795c2",
@@ -1163,7 +1395,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-018a2ccbb0c9",
@@ -1192,7 +1424,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-afa1bd769c32",
+   "title": "7,30pm AGM",
+   "event_type": "AGM",
+   "date": "2027-04-06",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Mere",
+   "county": "Wiltshire",
+   "postcode": null,
+   "latitude": 51.09032,
+   "longitude": -2.26853,
+   "event_url": "https://merehistoricalsociety.org.uk/whats-on/",
+   "organisation": "Mere Historical Society",
+   "organisation_url": "https://merehistoricalsociety.org.uk",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://merehistoricalsociety.org.uk/whats-on/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-73aeb6862e1f",
@@ -1221,7 +1482,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-44be9db2e5da",
@@ -1250,7 +1511,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-c8893532eec7",
@@ -1279,7 +1540,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-72f5c6cbc783",
@@ -1308,7 +1569,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-4eed779b8ae3",
+   "title": "AGM followed by a Talk by our President Jack Konynenburg on current Chippenham Project and their progress",
+   "event_type": "AGM",
+   "date": "2027-04-20",
+   "end_date": null,
+   "start_time": "19:30",
+   "speaker": "Where We Meet",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Chippenham",
+   "county": "Wiltshire",
+   "postcode": "SN15 1EG",
+   "latitude": 51.46092,
+   "longitude": -2.1176,
+   "event_url": "https://www.chippenhamcivicsociety.co.uk/social-programme/",
+   "organisation": "Chippenham Civic Society",
+   "organisation_url": "https://chippenhamcivicsociety.co.uk",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": "year assumed",
+   "source_type": "page",
+   "source_url": "https://www.chippenhamcivicsociety.co.uk/social-programme/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-0f17d26c2e2e",
@@ -1337,7 +1627,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-0ac09f7def8e",
@@ -1366,7 +1656,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-4fe018e849c1",
@@ -1395,7 +1685,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-37edeac2e359",
@@ -1424,7 +1714,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-2c3b9eaa7aad",
@@ -1453,7 +1743,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-fae52f471705",
@@ -1482,7 +1772,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-9b8c48a265e0",
@@ -1511,7 +1801,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-f52813e843bb",
@@ -1540,7 +1830,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-3c02cb1d8ba1",
@@ -1569,7 +1859,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-1946dc11b2f2",
@@ -1598,7 +1888,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-a834280f7eb4",
@@ -1656,7 +1946,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-f14b65d9857b",
@@ -1685,7 +1975,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-5216302e0119",
@@ -1714,7 +2004,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-c806abdc394c",
@@ -1743,7 +2033,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-6c3e8b3fdef2",
@@ -1772,7 +2062,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-c96c0bad90a1",
@@ -1801,7 +2091,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-9003f01b7bbb",
@@ -1830,7 +2120,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-7351e2116143",
@@ -1859,7 +2149,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-73b794482664",
@@ -1888,7 +2178,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-9f0539d92abc",
@@ -1917,7 +2207,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-d3e4349d7076",
@@ -1946,7 +2236,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   }
  ]
 }

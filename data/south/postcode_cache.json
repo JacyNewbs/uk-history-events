@@ -1,4 +1,5 @@
 {
+ "0X1 1DE": null,
  "AL1 1BY": {
   "district": "St Albans",
   "lat": 51.74987,
@@ -540,6 +541,18 @@
   "lon": 0.12387,
   "town": "Mark Hall"
  },
+ "CM21 9AJ": {
+  "district": "East Hertfordshire",
+  "lat": 51.81194,
+  "lon": 0.15197,
+  "town": "Sawbridgeworth"
+ },
+ "CM21 9AN": {
+  "district": "East Hertfordshire",
+  "lat": 51.8124,
+  "lon": 0.14949,
+  "town": "Sawbridgeworth"
+ },
  "CM21 9BD": {
   "district": "East Hertfordshire",
   "lat": 51.81354,
@@ -671,6 +684,12 @@
   "lat": 51.1278,
   "lon": 1.08779,
   "town": "Lyminge"
+ },
+ "CT2 7NR": {
+  "district": "Canterbury",
+  "lat": 51.29688,
+  "lon": 1.06774,
+  "town": "Blean Forest"
  },
  "CT2 7NZ": {
   "district": "Canterbury",
@@ -1105,6 +1124,12 @@
   "lon": -3.53057,
   "town": "St David's"
  },
+ "EX1 1SR": {
+  "district": "Exeter",
+  "lat": 50.72324,
+  "lon": -3.52077,
+  "town": "Newtown and St Leonard's"
+ },
  "EX10 8LY": {
   "district": "East Devon",
   "lat": 50.67895,
@@ -1417,6 +1442,12 @@
   "lon": -2.22493,
   "town": "Nailsworth"
  },
+ "GL6 0LZ": {
+  "district": "Stroud",
+  "lat": 51.69839,
+  "lon": -2.22462,
+  "town": "Nailsworth"
+ },
  "GL7 1RA": {
   "district": "Cotswold",
   "lat": 51.71507,
@@ -1446,6 +1477,12 @@
   "lat": 51.2341,
   "lon": -0.57733,
   "town": "St Nicolas"
+ },
+ "GU2 7UP": {
+  "district": "Guildford",
+  "lat": 51.24109,
+  "lon": -0.59009,
+  "town": "Onslow"
  },
  "GU21 6ND": {
   "district": "Woking",
@@ -1482,6 +1519,12 @@
   "lat": 50.98652,
   "lon": -0.61017,
   "town": "Petworth"
+ },
+ "GU31 4PJ": {
+  "district": "East Hampshire",
+  "lat": 51.00554,
+  "lon": -0.92504,
+  "town": "Petersfield"
  },
  "GU31 4PY": {
   "district": "East Hampshire",
@@ -1812,6 +1855,12 @@
   "lat": 51.2786,
   "lon": 0.52234,
   "town": "Penenden Heath"
+ },
+ "ME15 6XT": {
+  "district": "Maidstone",
+  "lat": 51.27223,
+  "lon": 0.52072,
+  "town": "High Street"
  },
  "ME16 9JU": {
   "district": "Maidstone",
@@ -2311,11 +2360,23 @@
   "lon": -1.48191,
   "town": "Charlbury"
  },
+ "PL1 1EA": {
+  "district": "Plymouth",
+  "lat": 50.37251,
+  "lon": -4.13779,
+  "town": "St Peter and the Waterfront"
+ },
  "PL1 2SW": {
   "district": "Plymouth",
   "lat": 50.36946,
   "lon": -4.14588,
   "town": "St Peter and the Waterfront"
+ },
+ "PL10 1NB": {
+  "district": "Cornwall",
+  "lat": 50.33487,
+  "lon": -4.20187,
+  "town": "Maker-with-Rame"
  },
  "PL12 4GT": {
   "district": "Cornwall",
@@ -2334,6 +2395,12 @@
   "lat": 50.36616,
   "lon": -4.44732,
   "town": "Looe"
+ },
+ "PL14 6BW": {
+  "district": "Cornwall",
+  "lat": 50.4557,
+  "lon": -4.46618,
+  "town": "Liskeard"
  },
  "PL15 8BQ": {
   "district": "Cornwall",
@@ -2400,6 +2467,12 @@
   "lat": 50.3381,
   "lon": -4.79643,
   "town": "St Austell"
+ },
+ "PL26 6DB": {
+  "district": "Cornwall",
+  "lat": 50.29308,
+  "lon": -4.78204,
+  "town": "Pentewan Valley"
  },
  "PL26 6JP": {
   "district": "Cornwall",
@@ -2815,6 +2888,12 @@
   "lon": -0.08823,
   "town": "London Bridge & West Bermondsey"
  },
+ "SE10 8RZ": {
+  "district": "Greenwich",
+  "lat": 51.47686,
+  "lon": -0.00885,
+  "town": "Greenwich Park"
+ },
  "SE11 4TH": {
   "district": "Lambeth",
   "lat": 51.49228,
@@ -2850,6 +2929,12 @@
   "lat": 51.47157,
   "lon": -0.08929,
   "town": ""
+ },
+ "SE5 8SN": {
+  "district": "Southwark",
+  "lat": 51.46952,
+  "lon": -0.08711,
+  "town": "St Giles"
  },
  "SE9 1AA": {
   "district": "Greenwich",
@@ -3005,6 +3090,18 @@
   "district": "Winchester",
   "lat": 51.11334,
   "lon": -1.32381,
+  "town": "Kings Worthy"
+ },
+ "SO21 3EW": {
+  "district": "Winchester",
+  "lat": 51.12016,
+  "lon": -1.33541,
+  "town": "South Wonston"
+ },
+ "SO23 7PJ": {
+  "district": "Winchester",
+  "lat": 51.10098,
+  "lon": -1.2999,
   "town": "Kings Worthy"
  },
  "SO23 8RY": {
@@ -3337,6 +3434,12 @@
   "lon": -2.72875,
   "town": "Somerton"
  },
+ "TA117NB": {
+  "district": "Somerset",
+  "lat": 51.05407,
+  "lon": -2.72875,
+  "town": "Somerton"
+ },
  "TA12 6BG": {
   "district": "Somerset",
   "lat": 50.99001,
@@ -3488,6 +3591,12 @@
   "lon": -3.61257,
   "town": "Newton Abbot"
  },
+ "TQ13 0HL": {
+  "district": "Teignbridge",
+  "lat": 50.60612,
+  "lon": -3.60127,
+  "town": "Chudleigh"
+ },
  "TQ13 8DP": {
   "district": "West Devon",
   "lat": 50.67202,
@@ -3638,6 +3747,12 @@
   "lon": -4.95412,
   "town": "Probus"
  },
+ "TR2 5AF": {
+  "district": "Cornwall",
+  "lat": 50.1796,
+  "lon": -4.9781,
+  "town": "Gerrans"
+ },
  "TR2 5EE": {
   "district": "Cornwall",
   "lat": 50.17802,
@@ -3680,6 +3795,12 @@
   "lon": -5.10907,
   "town": "Perranzabuloe"
  },
+ "TR5 0UA": {
+  "district": "Cornwall",
+  "lat": 50.31035,
+  "lon": -5.20164,
+  "town": "St. Agnes"
+ },
  "TR6 0EY": {
   "district": "Cornwall",
   "lat": 50.34437,
@@ -3691,6 +3812,12 @@
   "lat": 50.41561,
   "lon": -5.07608,
   "town": "Newquay"
+ },
+ "TR8 4BA": {
+  "district": "Cornwall",
+  "lat": 50.46472,
+  "lon": -5.03151,
+  "town": "Mawgan-in-Pydar"
  },
  "TR9 6RX": {
   "district": "Cornwall",
@@ -4021,6 +4148,12 @@
   "lon": -1.47919,
   "town": "Andover"
  },
+ "place:Appledore|Devon": {
+  "district": "Torridge",
+  "lat": 51.053,
+  "lon": -4.19152,
+  "town": "Appledore"
+ },
  "place:Arreton|Isle of Wight": {
   "district": "",
   "lat": 50.67307,
@@ -4063,6 +4196,12 @@
   "lat": 51.81711,
   "lon": -0.81066,
   "town": "Aylesbury"
+ },
+ "place:Babbacombe|Devon": {
+  "district": "",
+  "lat": 50.47776,
+  "lon": -3.51588,
+  "town": "Babbacombe"
  },
  "place:Banister & Polygon|Hampshire": null,
  "place:Banstead|Surrey": {
@@ -4162,6 +4301,7 @@
   "lon": -2.60052,
   "town": "Bishopston"
  },
+ "place:Bishop\u2019s Stortford|Hertfordshire": null,
  "place:Bitterne|Hampshire": {
   "district": "",
   "lat": 50.91773,
@@ -4175,6 +4315,12 @@
   "town": "Bitton"
  },
  "place:Blandford|Dorset": null,
+ "place:Blean Forest|Kent": {
+  "district": "Canterbury",
+  "lat": 51.30663,
+  "lon": 1.04325,
+  "town": "Blean"
+ },
  "place:Bletchingley|Surrey": {
   "district": "Tandridge",
   "lat": 51.24064,
@@ -4650,6 +4796,12 @@
   "town": "Dalwood"
  },
  "place:Dane Valley|Kent": null,
+ "place:Danehill|Sussex": {
+  "district": "Wealden",
+  "lat": 51.02573,
+  "lon": 0.00112,
+  "town": "Danehill"
+ },
  "place:Dartford|Kent": {
   "district": "Dartford",
   "lat": 51.4561,
@@ -4803,6 +4955,12 @@
   "lon": -2.61134,
   "town": "English Bicknor"
  },
+ "place:Epping|Essex": {
+  "district": "Epping Forest",
+  "lat": 51.69833,
+  "lon": 0.11058,
+  "town": "Epping"
+ },
  "place:Epsom|Surrey": {
   "district": "Epsom and Ewell",
   "lat": 51.33317,
@@ -4935,6 +5093,12 @@
   "town": "Galmpton"
  },
  "place:Garden Suburb|Greater London": null,
+ "place:Gerrans|Cornwall": {
+  "district": "",
+  "lat": 50.17813,
+  "lon": -4.9811,
+  "town": "Gerrans"
+ },
  "place:Glastonbury Antiquarian|Somerset": {
   "district": "",
   "lat": 51.14744,
@@ -4952,6 +5116,12 @@
   "lat": 51.18549,
   "lon": -0.61416,
   "town": "Godalming"
+ },
+ "place:Goonhavern|Cornwall": {
+  "district": "",
+  "lat": 50.34055,
+  "lon": -5.10923,
+  "town": "Goonhavern"
  },
  "place:Gordano|Somerset": null,
  "place:Goring|Berkshire": {
@@ -5101,6 +5271,12 @@
   "lat": 51.08766,
   "lon": -0.70959,
   "town": "Haslemere"
+ },
+ "place:Hayle|Cornwall": {
+  "district": "",
+  "lat": 50.18417,
+  "lon": -5.4214,
+  "town": "Hayle"
  },
  "place:Headcorn|Kent": {
   "district": "Maidstone",
@@ -5609,6 +5785,12 @@
   "lon": -5.5676,
   "town": "Madron"
  },
+ "place:Maidenhead|Berkshire": {
+  "district": "",
+  "lat": 51.52275,
+  "lon": -0.72021,
+  "town": "Maidenhead"
+ },
  "place:Maldens|Surrey": null,
  "place:Maldon|Essex": {
   "district": "Maldon",
@@ -5666,6 +5848,7 @@
   "lon": -0.66615,
   "town": "Marsworth"
  },
+ "place:Mawgan-in-Pydar|Cornwall": null,
  "place:Mayfield|Sussex": {
   "district": "Wealden",
   "lat": 51.02017,
@@ -5921,6 +6104,12 @@
   "lon": -5.10308,
   "town": "Penryn"
  },
+ "place:Pentewan Valley|Cornwall": {
+  "district": "",
+  "lat": 50.29173,
+  "lon": -4.78575,
+  "town": "Pentewan"
+ },
  "place:Pentewan|Cornwall": {
   "district": "",
   "lat": 50.29173,
@@ -6023,6 +6212,12 @@
   "lat": 51.91355,
   "lon": -2.04448,
   "town": "Prestbury"
+ },
+ "place:Probus|Cornwall": {
+  "district": "",
+  "lat": 50.29301,
+  "lon": -4.95109,
+  "town": "Probus"
  },
  "place:Pulborough|Sussex": {
   "district": "Horsham",
@@ -6325,6 +6520,13 @@
   "town": "St Columb Major"
  },
  "place:St David's|Devon": null,
+ "place:St Gerrans|Cornwall": null,
+ "place:St Giles|Greater London": {
+  "district": "Camden",
+  "lat": 51.51482,
+  "lon": -0.12501,
+  "town": "St Giles"
+ },
  "place:St Goran|Cornwall": null,
  "place:St Helier|Jersey": {
   "district": "Jersey",
@@ -6493,6 +6695,12 @@
   "lon": -3.10818,
   "town": "Taunton"
  },
+ "place:Tavistock|Devon": {
+  "district": "West Devon",
+  "lat": 50.55014,
+  "lon": -4.14483,
+  "town": "Tavistock"
+ },
  "place:Teign Valley|Devon": null,
  "place:Teignbridge|Devon": null,
  "place:Teign|Devon": null,
@@ -6585,6 +6793,12 @@
   "district": "Winchester",
   "lat": 51.01856,
   "lon": -1.31528,
+  "town": "Twyford"
+ },
+ "place:Twyford|Berkshire": {
+  "district": "",
+  "lat": 51.47748,
+  "lon": -0.86687,
   "town": "Twyford"
  },
  "place:Tywardreath and Par|Cornwall": {

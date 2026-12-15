@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-14T00:59:52+00:00",
+ "generated": "2026-12-15T13:18:36+00:00",
  "licence": "See LICENCE-DATA.md",
  "source": "Scraped from the organisations' own websites. Always check details on the organiser's page.",
  "county": "Somerset",
- "count": 61,
+ "count": 66,
  "events": [
   {
    "id": "ev-9c8a62fa7960",
@@ -28,93 +28,6 @@
    "region": "south",
    "checked": false,
    "confidence": "medium",
-   "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-ea3483e62d73",
-   "title": "Yanks in Bristol",
-   "event_type": "Talk",
-   "date": "2026-12-14",
-   "end_date": null,
-   "start_time": null,
-   "speaker": "Oliver Davey",
-   "description": null,
-   "attendance": "in_person",
-   "access": null,
-   "venue": "St Dunstan's Church Hall, Keynsham",
-   "town": "Keynsham",
-   "county": "Somerset",
-   "postcode": null,
-   "latitude": 51.41625,
-   "longitude": -2.49872,
-   "event_url": "https://www.keysalthist.org.uk/team-1-1",
-   "organisation": "Keynsham & Saltford Local History Society",
-   "organisation_url": "https://www.keysalthist.org.uk/",
-   "region": "south",
-   "checked": false,
-   "confidence": "high",
-   "notes": "location approximate; time not given",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-322e9c76f73a",
-   "title": "Somerset Industrial Archaeological Society: Ben Sumpter – Mining Engineering in Cornwall",
-   "event_type": "Talk",
-   "date": "2026-12-14",
-   "end_date": null,
-   "start_time": "19:30",
-   "speaker": null,
-   "description": "This is an on-line meeting via Zoom. For details about how to take part please visit www.sias.me.uk Ben Sumpter is a Research Consultant and co-owner of Cornwall Underground Adventures. He has ventured deep into archives and underground workings to research Cornwall’s mining heritage, technology…",
-   "attendance": "in_person",
-   "access": null,
-   "venue": "Webinar",
-   "town": null,
-   "county": "Somerset",
-   "postcode": null,
-   "latitude": null,
-   "longitude": null,
-   "event_url": "https://sanhs.org/event/somerset-industrial-archaeological-society-ben-sumpter-mining-engineering-in-cornwall/",
-   "organisation": "Somerset Archaeological and Natural History Society",
-   "organisation_url": "https://sanhs.org",
-   "region": "south",
-   "checked": false,
-   "confidence": "high",
-   "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-a965ada7ce04",
-   "title": "Mining Engineering in Cornwall",
-   "event_type": "Talk",
-   "date": "2026-12-14",
-   "end_date": null,
-   "start_time": "19:30",
-   "speaker": "Ben Sumpter",
-   "description": "Talk by Ben Sumpter on mining engineering in Cornwall",
-   "attendance": "online",
-   "access": "Members & guests",
-   "venue": null,
-   "town": null,
-   "county": "Somerset",
-   "postcode": null,
-   "latitude": null,
-   "longitude": null,
-   "event_url": "https://sias.me.uk/Programme.htm",
-   "organisation": "Somerset Industrial Archaeological Society",
-   "organisation_url": "https://sias.me.uk",
-   "region": "south",
-   "checked": false,
-   "confidence": "high",
    "notes": null,
    "source_type": "carried-over",
    "source_url": null,
@@ -180,6 +93,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-05b8f8feed91",
+   "title": "Festive Bar at The Roman Baths",
+   "event_type": "Talk",
+   "date": "2026-12-18",
+   "end_date": null,
+   "start_time": "11:00",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "The Roman Baths, Abbey Church Yard, Bath",
+   "town": "Bath",
+   "county": "Somerset",
+   "postcode": "BA1 1LZ",
+   "latitude": 51.38112,
+   "longitude": -2.3601,
+   "event_url": "https://www.romanbaths.co.uk/whats-0n",
+   "organisation": "The Roman Baths",
+   "organisation_url": "https://www.romanbaths.co.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": null,
+   "source_type": "page",
+   "source_url": "https://www.romanbaths.co.uk/whats-0n",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-9726c2a069f7",
    "title": "Wells - Then and Now Revisited",
    "event_type": "Talk",
@@ -206,7 +148,152 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-a4e257a64605",
+   "title": "Community Christmas Lunch",
+   "event_type": "Talk",
+   "date": "2026-12-20",
+   "end_date": null,
+   "start_time": "12:00",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Langport",
+   "county": "Somerset",
+   "postcode": null,
+   "latitude": 51.03767,
+   "longitude": -2.828,
+   "event_url": "https://www.huishepiscopi.org.uk/local-groups/langport-a-district-history-society",
+   "organisation": "Langport and District History Society",
+   "organisation_url": "https://balh.org.uk/societies-langport-and-district-history-society",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate",
+   "source_type": "page",
+   "source_url": "https://www.huishepiscopi.org.uk/local-groups/langport-a-district-history-society",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-95bc8e509b80",
+   "title": "Community Christmas Lunch",
+   "event_type": "Talk",
+   "date": "2026-12-21",
+   "end_date": null,
+   "start_time": "09:30",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Langport",
+   "county": "Somerset",
+   "postcode": null,
+   "latitude": 51.03767,
+   "longitude": -2.828,
+   "event_url": "https://www.huishepiscopi.org.uk/local-groups/langport-a-district-history-society",
+   "organisation": "Langport and District History Society",
+   "organisation_url": "https://balh.org.uk/societies-langport-and-district-history-society",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate",
+   "source_type": "page",
+   "source_url": "https://www.huishepiscopi.org.uk/local-groups/langport-a-district-history-society",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-46a0cea07e0a",
+   "title": "Age UK Somerset",
+   "event_type": "Talk",
+   "date": "2026-12-21",
+   "end_date": null,
+   "start_time": "10:00",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Langport",
+   "county": "Somerset",
+   "postcode": null,
+   "latitude": 51.03767,
+   "longitude": -2.828,
+   "event_url": "https://www.huishepiscopi.org.uk/local-groups/langport-a-district-history-society",
+   "organisation": "Langport and District History Society",
+   "organisation_url": "https://balh.org.uk/societies-langport-and-district-history-society",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate",
+   "source_type": "page",
+   "source_url": "https://www.huishepiscopi.org.uk/local-groups/langport-a-district-history-society",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-afd492e02ecb",
+   "title": "Langport & Huish Episcopi Senior Citizens Club",
+   "event_type": "Talk",
+   "date": "2026-12-22",
+   "end_date": null,
+   "start_time": "14:00",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Langport",
+   "county": "Somerset",
+   "postcode": null,
+   "latitude": 51.03767,
+   "longitude": -2.828,
+   "event_url": "https://www.huishepiscopi.org.uk/local-groups/langport-a-district-history-society",
+   "organisation": "Langport and District History Society",
+   "organisation_url": "https://balh.org.uk/societies-langport-and-district-history-society",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate",
+   "source_type": "page",
+   "source_url": "https://www.huishepiscopi.org.uk/local-groups/langport-a-district-history-society",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-2c2428f6f0aa",
+   "title": "History, Architecture / Landmarks",
+   "event_type": "Talk",
+   "date": "2026-12-25",
+   "end_date": null,
+   "start_time": "10:00",
+   "speaker": "Latest Site Activity",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Langport",
+   "county": "Somerset",
+   "postcode": null,
+   "latitude": 51.03767,
+   "longitude": -2.828,
+   "event_url": "https://www.huishepiscopi.org.uk/local-groups/langport-a-district-history-society",
+   "organisation": "Langport and District History Society",
+   "organisation_url": "https://balh.org.uk/societies-langport-and-district-history-society",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate",
+   "source_type": "page",
+   "source_url": "https://www.huishepiscopi.org.uk/local-groups/langport-a-district-history-society",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-a7e469150970",
@@ -235,7 +322,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-7b535579adc5",
@@ -264,7 +351,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-d9d5fca3c4ca",
+   "title": "The Women who built Bristol",
+   "event_type": "Talk",
+   "date": "2027-01-05",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Gordano",
+   "county": "Somerset",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://www.gordanosociety.org.uk/events.html",
+   "organisation": "Gordano Society",
+   "organisation_url": "https://balh.org.uk/societies-gordano-society",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://www.gordanosociety.org.uk/events.html",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-7524ab6ddb2d",
@@ -325,6 +441,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-7f3786aa350b",
+   "title": "Members evening (guests free)",
+   "event_type": "Talk",
+   "date": "2027-01-08",
+   "end_date": null,
+   "start_time": "19:15",
+   "speaker": "Joseph Lewis",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Yeovil",
+   "county": "Somerset",
+   "postcode": null,
+   "latitude": 50.94077,
+   "longitude": -2.63352,
+   "event_url": "https://www.yalhs.org.uk/wp-content/uploads/2026/11/YALHS-2026-27-Winter-Spring-Programme-2.pdf",
+   "organisation": "Yeovil Archaeological and Local History Society",
+   "organisation_url": "https://yalhs.org.uk",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "location approximate",
+   "source_type": "page",
+   "source_url": "https://www.yalhs.org.uk/wp-content/uploads/2026/11/YALHS-2026-27-Winter-Spring-Programme-2.pdf",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-777976493d51",
    "title": "Rose Shaw 1859-1949",
    "event_type": "Talk",
@@ -354,13 +499,42 @@
    "last_seen": null
   },
   {
+   "id": "ev-4a0117a60326",
+   "title": "Relaxed Hour at the Roman Baths",
+   "event_type": "Talk",
+   "date": "2027-01-12",
+   "end_date": null,
+   "start_time": "08:00",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "The Roman Baths, Abbey Church Yard, Bath",
+   "town": "Bath",
+   "county": "Somerset",
+   "postcode": "BA1 1LZ",
+   "latitude": 51.38112,
+   "longitude": -2.3601,
+   "event_url": "https://www.romanbaths.co.uk/whats-0n",
+   "organisation": "The Roman Baths",
+   "organisation_url": "https://www.romanbaths.co.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": null,
+   "source_type": "page",
+   "source_url": "https://www.romanbaths.co.uk/whats-0n",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-7432e8818ee8",
    "title": "Exploring the lakeshore Neolithic of southeast Europe",
    "event_type": "Talk",
    "date": "2027-01-13",
    "end_date": null,
    "start_time": "19:30",
-   "speaker": null,
+   "speaker": "Professor Amy Bogaard",
    "description": "Recent archaeological research in the 'lake district' of the southwest Balkans has explored Europe's earliest lakeshore pile-built settlements",
    "attendance": "in_person",
    "access": null,
@@ -380,7 +554,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-ac5d06357973",
@@ -467,7 +641,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-0f0bab4078a9",
@@ -496,7 +670,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-59f4286611bd",
@@ -522,10 +696,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://sanhs.org/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-7e246e644c9d",
@@ -557,6 +731,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-73068a454ade",
+   "title": "Martock history Group: “Hinton St George – a potted history of the village and the Paulett Family” with Hinton Historian team .Don & Heather Morcombe, Caroline van den Berg & David Adams",
+   "event_type": "Talk",
+   "date": "2027-01-26",
+   "end_date": null,
+   "start_time": "19:00",
+   "speaker": null,
+   "description": "26th January 2027, tea from 7, talk 7.30pm in the MCF chapel between the Pharmacy and Parish Hall, Church Street TA12 6JL. All welcome. fergus.dowding@btinternet.com for more info.\"",
+   "attendance": "in_person",
+   "access": null,
+   "venue": "MCF Chapel Martock, Church St, Martock",
+   "town": "Martock",
+   "county": "Somerset",
+   "postcode": "TA12 6JL",
+   "latitude": 50.96969,
+   "longitude": -2.76705,
+   "event_url": "https://sanhs.org/event/martock-history-group-hinton-st-george-a-potted-history-of-the-village-and-the-paulett-family-with-hinton-historian-team-don-heather-morcombe-caroline-van-den-berg-d/",
+   "organisation": "Somerset Archaeological and Natural History Society",
+   "organisation_url": "https://sanhs.org",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "structured",
+   "source_url": "https://sanhs.org/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-59fd4dad424d",
    "title": "The life of Hannah More 1745-1833",
    "event_type": "Talk",
@@ -583,36 +786,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-9de55e4905ac",
-   "title": "Bygone Days Talks – Spring 2027 season",
-   "event_type": "Talk",
-   "date": "2027-02-02",
-   "end_date": null,
-   "start_time": "19:30",
-   "speaker": null,
-   "description": "Bygone Days talks celebrate both local and national history. From February 2027 they take place at Camerton Village Hall. Doors open 7:00pm, presentations 7:30-8:30pm. Entry £5, no booking required",
-   "attendance": "in_person",
-   "access": null,
-   "venue": "Camerton Village Hall, Meadgate, Bath BA2 0NL",
-   "town": "Camerton",
-   "county": "Somerset",
-   "postcode": "BA2 0NL",
-   "latitude": 51.32548,
-   "longitude": -2.46128,
-   "event_url": "https://radstockmuseum.co.uk/our-talks-programme/",
-   "organisation": "Radstock, Midsomer Norton & District Museum Society",
-   "organisation_url": "https://radstockmuseum.co.uk/the-museum-society",
-   "region": "south",
-   "checked": false,
-   "confidence": "high",
-   "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-678deea1822d",
@@ -641,7 +815,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-6feb6567daa7",
@@ -670,7 +844,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-c67d1eb2c6e3",
@@ -699,7 +873,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-d52145102d60",
@@ -728,7 +902,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-a27d640ab1ea",
@@ -757,7 +931,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-27f85c94ebff",
@@ -786,7 +960,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-ac993344c521",
@@ -841,10 +1015,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://sanhs.org/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-110a16f69693",
@@ -873,7 +1047,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-3adc13457c4e",
@@ -902,7 +1076,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-28c574ec017c",
+   "title": "A Major Murder: A Roman Baths Mystery",
+   "event_type": "Talk",
+   "date": "2027-02-26",
+   "end_date": null,
+   "start_time": "18:15",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "The Roman Baths, Abbey Church Yard, Bath",
+   "town": "Bath",
+   "county": "Somerset",
+   "postcode": "BA1 1LZ",
+   "latitude": 51.38112,
+   "longitude": -2.3601,
+   "event_url": "https://www.romanbaths.co.uk/whats-0n",
+   "organisation": "The Roman Baths",
+   "organisation_url": "https://www.romanbaths.co.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": null,
+   "source_type": "page",
+   "source_url": "https://www.romanbaths.co.uk/whats-0n",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-33c468307681",
@@ -931,36 +1134,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-c42c5e91c8fa",
-   "title": "Bygone Days Talks – Spring 2027 season",
-   "event_type": "Talk",
-   "date": "2027-03-02",
-   "end_date": null,
-   "start_time": "19:30",
-   "speaker": null,
-   "description": "Bygone Days talks celebrate both local and national history. From February 2027 they take place at Camerton Village Hall. Doors open 7:00pm, presentations 7:30-8:30pm. Entry £5, no booking required",
-   "attendance": "in_person",
-   "access": null,
-   "venue": "Camerton Village Hall, Meadgate, Bath BA2 0NL",
-   "town": "Camerton",
-   "county": "Somerset",
-   "postcode": "BA2 0NL",
-   "latitude": 51.32548,
-   "longitude": -2.46128,
-   "event_url": "https://radstockmuseum.co.uk/our-talks-programme/",
-   "organisation": "Radstock, Midsomer Norton & District Museum Society",
-   "organisation_url": "https://radstockmuseum.co.uk/the-museum-society",
-   "region": "south",
-   "checked": false,
-   "confidence": "high",
-   "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-6894d8257463",
@@ -989,7 +1163,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-aaa90891e82f",
@@ -1018,7 +1192,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-0b2d71a59b4e",
@@ -1047,7 +1221,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-64ccef4a988f",
@@ -1134,7 +1308,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-b800b8c64be4",
@@ -1163,7 +1337,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-5d7a44767337",
@@ -1192,7 +1366,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-2da00622bb9e",
@@ -1221,7 +1395,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-1600750ac180",
@@ -1282,6 +1456,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-28befc26f469",
+   "title": "The German Occupation of the Channel Islands in WW2",
+   "event_type": "Talk",
+   "date": "2027-03-24",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Tintinhull",
+   "county": "Somerset",
+   "postcode": null,
+   "latitude": 50.97498,
+   "longitude": -2.71343,
+   "event_url": "https://www.tintinhull-localhistory.org.uk/events",
+   "organisation": "Tintinhull Local History Group",
+   "organisation_url": "https://tintinhull-localhistory.org.uk",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://www.tintinhull-localhistory.org.uk/events",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-38f20ad36368",
    "title": "Payment : Preferably Online banking",
    "event_type": "Talk",
@@ -1308,7 +1511,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-99df40e316ad",
@@ -1337,7 +1540,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-0c2a46d95c23",
@@ -1366,7 +1569,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-60305e369bfc",
@@ -1395,36 +1598,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-3257ef930de8",
-   "title": "Bygone Days Talks – Spring 2027 season",
-   "event_type": "Talk",
-   "date": "2027-04-06",
-   "end_date": null,
-   "start_time": "19:30",
-   "speaker": null,
-   "description": "Bygone Days talks celebrate both local and national history. From February 2027 they take place at Camerton Village Hall. Doors open 7:00pm, presentations 7:30-8:30pm. Entry £5, no booking required",
-   "attendance": "in_person",
-   "access": null,
-   "venue": "Camerton Village Hall, Meadgate, Bath BA2 0NL",
-   "town": "Camerton",
-   "county": "Somerset",
-   "postcode": "BA2 0NL",
-   "latitude": 51.32548,
-   "longitude": -2.46128,
-   "event_url": "https://radstockmuseum.co.uk/our-talks-programme/",
-   "organisation": "Radstock, Midsomer Norton & District Museum Society",
-   "organisation_url": "https://radstockmuseum.co.uk/the-museum-society",
-   "region": "south",
-   "checked": false,
-   "confidence": "high",
-   "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-78da32cbd34d",
@@ -1482,7 +1656,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-d0c7734948a3",
+   "title": "Roman Festivals",
+   "event_type": "Talk",
+   "date": "2027-04-28",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Festival Floralia",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "The Roman Baths, Abbey Church Yard, Bath",
+   "town": "Bath",
+   "county": "Somerset",
+   "postcode": "BA1 1LZ",
+   "latitude": 51.38112,
+   "longitude": -2.3601,
+   "event_url": "https://www.romanbaths.co.uk/whats-0n",
+   "organisation": "The Roman Baths",
+   "organisation_url": "https://www.romanbaths.co.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": "year assumed; time not given",
+   "source_type": "page",
+   "source_url": "https://www.romanbaths.co.uk/whats-0n",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-61f9de986e39",
@@ -1511,7 +1714,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-c6504fb4fd1c",
@@ -1540,36 +1743,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-ffce2c89d5fb",
-   "title": "6pm Note earlier time",
-   "event_type": "Walk",
-   "date": "2027-05-10",
-   "end_date": null,
-   "start_time": "18:00",
-   "speaker": null,
-   "description": null,
-   "attendance": "in_person",
-   "access": null,
-   "venue": null,
-   "town": "Bath",
-   "county": "Somerset",
-   "postcode": null,
-   "latitude": 51.3828,
-   "longitude": -2.35929,
-   "event_url": "https://historyofbath.org/images/documents/Meeting Programme 2026-2027 V1.2.pdf",
-   "organisation": "History of Bath Research Group",
-   "organisation_url": "https://historyofbath.org",
-   "region": "south",
-   "checked": false,
-   "confidence": "medium",
-   "notes": "year assumed; location approximate",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-0153013960a3",
@@ -1598,36 +1772,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-97eefed96e31",
-   "title": "6pm Note earlier time",
-   "event_type": "Walk",
-   "date": "2027-06-14",
-   "end_date": null,
-   "start_time": "18:00",
-   "speaker": null,
-   "description": null,
-   "attendance": "in_person",
-   "access": null,
-   "venue": null,
-   "town": "Bath",
-   "county": "Somerset",
-   "postcode": null,
-   "latitude": 51.3828,
-   "longitude": -2.35929,
-   "event_url": "https://historyofbath.org/images/documents/Meeting Programme 2026-2027 V1.2.pdf",
-   "organisation": "History of Bath Research Group",
-   "organisation_url": "https://historyofbath.org",
-   "region": "south",
-   "checked": false,
-   "confidence": "medium",
-   "notes": "year assumed; location approximate",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-d9b4a0e76c5e",
@@ -1656,7 +1801,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-fcd12a6dfc48",
@@ -1685,7 +1830,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-5725ad25f2c2",
@@ -1714,7 +1859,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-2f777b8a17c3",
@@ -1743,7 +1888,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-56016b9956d1",
@@ -1772,7 +1917,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   }
  ]
 }

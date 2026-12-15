@@ -1,126 +1,10 @@
 {
- "generated": "2026-12-14T00:59:52+00:00",
+ "generated": "2026-12-15T13:18:36+00:00",
  "licence": "See LICENCE-DATA.md",
  "source": "Scraped from the organisations' own websites. Always check details on the organiser's page.",
  "county": "Essex",
- "count": 60,
+ "count": 62,
  "events": [
-  {
-   "id": "ev-9f962f22af34",
-   "title": "Temporary Exhibition",
-   "event_type": "Exhibition",
-   "date": "2026-12-14",
-   "end_date": null,
-   "start_time": null,
-   "speaker": null,
-   "description": null,
-   "attendance": "in_person",
-   "access": null,
-   "venue": null,
-   "town": null,
-   "county": "Essex",
-   "postcode": null,
-   "latitude": null,
-   "longitude": null,
-   "event_url": "http://www.weag.org.uk/events/whats-on-locally/",
-   "organisation": "West Essex Archaeological Group",
-   "organisation_url": "http://www.weag.org.uk/",
-   "region": "south",
-   "checked": false,
-   "confidence": "medium",
-   "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-92e923538ffb",
-   "title": "I've 'eard diffrent': Sir William 'Wully' Robertson and the Great War",
-   "event_type": "Talk",
-   "date": "2026-12-14",
-   "end_date": null,
-   "start_time": null,
-   "speaker": null,
-   "description": "Robertson is remembered as the only man to have risen from the bottom rank of a private to a Field Marshal",
-   "attendance": "online",
-   "access": null,
-   "venue": null,
-   "town": "Southend-on-Sea",
-   "county": "Essex",
-   "postcode": null,
-   "latitude": null,
-   "longitude": null,
-   "event_url": "https://www.westernfrontassociation.com/branches/united-kingdom/staffs-north-cheshire-south/events/2026/december/i-ve-eard-diffrent-sir-william-wully-robertson-and-the-great-war/",
-   "organisation": "Western Front Association (Southend branch)",
-   "organisation_url": "https://www.westernfrontassociation.com/",
-   "region": "south",
-   "checked": false,
-   "confidence": "high",
-   "notes": "time not given",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-0bc3e45d253a",
-   "title": "Tanks on the Somme",
-   "event_type": "Talk",
-   "date": "2026-12-14",
-   "end_date": null,
-   "start_time": null,
-   "speaker": null,
-   "description": "Chris is from the Tank Museum, Dorset and makes a welcome return to talk about the Battle of the Somme",
-   "attendance": "online",
-   "access": null,
-   "venue": null,
-   "town": "Southend-on-Sea",
-   "county": "Essex",
-   "postcode": null,
-   "latitude": null,
-   "longitude": null,
-   "event_url": "https://www.westernfrontassociation.com/events/2026/december/tanks-on-the-somme/",
-   "organisation": "Western Front Association (Southend branch)",
-   "organisation_url": "https://www.westernfrontassociation.com/",
-   "region": "south",
-   "checked": false,
-   "confidence": "high",
-   "notes": "time not given",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-42f7f1b42f19",
-   "title": "Palestine and the Left",
-   "event_type": "Talk",
-   "date": "2026-12-14",
-   "end_date": null,
-   "start_time": "20:00",
-   "speaker": "My Desert Island Discs",
-   "description": null,
-   "attendance": "in_person",
-   "access": null,
-   "venue": "Fold Arts Centre, Laindon Road",
-   "town": "Billericay",
-   "county": "Essex",
-   "postcode": "CM12 9LD",
-   "latitude": 51.62026,
-   "longitude": 0.41528,
-   "event_url": "http://www.billericayarchandhistsociety.co.uk/talks.html",
-   "organisation": "Billericay Archaeological and Historical Society",
-   "organisation_url": "http://www.billericayarchandhistsociety.co.uk/",
-   "region": "south",
-   "checked": false,
-   "confidence": "medium",
-   "notes": "year assumed",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
   {
    "id": "ev-4ddc0ad1adeb",
    "title": "Dare all except dishonour\" - Burnley Lads Club in the Great War",
@@ -351,7 +235,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-9a040120392b",
@@ -380,7 +264,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-be3f2005b0be",
@@ -409,7 +293,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-d55c3ec5882d",
@@ -435,10 +319,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://www.explore-essex.com/whats-on/ero-presents-magical-crime-in-early-modern-england",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-b09872e2d9b2",
@@ -467,7 +351,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-a1e9866c4976",
@@ -481,11 +365,11 @@
    "attendance": "in_person",
    "access": null,
    "venue": null,
-   "town": null,
+   "town": "Epping",
    "county": "Essex",
-   "postcode": null,
-   "latitude": null,
-   "longitude": null,
+   "postcode": "CM16 5SH",
+   "latitude": 51.69833,
+   "longitude": 0.11058,
    "event_url": "http://www.coppedhalltrust.org.uk/",
    "organisation": "Copped Hall Trust",
    "organisation_url": "http://www.coppedhalltrust.org.uk/",
@@ -496,7 +380,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-caf0ecc7e394",
@@ -525,7 +409,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-196838fa9e8f",
+   "title": "Dr Lee Prosser discussing Royston, Herts",
+   "event_type": "Talk",
+   "date": "2027-01-22",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": null,
+   "county": "Essex",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "http://www.ehbg.co.uk/home.html",
+   "organisation": "Essex Historic Buildings Group",
+   "organisation_url": "http://www.ehbg.co.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; time not given",
+   "source_type": "page",
+   "source_url": "http://www.ehbg.co.uk/home.html",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-dfb20290df46",
@@ -554,7 +467,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-f8083974b331",
@@ -583,7 +496,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-75b03fab03c8",
@@ -641,7 +554,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-7daa0e65d6d0",
@@ -670,7 +583,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-74a94eae0909",
@@ -699,7 +612,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-6895f2429bb5",
@@ -728,7 +641,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-9e142bdeb308",
@@ -757,7 +670,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-6f21435646d5",
@@ -786,7 +699,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-cf3f04dd2b28",
+   "title": "62nd Essex Open Art Exhibition",
+   "event_type": "Exhibition",
+   "date": "2027-03-07",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": null,
+   "county": "Essex",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://www.southendmuseums.co.uk/whats-on",
+   "organisation": "Southend Museums",
+   "organisation_url": "https://www.southendmuseums.co.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": null,
+   "source_type": "page",
+   "source_url": "https://www.southendmuseums.co.uk/whats-on",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-60e3a4069092",
@@ -873,7 +815,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-758612e0d724",
@@ -902,7 +844,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-d0f8d26cddc5",
@@ -931,7 +873,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-a7f9bed69723",
@@ -960,7 +902,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-8e8d7c588141",
@@ -989,7 +931,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-346e6495f85c",
@@ -1018,7 +960,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-af6569f00db7",
@@ -1047,7 +989,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-ec62e3b82848",
+   "title": "International Living History Festival 2027",
+   "event_type": "Talk",
+   "date": "2027-04-17",
+   "end_date": "2027-04-18",
+   "start_time": "09:00",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Gunpowder Mills, Beaulieu Drive, Waltham Abbey, England, United Kingdom",
+   "town": null,
+   "county": "Essex",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://www.royalgunpowdermills.com/whats-on-events/international-living-history-festival-2027?format=ical",
+   "organisation": "Royal Gunpowder Mills",
+   "organisation_url": "https://www.royalgunpowdermills.com/",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "calendar",
+   "source_url": "https://www.royalgunpowdermills.com/whats-on-events/international-living-history-festival-2027?format=ical",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-36fc5566fad5",
@@ -1076,7 +1047,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-4eb61794745c",
@@ -1105,7 +1076,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-6b31d1ec0efa",
@@ -1134,7 +1105,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-b681770563a9",
@@ -1163,7 +1134,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-280f1fba3831",
@@ -1192,7 +1163,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-d78740141228",
@@ -1221,7 +1192,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-85db5f1ac8f5",
@@ -1250,7 +1221,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-9c6ff5a74b9e",
@@ -1279,7 +1250,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-020503d4e324",
@@ -1308,7 +1279,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-9d47f3ea8a9b",
@@ -1321,12 +1292,12 @@
    "description": null,
    "attendance": "online",
    "access": null,
-   "venue": null,
-   "town": null,
+   "venue": "Hullbridge Road",
+   "town": "South Woodham Ferrers",
    "county": "Essex",
-   "postcode": null,
-   "latitude": null,
-   "longitude": null,
+   "postcode": "CM3 5LJ",
+   "latitude": 51.64729,
+   "longitude": 0.60972,
    "event_url": "https://southwoodhamhistory.org/calendar",
    "organisation": "South Woodham Ferrers Local History Society",
    "organisation_url": "https://southwoodhamhistory.org/",
@@ -1337,7 +1308,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-e6e7538539f1",
@@ -1366,7 +1337,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-17044d90c10e",
+   "title": "The Flambards Revival at Stow Maries Great War Aerodrome",
+   "event_type": "Talk",
+   "date": "2027-06-19",
+   "end_date": null,
+   "start_time": "10:00",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Hackmans Lane",
+   "town": "Purleigh",
+   "county": "Essex",
+   "postcode": "CM3 6RN",
+   "latitude": 51.67554,
+   "longitude": 0.63005,
+   "event_url": "https://www.stowmaries.org.uk/events",
+   "organisation": "Stow Maries Great War Aerodrome",
+   "organisation_url": "http://www.stowmaries.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": null,
+   "source_type": "page",
+   "source_url": "https://www.stowmaries.org.uk/events",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-c20977994c46",
@@ -1395,11 +1395,11 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-b9a605b3c57a",
-   "title": "Zodiac signs of Cancer (",
+   "title": "Zodiac signs of Cancer",
    "event_type": "Talk",
    "date": "2027-06-21",
    "end_date": null,
@@ -1453,7 +1453,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-05605bdd6017",
@@ -1482,7 +1482,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-7d7d5504cf42",
@@ -1511,7 +1511,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-1b79c9ccf78b",
@@ -1540,7 +1540,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-eeb0577c04b9",
@@ -1627,36 +1627,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-3d6e0e008390",
-   "title": "Programme 2026/7",
-   "event_type": "Workshop",
-   "date": "2027-09-18",
-   "end_date": null,
-   "start_time": null,
-   "speaker": "Michelle Savage",
-   "description": null,
-   "attendance": "in_person",
-   "access": null,
-   "venue": "Victoria Avenue",
-   "town": "Grays",
-   "county": "Essex",
-   "postcode": "RM16 2LP",
-   "latitude": 51.50209,
-   "longitude": 0.33714,
-   "event_url": "http://www.thurrock-history.org.uk/events.html",
-   "organisation": "Thurrock Local History Society",
-   "organisation_url": "http://www.thurrock-history.org.uk",
-   "region": "south",
-   "checked": false,
-   "confidence": "low",
-   "notes": "year assumed; time not given",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-947f480e2dc6",
@@ -1714,7 +1685,65 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-e470e72f5683",
+   "title": "Art History's Funniest Bits",
+   "event_type": "Visit / outing",
+   "date": "2027-10-06",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Verity Babbs",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Oaklands Park, Moulsham Street",
+   "town": "Chelmsford",
+   "county": "Essex",
+   "postcode": "CM2 9AQ",
+   "latitude": 51.72263,
+   "longitude": 0.46133,
+   "event_url": "https://www.chelmsford.gov.uk/museums/whats-on/",
+   "organisation": "Chelmsford City Museum",
+   "organisation_url": "https://www.chelmsford.gov.uk/museums",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://www.chelmsford.gov.uk/museums/whats-on/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-d292755a3eb7",
+   "title": "Members' evening",
+   "event_type": "Talk",
+   "date": "2027-12-03",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": null,
+   "county": "Essex",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "http://www.ehbg.co.uk/home.html",
+   "organisation": "Essex Historic Buildings Group",
+   "organisation_url": "http://www.ehbg.co.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; time not given",
+   "source_type": "page",
+   "source_url": "http://www.ehbg.co.uk/home.html",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-bfcf9bedb3df",
@@ -1743,7 +1772,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-1d3ae418f9a7",
+   "title": "A mid-14th century timber-framed house discovered in Barnet Lee Prosser",
+   "event_type": "Talk",
+   "date": "2028-01-14",
+   "end_date": null,
+   "start_time": "20:00",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": null,
+   "county": "Essex",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "http://www.ehbg.co.uk/home.html",
+   "organisation": "Essex Historic Buildings Group",
+   "organisation_url": "http://www.ehbg.co.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed",
+   "source_type": "page",
+   "source_url": "http://www.ehbg.co.uk/home.html",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   }
  ]
 }

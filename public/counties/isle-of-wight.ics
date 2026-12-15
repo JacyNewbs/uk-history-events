@@ -23,12 +23,12 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:ev-4bc402a26d12@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20260613T100000
 DTEND;TZID=Europe/London:20260613T113000
 SUMMARY:J. B. Priestley
 LOCATION:Dimbola Museum & Galleries\, Terrace Lane\, Freshwater Bay\, Fresh
- water\, PO40 9QE
+ water Bay\, PO40 9QE
 DESCRIPTION:Dimbola Museum & Galleries\nThis summer we are proud to present
   a fascinating exhibition exploring the life\, work\, and lasting influenc
  e of one of Britain\\'s most celebrated literary figures. Best known today
@@ -40,12 +40,12 @@ GEO:50.67235;-1.51613
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-f42547be9b52@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20260905T100000
 DTEND;TZID=Europe/London:20260905T113000
 SUMMARY:West Wight Portraits of a Landscape (Creative Island)
 LOCATION:Dimbola Museum & Galleries\, Terrace Lane\, Freshwater Bay\, Isle 
- of Wight\, PO40 9QE\, United Kingdom\, Freshwater\, PO40 9QE
+ of Wight\, PO40 9QE\, United Kingdom\, Freshwater Bay\, PO40 9QE
 DESCRIPTION:Dimbola Museum & Galleries\nWest Wight Portraits of a Landscape
   is a multi-sensory project exploring life in our home on the Isle of Wigh
  t through photographs\, sounds and shared stories. Celebrating both deep-r
@@ -57,18 +57,19 @@ GEO:50.67235;-1.51613
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-05748f9616a7@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270116T140000
 DTEND;TZID=Europe/London:20270116T153000
 SUMMARY:14:00 hrs
-LOCATION:Arreton Community Hall
+LOCATION:Arreton Community Hall\, Arreton\, PO30 3AD
 DESCRIPTION:Isle of Wight Natural History and Archaeological Society\nCheck
   details on the organiser's page before travelling.
 URL:https://iwnhas.org/groups/forthcoming-meetings/
+GEO:50.67551;-1.24158
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-32079bab5d96@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270120T100000
 DTEND;TZID=Europe/London:20270120T113000
 SUMMARY:Looking at the Countryside
@@ -79,8 +80,20 @@ URL:https://iwnhas.org/groups/forthcoming-meetings/
 GEO:50.67551;-1.24158
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-8b95472bdb18@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Beneath the Waves: The Marine Life of Roman Vectis and Beyond
+LOCATION:Brading
+DESCRIPTION:Brading Roman Villa\nCheck details on the organiser's page befo
+ re travelling.
+URL:http://www.bradingromanvilla.org.uk/whats-on/
+GEO:50.68006;-1.1438
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-f247f42f2114@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270215
 SUMMARY:Follow in the footsteps of Julia Margaret Cameron Sri Lanka Tour
@@ -97,7 +110,7 @@ GEO:50.67235;-1.51613
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-df0b5f56ab4c@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270204T192500
 DTEND;TZID=Europe/London:20270204T205500
 SUMMARY:Who Actually Discovered Brading Roman Villa (Pat Barber)
@@ -109,7 +122,7 @@ GEO:50.63119;-1.17892
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-826290ae358a@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270210T100000
 DTEND;TZID=Europe/London:20270210T113000
 SUMMARY:Looking at the Countryside
@@ -121,18 +134,19 @@ GEO:50.67551;-1.24158
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-57a359ee89ea@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270216T193000
 DTEND;TZID=Europe/London:20270216T210000
 SUMMARY:MP and local representatives visit the Museum of Ryde
-LOCATION:Yelf's Hotel\, Historic Ryde
+LOCATION:Yelf's Hotel\, Ryde\, PO33 2LG
 DESCRIPTION:Historic Ryde Society\nCheck details on the organiser's page be
  fore travelling.
 URL:https://historicrydesociety.com/category/latest-news/
+GEO:50.73157;-1.16205
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-e4112bed4cc2@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270320T134500
 DTEND;TZID=Europe/London:20270320T151500
 SUMMARY:13:45 hrs for 14:00 hrs start
@@ -143,20 +157,34 @@ URL:https://iwnhas.org/groups/forthcoming-meetings/
 GEO:50.67551;-1.24158
 END:VEVENT
 BEGIN:VEVENT
-UID:ev-d8fb50a796e4@uk-history-events
-DTSTAMP:20261214T005952Z
-DTSTART;TZID=Europe/London:20270510T100000
-DTEND;TZID=Europe/London:20270510T113000
-SUMMARY:10am -4pm
-LOCATION:Bembridge
-DESCRIPTION:Bembridge Heritage Society\nCheck details on the organiser's pa
- ge before travelling.
-URL:http://www.bembridgeheritage.org.uk/news.php
-GEO:50.69036;-1.08918
+UID:ev-211e755600b8@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:May 2016 Issue No. 119
+LOCATION:East Cowes
+DESCRIPTION:Isle of Wight Society\nCheck details on the organiser's page be
+ fore travelling.
+URL:http://www.isleofwightsociety.org.uk/content/S635999455613153493/nl 119
+  new.pdf
+GEO:50.7577;-1.28826
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-1cee4b068a7c@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:June in Newport to join with other thinkers on this subject
+LOCATION:East Cowes
+DESCRIPTION:Isle of Wight Society\nCheck details on the organiser's page be
+ fore travelling.
+URL:http://www.isleofwightsociety.org.uk/content/S635999455613153493/nl 119
+  new.pdf
+GEO:50.7577;-1.28826
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-9b2cb0cc6279@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270821
 DTEND;VALUE=DATE:20270822
 SUMMARY:UNESCO launched the first World UCH Day. MAT (Cultural Heritage)

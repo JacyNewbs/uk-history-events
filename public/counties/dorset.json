@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-14T00:59:52+00:00",
+ "generated": "2026-12-15T13:18:36+00:00",
  "licence": "See LICENCE-DATA.md",
  "source": "Scraped from the organisations' own websites. Always check details on the organiser's page.",
  "county": "Dorset",
- "count": 132,
+ "count": 138,
  "events": [
   {
    "id": "ev-8001bef570ef",
@@ -232,10 +232,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://blandfordtownmuseum.org.uk/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-b873574b06df",
@@ -325,35 +325,6 @@
    "last_seen": null
   },
   {
-   "id": "ev-ab5012f39c69",
-   "title": "Christmas with King Henry VIII at Eltham Palace",
-   "event_type": "Visit / outing",
-   "date": "2026-12-14",
-   "end_date": null,
-   "start_time": "12:00",
-   "speaker": null,
-   "description": null,
-   "attendance": "in_person",
-   "access": "Members only",
-   "venue": "Eltham Palace and Gardens",
-   "town": "Portland Castle",
-   "county": "Dorset",
-   "postcode": null,
-   "latitude": null,
-   "longitude": null,
-   "event_url": "https://www.english-heritage.org.uk/members-area/members-events/",
-   "organisation": "Portland Castle (English Heritage)",
-   "organisation_url": null,
-   "region": "south",
-   "checked": false,
-   "confidence": "high",
-   "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
    "id": "ev-aaf6b5dc4733",
    "title": "Museum of the Iron Age",
    "event_type": "Talk",
@@ -380,7 +351,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-341cfdf16275",
+   "title": "Outlook 365",
+   "event_type": "Talk",
+   "date": "2026-12-15",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Weymouth",
+   "county": "Dorset",
+   "postcode": "DT4 8TW",
+   "latitude": 50.60609,
+   "longitude": -2.45327,
+   "event_url": "https://weymouthcivicsociety.org/events/today/",
+   "organisation": "Weymouth Civic Society",
+   "organisation_url": "https://weymouthcivicsociety.org/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://weymouthcivicsociety.org/events/today/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-10ff3c395738",
@@ -467,7 +467,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-64af97072062",
@@ -521,35 +521,6 @@
    "region": "south",
    "checked": false,
    "confidence": "high",
-   "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-c5e79351566b",
-   "title": "Download Booking Form (Please book no later than",
-   "event_type": "Talk",
-   "date": "2026-12-20",
-   "end_date": null,
-   "start_time": "14:00",
-   "speaker": null,
-   "description": null,
-   "attendance": "in_person",
-   "access": null,
-   "venue": "Royal Motor Yacht Club, Sandbanks, Poole",
-   "town": "Sandbanks, Poole",
-   "county": "Dorset",
-   "postcode": "BH13 7RE",
-   "latitude": 50.68744,
-   "longitude": -1.94642,
-   "event_url": "https://www.poolemaritimetrust.org/programme/",
-   "organisation": "Poole Maritime Trust",
-   "organisation_url": "https://www.poolemaritimetrust.org/",
-   "region": "south",
-   "checked": false,
-   "confidence": "medium",
    "notes": null,
    "source_type": "carried-over",
    "source_url": null,
@@ -612,7 +583,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-fbc315992111",
@@ -641,7 +612,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-dbe0702ec5b3",
@@ -699,7 +670,65 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-53d382f2a083",
+   "title": "Highlights Tour",
+   "event_type": "Talk",
+   "date": "2026-12-29",
+   "end_date": null,
+   "start_time": "14:00",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Dorset Museum, Dorchester",
+   "town": "Dorchester",
+   "county": "Dorset",
+   "postcode": "DT1 1XA",
+   "latitude": 50.71568,
+   "longitude": -2.43727,
+   "event_url": "https://www.dorsetmuseum.org/whats-on/",
+   "organisation": "Dorset Museum & Art Gallery",
+   "organisation_url": "https://www.dorsetmuseum.org/",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": null,
+   "source_type": "page",
+   "source_url": "https://www.dorsetmuseum.org/whats-on/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-bd12a1a7292a",
+   "title": "Object Spotlight Talk: Dorset Smugglers",
+   "event_type": "Talk",
+   "date": "2026-12-29",
+   "end_date": null,
+   "start_time": "15:30",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Dorset Museum, Dorchester",
+   "town": "Dorchester",
+   "county": "Dorset",
+   "postcode": "DT1 1XA",
+   "latitude": 50.71568,
+   "longitude": -2.43727,
+   "event_url": "https://www.dorsetmuseum.org/whats-on/",
+   "organisation": "Dorset Museum & Art Gallery",
+   "organisation_url": "https://www.dorsetmuseum.org/",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": null,
+   "source_type": "page",
+   "source_url": "https://www.dorsetmuseum.org/whats-on/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-7c45d0a7dcac",
@@ -757,7 +786,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-b8ae2413594f",
@@ -786,7 +815,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-744a1c92b863",
@@ -844,7 +873,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-f2bbe47d77b7",
+   "title": "Pillar to Post",
+   "event_type": "Talk",
+   "date": "2027-01-05",
+   "end_date": null,
+   "start_time": "19:30",
+   "speaker": "Peter Hellawell",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Christchurch Junior School, Clarendon Road, Christchurch",
+   "town": "Christchurch",
+   "county": "Dorset",
+   "postcode": "BH23 2AA",
+   "latitude": 50.73963,
+   "longitude": -1.7846,
+   "event_url": "https://www.historychristchurch.org.uk/events-home",
+   "organisation": "Christchurch History Society",
+   "organisation_url": "https://www.historychristchurch.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": null,
+   "source_type": "page",
+   "source_url": "https://www.historychristchurch.org.uk/events-home",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-c4b2a16a508e",
@@ -873,7 +931,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-8b1b687e85b6",
@@ -931,7 +989,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-41f6e5ffbf97",
@@ -989,7 +1047,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-16b62d0b3609",
@@ -1018,7 +1076,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-a8abc987a88e",
@@ -1047,7 +1105,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-9680164c3064",
+   "title": "Clergy & Criminal Violence in Later Mediaeval England & Wales",
+   "event_type": "Talk",
+   "date": "2027-01-12",
+   "end_date": null,
+   "start_time": "14:30",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Anna McDowell Garden Room, Gold Hill Museum, Gold Hill, Shaftesbury",
+   "town": "Shaftesbury",
+   "county": "Dorset",
+   "postcode": "SP7 8JW",
+   "latitude": 51.00544,
+   "longitude": -2.19693,
+   "event_url": "https://goldhillmuseum.org.uk/lectures-speakers/",
+   "organisation": "Shaftesbury and District Historical Society",
+   "organisation_url": "https://www.goldhillmuseum.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": null,
+   "source_type": "page",
+   "source_url": "https://goldhillmuseum.org.uk/lectures-speakers/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-2d67f09f003d",
@@ -1076,7 +1163,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-f9c52ff15e79",
@@ -1134,7 +1221,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-edcb804e456d",
@@ -1163,7 +1250,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-95be6188914a",
@@ -1192,7 +1279,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-1deed772a676",
@@ -1221,7 +1308,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-058f42b90306",
@@ -1250,7 +1337,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-e9eeda080fbc",
@@ -1279,7 +1366,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-87878637ef32",
@@ -1308,7 +1395,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-bcb00bfb20fa",
@@ -1334,10 +1421,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://blandfordtownmuseum.org.uk/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-ac86034ce5e9",
@@ -1363,10 +1450,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://blandfordtownmuseum.org.uk/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-88eccfafe50f",
@@ -1392,10 +1479,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://www.dorchester-association.co.uk/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-1d0821b2ecfa",
@@ -1425,6 +1512,35 @@
    "source_url": null,
    "first_seen": null,
    "last_seen": null
+  },
+  {
+   "id": "ev-d15d43c44e22",
+   "title": "A quick drop-in spotlight talk exploring the history of smuggling in Dorset",
+   "event_type": "Talk",
+   "date": "2027-01-30",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Dorset Museum, Dorchester",
+   "town": "Dorchester",
+   "county": "Dorset",
+   "postcode": "DT1 1XA",
+   "latitude": 50.71568,
+   "longitude": -2.43727,
+   "event_url": "https://www.dorsetmuseum.org/whats-on/",
+   "organisation": "Dorset Museum & Art Gallery",
+   "organisation_url": "https://www.dorsetmuseum.org/",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": "year assumed; time not given",
+   "source_type": "page",
+   "source_url": "https://www.dorsetmuseum.org/whats-on/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-e9120ece7377",
@@ -1514,6 +1630,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-d7d71da3f5db",
+   "title": "Development Opportunities at Upper Woodsford",
+   "event_type": "Talk",
+   "date": "2027-02-03",
+   "end_date": null,
+   "start_time": "19:30",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Dorford Centre, Bridport Road, Dorchester",
+   "town": "Dorchester",
+   "county": "Dorset",
+   "postcode": "DT1",
+   "latitude": 50.71532,
+   "longitude": -2.43813,
+   "event_url": "https://dorchestercivicsociety.org.uk/events/",
+   "organisation": "Dorchester Civic Society",
+   "organisation_url": "https://dorchestercivicsociety.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate",
+   "source_type": "page",
+   "source_url": "https://dorchestercivicsociety.org.uk/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-dac2c9ca22b3",
    "title": "The Trees at Milton Abbey",
    "event_type": "Talk",
@@ -1540,7 +1685,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-bf0364675ac5",
@@ -1569,7 +1714,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-230e4764a561",
@@ -1598,7 +1743,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-a9715de5a117",
@@ -1685,7 +1830,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-e6b3c8c1cb06",
@@ -1714,7 +1859,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-24138ab9651d",
@@ -1772,7 +1917,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-6a709a0e46c6",
@@ -1801,7 +1946,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-704d1c4b1e64",
@@ -1859,7 +2004,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-c94418e94a04",
@@ -1917,7 +2062,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-040972dd2d54",
+   "title": "William Barnes and the Dorset Dialect",
+   "event_type": "Talk",
+   "date": "2027-02-18",
+   "end_date": null,
+   "start_time": "13:30",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Cerne Abbas Room, United Church, Charles Street, Dorchester",
+   "town": "Dorchester",
+   "county": "Dorset",
+   "postcode": "DT1 1EE",
+   "latitude": 50.71305,
+   "longitude": -2.43648,
+   "event_url": "https://williambarnessociety.org.uk/events/",
+   "organisation": "William Barnes Society",
+   "organisation_url": "https://williambarnessociety.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": null,
+   "source_type": "page",
+   "source_url": "https://williambarnessociety.org.uk/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-84dc05fb219f",
@@ -1946,7 +2120,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-23b126357204",
@@ -2004,7 +2178,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-e83c7ed3e2d5",
@@ -2033,7 +2207,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-27a21fdf5354",
@@ -2062,7 +2236,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-90ccf38b67fe",
@@ -2091,7 +2265,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-ee9bb70c91a7",
@@ -2146,10 +2320,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://www.dorchester-association.co.uk/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-8e1f4882cd13",
@@ -2178,7 +2352,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-fddc09695511",
@@ -2207,7 +2381,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-7eca59e5b0be",
@@ -2265,7 +2439,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-b7a644f51dde",
@@ -2294,7 +2468,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-232d66d1014a",
@@ -2323,7 +2497,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-1c2bf5171258",
@@ -2352,7 +2526,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-0adb6bfb0e36",
@@ -2381,7 +2555,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-f631c0fefe92",
@@ -2497,7 +2671,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-3dbec40d969b",
@@ -2584,7 +2758,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-914766620794",
@@ -2613,7 +2787,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-344ac38d98e0",
@@ -2642,7 +2816,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-cff42f5b189b",
@@ -2700,7 +2874,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-38ab9c793d81",
@@ -2726,10 +2900,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://www.dorchester-association.co.uk/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-c8d72fe8fcab",
@@ -2787,7 +2961,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-e3234060f3ea",
@@ -2816,7 +2990,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-3b42bd3309ee",
@@ -2874,7 +3048,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-6031527bd0c3",
@@ -2932,7 +3106,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-16f75498f670",
@@ -2961,7 +3135,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-40fec1641f64",
@@ -2990,7 +3164,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-1096418a4e3a",
@@ -3019,7 +3193,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-882804c5764c",
@@ -3045,10 +3219,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://www.dorchester-association.co.uk/?post_type=tribe_events&ical=1&eventDisplay=list",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-af3090bc4f93",
@@ -3077,7 +3251,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-5790a7cb6b96",
@@ -3106,7 +3280,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-4d2a30b18f37",
@@ -3164,7 +3338,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-48558c8eb5f1",
@@ -3222,7 +3396,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-a34103da40d9",
@@ -3251,7 +3425,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-5b9840daaa93",
@@ -3280,7 +3454,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-1d5c5d97393f",
@@ -3306,10 +3480,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://www.dorchester-association.co.uk/?post_type=tribe_events&ical=1&eventDisplay=list",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-914f56d09bea",
@@ -3338,7 +3512,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-9e219e3f59a5",
@@ -3367,7 +3541,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-6bde463b0d18",
@@ -3425,7 +3599,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-70dedcd96437",
@@ -3454,7 +3628,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-7185aeef55bb",
@@ -3512,7 +3686,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-0fe768177a5c",
@@ -3541,7 +3715,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-b53d65704d66",
@@ -3570,7 +3744,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-2ef36d790b7c",
@@ -3599,7 +3773,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-6d121ad2f18f",
@@ -3628,7 +3802,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-a6bc6d095e14",
@@ -3657,7 +3831,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-e809df40307a",
@@ -3686,7 +3860,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-01d92bfd22b4",
@@ -3744,7 +3918,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-f40ef7eb7f2b",

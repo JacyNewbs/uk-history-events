@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-14T00:59:52+00:00",
+ "generated": "2026-12-15T13:18:36+00:00",
  "licence": "See LICENCE-DATA.md",
  "source": "Scraped from the organisations' own websites. Always check details on the organiser's page.",
  "county": "Isle of Wight",
- "count": 11,
+ "count": 13,
  "events": [
   {
    "id": "ev-4bc402a26d12",
@@ -17,7 +17,7 @@
    "attendance": "in_person",
    "access": null,
    "venue": "Dimbola Museum & Galleries, Terrace Lane, Freshwater Bay",
-   "town": "Freshwater",
+   "town": "Freshwater Bay",
    "county": "Isle of Wight",
    "postcode": "PO40 9QE",
    "latitude": 50.67235,
@@ -29,10 +29,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://dimbola.co.uk/calendar/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-f42547be9b52",
@@ -46,7 +46,7 @@
    "attendance": "in_person",
    "access": null,
    "venue": "Dimbola Museum & Galleries, Terrace Lane, Freshwater Bay, Isle of Wight, PO40 9QE, United Kingdom",
-   "town": "Freshwater",
+   "town": "Freshwater Bay",
    "county": "Isle of Wight",
    "postcode": "PO40 9QE",
    "latitude": 50.67235,
@@ -58,10 +58,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://dimbola.co.uk/calendar/?ical=1",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-05748f9616a7",
@@ -75,11 +75,11 @@
    "attendance": "in_person",
    "access": null,
    "venue": "Arreton Community Hall",
-   "town": null,
+   "town": "Arreton",
    "county": "Isle of Wight",
-   "postcode": null,
-   "latitude": null,
-   "longitude": null,
+   "postcode": "PO30 3AD",
+   "latitude": 50.67551,
+   "longitude": -1.24158,
    "event_url": "https://iwnhas.org/groups/forthcoming-meetings/",
    "organisation": "Isle of Wight Natural History and Archaeological Society",
    "organisation_url": "https://iwnhas.org/",
@@ -90,7 +90,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-32079bab5d96",
@@ -119,7 +119,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-8b95472bdb18",
+   "title": "Beneath the Waves: The Marine Life of Roman Vectis and Beyond",
+   "event_type": "Talk",
+   "date": "2027-01-30",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Brading",
+   "county": "Isle of Wight",
+   "postcode": null,
+   "latitude": 50.68006,
+   "longitude": -1.1438,
+   "event_url": "http://www.bradingromanvilla.org.uk/whats-on/",
+   "organisation": "Brading Roman Villa",
+   "organisation_url": "http://www.bradingromanvilla.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": "location approximate; time not given",
+   "source_type": "page",
+   "source_url": "http://www.bradingromanvilla.org.uk/whats-on/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-f247f42f2114",
@@ -145,10 +174,10 @@
    "checked": false,
    "confidence": "high",
    "notes": "time not given",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://dimbola.co.uk/calendar/?ical=1",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-df0b5f56ab4c",
@@ -177,7 +206,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-826290ae358a",
@@ -206,7 +235,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-57a359ee89ea",
@@ -220,11 +249,11 @@
    "attendance": "in_person",
    "access": null,
    "venue": "Yelf's Hotel",
-   "town": "Historic Ryde",
+   "town": "Ryde",
    "county": "Isle of Wight",
-   "postcode": null,
-   "latitude": null,
-   "longitude": null,
+   "postcode": "PO33 2LG",
+   "latitude": 50.73157,
+   "longitude": -1.16205,
    "event_url": "https://historicrydesociety.com/category/latest-news/",
    "organisation": "Historic Ryde Society",
    "organisation_url": "http://www.historicrydesociety.com/",
@@ -235,7 +264,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-e4112bed4cc2",
@@ -264,36 +293,65 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
-   "id": "ev-d8fb50a796e4",
-   "title": "10am -4pm",
-   "event_type": "Visit / outing",
-   "date": "2027-05-10",
+   "id": "ev-211e755600b8",
+   "title": "May 2016 Issue No. 119",
+   "event_type": "Talk",
+   "date": "2027-05-20",
    "end_date": null,
-   "start_time": "10:00",
+   "start_time": null,
    "speaker": null,
    "description": null,
    "attendance": "in_person",
    "access": null,
    "venue": null,
-   "town": "Bembridge",
+   "town": "East Cowes",
    "county": "Isle of Wight",
    "postcode": null,
-   "latitude": 50.69036,
-   "longitude": -1.08918,
-   "event_url": "http://www.bembridgeheritage.org.uk/news.php",
-   "organisation": "Bembridge Heritage Society",
-   "organisation_url": "http://www.bembridgeheritage.org.uk/",
+   "latitude": 50.7577,
+   "longitude": -1.28826,
+   "event_url": "http://www.isleofwightsociety.org.uk/content/S635999455613153493/nl 119 new.pdf",
+   "organisation": "Isle of Wight Society",
+   "organisation_url": "http://www.isleofwightsociety.org.uk/",
    "region": "south",
    "checked": false,
    "confidence": "low",
-   "notes": "year assumed; location approximate",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "http://www.isleofwightsociety.org.uk/content/S635999455613153493/nl 119 new.pdf",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-1cee4b068a7c",
+   "title": "June in Newport to join with other thinkers on this subject",
+   "event_type": "Talk",
+   "date": "2027-06-18",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "East Cowes",
+   "county": "Isle of Wight",
+   "postcode": null,
+   "latitude": 50.7577,
+   "longitude": -1.28826,
+   "event_url": "http://www.isleofwightsociety.org.uk/content/S635999455613153493/nl 119 new.pdf",
+   "organisation": "Isle of Wight Society",
+   "organisation_url": "http://www.isleofwightsociety.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "http://www.isleofwightsociety.org.uk/content/S635999455613153493/nl 119 new.pdf",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-9b2cb0cc6279",
@@ -322,7 +380,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   }
  ]
 }

@@ -23,7 +23,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:ev-9c8a62fa7960@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20261208T090000
 DTEND;TZID=Europe/London:20261208T103000
 SUMMARY:Display: Archaeology is Rubbish!
@@ -34,49 +34,8 @@ URL:https://www.romanbaths.co.uk/event/display-archaeology-rubbish
 GEO:51.38112;-2.3601
 END:VEVENT
 BEGIN:VEVENT
-UID:ev-ea3483e62d73@uk-history-events
-DTSTAMP:20261214T005952Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Yanks in Bristol (Oliver Davey)
-LOCATION:St Dunstan's Church Hall\, Keynsham\, Keynsham
-DESCRIPTION:Keynsham & Saltford Local History Society\nCheck details on the
-  organiser's page before travelling.
-URL:https://www.keysalthist.org.uk/team-1-1
-GEO:51.41625;-2.49872
-END:VEVENT
-BEGIN:VEVENT
-UID:ev-322e9c76f73a@uk-history-events
-DTSTAMP:20261214T005952Z
-DTSTART;TZID=Europe/London:20261214T193000
-DTEND;TZID=Europe/London:20261214T210000
-SUMMARY:Somerset Industrial Archaeological Society: Ben Sumpter – Mining 
- Engineering in Cornwall
-LOCATION:Webinar
-DESCRIPTION:Somerset Archaeological and Natural History Society\nThis is an
-  on-line meeting via Zoom. For details about how to take part please visit
-  www.sias.me.uk Ben Sumpter is a Research Consultant and co-owner of Cornw
- all Underground Adventures. He has ventured deep into archives and undergr
- ound workings to research Cornwall’s mining heritage\, technology…\nCh
- eck details on the organiser's page before travelling.
-URL:https://sanhs.org/event/somerset-industrial-archaeological-society-ben-
- sumpter-mining-engineering-in-cornwall/
-END:VEVENT
-BEGIN:VEVENT
-UID:ev-a965ada7ce04@uk-history-events
-DTSTAMP:20261214T005952Z
-DTSTART;TZID=Europe/London:20261214T193000
-DTEND;TZID=Europe/London:20261214T210000
-SUMMARY:Mining Engineering in Cornwall (Ben Sumpter)
-LOCATION:Online
-DESCRIPTION:Somerset Industrial Archaeological Society\nTalk by Ben Sumpter
-  on mining engineering in Cornwall\nCheck details on the organiser's page 
- before travelling.
-URL:https://sias.me.uk/Programme.htm
-END:VEVENT
-BEGIN:VEVENT
 UID:ev-627947c075be@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Avalon Archaeology Discovery Tours
@@ -89,7 +48,7 @@ GEO:51.01341;-3.10818
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-3d4366b0f066@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Coffee Time Talk: Negotiating Devon's Highways in Times Past (Rache
@@ -102,8 +61,20 @@ URL:https://swheritage.org.uk/events/devons-highways-in-times-past/
 GEO:51.01341;-3.10818
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-05b8f8feed91@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20261218T110000
+DTEND;TZID=Europe/London:20261218T123000
+SUMMARY:Festive Bar at The Roman Baths
+LOCATION:The Roman Baths\, Abbey Church Yard\, Bath\, Bath\, BA1 1LZ
+DESCRIPTION:The Roman Baths\nCheck details on the organiser's page before t
+ ravelling.
+URL:https://www.romanbaths.co.uk/whats-0n
+GEO:51.38112;-2.3601
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-9726c2a069f7@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20261219T160000
 DTEND;TZID=Europe/London:20261219T173000
 SUMMARY:Wells - Then and Now Revisited (Caroline Bagias)
@@ -114,8 +85,73 @@ URL:https://www.wellsmuseum.org.uk/whats-on
 GEO:51.20864;-2.64717
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-a4e257a64605@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20261220T120000
+DTEND;TZID=Europe/London:20261220T133000
+SUMMARY:Community Christmas Lunch
+LOCATION:Langport
+DESCRIPTION:Langport and District History Society\nCheck details on the org
+ aniser's page before travelling.
+URL:https://www.huishepiscopi.org.uk/local-groups/langport-a-district-histo
+ ry-society
+GEO:51.03767;-2.828
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-95bc8e509b80@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20261221T093000
+DTEND;TZID=Europe/London:20261221T110000
+SUMMARY:Community Christmas Lunch
+LOCATION:Langport
+DESCRIPTION:Langport and District History Society\nCheck details on the org
+ aniser's page before travelling.
+URL:https://www.huishepiscopi.org.uk/local-groups/langport-a-district-histo
+ ry-society
+GEO:51.03767;-2.828
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-46a0cea07e0a@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20261221T100000
+DTEND;TZID=Europe/London:20261221T113000
+SUMMARY:Age UK Somerset
+LOCATION:Langport
+DESCRIPTION:Langport and District History Society\nCheck details on the org
+ aniser's page before travelling.
+URL:https://www.huishepiscopi.org.uk/local-groups/langport-a-district-histo
+ ry-society
+GEO:51.03767;-2.828
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-afd492e02ecb@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20261222T140000
+DTEND;TZID=Europe/London:20261222T153000
+SUMMARY:Langport & Huish Episcopi Senior Citizens Club
+LOCATION:Langport
+DESCRIPTION:Langport and District History Society\nCheck details on the org
+ aniser's page before travelling.
+URL:https://www.huishepiscopi.org.uk/local-groups/langport-a-district-histo
+ ry-society
+GEO:51.03767;-2.828
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-2c2428f6f0aa@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20261225T100000
+DTEND;TZID=Europe/London:20261225T113000
+SUMMARY:History\, Architecture / Landmarks (Latest Site Activity)
+LOCATION:Langport
+DESCRIPTION:Langport and District History Society\nCheck details on the org
+ aniser's page before travelling.
+URL:https://www.huishepiscopi.org.uk/local-groups/langport-a-district-histo
+ ry-society
+GEO:51.03767;-2.828
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-a7e469150970@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Clevedon Parks (aka The Christmas Pudding Burn-off)
@@ -127,7 +163,7 @@ GEO:51.43658;-2.85184
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-7b535579adc5@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Single member
@@ -138,8 +174,19 @@ URL:https://bridgwaterarchaeology.org.uk/
 GEO:51.12778;-3.00641
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-d9d5fca3c4ca@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:The Women who built Bristol
+LOCATION:Gordano
+DESCRIPTION:Gordano Society\nCheck details on the organiser's page before t
+ ravelling.
+URL:https://www.gordanosociety.org.uk/events.html
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-7524ab6ddb2d@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270105T193000
 DTEND;TZID=Europe/London:20270105T210000
 SUMMARY:Slides of Portishead and Area from the Gordano Civic Society collec
@@ -153,7 +200,7 @@ GEO:51.48125;-2.76873
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-74f0779071c6@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270108T090000
 DTEND;TZID=Europe/London:20270108T103000
 SUMMARY:Chew Valley Hoard: Coins\, Kings and Conquest
@@ -166,8 +213,21 @@ URL:https://www.romanbaths.co.uk/event/chew-valley-hoard-coins-kings-and-co
 GEO:51.38112;-2.3601
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-7f3786aa350b@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270108T191500
+DTEND;TZID=Europe/London:20270108T204500
+SUMMARY:Members evening (guests free) (Joseph Lewis)
+LOCATION:Yeovil
+DESCRIPTION:Yeovil Archaeological and Local History Society\nCheck details 
+ on the organiser's page before travelling.
+URL:https://www.yalhs.org.uk/wp-content/uploads/2026/11/YALHS-2026-27-Winte
+ r-Spring-Programme-2.pdf
+GEO:50.94077;-2.63352
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-777976493d51@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270111T193000
 DTEND;TZID=Europe/London:20270111T210000
 SUMMARY:Rose Shaw 1859-1949 (St Mary’s Bathwick)
@@ -179,11 +239,24 @@ URL:https://historyofbath.org/images/documents/Meeting Programme 2026-2027
 GEO:51.3828;-2.35929
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-4a0117a60326@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270112T080000
+DTEND;TZID=Europe/London:20270112T093000
+SUMMARY:Relaxed Hour at the Roman Baths
+LOCATION:The Roman Baths\, Abbey Church Yard\, Bath\, Bath\, BA1 1LZ
+DESCRIPTION:The Roman Baths\nCheck details on the organiser's page before t
+ ravelling.
+URL:https://www.romanbaths.co.uk/whats-0n
+GEO:51.38112;-2.3601
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-7432e8818ee8@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270113T193000
 DTEND;TZID=Europe/London:20270113T210000
-SUMMARY:Exploring the lakeshore Neolithic of southeast Europe
+SUMMARY:Exploring the lakeshore Neolithic of southeast Europe (Professor Am
+ y Bogaard)
 LOCATION:Bath Royal Literary and Scientific Institution\, 16 Queen Square\,
   Bath\, BA1 2HN\, Kingsmead\, BA1 2HN
 DESCRIPTION:Bath and Counties Archaeological Society\nRecent archaeological
@@ -195,7 +268,7 @@ GEO:51.38306;-2.36431
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-ac5d06357973@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Coffee Time Talk: Explore Library Collections
@@ -209,7 +282,7 @@ GEO:51.01341;-3.10818
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-96c88b8b23f3@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Behind the Closed Door: Tour the Archive Strongrooms
@@ -224,7 +297,7 @@ GEO:51.01341;-3.10818
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-792add04f869@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:The Admiralty in Bath 1939 to 2013 (Tony Coverdale)
@@ -236,7 +309,7 @@ GEO:51.41625;-2.49872
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-0f0bab4078a9@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270120T193000
 DTEND;TZID=Europe/London:20270120T210000
 SUMMARY:Women's work in 17th century inns and alehouses (Dr Amy Burnett)
@@ -250,7 +323,7 @@ GEO:51.05407;-2.72875
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-59f4286611bd@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270121T193000
 DTEND;TZID=Europe/London:20270121T210000
 SUMMARY:SANHS Webinar: Low Ham in its wider context | (David Roberts)
@@ -266,7 +339,7 @@ URL:https://sanhs.org/event/sanhs-webinar-low-ham-in-its-wider-context-by-d
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-7e246e644c9d@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270122T100000
 DTEND;TZID=Europe/London:20270122T113000
 SUMMARY:Bounty Hunters: Finds from the spring
@@ -277,8 +350,27 @@ URL:https://www.romanbaths.co.uk/event/bounty-hunters-finds-spring
 GEO:51.38112;-2.3601
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-73068a454ade@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270126T190000
+DTEND;TZID=Europe/London:20270126T203000
+SUMMARY:Martock history Group: “Hinton St George – a potted history of 
+ the village and the Paulett Family” with Hinton Historian team .Don & He
+ ather Morcombe\, Caroline van den Berg & David Adams
+LOCATION:MCF Chapel Martock\, Church St\, Martock\, Martock\, TA12 6JL
+DESCRIPTION:Somerset Archaeological and Natural History Society\n26th Janua
+ ry 2027\, tea from 7\, talk 7.30pm in the MCF chapel between the Pharmacy 
+ and Parish Hall\, Church Street TA12 6JL. All welcome. fergus.dowding@btin
+ ternet.com for more info."\nCheck details on the organiser's page before t
+ ravelling.
+URL:https://sanhs.org/event/martock-history-group-hinton-st-george-a-potted
+ -history-of-the-village-and-the-paulett-family-with-hinton-historian-team-
+ don-heather-morcombe-caroline-van-den-berg-d/
+GEO:50.96969;-2.76705
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-59fd4dad424d@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270202T193000
 DTEND;TZID=Europe/London:20270202T210000
 SUMMARY:The life of Hannah More 1745-1833 (Dr. Jo Edwards)
@@ -290,24 +382,8 @@ URL:https://www.gordanosociety.org.uk/events.html
 GEO:51.48125;-2.76873
 END:VEVENT
 BEGIN:VEVENT
-UID:ev-9de55e4905ac@uk-history-events
-DTSTAMP:20261214T005952Z
-DTSTART;TZID=Europe/London:20270202T193000
-DTEND;TZID=Europe/London:20270202T210000
-SUMMARY:Bygone Days Talks – Spring 2027 season
-LOCATION:Camerton Village Hall\, Meadgate\, Bath BA2 0NL\, Camerton\, BA2 0
- NL
-DESCRIPTION:Radstock\, Midsomer Norton & District Museum Society\nBygone Da
- ys talks celebrate both local and national history. From February 2027 the
- y take place at Camerton Village Hall. Doors open 7:00pm\, presentations 7
- :30-8:30pm. Entry £5\, no booking required\nCheck details on the organise
- r's page before travelling.
-URL:https://radstockmuseum.co.uk/our-talks-programme/
-GEO:51.32548;-2.46128
-END:VEVENT
-BEGIN:VEVENT
 UID:ev-678deea1822d@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270204T193000
 DTEND;TZID=Europe/London:20270204T210000
 SUMMARY:Brandon Hill: Highlights in History (David Martyn)
@@ -321,7 +397,7 @@ GEO:51.4313;-2.66554
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-6feb6567daa7@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270205T190000
 DTEND;TZID=Europe/London:20270205T203000
 SUMMARY:AGM\, followed by: Beacon Hill – A special place (Jane Burman)
@@ -335,7 +411,7 @@ GEO:51.21076;-2.64555
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-c67d1eb2c6e3@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270209T140000
 DTEND;TZID=Europe/London:20270209T153000
 SUMMARY:The Roman Baths Talk Series: Chew Valley Hoard and the Bath Mint
@@ -348,7 +424,7 @@ GEO:51.38112;-2.3601
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-d52145102d60@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270211T193000
 DTEND;TZID=Europe/London:20270211T210000
 SUMMARY:New Research Directions at the Roman Baths
@@ -363,7 +439,7 @@ GEO:51.38306;-2.36431
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-a27d640ab1ea@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Mostly political editorials. Mr Vale’s book sale ongoing (Bridgwa
@@ -376,7 +452,7 @@ GEO:51.12778;-3.00641
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-27f85c94ebff@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Ladies Mile - Memoir of a Cloakroom Attendant (Kerris Harrop)
@@ -388,7 +464,7 @@ GEO:51.41625;-2.49872
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-ac993344c521@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270215T193000
 DTEND;TZID=Europe/London:20270215T210000
 SUMMARY:Gerrard Kilroy & (St Mary’s Bathwick)
@@ -401,7 +477,7 @@ GEO:51.3828;-2.35929
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-8e71bd184a82@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270218T110000
 DTEND;TZID=Europe/London:20270218T123000
 SUMMARY:SANHS: Visit to Dunster Old Priory and Luttrell Arms
@@ -418,7 +494,7 @@ GEO:51.1842;-3.44618
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-110a16f69693@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270224T193000
 DTEND;TZID=Europe/London:20270224T210000
 SUMMARY:One of these options (Denny Robbins)
@@ -432,7 +508,7 @@ GEO:50.97498;-2.71343
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-3adc13457c4e@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:Bristol Harbour
@@ -443,8 +519,20 @@ URL:https://clevedon-civic-society.org.uk/Footpath/fpprogramme.html
 GEO:51.43658;-2.85184
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-28c574ec017c@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270226T181500
+DTEND;TZID=Europe/London:20270226T194500
+SUMMARY:A Major Murder: A Roman Baths Mystery
+LOCATION:The Roman Baths\, Abbey Church Yard\, Bath\, Bath\, BA1 1LZ
+DESCRIPTION:The Roman Baths\nCheck details on the organiser's page before t
+ ravelling.
+URL:https://www.romanbaths.co.uk/whats-0n
+GEO:51.38112;-2.3601
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-33c468307681@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270302T193000
 DTEND;TZID=Europe/London:20270302T210000
 SUMMARY:Newport Medieval Ship – Conservation of a fifteenth Century Merch
@@ -458,24 +546,8 @@ URL:https://www.gordanosociety.org.uk/events.html
 GEO:51.48125;-2.76873
 END:VEVENT
 BEGIN:VEVENT
-UID:ev-c42c5e91c8fa@uk-history-events
-DTSTAMP:20261214T005952Z
-DTSTART;TZID=Europe/London:20270302T193000
-DTEND;TZID=Europe/London:20270302T210000
-SUMMARY:Bygone Days Talks – Spring 2027 season
-LOCATION:Camerton Village Hall\, Meadgate\, Bath BA2 0NL\, Camerton\, BA2 0
- NL
-DESCRIPTION:Radstock\, Midsomer Norton & District Museum Society\nBygone Da
- ys talks celebrate both local and national history. From February 2027 the
- y take place at Camerton Village Hall. Doors open 7:00pm\, presentations 7
- :30-8:30pm. Entry £5\, no booking required\nCheck details on the organise
- r's page before travelling.
-URL:https://radstockmuseum.co.uk/our-talks-programme/
-GEO:51.32548;-2.46128
-END:VEVENT
-BEGIN:VEVENT
 UID:ev-6894d8257463@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270304T193000
 DTEND;TZID=Europe/London:20270304T210000
 SUMMARY:The Forest of Dean: Landscape and Heritage (Roger Deeks)
@@ -490,7 +562,7 @@ GEO:51.4313;-2.66554
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-aaa90891e82f@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Oldbury and River Severn
@@ -502,7 +574,7 @@ GEO:51.43658;-2.85184
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-0b2d71a59b4e@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270305T190000
 DTEND;TZID=Europe/London:20270305T203000
 SUMMARY:Caves & Cave Diving - 100 years of Wookey Hole (Cave Guide Wookey H
@@ -518,7 +590,7 @@ GEO:51.21076;-2.64555
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-64ccef4a988f@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270307T191500
 DTEND;TZID=Europe/London:20270307T204500
 SUMMARY:Friday 5 th (Pete Rand)
@@ -531,7 +603,7 @@ GEO:50.94077;-2.63352
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-b4193f166759@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270308T193000
 DTEND;TZID=Europe/London:20270308T210000
 SUMMARY:Title New Perspectives (St Mary’s Bathwick)
@@ -544,7 +616,7 @@ GEO:51.3828;-2.35929
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-446cc67931e8@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
 SUMMARY:More Clutton History and Photographic Memories (Alan Gray)
@@ -557,7 +629,7 @@ GEO:51.33096;-2.54018
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-b800b8c64be4@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270311T193000
 DTEND;TZID=Europe/London:20270311T210000
 SUMMARY:AGM and Members’ projects
@@ -571,7 +643,7 @@ GEO:51.38306;-2.36431
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-5d7a44767337@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270317
 SUMMARY:Speakers to be Confirmed - Watch this Space!
@@ -583,7 +655,7 @@ GEO:51.147;-2.50407
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-2da00622bb9e@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:Jeff and Ruth (Axbridge Heritage Trail)
@@ -595,7 +667,7 @@ GEO:51.43658;-2.85184
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-1600750ac180@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270323T193000
 DTEND;TZID=Europe/London:20270323T210000
 SUMMARY:The Witchfinder of Batcombe (Dr Andrew Pickering)
@@ -610,7 +682,7 @@ GEO:50.96969;-2.76705
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-cf7a41b8a682@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 SUMMARY:2 Ilchester town/ prison
@@ -621,8 +693,20 @@ URL:https://www.tintinhull-localhistory.org.uk/events
 GEO:50.97498;-2.71343
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-28befc26f469@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:The German Occupation of the Channel Islands in WW2
+LOCATION:Tintinhull
+DESCRIPTION:Tintinhull Local History Group\nCheck details on the organiser'
+ s page before travelling.
+URL:https://www.tintinhull-localhistory.org.uk/events
+GEO:50.97498;-2.71343
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-38f20ad36368@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Payment : Preferably Online banking
@@ -634,7 +718,7 @@ URL:https://www.wellsmuseum.org.uk/_files/ugd/1ab9c9_6072055752a9443ca82ddc
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-99df40e316ad@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270401T193000
 DTEND;TZID=Europe/London:20270401T210000
 SUMMARY:The Aust Ferry Service (Tim Ryan)
@@ -649,7 +733,7 @@ GEO:51.4313;-2.66554
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-0c2a46d95c23@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270402T190000
 DTEND;TZID=Europe/London:20270402T203000
 SUMMARY:From ice age caves to conservation: the last 80 000 years as seen f
@@ -665,7 +749,7 @@ GEO:51.21076;-2.64555
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-60305e369bfc@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270406T193000
 DTEND;TZID=Europe/London:20270406T210000
 SUMMARY:Ghost Stories of North Somerset + short AGM
@@ -677,24 +761,8 @@ URL:https://www.gordanosociety.org.uk/events.html
 GEO:51.48125;-2.76873
 END:VEVENT
 BEGIN:VEVENT
-UID:ev-3257ef930de8@uk-history-events
-DTSTAMP:20261214T005952Z
-DTSTART;TZID=Europe/London:20270406T193000
-DTEND;TZID=Europe/London:20270406T210000
-SUMMARY:Bygone Days Talks – Spring 2027 season
-LOCATION:Camerton Village Hall\, Meadgate\, Bath BA2 0NL\, Camerton\, BA2 0
- NL
-DESCRIPTION:Radstock\, Midsomer Norton & District Museum Society\nBygone Da
- ys talks celebrate both local and national history. From February 2027 the
- y take place at Camerton Village Hall. Doors open 7:00pm\, presentations 7
- :30-8:30pm. Entry £5\, no booking required\nCheck details on the organise
- r's page before travelling.
-URL:https://radstockmuseum.co.uk/our-talks-programme/
-GEO:51.32548;-2.46128
-END:VEVENT
-BEGIN:VEVENT
 UID:ev-78da32cbd34d@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270412T183000
 DTEND;TZID=Europe/London:20270412T200000
 SUMMARY:Note earlier time (St Mary’s Bathwick)
@@ -707,7 +775,7 @@ GEO:51.3828;-2.35929
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-1a9342205c04@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270419
 DTEND;VALUE=DATE:20270420
 SUMMARY:Ride & Prejudice (John Bravin)
@@ -718,8 +786,20 @@ URL:https://www.keysalthist.org.uk/team-1-1
 GEO:51.41625;-2.49872
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-d0c7734948a3@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:Roman Festivals (Festival Floralia)
+LOCATION:The Roman Baths\, Abbey Church Yard\, Bath\, Bath\, BA1 1LZ
+DESCRIPTION:The Roman Baths\nCheck details on the organiser's page before t
+ ravelling.
+URL:https://www.romanbaths.co.uk/whats-0n
+GEO:51.38112;-2.3601
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-61f9de986e39@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270505
 SUMMARY:Event & Programme Costs
@@ -731,7 +811,7 @@ GEO:51.38654;-2.81912
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-c6504fb4fd1c@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270507T191500
 DTEND;TZID=Europe/London:20270507T204500
 SUMMARY:Friday 7 th (Toffer Beatie)
@@ -743,21 +823,8 @@ URL:https://www.yalhs.org.uk/wp-content/uploads/2026/11/YALHS-2026-27-Winte
 GEO:50.94077;-2.63352
 END:VEVENT
 BEGIN:VEVENT
-UID:ev-ffce2c89d5fb@uk-history-events
-DTSTAMP:20261214T005952Z
-DTSTART;TZID=Europe/London:20270510T180000
-DTEND;TZID=Europe/London:20270510T193000
-SUMMARY:6pm Note earlier time
-LOCATION:Bath
-DESCRIPTION:History of Bath Research Group\nCheck details on the organiser'
- s page before travelling.
-URL:https://historyofbath.org/images/documents/Meeting Programme 2026-2027 
- V1.2.pdf
-GEO:51.3828;-2.35929
-END:VEVENT
-BEGIN:VEVENT
 UID:ev-0153013960a3@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270608
 DTEND;VALUE=DATE:20270609
 SUMMARY:Poison in fact and Fiction (Brian Price)
@@ -769,21 +836,8 @@ URL:https://cluttonhistoryarchive.wikidot.com/chg-talks-2027
 GEO:51.33096;-2.54018
 END:VEVENT
 BEGIN:VEVENT
-UID:ev-97eefed96e31@uk-history-events
-DTSTAMP:20261214T005952Z
-DTSTART;TZID=Europe/London:20270614T180000
-DTEND;TZID=Europe/London:20270614T193000
-SUMMARY:6pm Note earlier time
-LOCATION:Bath
-DESCRIPTION:History of Bath Research Group\nCheck details on the organiser'
- s page before travelling.
-URL:https://historyofbath.org/images/documents/Meeting Programme 2026-2027 
- V1.2.pdf
-GEO:51.3828;-2.35929
-END:VEVENT
-BEGIN:VEVENT
 UID:ev-d9b4a0e76c5e@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Half rate applies for membership applications received after
@@ -795,7 +849,7 @@ GEO:51.17956;-3.00371
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-fcd12a6dfc48@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270702
 SUMMARY:Gift Aid ( if you are a tax payer)
@@ -808,7 +862,7 @@ GEO:51.20864;-2.64717
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-5725ad25f2c2@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270721T140000
 DTEND;TZID=Europe/London:20270721T153000
 SUMMARY:East Lambrook Manor £10/head
@@ -820,7 +874,7 @@ GEO:51.05407;-2.72875
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-2f777b8a17c3@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270924T193000
 DTEND;TZID=Europe/London:20270924T210000
 SUMMARY:History Society News
@@ -833,7 +887,7 @@ GEO:51.40599;-2.55889
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-56016b9956d1@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20271116
 DTEND;VALUE=DATE:20271117
 SUMMARY:Directions can be found using the Google map below (Our Events)

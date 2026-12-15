@@ -22,20 +22,20 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ev-7907d1f78138@uk-history-events
-DTSTAMP:20261214T005952Z
-DTSTART;TZID=Europe/London:20261214T193000
-DTEND;TZID=Europe/London:20261214T210000
-SUMMARY:Victorian Christmas
-LOCATION:Stoke Poges\, SL2 4LN
-DESCRIPTION:Stoke Poges Society\nCheck details on the organiser's page befo
- re travelling.
-URL:https://e-voice.org.uk/stoke-poges-society/programme/
-GEO:51.54762;-0.58737
+UID:ev-6a72c7d51f5f@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20261215T113300
+DTEND;TZID=Europe/London:20261215T130300
+SUMMARY:Free Guided Walks
+DESCRIPTION:Chiltern Society\nWe run a popular programme of free\, twice-we
+ ekly guided walks throughout the year designed to explore the beautiful Ch
+ ilterns while supporting both physical and mental health and wellbeing Wal
+ ks are […]\nCheck details on the organiser's page before travelling.
+URL:https://chilternsociety.org.uk/walk-with-us-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-818ee5557a02@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:No Organised Walk today
@@ -46,7 +46,7 @@ URL:https://chilternsociety.org.uk/event/organised-walks-no-walk-today/
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-dfb7263ec789@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:No Organised Walk today
@@ -56,8 +56,21 @@ DESCRIPTION:Chiltern Society\nCheck details on the organiser's page before
 URL:https://chilternsociety.org.uk/event/no-organised-walk-today/
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-ddb09a45777b@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Operation Pilgrim (EC Meeting)
+LOCATION:Schorne Lane\, North Marston\, MK18 3PJ
+DESCRIPTION:North Marston History Club\nCheck details on the organiser's pa
+ ge before travelling.
+URL:https://northmarstonhistory.org.uk/wp-content/uploads/2025/12/NMHC-Sche
+ dule-for-2026.pdf
+GEO:51.89575;-0.87302
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-2c3cbc0331d0@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:The Most Heroic Failure of Modern Times – Shackleton’s Antarcti
@@ -71,7 +84,7 @@ GEO:51.89575;-0.87302
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-862938ed0be7@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270106T101500
 DTEND;TZID=Europe/London:20270106T114500
 SUMMARY:Penn Street
@@ -87,7 +100,7 @@ GEO:51.65313;-0.66748
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-029f23156e89@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Saxon Connections Art Exhibition
@@ -99,7 +112,7 @@ GEO:51.81715;-0.81473
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-ad77fa89b3dc@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270109T140000
 DTEND;TZID=Europe/London:20270109T153000
 SUMMARY:Buckinghamshire’s First Feminist Poet: the life of Sarah Fyge Ege
@@ -112,7 +125,7 @@ GEO:51.81715;-0.81473
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-5b8c902df51b@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270109T140000
 DTEND;TZID=Europe/London:20270109T153000
 SUMMARY:Buckinghamshire’s First Feminist Poet: the life of Sarah Fyge Ege
@@ -125,7 +138,7 @@ GEO:51.81711;-0.81066
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-061a24fb3fba@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270113T190000
 DTEND;TZID=Europe/London:20270113T203000
 SUMMARY:Talk: Amersham in the 1960s and 1970s (Pete Healy)
@@ -141,11 +154,28 @@ URL:https://amershammuseum.org/event/talk-amersham-in-the-1960s-and-1970s/
 GEO:51.6668644;-0.6183076
 END:VEVENT
 BEGIN:VEVENT
-UID:ev-ba6e519a8f76@uk-history-events
-DTSTAMP:20261214T005952Z
+UID:ev-fec5f065bb26@uk-history-events
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270115T100000
 DTEND;TZID=Europe/London:20270115T113000
-SUMMARY:Tour of Greatmoor Energy from Waste Facility (Waste Ever)
+SUMMARY:Plants and Places\; an Amersham amble (Wild Amersham)
+LOCATION:Amersham Museum\, 49\, High Street\, Old Amersham\, Amersham\, HP7
+  0DP
+DESCRIPTION:Amersham Museum\nKaren in museum garden In partnership with Wil
+ d Amersham join local botanist Karen van Oostrum for a nature walk along t
+ he Misbourne chalk stream\, beside arable fields\, through an ancient wood
+ land\, and back down to the main road. We will start and finish at Bury En
+ d\, now a small collection of…\nCheck details on the organiser's page be
+ fore travelling.
+URL:https://amershammuseum.org/event/plants-and-places-an-amersham-amble/
+GEO:51.6668644;-0.6183076
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ba6e519a8f76@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270115T100000
+DTEND;TZID=Europe/London:20270115T113000
+SUMMARY:Tour of Greatmoor Energy from Waste Facility
 LOCATION:Greatmoor Energy from Waste\, Greatmoor Road\, Aylesbury
 DESCRIPTION:Chiltern Society\nFrom Rubbish to Renewable Energy: Discover Gr
  eatmoor Energy from Waste Ever wondered what happens to your household was
@@ -158,7 +188,7 @@ URL:https://chilternsociety.org.uk/event/greatmoor-energy-from-waste-overvi
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-9f6edc3bc919@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270116T103000
 DTEND;TZID=Europe/London:20270116T120000
 SUMMARY:HS2 Across the Chilterns - 13th Update (online presentation & discu
@@ -175,7 +205,7 @@ URL:https://chilternsociety.org.uk/event/hs2-across-the-chilterns-11th-upda
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-bafd55126ef0@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270120T101500
 DTEND;TZID=Europe/London:20270120T114500
 SUMMARY:Startop's End\, Herts
@@ -191,7 +221,7 @@ GEO:51.81819;-0.66774
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-b0a4e50db144@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270122T193000
 DTEND;TZID=Europe/London:20270122T210000
 SUMMARY:Notes for editors (Mr Orton)
@@ -204,7 +234,7 @@ GEO:52.00142;-0.98407
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-2a76da76000e@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270122T193000
 DTEND;TZID=Europe/London:20270122T210000
 SUMMARY:The BNDP encapsulates the efforts of a large number of organisation
@@ -218,7 +248,7 @@ GEO:52.00142;-0.98407
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-e70d2be395b4@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270124T100000
 DTEND;TZID=Europe/London:20270124T113000
 SUMMARY:Ley Hill\, Chesham\, Bucks
@@ -234,7 +264,7 @@ GEO:51.70733;-0.56932
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-4fc35944f15a@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270125T200000
 DTEND;TZID=Europe/London:20270125T213000
 SUMMARY:The Austrian Secession & Gustav Klimt (Rena Hume)
@@ -249,7 +279,7 @@ GEO:51.66661;-0.61841
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-7be57cabbdd0@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:Film Night (Restoration of Lacey Green Windmill)
@@ -260,8 +290,21 @@ URL:https://e-voice.org.uk/prahs/programme/
 GEO:51.72381;-0.83773
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-c0116b7358e2@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Operation Pilgrim (EC Meeting)
+LOCATION:Schorne Lane\, North Marston\, MK18 3PJ
+DESCRIPTION:North Marston History Club\nCheck details on the organiser's pa
+ ge before travelling.
+URL:https://northmarstonhistory.org.uk/wp-content/uploads/2025/12/NMHC-Sche
+ dule-for-2026.pdf
+GEO:51.89575;-0.87302
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-48bdb4246e74@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:The Most Heroic Failure of Modern Times – Shackleton’s Antarcti
@@ -275,7 +318,7 @@ GEO:51.89575;-0.87302
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-7eb4cafc909a@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270206T143000
 DTEND;TZID=Europe/London:20270206T160000
 SUMMARY:Bucks Archives: On the Move to Wycombe
@@ -293,7 +336,7 @@ GEO:51.62691;-0.74242
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-622cb04ef5e1@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Textiles and ceramics inspired by Saxon archaeological sites reflec
@@ -306,7 +349,7 @@ GEO:51.81715;-0.81473
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-0fc37acb9963@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270211T190000
 DTEND;TZID=Europe/London:20270211T203000
 SUMMARY:Kitchen Remedies: History & Tasting Evening
@@ -324,7 +367,7 @@ GEO:51.6668644;-0.6183076
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-37c02cfa13c0@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:The SAXONS exhibition extended
@@ -336,7 +379,7 @@ GEO:51.81715;-0.81473
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-32ae1aa0dcdb@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270222T200000
 DTEND;TZID=Europe/London:20270222T213000
 SUMMARY:Midsummer Music: A Remarkable Local Festival (Jeremy Dixon)
@@ -353,7 +396,7 @@ GEO:51.66661;-0.61841
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-9396a459be3d@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270227T140000
 DTEND;TZID=Europe/London:20270227T153000
 SUMMARY:A Taste of Tring: Brewery Tour & Tasting
@@ -370,8 +413,21 @@ URL:https://chilternsociety.org.uk/event/a-taste-of-tring-brewery-tour-tast
 GEO:51.79418;-0.65421
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-7a0b8c3d15bc@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:2000 Years of History
+LOCATION:Schorne Lane\, North Marston\, MK18 3PJ
+DESCRIPTION:North Marston History Club\nCheck details on the organiser's pa
+ ge before travelling.
+URL:https://northmarstonhistory.org.uk/wp-content/uploads/2025/12/NMHC-Sche
+ dule-for-2026.pdf
+GEO:51.89575;-0.87302
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-eba0adb22e2f@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:The Most Heroic Failure of Modern Times – Shackleton’s Antarcti
@@ -385,7 +441,7 @@ GEO:51.89575;-0.87302
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-e5dbdb88a5ec@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:Thomas Parsons & The Lion Brewery in Princes Risborough
@@ -396,8 +452,21 @@ URL:https://e-voice.org.uk/prahs/programme/
 GEO:51.72381;-0.83773
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-622c75784e43@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:Origins of the English Pub (EC Meeting)
+LOCATION:Schorne Lane\, North Marston\, MK18 3PJ
+DESCRIPTION:North Marston History Club\nCheck details on the organiser's pa
+ ge before travelling.
+URL:https://northmarstonhistory.org.uk/wp-content/uploads/2025/12/NMHC-Sche
+ dule-for-2026.pdf
+GEO:51.89575;-0.87302
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-460f6325dcc1@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270320T143000
 DTEND;TZID=Europe/London:20270320T160000
 SUMMARY:Fire in Wycombe (Local Historian Jackie Kay)
@@ -412,7 +481,7 @@ GEO:51.62691;-0.74242
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-1220c894d5fc@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270402T143000
 DTEND;TZID=Europe/London:20270402T160000
 SUMMARY:HS2 Archaeology along the line
@@ -424,7 +493,7 @@ GEO:51.81715;-0.81473
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-9ba5b1f92f0b@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270405T200000
 DTEND;TZID=Europe/London:20270405T213000
 SUMMARY:A Potted History of Gardens (Steve Head)
@@ -435,8 +504,25 @@ URL:https://www.amershamsociety.org/events/
 GEO:51.66661;-0.61841
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-5a4d4f64dba5@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270418T100000
+DTEND;TZID=Europe/London:20270418T113000
+SUMMARY:Plants and Places\; an Amersham amble (Wild Amersham)
+LOCATION:Amersham Museum\, 49\, High Street\, Old Amersham\, Amersham\, HP7
+  0DP
+DESCRIPTION:Amersham Museum\nKaren in museum garden In partnership with Wil
+ d Amersham join local botanist Karen van Oostrum for a nature walk along t
+ he Misbourne chalk stream\, beside arable fields\, through an ancient wood
+ land\, and back down to the main road. We will start and finish at Bury En
+ d\, now a small collection of…\nCheck details on the organiser's page be
+ fore travelling.
+URL:https://amershammuseum.org/event/plants-and-places-an-amersham-amble-2/
+GEO:51.6668644;-0.6183076
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-23e7f2debfbb@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270429T200000
 DTEND;TZID=Europe/London:20270429T213000
 SUMMARY:Coaches & Coach Horns: Their Story from the Golden Age to the Prese
@@ -449,7 +535,7 @@ GEO:51.67686;-0.60764
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-609aae311cbc@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270505
 DTEND;VALUE=DATE:20270506
 SUMMARY:A Brief History of the Forest Products Research Laboratory 1927-198
@@ -458,13 +544,27 @@ LOCATION:Online
 DESCRIPTION:Princes Risborough Area Heritage Society\nCheck details on the 
  organiser's page before travelling.
 URL:https://e-voice.org.uk/prahs/programme/
+GEO:51.72381;-0.83773
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-1fd321eefda4@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:The Most Heroic Failure (Shackleton’s Antarctic)
+LOCATION:Schorne Lane\, North Marston\, MK18 3PJ
+DESCRIPTION:North Marston History Club\nCheck details on the organiser's pa
+ ge before travelling.
+URL:https://northmarstonhistory.org.uk/wp-content/uploads/2025/12/NMHC-Sche
+ dule-for-2026.pdf
+GEO:51.89575;-0.87302
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-1d3d67283554@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270524T200000
 DTEND;TZID=Europe/London:20270524T213000
-SUMMARY:Ruth Ellis… The Last Lady… (Jeff Rozelaar)
+SUMMARY:Ruth Ellis… The Last Lady (Jeff Rozelaar)
 LOCATION:Kings Chapel\, 30 High St\, Amersham HP7 0DJ\, Amersham\, HP7 0DJ
 DESCRIPTION:Amersham Society\nCheck details on the organiser's page before 
  travelling.
@@ -473,7 +573,7 @@ GEO:51.66661;-0.61841
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-5d945ca451a1@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270602
 DTEND;VALUE=DATE:20270603
 SUMMARY:Higginson Park centenary
@@ -486,7 +586,7 @@ GEO:51.56774;-0.77695
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-a1850079e895@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270710
 DTEND;VALUE=DATE:20270711
 SUMMARY:Inventory of William Matthews\, carpenter and builder\, 1878
@@ -498,7 +598,7 @@ GEO:51.94126;-0.88216
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-a4cbaed7f4dc@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270711
 DTEND;VALUE=DATE:20270713
 SUMMARY:The decision to close Winslow National Schools for two weeks during
@@ -511,7 +611,7 @@ GEO:51.94126;-0.88216
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-be5c64dc2e22@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270713
 DTEND;VALUE=DATE:20270714
 SUMMARY:News from 1913 about: Tennis Club\, George Whichello\, Railway\, Ho
@@ -524,7 +624,7 @@ GEO:51.94126;-0.88216
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-7e95d809b842@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270720
 DTEND;VALUE=DATE:20270721
 SUMMARY:New page: Matthews Brothers builders including the history of their
@@ -537,7 +637,7 @@ GEO:51.94126;-0.88216
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-f35e3a954d1a@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270726
 DTEND;VALUE=DATE:20270727
 SUMMARY:Board of Guardians: outdoor relief 1859-60
@@ -549,7 +649,7 @@ GEO:51.94126;-0.88216
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-17a245ecf92c@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270730
 DTEND;VALUE=DATE:20270801
 SUMMARY:Entries from the Ingram family estimates book for Brook Hall (1892)
@@ -561,8 +661,37 @@ URL:https://www.winslow-history.org.uk/news.shtm
 GEO:51.94126;-0.88216
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-c177e02cd4aa@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270801
+SUMMARY:Will of George Gibs of Addington\, husbandman\, 1587
+LOCATION:Winslow\, MK18 3AB
+DESCRIPTION:Winslow History\nCheck details on the organiser's page before t
+ ravelling.
+URL:https://www.winslow-history.org.uk/news.shtm
+GEO:51.94126;-0.88216
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-6a0bac9bd201@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270807T100000
+DTEND;TZID=Europe/London:20270807T113000
+SUMMARY:Plants and Places\; an Amersham amble (Wild Amersham)
+LOCATION:Amersham Museum\, 49\, High Street\, Old Amersham\, HP7 0DP\, Amer
+ sham\, HP7 0DP
+DESCRIPTION:Amersham Museum\nKaren in museum garden In partnership with Wil
+ d Amersham join local botanist Karen van Oostrum for a nature walk along t
+ he Misbourne chalk stream\, beside arable fields\, through an ancient wood
+ land\, and back down to the main road. We will start and finish at Bury En
+ d\, now a small collection of…\nCheck details on the organiser's page be
+ fore travelling.
+URL:https://amershammuseum.org/event/plants-and-places-an-amersham-amble-3/
+GEO:51.66678;-0.61771
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-c544a124f080@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270808
 DTEND;VALUE=DATE:20270809
 SUMMARY:Entries from the Ingram family estimates book for Brook Hall (1892)
@@ -575,7 +704,7 @@ GEO:51.94126;-0.88216
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-306914141815@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270813
 DTEND;VALUE=DATE:20270814
 SUMMARY:15 Market Square: new photo of the Co-Op c.1959
@@ -586,8 +715,21 @@ URL:https://www.winslow-history.org.uk/news.shtm
 GEO:51.94126;-0.88216
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-7188a4d7fbae@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270825
+SUMMARY:Board of Guardians minutes 1857: mainly concerned with medical matt
+ ers
+LOCATION:Winslow\, MK18 3AB
+DESCRIPTION:Winslow History\nCheck details on the organiser's page before t
+ ravelling.
+URL:https://www.winslow-history.org.uk/news.shtm
+GEO:51.94126;-0.88216
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-1610019eaf4e@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270824
 DTEND;VALUE=DATE:20270825
 SUMMARY:Board of Guardians minutes 1858
@@ -598,20 +740,8 @@ URL:https://www.winslow-history.org.uk/news.shtm
 GEO:51.94126;-0.88216
 END:VEVENT
 BEGIN:VEVENT
-UID:ev-288b6b0f4017@uk-history-events
-DTSTAMP:20261214T005952Z
-DTSTART;VALUE=DATE:20270828
-DTEND;VALUE=DATE:20270829
-SUMMARY:Parish meeting 1913 (newspaper report)
-LOCATION:Winslow\, MK18 3AB
-DESCRIPTION:Winslow History\nCheck details on the organiser's page before t
- ravelling.
-URL:https://www.winslow-history.org.uk/news.shtm
-GEO:51.94126;-0.88216
-END:VEVENT
-BEGIN:VEVENT
 UID:ev-c3b7245e0f1e@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270904
 DTEND;VALUE=DATE:20270905
 SUMMARY:Puzzle for the boy scouts\, 1913: a poem with cryptic clues to plac
@@ -623,8 +753,20 @@ URL:https://www.winslow-history.org.uk/news.shtm
 GEO:51.94126;-0.88216
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-9f8d88a54cf5@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:Tinkers End Brickyard: valuation 1878
+LOCATION:Winslow\, MK18 3AB
+DESCRIPTION:Winslow History\nCheck details on the organiser's page before t
+ ravelling.
+URL:https://www.winslow-history.org.uk/news.shtm
+GEO:51.94126;-0.88216
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-e6b8e19a1fe3@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270907
 DTEND;VALUE=DATE:20270909
 SUMMARY:Puzzle for the boy scouts\, 1913: a poem with cryptic clues to plac
@@ -636,8 +778,22 @@ URL:https://www.winslow-history.org.uk/news.shtm
 GEO:51.94126;-0.88216
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-c8abc31bc180@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:Over Our Dead Bodies: the Third London Airport Campaign 1969-71 (EC
+  Meeting)
+LOCATION:Schorne Lane\, North Marston\, MK18 3PJ
+DESCRIPTION:North Marston History Club\nCheck details on the organiser's pa
+ ge before travelling.
+URL:https://northmarstonhistory.org.uk/wp-content/uploads/2025/12/NMHC-Sche
+ dule-for-2026.pdf
+GEO:51.89575;-0.87302
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-75f3f755b37c@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270927T200000
 DTEND;TZID=Europe/London:20270927T213000
 SUMMARY:Shakespeare's Lost Women (Jeremy Holmes)
@@ -649,7 +805,7 @@ GEO:51.66661;-0.61841
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-40cfa9276146@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270929
 DTEND;VALUE=DATE:20270930
 SUMMARY:Will of Thomas Thorpe of Addington\, dairyman\, 1724 (proved 1728)
@@ -660,8 +816,51 @@ URL:https://www.winslow-history.org.uk/news.shtm
 GEO:51.94126;-0.88216
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-0c8badcf5481@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271007
+SUMMARY:Over Our Dead Bodies: the Third London Airport Campaign 1969-71 (EC
+  Meeting)
+LOCATION:Schorne Lane\, North Marston\, MK18 3PJ
+DESCRIPTION:North Marston History Club\nCheck details on the organiser's pa
+ ge before travelling.
+URL:https://northmarstonhistory.org.uk/wp-content/uploads/2025/12/NMHC-Sche
+ dule-for-2026.pdf
+GEO:51.89575;-0.87302
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-c186ca105c21@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:Workhouse 1852: complaint about the chaplain
+LOCATION:Winslow\, MK18 3AB
+DESCRIPTION:Winslow History\nCheck details on the organiser's page before t
+ ravelling.
+URL:https://www.winslow-history.org.uk/news.shtm
+GEO:51.94126;-0.88216
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e5031200056b@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20271022T100000
+DTEND;TZID=Europe/London:20271022T113000
+SUMMARY:Plants and Places\; an Amersham amble (Wild Amersham)
+LOCATION:Amersham Museum\, 49\, High Street\, Old Amersham\, HP7 0DP\, Amer
+ sham\, HP7 0DP
+DESCRIPTION:Amersham Museum\nKaren in museum garden In partnership with Wil
+ d Amersham join local botanist Karen van Oostrum for a nature walk along t
+ he Misbourne chalk stream\, beside arable fields\, through an ancient wood
+ land\, and back down to the main road. We will start and finish at Bury En
+ d\, now a small collection of…\nCheck details on the organiser's page be
+ fore travelling.
+URL:https://amershammuseum.org/event/plants-and-places-an-amersham-amble-4/
+GEO:51.66678;-0.61771
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-5fdc5d0f0608@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20271025T200000
 DTEND;TZID=Europe/London:20271025T213000
 SUMMARY:Annual General Meeting 2027
@@ -674,7 +873,7 @@ GEO:51.66661;-0.61841
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-458617b794fe@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20271129T200000
 DTEND;TZID=Europe/London:20271129T213000
 SUMMARY:Cabbages\, Crackers & Tea (Peter Hague)

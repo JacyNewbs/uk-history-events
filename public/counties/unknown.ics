@@ -22,8 +22,18 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:ev-86d142e92d3d@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270120T190000
+DTEND;TZID=Europe/London:20270120T203000
+SUMMARY:Local Perspectives on the Norman Conquest: William I in Exeter
+DESCRIPTION:British Association for Local History (BALH)\nCheck details on 
+ the organiser's page before travelling.
+URL:https://www.balh.org.uk/events
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-290caceca7ea@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270210T190000
 DTEND;TZID=Europe/London:20270210T203000
 SUMMARY:Local Perspectives on the Norman Conquest: William I in Exeter (Lev
@@ -38,7 +48,7 @@ URL:https://www.balh.org.uk/event-balh-local-perspectives-on-the-norman-con
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-9af5b2c56ae9@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270223T190000
 DTEND;TZID=Europe/London:20270223T203000
 SUMMARY:Mapping Hertford: Exploring the Town's History Through Place
@@ -51,7 +61,7 @@ URL:https://www.balh.org.uk/event-balh-mapping-hertford-exploring-the-town-
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-232143f30764@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270525T190000
 DTEND;TZID=Europe/London:20270525T203000
 SUMMARY:An Historical Map of Cheltenham: A Layered History of the Town

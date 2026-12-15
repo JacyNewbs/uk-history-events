@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-14T00:59:52+00:00",
+ "generated": "2026-12-15T13:18:36+00:00",
  "licence": "See LICENCE-DATA.md",
  "source": "Scraped from the organisations' own websites. Always check details on the organiser's page.",
  "county": "Greater London",
- "count": 397,
+ "count": 467,
  "events": [
   {
    "id": "ev-5c9e15e8c02c",
@@ -325,64 +325,6 @@
    "last_seen": null
   },
   {
-   "id": "ev-f4a4e3a0f721",
-   "title": "Beirut, then a growing port city in the Ottoman Empire",
-   "event_type": "Talk",
-   "date": "2026-12-14",
-   "end_date": null,
-   "start_time": null,
-   "speaker": "General Interest",
-   "description": null,
-   "attendance": "online",
-   "access": null,
-   "venue": null,
-   "town": "Bromley",
-   "county": "Greater London",
-   "postcode": null,
-   "latitude": null,
-   "longitude": null,
-   "event_url": "https://www.history.org.uk/events/calendar",
-   "organisation": "Historical Association – Beckenham & Bromley Branch",
-   "organisation_url": "https://www.history.org.uk/",
-   "region": "south",
-   "checked": false,
-   "confidence": "medium",
-   "notes": "time not given",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-12be5eace93e",
-   "title": "Explaining the draft Programme of Study for history",
-   "event_type": "Talk",
-   "date": "2026-12-14",
-   "end_date": null,
-   "start_time": null,
-   "speaker": "Primary Educator",
-   "description": null,
-   "attendance": "online",
-   "access": null,
-   "venue": null,
-   "town": "Bromley",
-   "county": "Greater London",
-   "postcode": null,
-   "latitude": null,
-   "longitude": null,
-   "event_url": "https://www.history.org.uk/events/calendar",
-   "organisation": "Historical Association – Beckenham & Bromley Branch",
-   "organisation_url": "https://www.history.org.uk/",
-   "region": "south",
-   "checked": false,
-   "confidence": "medium",
-   "notes": "time not given",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
    "id": "ev-8c853dbee762",
    "title": "Tour: Abbey unlocked",
    "event_type": "Talk",
@@ -402,64 +344,6 @@
    "event_url": "https://www.westminster-abbey.org/abbey-events/special-tours-and-events/2026/december/tour-abbey-unlocked/",
    "organisation": "Westminster Abbey",
    "organisation_url": "https://www.westminster-abbey.org/",
-   "region": "south",
-   "checked": false,
-   "confidence": "high",
-   "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-bc499d23f693",
-   "title": "The Smallest Shows on Earth",
-   "event_type": "Talk",
-   "date": "2026-12-14",
-   "end_date": null,
-   "start_time": "19:30",
-   "speaker": null,
-   "description": "A celebration of the little, lost, ‘fleapit’ cinemas of East London with social historian and Radio 4 presenter Alan Dein. Alan’s fascinating talk will include a screening of The Smallest Show on Earth (1957), accompanied by some theatrical surprises along the way.",
-   "attendance": "in_person",
-   "access": null,
-   "venue": "2 Dugard Way (off Renfrew Road)",
-   "town": "London",
-   "county": "Greater London",
-   "postcode": "SE11 4TH",
-   "latitude": 51.49228,
-   "longitude": -0.10517,
-   "event_url": "https://cinemamuseum.org.uk/scheduled/the-smallest-shows-on-earth/",
-   "organisation": "Cinema Museum",
-   "organisation_url": "https://www.cinemamuseum.org.uk/",
-   "region": "south",
-   "checked": false,
-   "confidence": "high",
-   "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-e3389c0d0d7a",
-   "title": "The Rude Multitude: Conflict over Enfield Chase in the 17th & 18th centuries",
-   "event_type": "Talk",
-   "date": "2026-12-14",
-   "end_date": null,
-   "start_time": "19:30",
-   "speaker": "Martin Paine",
-   "description": "Talk by Martin Paine. Contemporary maps, newsbooks and pamphlets depict competing interests at work in Enfield Chase during a period of rapid transition from its feudal origins as a hunting ground. This talk will provide a richly illustrated window on the past and a tale of extremes of wealth and...",
-   "attendance": "in_person",
-   "access": null,
-   "venue": "Jubilee Hall, 2 Parsonage Lane, Enfield",
-   "town": "Enfield",
-   "county": "Greater London",
-   "postcode": "EN2 0AJ",
-   "latitude": 51.65926,
-   "longitude": -0.08612,
-   "event_url": "https://enfieldsociety.org.uk/event/the-rude-multitude-conflict-over-enfield-chase-in-the-17th-18th-centuries/",
-   "organisation": "Enfield Society",
-   "organisation_url": "https://www.enfieldsociety.org.uk/",
    "region": "south",
    "checked": false,
    "confidence": "high",
@@ -525,7 +409,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-6c49ff7cb455",
@@ -586,6 +470,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-b7d7a497f810",
+   "title": "Visit William Morris Gallery for a special introduction to Earthly Paradise with the exhibition curators. A free, drop-in tour",
+   "event_type": "Exhibition",
+   "date": "2026-12-15",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Mini Morris",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "William Morris Gallery, Lloyd Park, Forest Road, Walthamstow, London",
+   "town": "London",
+   "county": "Greater London",
+   "postcode": "E17 4PP",
+   "latitude": 51.59059,
+   "longitude": -0.01852,
+   "event_url": "https://www.wmgallery.org.uk/whats-on/",
+   "organisation": "William Morris Gallery",
+   "organisation_url": "https://www.wmgallery.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": null,
+   "source_type": "page",
+   "source_url": "https://www.wmgallery.org.uk/whats-on/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-f612207c3727",
    "title": "Historic House Tour December 2026",
    "event_type": "Talk",
@@ -609,10 +522,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://www.hallplace.org.uk/whats-on/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-8c8b384cf568",
@@ -670,7 +583,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-f33709c59600",
@@ -699,7 +612,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-edc6f181bad1",
@@ -728,7 +641,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-a53f66f2895c",
+   "title": "Professor Sarah Hart",
+   "event_type": "Talk",
+   "date": "2026-12-16",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Barnard's Inn Hall London",
+   "town": "London",
+   "county": "Greater London",
+   "postcode": "EC1N 2HH",
+   "latitude": 51.51759,
+   "longitude": -0.10974,
+   "event_url": "https://www.gresham.ac.uk/whats-on",
+   "organisation": "Gresham College",
+   "organisation_url": "https://www.gresham.ac.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://www.gresham.ac.uk/whats-on",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-f96c556cf968",
@@ -815,7 +757,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-d0bcb6700d6e",
@@ -841,10 +783,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://bentleypriorymuseum.org.uk/whats-on/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-5aee79c20901",
@@ -960,7 +902,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-e0d2f4d3e4c6",
@@ -1018,7 +960,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-c1131254d50a",
@@ -1051,7 +993,7 @@
   },
   {
    "id": "ev-66c7a48f6458",
-   "title": "Three short guided walks (11th, 16th",
+   "title": "Three short guided walks",
    "event_type": "Walk",
    "date": "2026-12-17",
    "end_date": null,
@@ -1102,10 +1044,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://hornseyhistorical.org.uk/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-1ddcb1592110",
@@ -1134,7 +1076,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-bfd33c1d43cd",
@@ -1163,7 +1105,94 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-8db17511d549",
+   "title": "Singing History: Interdisciplinary Approaches to Ballads and the Past – CALL FOR PAPERS",
+   "event_type": "Talk",
+   "date": "2026-12-18",
+   "end_date": null,
+   "start_time": "00:00",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "University College London",
+   "town": "London",
+   "county": "Greater London",
+   "postcode": "WC1E 6BT",
+   "latitude": 51.52357,
+   "longitude": -0.1324,
+   "event_url": "https://royalhistsoc.org/events/external/",
+   "organisation": "Royal Historical Society",
+   "organisation_url": "https://royalhistsoc.org/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed",
+   "source_type": "page",
+   "source_url": "https://royalhistsoc.org/events/external/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-8adc4685792b",
+   "title": "Flying Stress Temporary Exhibition",
+   "event_type": "Exhibition",
+   "date": "2026-12-18",
+   "end_date": null,
+   "start_time": "10:00",
+   "speaker": "Fighter Command",
+   "description": "“ …the fear of being thought a coward was more powerful than the fear of death…” Learn more about the mental health pressures faced by Fighter Command aircrew during the Second World War through their personal stories and what maintained morale. This project has been funded by The National Lottery…",
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Bentley Priory Museum, Mansion House Drive, Stanmore",
+   "town": "Stanmore",
+   "county": "Greater London",
+   "postcode": "HA7 3FB",
+   "latitude": 51.62653,
+   "longitude": -0.33345,
+   "event_url": "https://bentleypriorymuseum.org.uk/whats-on/flying-stress-temporary-exhibition-2/2026-12-18/",
+   "organisation": "Bentley Priory Museum",
+   "organisation_url": "https://bentleypriorymuseum.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "structured",
+   "source_url": "https://bentleypriorymuseum.org.uk/whats-on/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-ef1e96aca5c5",
+   "title": "Visita guidata: Gradiva",
+   "event_type": "Talk",
+   "date": "2026-12-18",
+   "end_date": null,
+   "start_time": "14:00",
+   "speaker": null,
+   "description": "Visita guidata: Gradiva Alcuni fatti e aneddoti su Gradiva: il bassorilievo nello studio di Freud, il suo interesse per il libro di Wilhelm Jensen \"Gradiva Una fantasia pompeiana\" e il saggio che scrisse a riguardo: \"Il delirio e i sogni nella Gradiva di Jensen\". Le origini di Gradiva e... altro…",
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Freud Museum London, 20 Maresfield Gardens, London",
+   "town": "London",
+   "county": "Greater London",
+   "postcode": "NW3 5SX",
+   "latitude": 51.54884,
+   "longitude": -0.17742,
+   "event_url": "https://www.freud.org.uk/event/visita-guidata-gradiva-8/",
+   "organisation": "Freud Museum London",
+   "organisation_url": "https://www.freud.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "structured",
+   "source_url": "https://www.freud.org.uk/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-65c226dd1a90",
@@ -1192,7 +1221,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-727c870aefa1",
@@ -1250,7 +1279,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-ea1d5cf2b790",
@@ -1279,7 +1308,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-14a3352459c7",
@@ -1311,6 +1340,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-1f7467bc5aa5",
+   "title": "Flying Stress Temporary Exhibition",
+   "event_type": "Exhibition",
+   "date": "2026-12-19",
+   "end_date": null,
+   "start_time": "10:00",
+   "speaker": "Fighter Command",
+   "description": "“ …the fear of being thought a coward was more powerful than the fear of death…” Learn more about the mental health pressures faced by Fighter Command aircrew during the Second World War through their personal stories and what maintained morale. This project has been funded by The National Lottery…",
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Bentley Priory Museum, Mansion House Drive, Stanmore",
+   "town": "Stanmore",
+   "county": "Greater London",
+   "postcode": "HA7 3FB",
+   "latitude": 51.62653,
+   "longitude": -0.33345,
+   "event_url": "https://bentleypriorymuseum.org.uk/whats-on/flying-stress-temporary-exhibition-2/2026-12-19/",
+   "organisation": "Bentley Priory Museum",
+   "organisation_url": "https://bentleypriorymuseum.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "structured",
+   "source_url": "https://bentleypriorymuseum.org.uk/whats-on/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-a57cd4183592",
    "title": "Museum Tour - Morning",
    "event_type": "Talk",
@@ -1334,10 +1392,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://cinemamuseum.org.uk/schedule/?ical=1",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-db0f45498e2e",
@@ -1395,7 +1453,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-f27a8705991e",
@@ -1425,6 +1483,35 @@
    "source_url": null,
    "first_seen": null,
    "last_seen": null
+  },
+  {
+   "id": "ev-f6d09e732330",
+   "title": "Guided walk",
+   "event_type": "Walk",
+   "date": "2026-12-20",
+   "end_date": "2026-12-30",
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "No 1 Warehouse, West India Quay",
+   "town": "London",
+   "county": "Greater London",
+   "postcode": "E14 4AL",
+   "latitude": 51.50761,
+   "longitude": -0.02454,
+   "event_url": "https://www.londonmuseum.org.uk/whats-on/",
+   "organisation": "Museum of London Docklands",
+   "organisation_url": "https://www.londonmuseum.org.uk/docklands/",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://www.londonmuseum.org.uk/whats-on/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-cd3c8f0844c4",
@@ -1514,6 +1601,64 @@
    "last_seen": null
   },
   {
+   "id": "ev-c5e94d0823c8",
+   "title": "Gallery tour",
+   "event_type": "Talk",
+   "date": "2026-12-21",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "No 1 Warehouse, West India Quay",
+   "town": "London",
+   "county": "Greater London",
+   "postcode": "E14 4AL",
+   "latitude": 51.50761,
+   "longitude": -0.02454,
+   "event_url": "https://www.londonmuseum.org.uk/whats-on/",
+   "organisation": "Museum of London Docklands",
+   "organisation_url": "https://www.londonmuseum.org.uk/docklands/",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://www.londonmuseum.org.uk/whats-on/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-789a3f8af528",
+   "title": "Vu’s Christmas Pop-Up",
+   "event_type": "Talk",
+   "date": "2026-12-21",
+   "end_date": null,
+   "start_time": "16:00",
+   "speaker": "Jaegar Festive Camp",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Denmark Hill Community Centre",
+   "town": null,
+   "county": "Greater London",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://www.camberwellsociety.org.uk/whats-on-in-december-3/",
+   "organisation": "Camberwell Society",
+   "organisation_url": "https://www.camberwellsociety.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed",
+   "source_type": "page",
+   "source_url": "https://www.camberwellsociety.org.uk/whats-on-in-december-3/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-571079fa95ad",
    "title": "Festive Tunnel Walks",
    "event_type": "Walk",
@@ -1572,6 +1717,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-907f8478af66",
+   "title": "Better buses for Camberwell?",
+   "event_type": "Talk",
+   "date": "2026-12-23",
+   "end_date": null,
+   "start_time": "09:00",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Lyndhurst Primary School",
+   "town": "Camberwell",
+   "county": "Greater London",
+   "postcode": "SE5 8SN",
+   "latitude": 51.46952,
+   "longitude": -0.08711,
+   "event_url": "https://www.camberwellsociety.org.uk/whats-on-in-december-3/",
+   "organisation": "Camberwell Society",
+   "organisation_url": "https://www.camberwellsociety.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed",
+   "source_type": "page",
+   "source_url": "https://www.camberwellsociety.org.uk/whats-on-in-december-3/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-70147dd84af5",
    "title": "House Guided Tour – Last Sunday of the Month",
    "event_type": "Visit / outing",
@@ -1601,6 +1775,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-bee8c11cbb3c",
+   "title": "Guided walk",
+   "event_type": "Walk",
+   "date": "2026-12-28",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "No 1 Warehouse, West India Quay",
+   "town": "London",
+   "county": "Greater London",
+   "postcode": "E14 4AL",
+   "latitude": 51.50761,
+   "longitude": -0.02454,
+   "event_url": "https://www.londonmuseum.org.uk/whats-on/",
+   "organisation": "Museum of London Docklands",
+   "organisation_url": "https://www.londonmuseum.org.uk/docklands/",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://www.londonmuseum.org.uk/whats-on/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-063460f57a9e",
    "title": "Guided walk",
    "event_type": "Walk",
@@ -1611,7 +1814,7 @@
    "description": null,
    "attendance": "in_person",
    "access": null,
-   "venue": null,
+   "venue": "No 1 Warehouse, West India Quay",
    "town": "Barbican",
    "county": "Greater London",
    "postcode": "EC1A 9AG",
@@ -1627,7 +1830,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-bd7bf3a43af3",
@@ -1682,10 +1885,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://enfieldsociety.org.uk/about-our-talks/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-c694bb21ecd8",
@@ -1775,6 +1978,64 @@
    "last_seen": null
   },
   {
+   "id": "ev-8d62782ba3f6",
+   "title": "Diarmaid MacCulloch Essay Prize – ESSAY",
+   "event_type": "Talk",
+   "date": "2026-12-31",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "University College London",
+   "town": "London",
+   "county": "Greater London",
+   "postcode": "WC1E 6BT",
+   "latitude": 51.52357,
+   "longitude": -0.1324,
+   "event_url": "https://royalhistsoc.org/events/external/",
+   "organisation": "Royal Historical Society",
+   "organisation_url": "https://royalhistsoc.org/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; time not given",
+   "source_type": "page",
+   "source_url": "https://royalhistsoc.org/events/external/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-a94532ffb603",
+   "title": "Church Monuments Society Essay Prize – ESSAY",
+   "event_type": "Talk",
+   "date": "2026-12-31",
+   "end_date": null,
+   "start_time": "00:00",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "University College London",
+   "town": "London",
+   "county": "Greater London",
+   "postcode": "WC1E 6BT",
+   "latitude": 51.52357,
+   "longitude": -0.1324,
+   "event_url": "https://royalhistsoc.org/events/external/",
+   "organisation": "Royal Historical Society",
+   "organisation_url": "https://royalhistsoc.org/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed",
+   "source_type": "page",
+   "source_url": "https://royalhistsoc.org/events/external/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-4f07790234e7",
    "title": "Highlights Tour",
    "event_type": "Visit / outing",
@@ -1801,7 +2062,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-0c753bbb714b",
+   "title": "Why is my dog like this?",
+   "event_type": "Talk",
+   "date": "2026-12-31",
+   "end_date": null,
+   "start_time": "23:59",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": null,
+   "county": "Greater London",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://www.camberwellsociety.org.uk/whats-on-in-december-3/",
+   "organisation": "Camberwell Society",
+   "organisation_url": "https://www.camberwellsociety.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed",
+   "source_type": "page",
+   "source_url": "https://www.camberwellsociety.org.uk/whats-on-in-december-3/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-76eb8ab5591b",
@@ -1856,10 +2146,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://cinemamuseum.org.uk/schedule/?ical=1",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-715146b90815",
@@ -1949,35 +2239,6 @@
    "last_seen": null
   },
   {
-   "id": "ev-d58ea1a4927e",
-   "title": "Account (see insert) payment method as",
-   "event_type": "Talk",
-   "date": "2027-01-04",
-   "end_date": null,
-   "start_time": null,
-   "speaker": null,
-   "description": null,
-   "attendance": "in_person",
-   "access": null,
-   "venue": null,
-   "town": "London",
-   "county": "Greater London",
-   "postcode": null,
-   "latitude": null,
-   "longitude": null,
-   "event_url": "https://londontopsoc.org/wp-content/uploads/2026/12/Newsletter-No-103-November-2026-and-Database-Insert.pdf",
-   "organisation": "London Topographical Society",
-   "organisation_url": "https://londontopsoc.org/",
-   "region": "south",
-   "checked": false,
-   "confidence": "medium",
-   "notes": "time not given",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
    "id": "ev-5091f474000b",
    "title": "Your Member Account on the database",
    "event_type": "Talk",
@@ -2033,7 +2294,65 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-3fcfc3d20bd4",
+   "title": "Members Event - Twelfth Night Social",
+   "event_type": "Talk",
+   "date": "2027-01-06",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Twelfth Night Social",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": null,
+   "county": "Greater London",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://www.batterseasociety.org.uk/events",
+   "organisation": "Battersea Society",
+   "organisation_url": "https://www.batterseasociety.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://www.batterseasociety.org.uk/events",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-f887adb27adf",
+   "title": "The Vulcan and Cold War Experience",
+   "event_type": "Talk",
+   "date": "2027-01-06",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "RAF Museum London, Grahame Park Way, Colindale, London",
+   "town": "London",
+   "county": "Greater London",
+   "postcode": "NW9 5LL",
+   "latitude": 51.59895,
+   "longitude": -0.23816,
+   "event_url": "https://www.rafmuseum.org.uk/london/whats-going-on/",
+   "organisation": "RAF Museum London",
+   "organisation_url": "https://www.rafmuseum.org.uk/london/",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://www.rafmuseum.org.uk/london/whats-going-on/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-2872607964ca",
@@ -2075,12 +2394,12 @@
    "description": null,
    "attendance": "online",
    "access": null,
-   "venue": null,
-   "town": null,
+   "venue": "Werter Road",
+   "town": "Putney",
    "county": "Greater London",
-   "postcode": null,
-   "latitude": null,
-   "longitude": null,
+   "postcode": "SW15 2LL",
+   "latitude": 51.46205,
+   "longitude": -0.21396,
    "event_url": "https://www.putneysociety.org.uk/",
    "organisation": "Putney Society",
    "organisation_url": "https://www.putneysociety.org.uk/",
@@ -2091,7 +2410,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-76b7e830f771",
@@ -2120,7 +2439,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-3bf1c1eb99b8",
@@ -2207,7 +2526,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-a51060fc3e72",
@@ -2236,7 +2555,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-ef36d93bdc00",
@@ -2268,6 +2587,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-98b112314cdf",
+   "title": "Londoners on Trial - exhibition",
+   "event_type": "Exhibition",
+   "date": "2027-01-08",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "40 Northampton Road",
+   "town": "London",
+   "county": "Greater London",
+   "postcode": "EC1R 0HB",
+   "latitude": 51.52506,
+   "longitude": -0.10724,
+   "event_url": "https://www.cityoflondon.gov.uk/things-to-do/history-and-heritage/london-metropolitan-archives",
+   "organisation": "London Metropolitan Archives",
+   "organisation_url": "https://www.cityoflondon.gov.uk/things-to-do/history-and-heritage/london-metropolitan-archives",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": null,
+   "source_type": "page",
+   "source_url": "https://www.cityoflondon.gov.uk/things-to-do/history-and-heritage/london-metropolitan-archives",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-0fe94855a008",
    "title": "Spring 2027: Tai Chi",
    "event_type": "Talk",
@@ -2291,10 +2639,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://hlsi.org.uk/events/photo/?shortcode=bf30be29&hide_subsequent_recurrences=1&ical=1",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-52ad18b9fef6",
@@ -2352,7 +2700,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-bef55a817812",
@@ -2381,7 +2729,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-3fd3b688ab34",
@@ -2407,10 +2755,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://cinemamuseum.org.uk/schedule/?ical=1",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-e98f0a412b02",
@@ -2468,7 +2816,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-b73b33e05e39",
@@ -2497,7 +2845,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-650ae092e6ad",
@@ -2523,10 +2871,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://hlsi.org.uk/events/photo/?shortcode=bf30be29&hide_subsequent_recurrences=1&ical=1",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-cc43efac3e43",
@@ -2552,10 +2900,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://hlsi.org.uk/events/photo/?shortcode=bf30be29&hide_subsequent_recurrences=1&ical=1",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-99245a3d58c7",
@@ -2584,7 +2932,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-47f74e73d231",
@@ -2610,10 +2958,68 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://hlsi.org.uk/events/photo/?shortcode=bf30be29&hide_subsequent_recurrences=1&ical=1",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-c8657d913ec9",
+   "title": "ART AND CRAFT South London Gallery Nairy Baghramian",
+   "event_type": "Talk",
+   "date": "2027-01-12",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Sim-Smith Gallery",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": null,
+   "county": "Greater London",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://www.camberwellsociety.org.uk/tag/whats-on/",
+   "organisation": "Camberwell Society",
+   "organisation_url": "https://www.camberwellsociety.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; time not given",
+   "source_type": "page",
+   "source_url": "https://www.camberwellsociety.org.uk/tag/whats-on/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-fe1c6cdbc898",
+   "title": "THE CAMBERWELL NEWSLETTER ART South London Gallery",
+   "event_type": "Talk",
+   "date": "2027-01-12",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Nairy Baghramian",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": null,
+   "county": "Greater London",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://www.camberwellsociety.org.uk/tag/whats-on/",
+   "organisation": "Camberwell Society",
+   "organisation_url": "https://www.camberwellsociety.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; time not given",
+   "source_type": "page",
+   "source_url": "https://www.camberwellsociety.org.uk/tag/whats-on/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-400280f073ed",
@@ -2703,7 +3109,7 @@
    "last_seen": null
   },
   {
-   "id": "ev-3aeecc1c889d",
+   "id": "ev-3506040c11f7",
    "title": "Spring 2027: Fitness for All",
    "event_type": "Talk",
    "date": "2027-01-12",
@@ -2726,10 +3132,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://hlsi.org.uk/events/photo/?shortcode=bf30be29&hide_subsequent_recurrences=1&ical=1",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-6cf9c911f579",
@@ -2755,10 +3161,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://hlsi.org.uk/events/photo/?shortcode=bf30be29&hide_subsequent_recurrences=1&ical=1",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-ab28c8fc4a72",
@@ -2784,10 +3190,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://enfieldsociety.org.uk/about-our-talks/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-f2411132883d",
@@ -2813,10 +3219,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://hlsi.org.uk/events/photo/?shortcode=bf30be29&hide_subsequent_recurrences=1&ical=1",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-76a3ff5fc1c6",
@@ -2848,7 +3254,7 @@
    "last_seen": null
   },
   {
-   "id": "ev-43b7af02c9fb",
+   "id": "ev-3aeecc1c889d",
    "title": "Spring 2027: Life Drawing",
    "event_type": "Talk",
    "date": "2027-01-12",
@@ -2871,10 +3277,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://hlsi.org.uk/events/photo/?shortcode=bf30be29&hide_subsequent_recurrences=1&ical=1",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-dda60ff2a2d5",
@@ -2903,7 +3309,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-f0df5e466c3a",
@@ -2932,7 +3338,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-70bdd8106e84",
@@ -2958,10 +3364,39 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://enfieldsociety.org.uk/about-our-talks/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-b8fca83fded6",
+   "title": "Gothic London: the City of Nightmares",
+   "event_type": "Talk",
+   "date": "2027-01-12",
+   "end_date": null,
+   "start_time": "20:00",
+   "speaker": null,
+   "description": "Members: Free, Online or Victoria Hall Non-Members: £10, Online or Victoria Hall. To attend in person, please pay on the door Please book, for online link only, by 3pm on the day...",
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Victoria Hall / Online, HLSI, 1 South Grove, Highgate London, London",
+   "town": "London",
+   "county": "Greater London",
+   "postcode": "N6 6BS",
+   "latitude": 51.57035,
+   "longitude": -0.14822,
+   "event_url": "https://hlsi.org.uk/events/gothic-london-the-city-of-nightmares/",
+   "organisation": "Highgate Literary & Scientific Institution",
+   "organisation_url": "https://hlsi.net/",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "structured",
+   "source_url": "https://hlsi.net/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-db637c1de9db",
@@ -2990,7 +3425,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-38d66977b6fb",
@@ -3016,10 +3451,97 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://hlsi.org.uk/events/photo/?shortcode=bf30be29&hide_subsequent_recurrences=1&ical=1",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-97f9ee888fe7",
+   "title": "Flying Stress Temporary Exhibition",
+   "event_type": "Exhibition",
+   "date": "2027-01-13",
+   "end_date": null,
+   "start_time": "10:00",
+   "speaker": "Fighter Command",
+   "description": "“ …the fear of being thought a coward was more powerful than the fear of death…” Learn more about the mental health pressures faced by Fighter Command aircrew during the Second World War through their personal stories and what maintained morale. This project has been funded by The National Lottery…",
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Bentley Priory Museum, Mansion House Drive, Stanmore, HA7 3FB, United Kingdom",
+   "town": "Stanmore",
+   "county": "Greater London",
+   "postcode": "HA7 3FB",
+   "latitude": 51.62653,
+   "longitude": -0.33345,
+   "event_url": "https://bentleypriorymuseum.org.uk/whats-on/flying-stress-temporary-exhibition-2/2027-01-13/",
+   "organisation": "Bentley Priory Museum",
+   "organisation_url": "https://bentleypriorymuseum.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "calendar",
+   "source_url": "https://bentleypriorymuseum.org.uk/?post_type=tribe_events&ical=1&eventDisplay=list",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-55f55dd44ce2",
+   "title": "Spring 2027: Spanish Intermediate",
+   "event_type": "Talk",
+   "date": "2027-01-13",
+   "end_date": null,
+   "start_time": "10:15",
+   "speaker": null,
+   "description": "Members: £170 Non-members: £210 Concessions: £30 (call the office 020 8340 3343) This course is for those who are confident with basic conversation and want to improve their fluency and accuracy when talking about a wide range of subjects, and have studied for about 3-4 academic years of…",
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Linden Room, Highgate Literary and Scientific Institution, 11 South Grove, London, N6 6BS, United Kingdom",
+   "town": "London",
+   "county": "Greater London",
+   "postcode": "N6 6BS",
+   "latitude": 51.57035,
+   "longitude": -0.14822,
+   "event_url": "https://hlsi.org.uk/events/spring-2027-spanish-intermediate/2027-01-13/",
+   "organisation": "Highgate Literary & Scientific Institution",
+   "organisation_url": "https://hlsi.net/",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "calendar",
+   "source_url": "https://hlsi.org.uk/events/photo/?shortcode=bf30be29&hide_subsequent_recurrences=1&ical=1",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-0586e3cec99e",
+   "title": "Spring 2027: Music Appreciation (Part 1)",
+   "event_type": "Talk",
+   "date": "2027-01-13",
+   "end_date": null,
+   "start_time": "10:30",
+   "speaker": null,
+   "description": "Members: £90 Non-members: £110 Concessions: £30 (call the office 020 8340 3343) Five Great Concertos ‎Mozart: Piano Concerto in C minor, K.491 ‎Beethoven: Violin Concerto Brahms: Piano Concerto No. 2 Dvořák: Cello Concerto Ravel: Piano Concerto for the Left Hand",
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Victoria Hall, Highgate Literary and Scientific Institution, 11 South Grove, London, N6 6BS, United Kingdom",
+   "town": "London",
+   "county": "Greater London",
+   "postcode": "N6 6BS",
+   "latitude": 51.57035,
+   "longitude": -0.14822,
+   "event_url": "https://hlsi.org.uk/events/spring-2027-music-appreciation-part-1/2027-01-13/",
+   "organisation": "Highgate Literary & Scientific Institution",
+   "organisation_url": "https://hlsi.net/",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "calendar",
+   "source_url": "https://hlsi.org.uk/events/photo/?shortcode=bf30be29&hide_subsequent_recurrences=1&ical=1",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-2a3278b37335",
@@ -3048,7 +3570,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-ad04191e6144",
@@ -3077,7 +3599,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-9080477c93d1",
@@ -3138,6 +3660,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-0fae41e562ba",
+   "title": "Spring 2027: Spanish Higher Intermediate",
+   "event_type": "Talk",
+   "date": "2027-01-14",
+   "end_date": null,
+   "start_time": "10:30",
+   "speaker": "Elvira Lindo",
+   "description": "Members: £170 Non-members:£210 Concessions: £30 (call the office 020 8340 3343) This course is for those who are confident with basic conversation and want to improve their fluency and accuracy when talking about a wide range of subjects, and have studied for 5 or 6 academic years (or equivalent),…",
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Linden Room, Highgate Literary and Scientific Institution, 11 South Grove, London, N6 6BS, United Kingdom",
+   "town": "London",
+   "county": "Greater London",
+   "postcode": "N6 6BS",
+   "latitude": 51.57035,
+   "longitude": -0.14822,
+   "event_url": "https://hlsi.org.uk/events/spring-2027-spanish-higher-intermediate/2027-01-14/",
+   "organisation": "Highgate Literary & Scientific Institution",
+   "organisation_url": "https://hlsi.net/",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "calendar",
+   "source_url": "https://hlsi.org.uk/events/photo/?shortcode=bf30be29&hide_subsequent_recurrences=1&ical=1",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-15e2977bd278",
    "title": "Days Out On The Elizabeth Line Talk",
    "event_type": "Talk",
@@ -3164,7 +3715,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-409c0593524f",
+   "title": "Spring 2027: Ten Houses, Ten Stories: Real Country Houses on Screen",
+   "event_type": "Talk",
+   "date": "2027-01-14",
+   "end_date": null,
+   "start_time": "14:00",
+   "speaker": "Amazon Prime",
+   "description": "Members: £170 Non-members: £210 Concessions: £30 (call the office 020 8340 3343) This course combines architectural history with film and television studies to examine how British country houses are represented on screen. Each week we will discuss a film or television text from a range of genres,…",
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Gosling Room, 11 South Grove Highgate, London N6 6BS, N6 6BS",
+   "town": "London",
+   "county": "Greater London",
+   "postcode": "N6 6BS",
+   "latitude": 51.57035,
+   "longitude": -0.14822,
+   "event_url": "https://hlsi.org.uk/events/spring-2027-ten-houses-ten-stories-real-country-houses-on-screen/2027-01-14/",
+   "organisation": "Highgate Literary & Scientific Institution",
+   "organisation_url": "https://hlsi.net/",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "calendar",
+   "source_url": "https://hlsi.org.uk/?post_type=tribe_events&ical=1&eventDisplay=list&tribe_events_cat=talks-lectures-debates%2Cgallery%2Cconcerts%2Cfilms%2Cfairs",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-eebba425c635",
@@ -3190,10 +3770,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://cinemamuseum.org.uk/schedule/?ical=1",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-972fb3863af6",
@@ -3222,7 +3802,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-0b2c65b62130",
@@ -3306,10 +3886,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://teddingtonsociety.org/our-events/teddington-the-hamptons-networking-event-1?format=ical",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-93bf40dc97cd",
@@ -3338,7 +3918,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-a016767d2e6b",
@@ -3367,7 +3947,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-e896b5d47520",
@@ -3396,7 +3976,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-9c28d16e5d66",
@@ -3483,7 +4063,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-e7459ac4f443",
@@ -3538,10 +4118,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://www.freud.org.uk/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-9cf6e47118b5",
@@ -3567,10 +4147,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://hlsi.org.uk/?post_type=tribe_events&ical=1&eventDisplay=list&tribe_events_cat=talks-lectures-debates%2Cgallery%2Cconcerts%2Cfilms%2Cfairs",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-ec9607e7c9f6",
@@ -3599,7 +4179,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-4a7fa2b30c7a",
@@ -3686,7 +4266,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-12986606304b",
@@ -3715,7 +4295,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-2929ae0521bb",
@@ -3741,10 +4321,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://hlsi.net/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-43db67d26def",
@@ -3773,7 +4353,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-ae3b7efb4e2a",
@@ -3802,7 +4382,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-3aac8965739a",
@@ -3831,7 +4411,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-6405488b7165",
@@ -3863,6 +4443,64 @@
    "last_seen": null
   },
   {
+   "id": "ev-1e4828707369",
+   "title": "Museum Tour – Morning",
+   "event_type": "Talk",
+   "date": "2027-01-23",
+   "end_date": null,
+   "start_time": "11:00",
+   "speaker": null,
+   "description": "A friendly guided tour to the Cinema Museum’s fascinating collection. The tour lasts for approximately two hours, including a screening of about thirty minutes of short films",
+   "attendance": "in_person",
+   "access": null,
+   "venue": "2 Dugard Way (off Renfrew Road)",
+   "town": "London",
+   "county": "Greater London",
+   "postcode": "SE11 4TH",
+   "latitude": 51.49228,
+   "longitude": -0.10517,
+   "event_url": "https://cinemamuseum.org.uk/scheduled/museum-tour-morning-33/",
+   "organisation": "Cinema Museum",
+   "organisation_url": "https://www.cinemamuseum.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "calendar",
+   "source_url": "https://cinemamuseum.org.uk/schedule/?ical=1",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-bfc8c7036163",
+   "title": "Twilight Tour",
+   "event_type": "Visit / outing",
+   "date": "2027-01-23",
+   "end_date": null,
+   "start_time": "18:00",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "13 Lincoln’s Inn Fields",
+   "town": "London",
+   "county": "Greater London",
+   "postcode": "WC2A 3BP",
+   "latitude": 51.51696,
+   "longitude": -0.11795,
+   "event_url": "https://www.soane.org/whats-on/twilight-tour-23-jan-2027",
+   "organisation": "Sir John Soane's Museum",
+   "organisation_url": "https://www.soane.org/",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": null,
+   "source_type": "page",
+   "source_url": "https://www.soane.org/whats-on",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-e244831f72e3",
    "title": "Event |",
    "event_type": "Talk",
@@ -3889,7 +4527,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-c5c720593ad6",
@@ -3918,7 +4556,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-93e1b4b19329",
@@ -3947,7 +4585,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-e68f4035f0cb",
@@ -4008,6 +4646,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-609c60132c9d",
+   "title": "Cold War Cockpits",
+   "event_type": "Talk",
+   "date": "2027-01-26",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "RAF Museum London, Grahame Park Way, Colindale, London",
+   "town": "London",
+   "county": "Greater London",
+   "postcode": "NW9 5LL",
+   "latitude": 51.59895,
+   "longitude": -0.23816,
+   "event_url": "https://www.rafmuseum.org.uk/london/whats-going-on/",
+   "organisation": "RAF Museum London",
+   "organisation_url": "https://www.rafmuseum.org.uk/london/",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://www.rafmuseum.org.uk/london/whats-going-on/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-4f2f1370fcc8",
    "title": "An Introduction to Earthly Paradise",
    "event_type": "Tour",
@@ -4031,35 +4698,6 @@
    "checked": false,
    "confidence": "high",
    "notes": "time not given",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-82dc0fdb8622",
-   "title": "The 2023 Programme – at Stephens House",
-   "event_type": "Talk",
-   "date": "2027-01-26",
-   "end_date": null,
-   "start_time": "19:30",
-   "speaker": null,
-   "description": null,
-   "attendance": "in_person",
-   "access": null,
-   "venue": "Stephens House, East End Road",
-   "town": "London",
-   "county": "Greater London",
-   "postcode": "N3 3QE",
-   "latitude": 51.59687,
-   "longitude": -0.19623,
-   "event_url": "https://www.finchleysociety.org.uk/meetings/",
-   "organisation": "Finchley Society",
-   "organisation_url": "https://www.finchleysociety.org.uk/",
-   "region": "south",
-   "checked": false,
-   "confidence": "medium",
-   "notes": "year assumed",
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
@@ -4092,7 +4730,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-90555cdc60d0",
+   "title": "Battle of the Arctic",
+   "event_type": "Talk",
+   "date": "2027-01-26",
+   "end_date": null,
+   "start_time": "20:00",
+   "speaker": "Nazi Germany",
+   "description": "Members: Free, Online or Victoria Hall Non-Members: £10, Online or Victoria Hall. To attend in person, please pay on the door Please book, for online link only, by 3pm on the day of the event Please join us for a drink in the Members’ Room after the lecture Battle of the Arctic The so-called…",
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Victoria Hall / Online, HLSI, 1 South Grove, Highgate London, London, N6 6BS, United Kingdom",
+   "town": "London",
+   "county": "Greater London",
+   "postcode": "N6 6BS",
+   "latitude": 51.57035,
+   "longitude": -0.14822,
+   "event_url": "https://hlsi.org.uk/events/battle-of-the-arctic/",
+   "organisation": "Highgate Literary & Scientific Institution",
+   "organisation_url": "https://hlsi.net/",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "calendar",
+   "source_url": "https://hlsi.org.uk/?post_type=tribe_events&ical=1&eventDisplay=list&tribe_events_cat=talks-lectures-debates%2Cgallery%2Cconcerts%2Cfilms%2Cfairs",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-11d97e7699d0",
@@ -4150,7 +4817,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-60ac12f2e212",
@@ -4205,10 +4872,39 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://teddingtonsociety.org/our-events/top-of-the-greasy-pole?format=ical",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-1d07c83d68ef",
+   "title": "Monthly Museum Late - Museum Highlights Tour",
+   "event_type": "Talk",
+   "date": "2027-01-28",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Florence Nightingale Museum, Lambeth Palace Road, London",
+   "town": "London",
+   "county": "Greater London",
+   "postcode": "SE1 7EP",
+   "latitude": 51.50037,
+   "longitude": -0.11756,
+   "event_url": "https://www.florence-nightingale.co.uk/whats-on/",
+   "organisation": "Florence Nightingale Museum",
+   "organisation_url": "https://www.florence-nightingale.co.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": "year assumed; time not given",
+   "source_type": "page",
+   "source_url": "https://www.florence-nightingale.co.uk/whats-on/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-1a6ab3d75935",
@@ -4240,6 +4936,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-e59df05f8c2e",
+   "title": "Necessary Women: Stories of Parliament’s Working Women",
+   "event_type": "Talk",
+   "date": "2027-01-28",
+   "end_date": null,
+   "start_time": "11:00",
+   "speaker": "Mari Takayanagi",
+   "description": "Talk by Mari Takayanagi. Mari Takayanagi will explore stories of women workers in Parliament in the 19th and early 20th centuries from her book, \\'Necessary Women: the Untold Story of Parliament\\'s Working Women\\', co-authored with Elizabeth Hallam Smith. Come and hear about the cook immortalised…",
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Jubilee Hall, 2 Parsonage Lane, Enfield",
+   "town": "Enfield",
+   "county": "Greater London",
+   "postcode": "EN2 0AJ",
+   "latitude": 51.65926,
+   "longitude": -0.08612,
+   "event_url": "https://enfieldsociety.org.uk/event/necessary-women-stories-of-parliaments-working-women/",
+   "organisation": "Enfield Society",
+   "organisation_url": "https://www.enfieldsociety.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "structured",
+   "source_url": "https://enfieldsociety.org.uk/about-our-talks/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-e48bdb959181",
    "title": "Behind the Scenes at Sinfonia Smith Square",
    "event_type": "Talk",
@@ -4266,7 +4991,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-3553fe5c3dcb",
@@ -4292,10 +5017,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://www.freud.org.uk/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-3810b4529dfe",
@@ -4350,10 +5075,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://bentleypriorymuseum.org.uk/?post_type=tribe_events&ical=1&eventDisplay=list",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-2e3917ccaf16",
@@ -4414,35 +5139,6 @@
    "last_seen": null
   },
   {
-   "id": "ev-cd3204c8a5f0",
-   "title": "Explore Croydon’s history by visiting us for free in the Croydon Clocktower, open Wednesdays - Saturdays",
-   "event_type": "Talk",
-   "date": "2027-01-30",
-   "end_date": null,
-   "start_time": null,
-   "speaker": null,
-   "description": null,
-   "attendance": "in_person",
-   "access": null,
-   "venue": "Croydon Clocktower, Katharine Street",
-   "town": "Croydon",
-   "county": "Greater London",
-   "postcode": "CR9 1ET",
-   "latitude": 51.37191,
-   "longitude": -0.09951,
-   "event_url": "https://museumofcroydon.com/",
-   "organisation": "Museum of Croydon",
-   "organisation_url": "https://museumofcroydon.com/",
-   "region": "south",
-   "checked": false,
-   "confidence": "low",
-   "notes": "time not given",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
    "id": "ev-91dd2803b872",
    "title": "Sound Bath",
    "event_type": "Talk",
@@ -4466,10 +5162,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://bentleypriorymuseum.org.uk/?post_type=tribe_events&ical=1&eventDisplay=list",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-849a5e581811",
@@ -4498,7 +5194,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-0abf18feb8b9",
@@ -4527,7 +5223,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-b84f9587d58d",
@@ -4614,7 +5310,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-caa83fd33550",
@@ -4643,7 +5339,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-aa99a9886bdc",
@@ -4759,7 +5455,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-3899f3baf092",
+   "title": "True Crime in Camden",
+   "event_type": "Talk",
+   "date": "2027-02-02",
+   "end_date": null,
+   "start_time": "20:00",
+   "speaker": null,
+   "description": "Members: Free, Online or Victoria Hall Non-Members: £10, Online or Victoria Hall. To attend in person, please pay on the door Please book, for online link only, by 3pm on the day...",
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Victoria Hall / Online, HLSI, 1 South Grove, Highgate London, London",
+   "town": "London",
+   "county": "Greater London",
+   "postcode": "N6 6BS",
+   "latitude": 51.57035,
+   "longitude": -0.14822,
+   "event_url": "https://hlsi.org.uk/events/true-crime-in-camden/",
+   "organisation": "Highgate Literary & Scientific Institution",
+   "organisation_url": "https://hlsi.net/",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "structured",
+   "source_url": "https://hlsi.net/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-252a15649427",
@@ -4791,6 +5516,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-d12cf9e97d5d",
+   "title": "Odium Genealogicum",
+   "event_type": "Talk",
+   "date": "2027-02-04",
+   "end_date": null,
+   "start_time": "17:00",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Burlington House, Piccadilly",
+   "town": "London",
+   "county": "Greater London",
+   "postcode": "W1J 0BE",
+   "latitude": 51.50873,
+   "longitude": -0.13975,
+   "event_url": "https://www.sal.org.uk/events/",
+   "organisation": "Society of Antiquaries of London",
+   "organisation_url": "https://www.sal.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": null,
+   "source_type": "page",
+   "source_url": "https://www.sal.org.uk/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-1c6d1e77f5bd",
    "title": "History of Kodak in Harrow, Tony Earle",
    "event_type": "Talk",
@@ -4817,7 +5571,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-ea2258a2bd8b",
@@ -4849,33 +5603,62 @@
    "last_seen": null
   },
   {
-   "id": "ev-d93c4168ab2c",
-   "title": "Philip Diggle: yes I said yes I will Yes",
+   "id": "ev-b094af498d9b",
+   "title": "Friday Morning Talks: A Year on the BBMF",
    "event_type": "Talk",
    "date": "2027-02-05",
    "end_date": null,
-   "start_time": "13:00",
+   "start_time": "11:00",
    "speaker": null,
-   "description": "Gallery times Wednesdays to Fridays 13:00-17:00 Saturdays & Sundays 10:00-16:00 Mondays & Tuesdays closed Private View: Friday 5 February Philip Diggle returns to Highgate Gallery for his ninth show displaying...",
+   "description": "Join us at the Museum for our Friday Morning Talk, where former Flt Lt. Chris ‘Stradders’ Stradling MBE, will be talking to us about everything involved with operating the BBMF (Battle of Britain Memorial Flight) for the year. Having served for 3 years as Bomber Navigator on the Battle of Britain…",
    "attendance": "in_person",
    "access": null,
-   "venue": "Victoria Hall, Highgate Literary and Scientific Institution, 11 South Grove, London",
-   "town": "London",
+   "venue": "Bentley Priory Museum, Mansion House Drive, Stanmore, HA7 3FB, United Kingdom",
+   "town": "Stanmore",
    "county": "Greater London",
-   "postcode": "N6 6BS",
-   "latitude": 51.57035,
-   "longitude": -0.14822,
-   "event_url": "https://hlsi.org.uk/events/philip-diggle-yes-i-said-yes-i-will-yes-2-2/2027-02-05/",
-   "organisation": "Highgate Literary & Scientific Institution",
-   "organisation_url": "https://hlsi.net/",
+   "postcode": "HA7 3FB",
+   "latitude": 51.62653,
+   "longitude": -0.33345,
+   "event_url": "https://bentleypriorymuseum.org.uk/whats-on/friday-morning-talks-a-year-on-the-bbmf-with-chris-stradling/",
+   "organisation": "Bentley Priory Museum",
+   "organisation_url": "https://bentleypriorymuseum.org.uk/",
    "region": "south",
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://bentleypriorymuseum.org.uk/?post_type=tribe_events&ical=1&eventDisplay=list",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-68740204bf04",
+   "title": "Recent RHS Events: July to November 2026",
+   "event_type": "Lecture",
+   "date": "2027-02-05",
+   "end_date": null,
+   "start_time": "18:00",
+   "speaker": null,
+   "description": null,
+   "attendance": "online",
+   "access": null,
+   "venue": "University College London",
+   "town": "London",
+   "county": "Greater London",
+   "postcode": "WC1E 6BT",
+   "latitude": 51.52357,
+   "longitude": -0.1324,
+   "event_url": "https://royalhistsoc.org/events/",
+   "organisation": "Royal Historical Society",
+   "organisation_url": "https://royalhistsoc.org/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": null,
+   "source_type": "page",
+   "source_url": "https://royalhistsoc.org/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-c9ddf8104803",
@@ -4904,7 +5687,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-d2d0dacaa5d6",
@@ -4933,7 +5716,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-932053972f64",
+   "title": "Creative Writing",
+   "event_type": "Talk",
+   "date": "2027-02-06",
+   "end_date": null,
+   "start_time": "13:30",
+   "speaker": "Rachel Barnett Jones",
+   "description": "An afternoon of allowing your creativity to flow in words! Come and join local writer Rachel Barnett-Jones in this interactive workshop where you create a character and write a monologue for them – all while playing games and having fun. Suitable for anyone aged 10 to 110. Adults and children…",
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Bentley Priory Museum, Mansion House Drive, Stanmore, HA7 3FB, United Kingdom",
+   "town": "Stanmore",
+   "county": "Greater London",
+   "postcode": "HA7 3FB",
+   "latitude": 51.62653,
+   "longitude": -0.33345,
+   "event_url": "https://bentleypriorymuseum.org.uk/whats-on/creative-writing-with-rachel-barnett-jones/",
+   "organisation": "Bentley Priory Museum",
+   "organisation_url": "https://bentleypriorymuseum.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "calendar",
+   "source_url": "https://bentleypriorymuseum.org.uk/?post_type=tribe_events&ical=1&eventDisplay=list",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-5123ee405fbd",
@@ -4962,7 +5774,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-75bf3f090549",
+   "title": "The Great Green Mirage",
+   "event_type": "Talk",
+   "date": "2027-02-09",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Public Health",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Barnard's Inn Hall London",
+   "town": "London",
+   "county": "Greater London",
+   "postcode": "EC1N 2HH",
+   "latitude": 51.51759,
+   "longitude": -0.10974,
+   "event_url": "https://www.gresham.ac.uk/whats-on",
+   "organisation": "Gresham College",
+   "organisation_url": "https://www.gresham.ac.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://www.gresham.ac.uk/whats-on",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-ea2346c9fbf5",
@@ -5024,7 +5865,7 @@
   },
   {
    "id": "ev-b78861315e0a",
-   "title": "AGM and Presidential Address – The Great Fire did not take place…quite as you thought it did…",
+   "title": "AGM and Presidential Address – The Great Fire did not take place…quite as you thought it did",
    "event_type": "AGM",
    "date": "2027-02-09",
    "end_date": null,
@@ -5050,6 +5891,35 @@
    "source_url": null,
    "first_seen": null,
    "last_seen": null
+  },
+  {
+   "id": "ev-c87a6117ed6c",
+   "title": "Henry V (Illustrated)",
+   "event_type": "Talk",
+   "date": "2027-02-09",
+   "end_date": null,
+   "start_time": "20:00",
+   "speaker": "Professor Anne Curry",
+   "description": "Talk by Professor Anne Curry, University of Southampton. Historical Association talks are free to HA members. Non-members are welcome for £2 each, payable at the door. No need to book.",
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Jubilee Hall, 2 Parsonage Lane, Enfield",
+   "town": "Enfield",
+   "county": "Greater London",
+   "postcode": "EN2 0AJ",
+   "latitude": 51.65926,
+   "longitude": -0.08612,
+   "event_url": "https://enfieldsociety.org.uk/event/henry-v-illustrated-2/",
+   "organisation": "Enfield Society",
+   "organisation_url": "https://www.enfieldsociety.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "structured",
+   "source_url": "https://enfieldsociety.org.uk/about-our-talks/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-209c0be17af3",
@@ -5078,7 +5948,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-6b16708ac240",
+   "title": "After 100 years of serving the public, does the BBC have a future?",
+   "event_type": "Talk",
+   "date": "2027-02-09",
+   "end_date": null,
+   "start_time": "20:00",
+   "speaker": "Judith Townend",
+   "description": "Members: Free, Online or Victoria Hall Non-Members: £10, Online or Victoria Hall. To attend in person, please pay on the door Please book, for online link only, by 3pm on the day of the event Please join us for a drink in the Members’ Room after the lecture After 100 years of serving the public,…",
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Victoria Hall / Online, HLSI, 1 South Grove, Highgate London, London, N6 6BS, United Kingdom",
+   "town": "London",
+   "county": "Greater London",
+   "postcode": "N6 6BS",
+   "latitude": 51.57035,
+   "longitude": -0.14822,
+   "event_url": "https://hlsi.org.uk/events/after-100-years-of-serving-the-public-does-the-bbc-have-a-future/",
+   "organisation": "Highgate Literary & Scientific Institution",
+   "organisation_url": "https://hlsi.net/",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "calendar",
+   "source_url": "https://hlsi.org.uk/?post_type=tribe_events&ical=1&eventDisplay=list&tribe_events_cat=talks-lectures-debates%2Cgallery%2Cconcerts%2Cfilms%2Cfairs",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-2e6132c51158",
@@ -5107,7 +6006,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-57f071245a5e",
@@ -5137,6 +6036,35 @@
    "source_url": null,
    "first_seen": null,
    "last_seen": null
+  },
+  {
+   "id": "ev-3d83a4da61d0",
+   "title": "Hallie Rubenhold",
+   "event_type": "Talk",
+   "date": "2027-02-10",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Barnard's Inn Hall London",
+   "town": "London",
+   "county": "Greater London",
+   "postcode": "EC1N 2HH",
+   "latitude": 51.51759,
+   "longitude": -0.10974,
+   "event_url": "https://www.gresham.ac.uk/whats-on",
+   "organisation": "Gresham College",
+   "organisation_url": "https://www.gresham.ac.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://www.gresham.ac.uk/whats-on",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-796968ee7abe",
@@ -5194,7 +6122,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-262f74b9401c",
@@ -5204,10 +6132,10 @@
    "end_date": null,
    "start_time": "19:30",
    "speaker": null,
-   "description": "Individual Films: HLSI Members: £11 / Non-Members £15 Please note that this event will be taking place in our Victoria Hall, which is step free. From the award-winning director...",
+   "description": "Individual Films: HLSI Members: £11 / Non-Members £15 Please note that this event will be taking place in our Victoria Hall, which is step free. From the award-winning director of The Great Beauty, this latest film is a poetic meditation and exploration of love, duty and personal freedom. A…",
    "attendance": "in_person",
    "access": null,
-   "venue": "Victoria Hall, Highgate Literary and Scientific Institution, 11 South Grove, London",
+   "venue": "Victoria Hall, Highgate Literary and Scientific Institution, 11 South Grove, London, N6 6BS, United Kingdom",
    "town": "London",
    "county": "Greater London",
    "postcode": "N6 6BS",
@@ -5220,10 +6148,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://hlsi.org.uk/?post_type=tribe_events&ical=1&eventDisplay=list&tribe_events_cat=talks-lectures-debates%2Cgallery%2Cconcerts%2Cfilms%2Cfairs",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-0e16f565e586",
@@ -5252,7 +6180,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-e2a2399dfea4",
@@ -5284,6 +6212,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-3c3773d3896e",
+   "title": "Recent Finds from Roman Vindolanda and Magna",
+   "event_type": "Talk",
+   "date": "2027-02-12",
+   "end_date": null,
+   "start_time": "20:00",
+   "speaker": "Barbara Birley",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Jubilee Hall, Parsonage Lane",
+   "town": "Enfield",
+   "county": "Greater London",
+   "postcode": "EN2 0AJ",
+   "latitude": 51.65926,
+   "longitude": -0.08612,
+   "event_url": "https://enfarchsoc.org/lectures/",
+   "organisation": "Enfield Archaeological Society",
+   "organisation_url": "https://enfarchsoc.org/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed",
+   "source_type": "page",
+   "source_url": "https://enfarchsoc.org/lectures/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-4ee82820be70",
    "title": "The Excavation of a Roman Villa and Estate at Newhall Harlow",
    "event_type": "Talk",
@@ -5311,6 +6268,64 @@
    "source_url": null,
    "first_seen": null,
    "last_seen": null
+  },
+  {
+   "id": "ev-32ada5b8d602",
+   "title": "Imperial War Museums home",
+   "event_type": "Talk",
+   "date": "2027-02-13",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Load More",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Lambeth Road London",
+   "town": "London",
+   "county": "Greater London",
+   "postcode": "SE1 6HZ",
+   "latitude": 51.49601,
+   "longitude": -0.10833,
+   "event_url": "https://www.iwm.org.uk/whats-on",
+   "organisation": "Imperial War Museums (London sites)",
+   "organisation_url": "https://www.iwm.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://www.iwm.org.uk/whats-on",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-9a4086f14d00",
+   "title": "Candlelit Late: Medieval Valentine",
+   "event_type": "Talk",
+   "date": "2027-02-13",
+   "end_date": null,
+   "start_time": "18:00",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Strawberry Hill House & Garden, 268 Waldegrave Road, Twickenham",
+   "town": "Twickenham",
+   "county": "Greater London",
+   "postcode": "TW1 4ST",
+   "latitude": 51.439,
+   "longitude": -0.33342,
+   "event_url": "https://www.strawberryhillhouse.org.uk/whats-on/",
+   "organisation": "Strawberry Hill House & Garden",
+   "organisation_url": "https://www.strawberryhillhouse.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": null,
+   "source_type": "page",
+   "source_url": "https://www.strawberryhillhouse.org.uk/whats-on/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-554fcbf9c4f4",
@@ -5368,7 +6383,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-3fb7ea40fca7",
@@ -5397,7 +6412,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-26445803ccb0",
@@ -5426,7 +6441,94 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-d7d2e3fce42b",
+   "title": "A visit to the ruins of the Roman Temple of Mithras in the heart of the City of London",
+   "event_type": "Visit / outing",
+   "date": "2027-02-16",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": null,
+   "county": "Greater London",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://www.batterseasociety.org.uk/events",
+   "organisation": "Battersea Society",
+   "organisation_url": "https://www.batterseasociety.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://www.batterseasociety.org.uk/events",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-1cc98aa29637",
+   "title": "Visit to the London Mithraeum",
+   "event_type": "Visit / outing",
+   "date": "2027-02-16",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": null,
+   "county": "Greater London",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://www.batterseasociety.org.uk/events",
+   "organisation": "Battersea Society",
+   "organisation_url": "https://www.batterseasociety.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://www.batterseasociety.org.uk/events",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-4ffe511dc077",
+   "title": "Journalism as a Public Good",
+   "event_type": "Talk",
+   "date": "2027-02-16",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Barnard's Inn Hall London",
+   "town": "London",
+   "county": "Greater London",
+   "postcode": "EC1N 2HH",
+   "latitude": 51.51759,
+   "longitude": -0.10974,
+   "event_url": "https://www.gresham.ac.uk/whats-on",
+   "organisation": "Gresham College",
+   "organisation_url": "https://www.gresham.ac.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://www.gresham.ac.uk/whats-on",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-aa88c90b3207",
@@ -5455,7 +6557,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-5eee7260d0a1",
+   "title": "A Year with Gilbert White: The First Great Nature Writer",
+   "event_type": "Talk",
+   "date": "2027-02-16",
+   "end_date": null,
+   "start_time": "20:00",
+   "speaker": "Gilbert White",
+   "description": "Members: Free, Online or Victoria Hall Non-Members: £10, Online or Victoria Hall. To attend in person, please pay on the door Please book, for online link only, by 3pm on the day of the event Please join us for a drink in the Members’ Room after the lecture A Year with Gilbert White: The First…",
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Victoria Hall / Online, HLSI, 1 South Grove, Highgate London, London, N6 6BS, United Kingdom",
+   "town": "London",
+   "county": "Greater London",
+   "postcode": "N6 6BS",
+   "latitude": 51.57035,
+   "longitude": -0.14822,
+   "event_url": "https://hlsi.org.uk/events/a-year-with-gilbert-white-the-first-great-nature-writer/",
+   "organisation": "Highgate Literary & Scientific Institution",
+   "organisation_url": "https://hlsi.net/",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "calendar",
+   "source_url": "https://hlsi.org.uk/?post_type=tribe_events&ical=1&eventDisplay=list&tribe_events_cat=talks-lectures-debates%2Cgallery%2Cconcerts%2Cfilms%2Cfairs",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-bf2fca78fa8e",
@@ -5484,7 +6615,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-916a717357ad",
@@ -5513,7 +6644,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-d8622aeb01fa",
@@ -5571,7 +6702,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-61c464136911",
+   "title": "Professor Mícheál Ó Mainnín",
+   "event_type": "Talk",
+   "date": "2027-02-18",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Barnard's Inn Hall London",
+   "town": "London",
+   "county": "Greater London",
+   "postcode": "EC1N 2HH",
+   "latitude": 51.51759,
+   "longitude": -0.10974,
+   "event_url": "https://www.gresham.ac.uk/whats-on",
+   "organisation": "Gresham College",
+   "organisation_url": "https://www.gresham.ac.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://www.gresham.ac.uk/whats-on",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-9b49055b411a",
@@ -5629,7 +6789,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-8719ea41fb2e",
@@ -5658,7 +6818,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-c9719fdc03d8",
@@ -5691,7 +6851,7 @@
   },
   {
    "id": "ev-e982f1a6ce94",
-   "title": "Be guided around the exhibition in the photographers’ own words, with detailed…",
+   "title": "Be guided around the exhibition in the photographers’ own words, with detailed",
    "event_type": "Exhibition",
    "date": "2027-02-21",
    "end_date": null,
@@ -5745,7 +6905,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-dc6fb5a4ab88",
+   "title": "House Guided Tour – Last Sunday of the Month",
+   "event_type": "Visit / outing",
+   "date": "2027-02-22",
+   "end_date": null,
+   "start_time": "10:00",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Strawberry Hill House & Garden, 268 Waldegrave Road, Twickenham",
+   "town": "Twickenham",
+   "county": "Greater London",
+   "postcode": "TW1 4ST",
+   "latitude": 51.439,
+   "longitude": -0.33342,
+   "event_url": "https://www.strawberryhillhouse.org.uk/whats-on/",
+   "organisation": "Strawberry Hill House & Garden",
+   "organisation_url": "https://www.strawberryhillhouse.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": "year assumed",
+   "source_type": "page",
+   "source_url": "https://www.strawberryhillhouse.org.uk/whats-on/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-dc1190b65654",
@@ -5803,7 +6992,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-f951e54a7fee",
+   "title": "How to Socialise with the Dead",
+   "event_type": "Talk",
+   "date": "2027-02-23",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Public Health",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Barnard's Inn Hall London",
+   "town": "London",
+   "county": "Greater London",
+   "postcode": "EC1N 2HH",
+   "latitude": 51.51759,
+   "longitude": -0.10974,
+   "event_url": "https://www.gresham.ac.uk/whats-on",
+   "organisation": "Gresham College",
+   "organisation_url": "https://www.gresham.ac.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://www.gresham.ac.uk/whats-on",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-22848601cc40",
@@ -5861,7 +7079,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-ed489614bc96",
+   "title": "The Observer Reborn",
+   "event_type": "Talk",
+   "date": "2027-02-23",
+   "end_date": null,
+   "start_time": "20:00",
+   "speaker": null,
+   "description": "Members: Free, Online or Victoria Hall Non-Members: £10, Online or Victoria Hall. To attend in person, please pay on the door Please book, for online link only, by 3pm on the day of the event Please join us for a drink in the Members’ Room after the lecture The Observer Reborn James Harding is…",
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Victoria Hall / Online, HLSI, 1 South Grove, Highgate London, London, N6 6BS, United Kingdom",
+   "town": "London",
+   "county": "Greater London",
+   "postcode": "N6 6BS",
+   "latitude": 51.57035,
+   "longitude": -0.14822,
+   "event_url": "https://hlsi.org.uk/events/the-observer-reborn/",
+   "organisation": "Highgate Literary & Scientific Institution",
+   "organisation_url": "https://hlsi.net/",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "calendar",
+   "source_url": "https://hlsi.org.uk/?post_type=tribe_events&ical=1&eventDisplay=list&tribe_events_cat=talks-lectures-debates%2Cgallery%2Cconcerts%2Cfilms%2Cfairs",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-d34f9a0d2443",
@@ -5890,7 +7137,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-512cfa2ef924",
@@ -5919,7 +7166,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-e8e4902f57b7",
@@ -5948,7 +7195,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-0c21a0a83b2e",
@@ -5977,7 +7224,65 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-4b7ba178ff02",
+   "title": "A special screening of the 1957 classic courtroom drama Witness for the Prosecution",
+   "event_type": "Talk",
+   "date": "2027-02-25",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": null,
+   "county": "Greater London",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://www.batterseasociety.org.uk/events",
+   "organisation": "Battersea Society",
+   "organisation_url": "https://www.batterseasociety.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://www.batterseasociety.org.uk/events",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-82b6c1625d44",
+   "title": "Film Night at the RCA",
+   "event_type": "Talk",
+   "date": "2027-02-25",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": null,
+   "county": "Greater London",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://www.batterseasociety.org.uk/events",
+   "organisation": "Battersea Society",
+   "organisation_url": "https://www.batterseasociety.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://www.batterseasociety.org.uk/events",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-706a99942442",
@@ -6035,7 +7340,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-80f607f4d361",
@@ -6064,7 +7369,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-7ca8f81df7d8",
@@ -6090,10 +7395,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://www.freud.org.uk/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-82ad1dfb7e01",
@@ -6122,7 +7427,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-f74296774424",
@@ -6151,7 +7456,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-8a32d3343017",
@@ -6209,7 +7514,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-68e8f2f063b0",
+   "title": "AI as Companion? From Digital Pets to Simulated Empathy",
+   "event_type": "Talk",
+   "date": "2027-03-01",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Barnard's Inn Hall London",
+   "town": "London",
+   "county": "Greater London",
+   "postcode": "EC1N 2HH",
+   "latitude": 51.51759,
+   "longitude": -0.10974,
+   "event_url": "https://www.gresham.ac.uk/whats-on",
+   "organisation": "Gresham College",
+   "organisation_url": "https://www.gresham.ac.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://www.gresham.ac.uk/whats-on",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-3cbc145d7c63",
@@ -6238,7 +7572,152 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-fcca6b0d914f",
+   "title": "Cloudy, with a Chance of Orange Rain",
+   "event_type": "Talk",
+   "date": "2027-03-02",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Artificial Intelligence",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Barnard's Inn Hall London",
+   "town": "London",
+   "county": "Greater London",
+   "postcode": "EC1N 2HH",
+   "latitude": 51.51759,
+   "longitude": -0.10974,
+   "event_url": "https://www.gresham.ac.uk/whats-on",
+   "organisation": "Gresham College",
+   "organisation_url": "https://www.gresham.ac.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://www.gresham.ac.uk/whats-on",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-b64363d15b8e",
+   "title": "The Making of Manderley Press",
+   "event_type": "Talk",
+   "date": "2027-03-02",
+   "end_date": null,
+   "start_time": "20:00",
+   "speaker": "Rebeka Russell",
+   "description": "Members: Free, Online or Victoria Hall Non-Members: £10, Online or Victoria Hall. To attend in person, please pay on the door Please book, for online link only, by 3pm on the day of the event Please join us for a drink in the Members’ Room after the lecture The Making of Manderley Press Speaker:…",
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Victoria Hall / Online, HLSI, 1 South Grove, Highgate London, London, N6 6BS, United Kingdom",
+   "town": "London",
+   "county": "Greater London",
+   "postcode": "N6 6BS",
+   "latitude": 51.57035,
+   "longitude": -0.14822,
+   "event_url": "https://hlsi.org.uk/events/the-making-of-manderley-press/",
+   "organisation": "Highgate Literary & Scientific Institution",
+   "organisation_url": "https://hlsi.net/",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "calendar",
+   "source_url": "https://hlsi.org.uk/?post_type=tribe_events&ical=1&eventDisplay=list&tribe_events_cat=talks-lectures-debates%2Cgallery%2Cconcerts%2Cfilms%2Cfairs",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-914f79eadf60",
+   "title": "Battersea Society Small Talk - On this Day",
+   "event_type": "Talk",
+   "date": "2027-03-03",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": null,
+   "county": "Greater London",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://www.batterseasociety.org.uk/events",
+   "organisation": "Battersea Society",
+   "organisation_url": "https://www.batterseasociety.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://www.batterseasociety.org.uk/events",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-5a1145ef4599",
+   "title": "Battersea Sportswomen past and present",
+   "event_type": "Talk",
+   "date": "2027-03-03",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": null,
+   "county": "Greater London",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://www.batterseasociety.org.uk/events",
+   "organisation": "Battersea Society",
+   "organisation_url": "https://www.batterseasociety.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://www.batterseasociety.org.uk/events",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-598f0aed6325",
+   "title": "Climate change",
+   "event_type": "Talk",
+   "date": "2027-03-03",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Barnard's Inn Hall London",
+   "town": "London",
+   "county": "Greater London",
+   "postcode": "EC1N 2HH",
+   "latitude": 51.51759,
+   "longitude": -0.10974,
+   "event_url": "https://www.gresham.ac.uk/whats-on",
+   "organisation": "Gresham College",
+   "organisation_url": "https://www.gresham.ac.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://www.gresham.ac.uk/whats-on",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-8f96e5731aee",
@@ -6296,7 +7775,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-35d8e3e7ce55",
@@ -6325,7 +7804,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-7f09f0c05800",
@@ -6351,10 +7830,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://hlsi.org.uk/?post_type=tribe_events&ical=1&eventDisplay=list&tribe_events_cat=talks-lectures-debates%2Cgallery%2Cconcerts%2Cfilms%2Cfairs",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-73a359e5a946",
@@ -6380,10 +7859,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://hlsi.org.uk/?post_type=tribe_events&ical=1&eventDisplay=list&tribe_events_cat=talks-lectures-debates%2Cgallery%2Cconcerts%2Cfilms%2Cfairs",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-9437fbd50068",
@@ -6412,7 +7891,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-d6a92400cc7c",
@@ -6444,6 +7923,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-ef394b86bbd9",
+   "title": "The Hair We Keep: Death, Distance and Remembrance at Kensal Green (Tour, Lunch and Workshop)",
+   "event_type": "Workshop",
+   "date": "2027-03-07",
+   "end_date": null,
+   "start_time": "14:00",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Harrow Road",
+   "town": "London",
+   "county": "Greater London",
+   "postcode": "W10 4RA",
+   "latitude": 51.52796,
+   "longitude": -0.21666,
+   "event_url": "https://www.kensalgreen.co.uk/events.php",
+   "organisation": "Friends of Kensal Green Cemetery",
+   "organisation_url": "https://www.kensalgreen.co.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": null,
+   "source_type": "page",
+   "source_url": "https://www.kensalgreen.co.uk/events.php",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-66320577eed2",
    "title": "Wicked Ladies and Pie-Men Highway Robbery in Hertfordshire",
    "event_type": "Talk",
@@ -6470,7 +7978,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-410b5869ed45",
+   "title": "Event |",
+   "event_type": "Talk",
+   "date": "2027-03-08",
+   "end_date": null,
+   "start_time": "18:30",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Chelsea Old Town Hall",
+   "town": "London",
+   "county": "Greater London",
+   "postcode": "SW3 5EE",
+   "latitude": 51.48747,
+   "longitude": -0.16817,
+   "event_url": "https://chelseasociety.org.uk/category/events/",
+   "organisation": "Chelsea Society",
+   "organisation_url": "https://chelseasociety.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": null,
+   "source_type": "page",
+   "source_url": "https://chelseasociety.org.uk/category/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-e4c84aeb89f3",
@@ -6557,7 +8094,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-98d324d7931e",
+   "title": "Henry III and Westminster Abbey (Illustrated)",
+   "event_type": "Talk",
+   "date": "2027-03-09",
+   "end_date": null,
+   "start_time": "20:00",
+   "speaker": "Professor David Carpenter",
+   "description": "Historical Association talk by Professor David Carpenter, Kings College London. HA talks are free to HA members. Non-members are welcome for £2 each payable at the door. No need to book.",
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Jubilee Hall, 2 Parsonage Lane, Enfield",
+   "town": "Enfield",
+   "county": "Greater London",
+   "postcode": "EN2 0AJ",
+   "latitude": 51.65926,
+   "longitude": -0.08612,
+   "event_url": "https://enfieldsociety.org.uk/event/henry-iii-and-westminster-abbey-illustrated/",
+   "organisation": "Enfield Society",
+   "organisation_url": "https://www.enfieldsociety.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "structured",
+   "source_url": "https://enfieldsociety.org.uk/about-our-talks/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-1c66b419f142",
@@ -6586,7 +8152,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-7e3dd38c1cac",
+   "title": "What did the Deep Sea Say?",
+   "event_type": "Talk",
+   "date": "2027-03-09",
+   "end_date": null,
+   "start_time": "20:00",
+   "speaker": "Marion Coutts",
+   "description": "Members: Free, Online or Victoria Hall Non-Members: £10, Online or Victoria Hall. To attend in person, please pay on the door Please book, for online link only, by 3pm on the day of the event Please join us for a drink in the Members’ Room after the lecture What did the deep sea say? Speaker:…",
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Victoria Hall / Online, HLSI, 1 South Grove, Highgate London, London, N6 6BS, United Kingdom",
+   "town": "London",
+   "county": "Greater London",
+   "postcode": "N6 6BS",
+   "latitude": 51.57035,
+   "longitude": -0.14822,
+   "event_url": "https://hlsi.org.uk/events/what-did-the-deep-sea-say/",
+   "organisation": "Highgate Literary & Scientific Institution",
+   "organisation_url": "https://hlsi.net/",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "calendar",
+   "source_url": "https://hlsi.org.uk/?post_type=tribe_events&ical=1&eventDisplay=list&tribe_events_cat=talks-lectures-debates%2Cgallery%2Cconcerts%2Cfilms%2Cfairs",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-6ffdddbc30b2",
@@ -6699,10 +8294,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://hlsi.org.uk/?post_type=tribe_events&ical=1&eventDisplay=list&tribe_events_cat=talks-lectures-debates%2Cgallery%2Cconcerts%2Cfilms%2Cfairs",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-a6e9d7c6cb65",
@@ -6731,7 +8326,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-eafe36968488",
@@ -6764,13 +8359,13 @@
   },
   {
    "id": "ev-350ac0c65e1b",
-   "title": "Spring 2027: An introduction to Anthony Trollope's Bartsetshire",
+   "title": "Spring 2027: An introduction to Anthony Trollope's Barsetshire",
    "event_type": "Talk",
    "date": "2027-03-12",
    "end_date": null,
    "start_time": "10:30",
    "speaker": null,
-   "description": "Members: £60 Non-members: £70 Concessions: £30 (call the office 020 8340 3343) This one-day course introduces the six witty, social-comedy Chronicles of Bartsetshire novels set in Trollope’s fictional county. We will analyse in detail the first novel in the series, The Warden (1855), and explore…",
+   "description": "Members: £60 Non-members: £70 Concessions: £30 (call the office 020 8340 3343) This one-day course introduces the six witty, social-comedy Chronicles of Barsetshire novels set in Trollope’s fictional county. We will analyse in detail the first novel in the series, The Warden (1855), and explore…",
    "attendance": "in_person",
    "access": null,
    "venue": "Gosling Room, 11 South Grove Highgate, London N6 6BS, N6 6BS",
@@ -6779,17 +8374,17 @@
    "postcode": "N6 6BS",
    "latitude": 51.57035,
    "longitude": -0.14822,
-   "event_url": "https://hlsi.org.uk/events/spring-2027-an-introduction-to-anthony-trollopes-bartsetshire/",
+   "event_url": "https://hlsi.org.uk/events/spring-2027-an-introduction-to-anthony-trollopes-barsetshire/",
    "organisation": "Highgate Literary & Scientific Institution",
    "organisation_url": "https://hlsi.net/",
    "region": "south",
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://hlsi.org.uk/?post_type=tribe_events&ical=1&eventDisplay=list&tribe_events_cat=talks-lectures-debates%2Cgallery%2Cconcerts%2Cfilms%2Cfairs",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-a892dbc0f749",
@@ -6818,7 +8413,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-e960013cf144",
@@ -6847,7 +8442,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-2ed511d723c6",
@@ -6876,7 +8471,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-02384803e4a5",
@@ -6905,7 +8500,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-49a61c2de8c5",
@@ -6937,6 +8532,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-8954884cbf1a",
+   "title": "This, my Second Life",
+   "event_type": "Talk",
+   "date": "2027-03-16",
+   "end_date": null,
+   "start_time": "20:00",
+   "speaker": "St Ives",
+   "description": "Members: Free, Online or Victoria Hall Non-Members: £10, Online or Victoria Hall. To attend in person, please pay on the door Please book, for online link only, by 3pm on the day of the event Please join us for a drink in the Members’ Room after the lecture ‘This, my Second Life’ Patrick…",
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Victoria Hall / Online, HLSI, 1 South Grove, Highgate London, London, N6 6BS, United Kingdom",
+   "town": "London",
+   "county": "Greater London",
+   "postcode": "N6 6BS",
+   "latitude": 51.57035,
+   "longitude": -0.14822,
+   "event_url": "https://hlsi.org.uk/events/13228/",
+   "organisation": "Highgate Literary & Scientific Institution",
+   "organisation_url": "https://hlsi.net/",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "calendar",
+   "source_url": "https://hlsi.org.uk/?post_type=tribe_events&ical=1&eventDisplay=list&tribe_events_cat=talks-lectures-debates%2Cgallery%2Cconcerts%2Cfilms%2Cfairs",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-98e2c4e59c27",
    "title": "Archaeology at Marble Hill",
    "event_type": "Talk",
@@ -6963,7 +8587,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-897f9e6f83e6",
@@ -7050,7 +8674,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-eef6da656544",
@@ -7079,7 +8703,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-c0244cab2def",
+   "title": "Battersea Society Pub Quiz",
+   "event_type": "Talk",
+   "date": "2027-03-18",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": null,
+   "county": "Greater London",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://www.batterseasociety.org.uk/events",
+   "organisation": "Battersea Society",
+   "organisation_url": "https://www.batterseasociety.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://www.batterseasociety.org.uk/events",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-81499ad06333",
@@ -7108,7 +8761,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-01b4e6a6de61",
@@ -7137,7 +8790,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-21398b46e55c",
+   "title": "The National Archives, Kew",
+   "event_type": "Talk",
+   "date": "2027-03-18",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "The National Archives Ruskin Avenue Kew",
+   "town": "Kew",
+   "county": "Greater London",
+   "postcode": "TW9 4DU",
+   "latitude": 51.48111,
+   "longitude": -0.27954,
+   "event_url": "https://www.nationalarchives.gov.uk/whats-on/talks-and-tours/",
+   "organisation": "The National Archives",
+   "organisation_url": "https://www.nationalarchives.gov.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://www.nationalarchives.gov.uk/whats-on/talks-and-tours/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-0ac585e7dea8",
@@ -7166,7 +8848,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-9a8eaf0e788d",
@@ -7195,7 +8877,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-37c5eb59266d",
@@ -7282,7 +8964,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-8b341d967a4c",
@@ -7311,7 +8993,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-151ef0d92531",
@@ -7341,6 +9023,35 @@
    "source_url": null,
    "first_seen": null,
    "last_seen": null
+  },
+  {
+   "id": "ev-f4d3545e6b68",
+   "title": "AGM and President’s Address",
+   "event_type": "AGM",
+   "date": "2027-03-24",
+   "end_date": null,
+   "start_time": "19:30",
+   "speaker": "Anthony Cross",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "James Wolfe School, Royal Hill",
+   "town": "London",
+   "county": "Greater London",
+   "postcode": "SE10 8RZ",
+   "latitude": 51.47686,
+   "longitude": -0.00885,
+   "event_url": "https://www.ghsoc.co.uk/programme/",
+   "organisation": "Greenwich Historical Society",
+   "organisation_url": "https://www.ghsoc.co.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed",
+   "source_type": "page",
+   "source_url": "https://www.ghsoc.co.uk/programme/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-ead2fbef5746",
@@ -7424,10 +9135,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://www.freud.org.uk/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-0bbb61d16e7a",
@@ -7456,7 +9167,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-666be3a13a5f",
@@ -7485,7 +9196,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-05c7372da7f7",
@@ -7514,7 +9225,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-cb4dfc44cb00",
@@ -7543,7 +9254,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-0d02fab66bb0",
@@ -7572,7 +9283,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-b56baec8f53c",
+   "title": "An exclusive private tour of the RNLI’s Tower Lifeboat Station – a truly unique floating station on the River Thames",
+   "event_type": "Visit / outing",
+   "date": "2027-04-02",
+   "end_date": null,
+   "start_time": "19:30",
+   "speaker": "Victoria Embankment",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Wimbledon Museum, 22 Ridgway",
+   "town": "London",
+   "county": "Greater London",
+   "postcode": "SW19 4QN",
+   "latitude": 51.42361,
+   "longitude": -0.21634,
+   "event_url": "https://wimbledonsociety.org.uk/whats-on/",
+   "organisation": "Wimbledon Society",
+   "organisation_url": "https://wimbledonsociety.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": null,
+   "source_type": "page",
+   "source_url": "https://wimbledonsociety.org.uk/whats-on/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-e8c22280d983",
@@ -7630,7 +9370,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-6836db1645a8",
+   "title": "Safe Haven: The UK’s investigations into Nazi collaborators and the failure of justice",
+   "event_type": "Talk",
+   "date": "2027-04-06",
+   "end_date": null,
+   "start_time": "20:00",
+   "speaker": "Jon Silverman",
+   "description": "Members: Free, Online or Victoria Hall Non-Members: £10, Online or Victoria Hall. To attend in person, please pay on the door Please book, for online link only, by 3pm on the day of the event Please join us for a drink in the Members’ Room after the lecture Safe Haven: The UK’s investigations into…",
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Victoria Hall / Online, HLSI, 1 South Grove, Highgate London, London, N6 6BS, United Kingdom",
+   "town": "London",
+   "county": "Greater London",
+   "postcode": "N6 6BS",
+   "latitude": 51.57035,
+   "longitude": -0.14822,
+   "event_url": "https://hlsi.org.uk/events/safe-haven-the-uks-investigations-into-nazi-collaborators-and-the-failure-of-justice/",
+   "organisation": "Highgate Literary & Scientific Institution",
+   "organisation_url": "https://hlsi.net/",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "calendar",
+   "source_url": "https://hlsi.org.uk/?post_type=tribe_events&ical=1&eventDisplay=list&tribe_events_cat=talks-lectures-debates%2Cgallery%2Cconcerts%2Cfilms%2Cfairs",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-40875aaa9099",
@@ -7656,10 +9425,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://hlsi.org.uk/?post_type=tribe_events&ical=1&eventDisplay=list&tribe_events_cat=talks-lectures-debates%2Cgallery%2Cconcerts%2Cfilms%2Cfairs",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-f97a2b34969a",
@@ -7688,7 +9457,65 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-272e8c8b9af7",
+   "title": "Medi-Culture Walk",
+   "event_type": "Walk",
+   "date": "2027-04-11",
+   "end_date": null,
+   "start_time": "10:00",
+   "speaker": "Sign Up Now",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Florence Nightingale Museum, Lambeth Palace Road, London",
+   "town": "London",
+   "county": "Greater London",
+   "postcode": "SE1 7EP",
+   "latitude": 51.50037,
+   "longitude": -0.11756,
+   "event_url": "https://www.florence-nightingale.co.uk/whats-on/",
+   "organisation": "Florence Nightingale Museum",
+   "organisation_url": "https://www.florence-nightingale.co.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": null,
+   "source_type": "page",
+   "source_url": "https://www.florence-nightingale.co.uk/whats-on/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-8c5130afb27b",
+   "title": "Private Professionally Guided Tours",
+   "event_type": "Visit / outing",
+   "date": "2027-04-12",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Florence Nightingale Museum, Lambeth Palace Road, London",
+   "town": "London",
+   "county": "Greater London",
+   "postcode": "SE1 7EP",
+   "latitude": 51.50037,
+   "longitude": -0.11756,
+   "event_url": "https://www.florence-nightingale.co.uk/whats-on/",
+   "organisation": "Florence Nightingale Museum",
+   "organisation_url": "https://www.florence-nightingale.co.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://www.florence-nightingale.co.uk/whats-on/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-03a45f6a4552",
@@ -7717,7 +9544,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-51f7e2b77073",
@@ -7746,7 +9573,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-822848b6f68d",
@@ -7775,7 +9602,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-06a922398a71",
@@ -7804,7 +9631,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-ac68d5993c0b",
@@ -7833,7 +9660,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-369eba78f85f",
@@ -7891,7 +9718,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-f693eff7edde",
@@ -7920,7 +9747,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-5a32ccf93f92",
@@ -7946,10 +9773,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://hlsi.org.uk/?post_type=tribe_events&ical=1&eventDisplay=list&tribe_events_cat=talks-lectures-debates%2Cgallery%2Cconcerts%2Cfilms%2Cfairs",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-c932d5a8101e",
@@ -7978,7 +9805,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-cd45bdd8ef69",
@@ -8007,7 +9834,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-421cc1e126e7",
@@ -8036,7 +9863,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-dd54f7ed7623",
@@ -8065,7 +9892,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-813437f3226e",
@@ -8094,7 +9921,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-d991070546d7",
@@ -8123,7 +9950,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-641e59c4c751",
@@ -8181,7 +10008,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-8afbc5ef8222",
+   "title": "Margaret Lloyd George - her political life and welfare work",
+   "event_type": "Talk",
+   "date": "2027-04-20",
+   "end_date": null,
+   "start_time": "20:00",
+   "speaker": "Richard Rhys O’Brien",
+   "description": "Members: Free, Online or Victoria Hall Non-Members: £10, Online or Victoria Hall. To attend in person, please pay on the door Please book, for online link only, by 3pm on the day of the event Please join us for a drink in the Members’ Room after the lecture Margaret Lloyd George – her political…",
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Victoria Hall / Online, HLSI, 1 South Grove, Highgate London, London, N6 6BS, United Kingdom",
+   "town": "London",
+   "county": "Greater London",
+   "postcode": "N6 6BS",
+   "latitude": 51.57035,
+   "longitude": -0.14822,
+   "event_url": "https://hlsi.org.uk/events/margaret-lloyd-george-her-political-life-and-welfare-work/",
+   "organisation": "Highgate Literary & Scientific Institution",
+   "organisation_url": "https://hlsi.net/",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "calendar",
+   "source_url": "https://hlsi.org.uk/?post_type=tribe_events&ical=1&eventDisplay=list&tribe_events_cat=talks-lectures-debates%2Cgallery%2Cconcerts%2Cfilms%2Cfairs",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-948fe74fe753",
@@ -8242,6 +10098,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-42cbf5322673",
+   "title": "Tarot Card designer Pamela Colman Smith",
+   "event_type": "Talk",
+   "date": "2027-04-21",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Emma Anthony",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": null,
+   "county": "Greater London",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://www.batterseasociety.org.uk/events",
+   "organisation": "Battersea Society",
+   "organisation_url": "https://www.batterseasociety.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://www.batterseasociety.org.uk/events",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-750818078353",
    "title": "Annual General Meeting",
    "event_type": "AGM",
@@ -8265,10 +10150,10 @@
    "checked": false,
    "confidence": "high",
    "notes": "time not given",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://www.camberwellsociety.org.uk/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-51dd35dd8427",
@@ -8326,7 +10211,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-35536a4235ae",
@@ -8355,7 +10240,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-30a7d39df484",
+   "title": "The History of the Woolwich Rotunda and Royal Military Repository. (tbc). Emily Cole and Sarah Newsome",
+   "event_type": "Talk",
+   "date": "2027-04-22",
+   "end_date": null,
+   "start_time": "19:30",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "James Wolfe School, Royal Hill",
+   "town": "London",
+   "county": "Greater London",
+   "postcode": "SE10 8RZ",
+   "latitude": 51.47686,
+   "longitude": -0.00885,
+   "event_url": "https://www.ghsoc.co.uk/programme/",
+   "organisation": "Greenwich Historical Society",
+   "organisation_url": "https://www.ghsoc.co.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": "year assumed",
+   "source_type": "page",
+   "source_url": "https://www.ghsoc.co.uk/programme/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-975680edd88b",
@@ -8384,7 +10298,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-083a3bddb001",
@@ -8442,7 +10356,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-903baaf7ecfb",
@@ -8471,7 +10385,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-a244f7c9ce81",
@@ -8500,7 +10414,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-7c4971a82333",
@@ -8529,7 +10443,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-f230ade06336",
@@ -8587,7 +10501,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-8326cba21def",
@@ -8613,10 +10527,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://www.freud.org.uk/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-647fd1873654",
@@ -8645,7 +10559,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-5bab4f3bb45a",
@@ -8674,7 +10588,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-be7f17be892a",
@@ -8703,7 +10617,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-d495fe00ce19",
@@ -8729,10 +10643,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://hlsi.org.uk/?post_type=tribe_events&ical=1&eventDisplay=list&tribe_events_cat=talks-lectures-debates%2Cgallery%2Cconcerts%2Cfilms%2Cfairs",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-eb595ce339e0",
@@ -8761,7 +10675,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-e88ded356a4b",
@@ -8790,7 +10704,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-fc13fe7846fd",
@@ -8819,7 +10733,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-009d975eb3da",
@@ -8848,7 +10762,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-aa6aed53197a",
@@ -8935,7 +10849,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-935cab6787aa",
@@ -8964,7 +10878,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-8b7f6f106850",
+   "title": "A Joint Symposium convened by The Georgian Group and the Victoria and Albert Museum to be held at The Lydia and Manfred",
+   "event_type": "Conference / study day",
+   "date": "2027-05-12",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Event Details",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "6 Fitzroy Square",
+   "town": "London",
+   "county": "Greater London",
+   "postcode": "W1T 5DX",
+   "latitude": 51.5234,
+   "longitude": -0.13951,
+   "event_url": "https://georgiangroup.org.uk/",
+   "organisation": "Georgian Group",
+   "organisation_url": "https://georgiangroup.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": "year assumed; time not given",
+   "source_type": "page",
+   "source_url": "https://georgiangroup.org.uk/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-ef62a6f7053d",
@@ -8993,7 +10936,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-6a289f9ccd01",
@@ -9048,10 +10991,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://hlsi.org.uk/?post_type=tribe_events&ical=1&eventDisplay=list&tribe_events_cat=talks-lectures-debates%2Cgallery%2Cconcerts%2Cfilms%2Cfairs",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-af38f0d758b4",
@@ -9080,7 +11023,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-e7f27bacdb14",
@@ -9109,7 +11052,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-d1192e6fdea6",
@@ -9138,7 +11081,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-f745d4c87f87",
@@ -9167,7 +11110,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-92ed16f1ce57",
@@ -9196,7 +11139,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-b18c915a8fef",
@@ -9254,7 +11197,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-0ba0bb88d9b8",
@@ -9283,7 +11226,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-72917f9fe9e7",
@@ -9341,7 +11284,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-e4c3203f1450",
@@ -9370,7 +11313,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-46d6dc2efc88",
@@ -9428,7 +11371,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-7359ee5d8565",
@@ -9486,7 +11429,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-19a583c6aab9",
@@ -9515,7 +11458,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-4a2956777585",
@@ -9544,7 +11487,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-b3363e57eddc",
@@ -9570,10 +11513,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://www.freud.org.uk/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-14737f8cb6b6",
@@ -9663,6 +11606,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-b9f7458b704a",
+   "title": "The Kilburn High Road Project Exhibition",
+   "event_type": "Exhibition",
+   "date": "2027-05-30",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": null,
+   "county": "Greater London",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://www.brent.gov.uk/libraries-arts-and-heritage/brent-museum-and-archives",
+   "organisation": "Brent Museum and Archives",
+   "organisation_url": "https://www.brent.gov.uk/libraries-arts-and-heritage/brent-museum-and-archives",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": null,
+   "source_type": "page",
+   "source_url": "https://www.brent.gov.uk/libraries-arts-and-heritage/brent-museum-and-archives",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-35f76626bec1",
    "title": "Listen to the Woman with the Basket! Caroline Ganley and the Co-operative Movement Talk",
    "event_type": "Talk",
@@ -9718,7 +11690,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-0c7bba87c07b",
@@ -9747,7 +11719,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-7ce1a32954f4",
@@ -9776,7 +11748,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-beafeaf4e774",
@@ -9802,10 +11774,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://hlsi.org.uk/?post_type=tribe_events&ical=1&eventDisplay=list&tribe_events_cat=talks-lectures-debates%2Cgallery%2Cconcerts%2Cfilms%2Cfairs",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-f887535013ea",
@@ -9834,7 +11806,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-bbb7ff6a0623",
+   "title": "Westminster and Wimbledon: A Remarkable Connection Through the Centuries",
+   "event_type": "Talk",
+   "date": "2027-06-15",
+   "end_date": null,
+   "start_time": "19:30",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Wimbledon Museum, 22 Ridgway",
+   "town": "London",
+   "county": "Greater London",
+   "postcode": "SW19 4QN",
+   "latitude": 51.42361,
+   "longitude": -0.21634,
+   "event_url": "https://wimbledonsociety.org.uk/whats-on/",
+   "organisation": "Wimbledon Society",
+   "organisation_url": "https://wimbledonsociety.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": null,
+   "source_type": "page",
+   "source_url": "https://wimbledonsociety.org.uk/whats-on/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-e383f554ad11",
@@ -9863,7 +11864,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-5b90ac2068be",
@@ -9892,7 +11893,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-b0e3a994f1c0",
@@ -9921,7 +11922,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-09edbc329c9e",
@@ -9950,7 +11951,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-13bd3b6e33aa",
@@ -9976,10 +11977,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://hlsi.org.uk/?post_type=tribe_events&ical=1&eventDisplay=list&tribe_events_cat=talks-lectures-debates%2Cgallery%2Cconcerts%2Cfilms%2Cfairs",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-f2d42a253b62",
@@ -10008,7 +12009,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-80d670369e78",
@@ -10037,7 +12038,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-f9235c162789",
@@ -10066,7 +12067,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-5ee0c79d1eba",
@@ -10095,7 +12096,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-7fe5b34df612",
@@ -10121,10 +12122,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://www.freud.org.uk/events/?ical=1",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-418a36a080e8",
@@ -10153,7 +12154,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-a1acf2e79c90",
@@ -10182,7 +12183,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-d2aefefb4df7",
@@ -10211,7 +12212,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-706893097e5c",
@@ -10240,36 +12241,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-e63bbb7016ae",
-   "title": "Christmas Miscellany & Mulled Wine Reception",
-   "event_type": "Exhibition",
-   "date": "2027-06-30",
-   "end_date": null,
-   "start_time": "10:00",
-   "speaker": null,
-   "description": null,
-   "attendance": "in_person",
-   "access": null,
-   "venue": "Burlington House, Piccadilly",
-   "town": "London",
-   "county": "Greater London",
-   "postcode": "W1J 0BE",
-   "latitude": 51.50873,
-   "longitude": -0.13975,
-   "event_url": "https://www.sal.org.uk/events/",
-   "organisation": "Society of Antiquaries of London",
-   "organisation_url": "https://www.sal.org.uk/",
-   "region": "south",
-   "checked": false,
-   "confidence": "medium",
-   "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-493984607919",
@@ -10298,7 +12270,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-7884267f2d68",
@@ -10440,10 +12412,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://hlsi.org.uk/?post_type=tribe_events&ical=1&eventDisplay=list&tribe_events_cat=talks-lectures-debates%2Cgallery%2Cconcerts%2Cfilms%2Cfairs",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-299436ebec25",
@@ -10472,7 +12444,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-ceaf8672e868",
@@ -10501,7 +12473,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-8ccd9994e0ea",
@@ -10588,7 +12560,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-b1b79aa34904",
@@ -10646,7 +12618,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-124335556d32",
@@ -10675,7 +12647,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-b7888989f226",
@@ -10704,7 +12676,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-2f032d3a9c34",
+   "title": "Open Friday: The Fabric of Britain",
+   "event_type": "Exhibition",
+   "date": "2027-07-30",
+   "end_date": null,
+   "start_time": "10:00",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Burlington House, Piccadilly",
+   "town": "London",
+   "county": "Greater London",
+   "postcode": "W1J 0BE",
+   "latitude": 51.50873,
+   "longitude": -0.13975,
+   "event_url": "https://www.sal.org.uk/events/",
+   "organisation": "Society of Antiquaries of London",
+   "organisation_url": "https://www.sal.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": null,
+   "source_type": "page",
+   "source_url": "https://www.sal.org.uk/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-a4f926956cea",
@@ -10733,7 +12734,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-1ff186e54b8d",
@@ -10791,7 +12792,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-9284f4029817",
@@ -10820,7 +12821,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-69d510beeb78",
@@ -10849,65 +12850,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-d5bc7df6ca36",
-   "title": "12:00 pm (6) Book Now",
-   "event_type": "Visit / outing",
-   "date": "2027-09-05",
-   "end_date": null,
-   "start_time": "12:00",
-   "speaker": null,
-   "description": null,
-   "attendance": "in_person",
-   "access": null,
-   "venue": "6 Fitzroy Square",
-   "town": "London",
-   "county": "Greater London",
-   "postcode": "W1T 5DX",
-   "latitude": 51.5234,
-   "longitude": -0.13951,
-   "event_url": "https://georgiangroup.org.uk/events-2/",
-   "organisation": "Georgian Group",
-   "organisation_url": "https://georgiangroup.org.uk/",
-   "region": "south",
-   "checked": false,
-   "confidence": "medium",
-   "notes": "year assumed",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-59c35e1eb92d",
-   "title": "12:00 pm (6) Book Now",
-   "event_type": "Visit / outing",
-   "date": "2027-09-06",
-   "end_date": null,
-   "start_time": "12:00",
-   "speaker": "Event Details",
-   "description": null,
-   "attendance": "in_person",
-   "access": null,
-   "venue": "6 Fitzroy Square",
-   "town": "London",
-   "county": "Greater London",
-   "postcode": "W1T 5DX",
-   "latitude": 51.5234,
-   "longitude": -0.13951,
-   "event_url": "https://georgiangroup.org.uk/events-2/",
-   "organisation": "Georgian Group",
-   "organisation_url": "https://georgiangroup.org.uk/",
-   "region": "south",
-   "checked": false,
-   "confidence": "medium",
-   "notes": "year assumed",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-ad53feff0edb",
@@ -10994,7 +12937,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-e5e2eb44b156",
@@ -11023,7 +12966,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-83e0b9644edd",
@@ -11052,7 +12995,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-d9c73a597f5e",
@@ -11081,7 +13024,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-1b3bb5a97a48",
+   "title": "ART AND CRAFT South London Gallery Nairy Baghramian",
+   "event_type": "Talk",
+   "date": "2027-09-27",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Jumbled Alphabet",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": null,
+   "county": "Greater London",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://www.camberwellsociety.org.uk/tag/whats-on/",
+   "organisation": "Camberwell Society",
+   "organisation_url": "https://www.camberwellsociety.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; time not given",
+   "source_type": "page",
+   "source_url": "https://www.camberwellsociety.org.uk/tag/whats-on/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-06f4dcb15b56",
@@ -11110,7 +13082,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-8676ec3922ad",
@@ -11139,7 +13111,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-ee974a4bcf3d",
+   "title": "Call for Papers",
+   "event_type": "Conference / study day",
+   "date": "2027-10-01",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "University College London",
+   "town": "London",
+   "county": "Greater London",
+   "postcode": "WC1E 6BT",
+   "latitude": 51.52357,
+   "longitude": -0.1324,
+   "event_url": "https://royalhistsoc.org/events/external/",
+   "organisation": "Royal Historical Society",
+   "organisation_url": "https://royalhistsoc.org/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://royalhistsoc.org/events/external/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-6cdcf14ecd61",
@@ -11226,7 +13227,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-065f2dd4851d",
@@ -11255,7 +13256,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-cde9f21c8e71",
+   "title": "College of Arms",
+   "event_type": "Talk",
+   "date": "2027-10-15",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Bluemantle Pursuivant",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "6 Fitzroy Square",
+   "town": "London",
+   "county": "Greater London",
+   "postcode": "W1T 5DX",
+   "latitude": 51.5234,
+   "longitude": -0.13951,
+   "event_url": "https://georgiangroup.org.uk/events-2/",
+   "organisation": "Georgian Group",
+   "organisation_url": "https://georgiangroup.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; time not given",
+   "source_type": "page",
+   "source_url": "https://georgiangroup.org.uk/events-2/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-4357241f3bcd",
@@ -11284,7 +13314,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-8a72ac7738e4",
@@ -11313,7 +13343,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-ac7f0d01b9b6",
@@ -11342,7 +13372,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-238242004de6",
@@ -11371,7 +13401,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-38c2f0720246",
@@ -11400,7 +13430,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-7df4b895954b",
@@ -11429,7 +13459,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-39d743aae8ba",
@@ -11458,7 +13488,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-a2065a023afb",
@@ -11471,7 +13501,7 @@
    "description": null,
    "attendance": "in_person",
    "access": null,
-   "venue": null,
+   "venue": "2nd Floor, Old Town Hall, Whittaker Avenue",
    "town": "Richmond",
    "county": "Greater London",
    "postcode": "TW9 1TP",
@@ -11487,7 +13517,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-22b1846d74cb",
@@ -11516,7 +13546,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   }
  ]
 }

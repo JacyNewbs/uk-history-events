@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-14T00:59:52+00:00",
+ "generated": "2026-12-15T13:18:36+00:00",
  "licence": "See LICENCE-DATA.md",
  "source": "Scraped from the organisations' own websites. Always check details on the organiser's page.",
  "county": "Gloucestershire",
- "count": 195,
+ "count": 244,
  "events": [
   {
    "id": "ev-c2f865ceb05d",
@@ -29,10 +29,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://holstvictorianhouse.org.uk/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-e68f77e2a2bc",
@@ -58,16 +58,45 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://holstvictorianhouse.org.uk/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
-   "id": "ev-7b10ffd5815f",
-   "title": "Outdoor Events & Visits",
+   "id": "ev-20915c310e2e",
+   "title": "Winchcombe History Group Excavating Milestone Ground, Broadway",
    "event_type": "Talk",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Abbey Fields",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": null,
+   "county": "Gloucestershire",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://gloshistory.org.uk/wp-content/uploads/2026/09/GLHAEventsList202609.pdf",
+   "organisation": "Gloucestershire Local History Association",
+   "organisation_url": "https://gloshistory.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://gloshistory.org.uk/wp-content/uploads/2026/09/GLHAEventsList202609.pdf",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-a53221ba7c19",
+   "title": "Outlook 365",
+   "event_type": "Talk",
+   "date": "2026-12-15",
    "end_date": null,
    "start_time": null,
    "speaker": null,
@@ -75,51 +104,22 @@
    "attendance": "in_person",
    "access": null,
    "venue": null,
-   "town": "Nailsworth",
+   "town": "Tetbury",
    "county": "Gloucestershire",
    "postcode": null,
-   "latitude": 51.69386,
-   "longitude": -2.22022,
-   "event_url": "https://www.thenailsworthsociety.co.uk/wp-content/uploads/2026/01/Yearbook-2026.pdf",
-   "organisation": "Nailsworth Society Local History Research Group",
-   "organisation_url": "http://www.thenailsworthsociety.co.uk/",
+   "latitude": 51.63696,
+   "longitude": -2.15942,
+   "event_url": "https://www.tetburyhistory.com/events/today/",
+   "organisation": "History of Tetbury Society",
+   "organisation_url": "https://www.tetburyhistory.com/",
    "region": "south",
    "checked": false,
    "confidence": "medium",
-   "notes": "year assumed; location approximate; time not given",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-0a04496665fd",
-   "title": "Spice!! not to mention Christmas puddings",
-   "event_type": "Talk",
-   "date": "2026-12-14",
-   "end_date": null,
-   "start_time": "19:30",
-   "speaker": null,
-   "description": null,
-   "attendance": "in_person",
-   "access": null,
-   "venue": "The Exmouth Arms, 167 Bath Road, Cheltenham, GL53 7LX",
-   "town": "Cheltenham",
-   "county": "Gloucestershire",
-   "postcode": "GL53 7LX",
-   "latitude": 51.88946,
-   "longitude": -2.07932,
-   "event_url": "https://tewkesburyhistory.org/Meetings",
-   "organisation": "Tewkesbury Historical Society",
-   "organisation_url": "https://tewkesburyhistory.org/home",
-   "region": "south",
-   "checked": false,
-   "confidence": "high",
-   "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "notes": "location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://www.tetburyhistory.com/events/today/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-77c5ecb83122",
@@ -148,7 +148,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-fbadd56fd609",
+   "title": "• Tue/Fri/Sat Exhibition: Hector Maclaine - Die Hard in Spain!, Thornbury & District Museum",
+   "event_type": "Exhibition",
+   "date": "2026-12-15",
+   "end_date": null,
+   "start_time": "12:30",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Alveston",
+   "county": "Gloucestershire",
+   "postcode": null,
+   "latitude": 51.58964,
+   "longitude": -2.53188,
+   "event_url": "https://mythornbury.uk/thornbury/e/53181/alveston-local-history-society",
+   "organisation": "Alveston Local History Society",
+   "organisation_url": "https://mythornbury.uk/thornbury/e/53181/alveston-local-history-society",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "location approximate",
+   "source_type": "page",
+   "source_url": "https://mythornbury.uk/thornbury/e/53181/alveston-local-history-society",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-ba42f203f206",
@@ -206,7 +235,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-164792ad62d4",
@@ -235,7 +264,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-0edcb72b0e9f",
@@ -264,7 +293,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-8e59e58cd57b",
@@ -293,36 +322,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-914600561b8c",
-   "title": "Outdoor Events & Visits",
-   "event_type": "Talk",
-   "date": "2026-12-28",
-   "end_date": null,
-   "start_time": null,
-   "speaker": null,
-   "description": null,
-   "attendance": "in_person",
-   "access": null,
-   "venue": null,
-   "town": "Nailsworth",
-   "county": "Gloucestershire",
-   "postcode": null,
-   "latitude": 51.69386,
-   "longitude": -2.22022,
-   "event_url": "https://www.thenailsworthsociety.co.uk/wp-content/uploads/2026/01/Yearbook-2026.pdf",
-   "organisation": "Nailsworth Society Local History Research Group",
-   "organisation_url": "http://www.thenailsworthsociety.co.uk/",
-   "region": "south",
-   "checked": false,
-   "confidence": "medium",
-   "notes": "year assumed; location approximate; time not given",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-ecd397b61fe7",
@@ -335,12 +335,12 @@
    "description": "Paul Barnett discusses the company based at Hempsted that produced ferro-concrete ships during World War I, and the six ships known to have been produced in Gloucester",
    "attendance": "online",
    "access": null,
-   "venue": null,
-   "town": null,
+   "venue": "Clarence Row, Alvin Street",
+   "town": "Gloucester",
    "county": "Gloucestershire",
-   "postcode": null,
-   "latitude": null,
-   "longitude": null,
+   "postcode": "GL1 3DW",
+   "latitude": 51.86829,
+   "longitude": -2.24076,
    "event_url": "https://gsia.org.uk/winter-lectures/",
    "organisation": "Gloucestershire Society for Industrial Archaeology",
    "organisation_url": "https://gsia.org.uk/",
@@ -351,7 +351,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-12f0d4ac1ae3",
@@ -380,7 +380,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-4ccabe0bd947",
@@ -438,7 +438,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-dd2977ae14a6",
@@ -496,7 +496,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-c2f8a3ce3dff",
@@ -525,7 +525,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-562cbb2e41e6",
@@ -580,39 +580,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-7a0e4666c0eb",
-   "title": "Open to all members and prospective members for tea/coffee and cake!",
-   "event_type": "Talk",
-   "date": "2027-01-09",
-   "end_date": null,
-   "start_time": "15:00",
-   "speaker": null,
-   "description": null,
-   "attendance": "in_person",
-   "access": null,
-   "venue": null,
-   "town": "Nailsworth",
-   "county": "Gloucestershire",
-   "postcode": "GL6 0BP",
-   "latitude": 51.69455,
-   "longitude": -2.21767,
-   "event_url": "http://www.thenailsworthsociety.co.uk/",
-   "organisation": "Nailsworth Society Local History Research Group",
-   "organisation_url": "http://www.thenailsworthsociety.co.uk/",
-   "region": "south",
-   "checked": false,
-   "confidence": "medium",
-   "notes": "year assumed",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://b-i-a-s.org.uk/bias-events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-39b538af46fe",
@@ -641,7 +612,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-235609b554fb",
+   "title": "Making a Living on the River Severn",
+   "event_type": "Talk",
+   "date": "2027-01-12",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Dursley",
+   "county": "Gloucestershire",
+   "postcode": null,
+   "latitude": 51.6814,
+   "longitude": -2.35378,
+   "event_url": "http://www.dursleyglos.org.uk/downloads/miscellaneous/dandc_programme_2027.pdf",
+   "organisation": "Dursley & Cam Society",
+   "organisation_url": "http://www.dursleyglos.org.uk/html/dursley/clubs/dncsociety/dncsociety.htm",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "http://www.dursleyglos.org.uk/downloads/miscellaneous/dandc_programme_2027.pdf",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-8cda6286d85e",
@@ -670,10 +670,10 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
-   "id": "ev-e74459665b7d",
+   "id": "ev-e74459665b7d-2",
    "title": "Die Hard in Spain: Hector Maclaine",
    "event_type": "Talk",
    "date": "2027-01-12",
@@ -699,7 +699,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-b15346c3f3a4",
@@ -728,7 +728,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-36c79941a923",
@@ -757,7 +757,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-47d2ad6f4dd9",
+   "title": "Rissingtons Local History Society The Glosters at Waterloo (Andy Meller) Village Hall Upper",
+   "event_type": "Talk",
+   "date": "2027-01-15",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": null,
+   "county": "Gloucestershire",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://gloshistory.org.uk/wp-content/uploads/2026/09/GLHAEventsList202609.pdf",
+   "organisation": "Gloucestershire Local History Association",
+   "organisation_url": "https://gloshistory.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://gloshistory.org.uk/wp-content/uploads/2026/09/GLHAEventsList202609.pdf",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-50ab9a0f2d15",
@@ -815,7 +844,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-42a530c22bd2",
@@ -847,6 +876,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-66624337cd52",
+   "title": "Painswick Local History Society Tudor and Stuart Entertainment (Angela Dunsby) The Croft School 7-30pm",
+   "event_type": "Talk",
+   "date": "2027-01-19",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": null,
+   "county": "Gloucestershire",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://gloshistory.org.uk/wp-content/uploads/2026/09/GLHAEventsList202609.pdf",
+   "organisation": "Gloucestershire Local History Association",
+   "organisation_url": "https://gloshistory.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://gloshistory.org.uk/wp-content/uploads/2026/09/GLHAEventsList202609.pdf",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-303b4f6d4495",
    "title": "Meeting – topic to be announced",
    "event_type": "Talk",
@@ -876,6 +934,64 @@
    "last_seen": null
   },
   {
+   "id": "ev-c746378df9c6",
+   "title": "Chalford Parish Local History",
+   "event_type": "Talk",
+   "date": "2027-01-20",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": null,
+   "county": "Gloucestershire",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://gloshistory.org.uk/wp-content/uploads/2026/09/GLHAEventsList202609.pdf",
+   "organisation": "Gloucestershire Local History Association",
+   "organisation_url": "https://gloshistory.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://gloshistory.org.uk/wp-content/uploads/2026/09/GLHAEventsList202609.pdf",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-ecb306b0f033",
+   "title": "Cheltenham LHS Wassail Wassail (Steve Rowley) St Luke's Hall 7-30pm",
+   "event_type": "Talk",
+   "date": "2027-01-20",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": null,
+   "county": "Gloucestershire",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://gloshistory.org.uk/wp-content/uploads/2026/09/GLHAEventsList202609.pdf",
+   "organisation": "Gloucestershire Local History Association",
+   "organisation_url": "https://gloshistory.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://gloshistory.org.uk/wp-content/uploads/2026/09/GLHAEventsList202609.pdf",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-bfb1c34bf541",
    "title": "AGM, conclusion of Farms Talk & Trivia Quiz",
    "event_type": "AGM",
@@ -902,7 +1018,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-3ec5ff2011ab",
@@ -931,7 +1047,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-8f95f225272b",
@@ -960,7 +1076,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-e251ca5a76b6",
@@ -989,7 +1105,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-57a67b318824",
@@ -1018,7 +1134,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-2ed7f1015d9b",
@@ -1047,7 +1163,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-5f59d15d0f90",
@@ -1076,7 +1192,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-455b2a29168e",
@@ -1118,12 +1234,12 @@
    "description": "Stroud based historian Anthony Burton talks about his latest book on ten defining moments in the history of transport, spanning five centuries",
    "attendance": "online",
    "access": null,
-   "venue": null,
-   "town": null,
+   "venue": "Clarence Row, Alvin Street",
+   "town": "Gloucester",
    "county": "Gloucestershire",
-   "postcode": null,
-   "latitude": null,
-   "longitude": null,
+   "postcode": "GL1 3DW",
+   "latitude": 51.86829,
+   "longitude": -2.24076,
    "event_url": "https://gsia.org.uk/winter-lectures/",
    "organisation": "Gloucestershire Society for Industrial Archaeology",
    "organisation_url": "https://gsia.org.uk/",
@@ -1134,7 +1250,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-7925fb1ce49d",
+   "title": "Metal Detecting and finds from Gloucestershire, presented",
+   "event_type": "Talk",
+   "date": "2027-01-26",
+   "end_date": null,
+   "start_time": "19:30",
+   "speaker": "Nicola Potter",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Gotherington",
+   "county": "Gloucestershire",
+   "postcode": null,
+   "latitude": 51.96454,
+   "longitude": -2.05311,
+   "event_url": "https://gotherington.org.uk/history-society/",
+   "organisation": "Gotherington and District Local History Society",
+   "organisation_url": "https://gotherington.org.uk/history-society/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "location approximate",
+   "source_type": "page",
+   "source_url": "https://gotherington.org.uk/history-society/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-c3a4efda16e7",
@@ -1163,7 +1308,94 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-64ad979d23e0",
+   "title": "Secrets Revealed Online Talk - Tommies, whizzbangs and endless poetry: Gloucestershire goes forth",
+   "event_type": "Talk",
+   "date": "2027-01-27",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "online",
+   "access": null,
+   "venue": null,
+   "town": "Gloucester",
+   "county": "Gloucestershire",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://www.heritagehub.org.uk/events/",
+   "organisation": "Gloucestershire Archives",
+   "organisation_url": "https://www.gloucestershire.gov.uk/archives/",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": "year assumed; time not given",
+   "source_type": "page",
+   "source_url": "https://www.heritagehub.org.uk/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-c4687b1ad597",
+   "title": "Bristol and Gloucestershire",
+   "event_type": "Talk",
+   "date": "2027-01-27",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": null,
+   "county": "Gloucestershire",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://gloshistory.org.uk/wp-content/uploads/2026/09/GLHAEventsList202609.pdf",
+   "organisation": "Gloucestershire Local History Association",
+   "organisation_url": "https://gloshistory.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://gloshistory.org.uk/wp-content/uploads/2026/09/GLHAEventsList202609.pdf",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-9315bb3b9c66",
+   "title": "Cirencester Archaeological &",
+   "event_type": "Talk",
+   "date": "2027-01-27",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": null,
+   "county": "Gloucestershire",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://gloshistory.org.uk/wp-content/uploads/2026/09/GLHAEventsList202609.pdf",
+   "organisation": "Gloucestershire Local History Association",
+   "organisation_url": "https://gloshistory.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://gloshistory.org.uk/wp-content/uploads/2026/09/GLHAEventsList202609.pdf",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-55e753399a49",
@@ -1192,7 +1424,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-178666af0864",
@@ -1221,7 +1453,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-199f0b97c5bf",
@@ -1279,7 +1511,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-a7ee452f43b8",
@@ -1311,6 +1543,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-266117733a71",
+   "title": "The archaeology of rabbits (Melanie Barge) St Luke's Hall 10-30am",
+   "event_type": "Talk",
+   "date": "2027-02-02",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Cheltenham LHS Pillow Talk",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": null,
+   "county": "Gloucestershire",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://gloshistory.org.uk/wp-content/uploads/2026/09/GLHAEventsList202609.pdf",
+   "organisation": "Gloucestershire Local History Association",
+   "organisation_url": "https://gloshistory.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://gloshistory.org.uk/wp-content/uploads/2026/09/GLHAEventsList202609.pdf",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-9969c2aee573",
    "title": "Pillow Talk: The archaeology of rabbits, with Melanie Barge",
    "event_type": "Talk",
@@ -1337,7 +1598,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-afa956512d7a",
@@ -1366,7 +1627,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-da702dc9985f",
@@ -1395,7 +1656,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-090dbcf03720",
@@ -1424,7 +1685,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-b4199b1650b9",
+   "title": "Making a Living on the River Severn",
+   "event_type": "Talk",
+   "date": "2027-02-09",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Dr. Simon Draper",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Dursley",
+   "county": "Gloucestershire",
+   "postcode": null,
+   "latitude": 51.6814,
+   "longitude": -2.35378,
+   "event_url": "http://www.dursleyglos.org.uk/downloads/miscellaneous/dandc_programme_2027.pdf",
+   "organisation": "Dursley & Cam Society",
+   "organisation_url": "http://www.dursleyglos.org.uk/html/dursley/clubs/dncsociety/dncsociety.htm",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "http://www.dursleyglos.org.uk/downloads/miscellaneous/dandc_programme_2027.pdf",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-57a5df0faa7b",
@@ -1453,7 +1743,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-c0c2eef975d2",
@@ -1482,7 +1772,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-85ddf7cbf576",
@@ -1511,7 +1801,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-6d62fe73e859",
@@ -1540,7 +1830,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-9951a5afa970",
@@ -1569,7 +1859,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-94843bc366d1",
@@ -1595,10 +1885,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://b-i-a-s.org.uk/bias-events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-6ac1d53fe7d7",
@@ -1656,7 +1946,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-c7c53460930b",
+   "title": "Painswick Local History Society Gloucestershire's Norman Churches (Steven Blake) The Croft School 7-30pm",
+   "event_type": "Talk",
+   "date": "2027-02-16",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": null,
+   "county": "Gloucestershire",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://gloshistory.org.uk/wp-content/uploads/2026/09/GLHAEventsList202609.pdf",
+   "organisation": "Gloucestershire Local History Association",
+   "organisation_url": "https://gloshistory.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://gloshistory.org.uk/wp-content/uploads/2026/09/GLHAEventsList202609.pdf",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-be9bcacec064",
@@ -1688,6 +2007,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-646487d855c2",
+   "title": "Chalford Parish Local History",
+   "event_type": "Talk",
+   "date": "2027-02-17",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": null,
+   "county": "Gloucestershire",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://gloshistory.org.uk/wp-content/uploads/2026/09/GLHAEventsList202609.pdf",
+   "organisation": "Gloucestershire Local History Association",
+   "organisation_url": "https://gloshistory.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://gloshistory.org.uk/wp-content/uploads/2026/09/GLHAEventsList202609.pdf",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-14898c2a4252",
    "title": "The Chalford Railcar",
    "event_type": "Talk",
@@ -1714,7 +2062,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-5285d9a43be7",
@@ -1743,7 +2091,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-d0ba70b173d6",
@@ -1772,7 +2120,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-5cad8288d7cd",
@@ -1804,6 +2152,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-a2f1f98a4fa4",
+   "title": "Rissingtons Local History Society Treasures of the Burford Tolsey Museum (Peter Martin) Village Hall Upper",
+   "event_type": "Talk",
+   "date": "2027-02-19",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": null,
+   "county": "Gloucestershire",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://gloshistory.org.uk/wp-content/uploads/2026/09/GLHAEventsList202609.pdf",
+   "organisation": "Gloucestershire Local History Association",
+   "organisation_url": "https://gloshistory.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://gloshistory.org.uk/wp-content/uploads/2026/09/GLHAEventsList202609.pdf",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-b5262f949a04",
    "title": "Medieval Medicine",
    "event_type": "Talk",
@@ -1830,7 +2207,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-422666b3196c",
@@ -1859,7 +2236,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-de339475db64",
@@ -1917,7 +2294,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-90866928266d",
@@ -1946,7 +2323,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-027050ccabdf",
@@ -1975,7 +2352,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-705c9e8ddcac",
@@ -2004,7 +2381,94 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-f8474412d71d",
+   "title": "Bristol and Gloucestershire",
+   "event_type": "Talk",
+   "date": "2027-02-24",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": null,
+   "county": "Gloucestershire",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://gloshistory.org.uk/wp-content/uploads/2026/09/GLHAEventsList202609.pdf",
+   "organisation": "Gloucestershire Local History Association",
+   "organisation_url": "https://gloshistory.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://gloshistory.org.uk/wp-content/uploads/2026/09/GLHAEventsList202609.pdf",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-f9b5fd0602dd",
+   "title": "Cirencester Archaeological &",
+   "event_type": "Talk",
+   "date": "2027-02-24",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": null,
+   "county": "Gloucestershire",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://gloshistory.org.uk/wp-content/uploads/2026/09/GLHAEventsList202609.pdf",
+   "organisation": "Gloucestershire Local History Association",
+   "organisation_url": "https://gloshistory.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://gloshistory.org.uk/wp-content/uploads/2026/09/GLHAEventsList202609.pdf",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-d5f541120f44",
+   "title": "A Ramble Through Brislington",
+   "event_type": "Walk",
+   "date": "2027-02-25",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Peter White",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Brislington",
+   "county": "Gloucestershire",
+   "postcode": null,
+   "latitude": 51.43414,
+   "longitude": -2.5481,
+   "event_url": "https://brislingtonhistory.org.uk",
+   "organisation": "Brislington Conservation & History Society",
+   "organisation_url": "https://brislingtonhistory.org.uk",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://brislingtonhistory.org.uk",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-123c0aa2459a",
@@ -2033,7 +2497,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-bfc40a98cd2a",
@@ -2062,7 +2526,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-30ce10db0f61",
@@ -2149,7 +2613,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-4f2273d11b2b",
@@ -2178,7 +2642,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-b86163f9e65e",
@@ -2204,10 +2668,39 @@
    "checked": false,
    "confidence": "high",
    "notes": "time not given",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://gloucestercathedral.org.uk/support/friends/the-civil-war-and-its-tangled-legacy-in-gloucestershire-a-talk-by-richard-graham",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-491fce42eac8",
+   "title": "Speakers: Ian Thomas and Richard Kelsey",
+   "event_type": "Talk",
+   "date": "2027-03-09",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Dursley",
+   "county": "Gloucestershire",
+   "postcode": null,
+   "latitude": 51.6814,
+   "longitude": -2.35378,
+   "event_url": "http://www.dursleyglos.org.uk/downloads/miscellaneous/dandc_programme_2027.pdf",
+   "organisation": "Dursley & Cam Society",
+   "organisation_url": "http://www.dursleyglos.org.uk/html/dursley/clubs/dncsociety/dncsociety.htm",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "http://www.dursleyglos.org.uk/downloads/miscellaneous/dandc_programme_2027.pdf",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-c0506cd48742",
@@ -2236,7 +2729,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-d893f2dbb15b",
@@ -2265,7 +2758,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-f4ffee2d1c8f",
@@ -2294,7 +2787,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-3209e6ffe66c",
@@ -2323,7 +2816,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-9bbc6e3eeb88",
@@ -2352,36 +2845,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-ab987ba3b960",
-   "title": "Christmas Social and Quiz",
-   "event_type": "Talk",
-   "date": "2027-03-11",
-   "end_date": null,
-   "start_time": null,
-   "speaker": null,
-   "description": null,
-   "attendance": "in_person",
-   "access": null,
-   "venue": null,
-   "town": "Gloucester",
-   "county": "Gloucestershire",
-   "postcode": null,
-   "latitude": 51.86455,
-   "longitude": -2.24693,
-   "event_url": "https://www.foga.online/events",
-   "organisation": "Friends of Gloucestershire Archives",
-   "organisation_url": "https://www.foga.online/",
-   "region": "south",
-   "checked": false,
-   "confidence": "low",
-   "notes": "location approximate; time not given",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-1dd78d03be5a",
@@ -2410,7 +2874,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-d3d3d1e67cf1",
@@ -2439,7 +2903,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-1cb40b8afdff",
@@ -2465,10 +2929,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://b-i-a-s.org.uk/bias-events/?ical=1",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-277027f440f0",
@@ -2497,7 +2961,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-0b2f1992691f",
+   "title": "Painswick Local History Society The Victoria County History in Gloucestershire (Simon Draper) The Croft School 7-30pm",
+   "event_type": "Talk",
+   "date": "2027-03-16",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": null,
+   "county": "Gloucestershire",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://gloshistory.org.uk/wp-content/uploads/2026/09/GLHAEventsList202609.pdf",
+   "organisation": "Gloucestershire Local History Association",
+   "organisation_url": "https://gloshistory.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://gloshistory.org.uk/wp-content/uploads/2026/09/GLHAEventsList202609.pdf",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-abb9d9527910",
@@ -2529,6 +3022,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-04d8035aeb0d",
+   "title": "Chalford Parish Local History",
+   "event_type": "Talk",
+   "date": "2027-03-17",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": null,
+   "county": "Gloucestershire",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://gloshistory.org.uk/wp-content/uploads/2026/09/GLHAEventsList202609.pdf",
+   "organisation": "Gloucestershire Local History Association",
+   "organisation_url": "https://gloshistory.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://gloshistory.org.uk/wp-content/uploads/2026/09/GLHAEventsList202609.pdf",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-91a0a21bfdaa",
    "title": "Exploring the Chalford Baptist Graveyard",
    "event_type": "Talk",
@@ -2555,7 +3077,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-346a59908685",
@@ -2584,7 +3106,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-ffa51102a0bc",
@@ -2613,7 +3135,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-972582429909",
@@ -2642,7 +3164,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-6546de936ab6",
@@ -2700,7 +3222,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-9a2289f151cc",
+   "title": "Rissingtons Local History Society Margaret of Anjou, Queen of England",
+   "event_type": "Talk",
+   "date": "2027-03-19",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": null,
+   "county": "Gloucestershire",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://gloshistory.org.uk/wp-content/uploads/2026/09/GLHAEventsList202609.pdf",
+   "organisation": "Gloucestershire Local History Association",
+   "organisation_url": "https://gloshistory.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://gloshistory.org.uk/wp-content/uploads/2026/09/GLHAEventsList202609.pdf",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-90227e250cb1",
@@ -2729,7 +3280,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-4b9af18b7333",
@@ -2758,7 +3309,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-cd68cbd3184c",
@@ -2816,7 +3367,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-6f07afb181e8",
@@ -2848,6 +3399,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-9de043a617aa",
+   "title": "With a Graham Jones talk – The film ZULU Historical Fact or Fictionwith a Gloucestershire Connection",
+   "event_type": "AGM",
+   "date": "2027-03-22",
+   "end_date": null,
+   "start_time": "18:30",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Nailsworth",
+   "county": "Gloucestershire",
+   "postcode": null,
+   "latitude": 51.69386,
+   "longitude": -2.22022,
+   "event_url": "http://www.thenailsworthsociety.co.uk/",
+   "organisation": "Nailsworth Society Local History Research Group",
+   "organisation_url": "http://www.thenailsworthsociety.co.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate",
+   "source_type": "page",
+   "source_url": "http://www.thenailsworthsociety.co.uk/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-113b96c14262",
    "title": "The history of chocolate in the UK and locally",
    "event_type": "Talk",
@@ -2874,7 +3454,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-197e9a51394d",
@@ -2903,7 +3483,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-cb278f197278",
@@ -2932,7 +3512,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-8003697403d4",
+   "title": "Cheltenham LHS A History of Leckhampton Court (Becky Dine) St Luke's Hall 7-30pm",
+   "event_type": "Talk",
+   "date": "2027-03-24",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": null,
+   "county": "Gloucestershire",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://gloshistory.org.uk/wp-content/uploads/2026/09/GLHAEventsList202609.pdf",
+   "organisation": "Gloucestershire Local History Association",
+   "organisation_url": "https://gloshistory.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://gloshistory.org.uk/wp-content/uploads/2026/09/GLHAEventsList202609.pdf",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-9c1814062386",
@@ -2961,7 +3570,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-ebe6fa136744",
@@ -2990,7 +3599,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-a9e9cadce3d0",
@@ -3019,7 +3628,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-4821300de29b",
+   "title": "Cirencester Archaeological &",
+   "event_type": "Talk",
+   "date": "2027-03-25",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": null,
+   "county": "Gloucestershire",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://gloshistory.org.uk/wp-content/uploads/2026/09/GLHAEventsList202609.pdf",
+   "organisation": "Gloucestershire Local History Association",
+   "organisation_url": "https://gloshistory.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://gloshistory.org.uk/wp-content/uploads/2026/09/GLHAEventsList202609.pdf",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-2813f7ddfb02",
@@ -3048,7 +3686,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-c479ce1a909f",
+   "title": "Bristol and Gloucestershire",
+   "event_type": "Talk",
+   "date": "2027-03-31",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": null,
+   "county": "Gloucestershire",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://gloshistory.org.uk/wp-content/uploads/2026/09/GLHAEventsList202609.pdf",
+   "organisation": "Gloucestershire Local History Association",
+   "organisation_url": "https://gloshistory.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://gloshistory.org.uk/wp-content/uploads/2026/09/GLHAEventsList202609.pdf",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-a2e54a04ba03",
@@ -3106,7 +3773,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-41ed9eb15db9",
@@ -3135,7 +3802,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-d38a08a7ebf7",
@@ -3164,7 +3831,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-5f2a1893ed8b",
@@ -3196,6 +3863,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-b17f39a2b3ae",
+   "title": "Cheltenham LHS Founders Flags & Fields",
+   "event_type": "Talk",
+   "date": "2027-04-06",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": null,
+   "county": "Gloucestershire",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://gloshistory.org.uk/wp-content/uploads/2026/09/GLHAEventsList202609.pdf",
+   "organisation": "Gloucestershire Local History Association",
+   "organisation_url": "https://gloshistory.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://gloshistory.org.uk/wp-content/uploads/2026/09/GLHAEventsList202609.pdf",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-cfb489a7070f",
    "title": "Founders Flags & Fields – Americans in Glos & Glocestarians in America, 1650-1950, with Neela Mann",
    "event_type": "Talk",
@@ -3222,7 +3918,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-a6186cd8e47a",
@@ -3251,7 +3947,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-c055d636caf0",
@@ -3280,7 +3976,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-e83e50093a5a",
@@ -3309,7 +4005,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-aa3d80bbe151",
+   "title": "A Road Through Time, the A38",
+   "event_type": "Talk",
+   "date": "2027-04-13",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Lucy Kattenhorn",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Dursley",
+   "county": "Gloucestershire",
+   "postcode": null,
+   "latitude": 51.6814,
+   "longitude": -2.35378,
+   "event_url": "http://www.dursleyglos.org.uk/downloads/miscellaneous/dandc_programme_2027.pdf",
+   "organisation": "Dursley & Cam Society",
+   "organisation_url": "http://www.dursleyglos.org.uk/html/dursley/clubs/dncsociety/dncsociety.htm",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "http://www.dursleyglos.org.uk/downloads/miscellaneous/dandc_programme_2027.pdf",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-25c2935bd0e8",
@@ -3338,7 +4063,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-f71d510b0a24",
@@ -3396,7 +4121,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-9d707fc0af66",
@@ -3425,7 +4150,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-fb9205ff7336",
@@ -3454,7 +4179,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-07e2362cb9df",
@@ -3483,7 +4208,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-0ccd43b894dd",
@@ -3541,7 +4266,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-ecc92632c94c",
+   "title": "Painswick Local History Society Old Paths of Gloucestershire (Alan Pilbeam) The Croft School 7-30pm",
+   "event_type": "Talk",
+   "date": "2027-04-20",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": null,
+   "county": "Gloucestershire",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://gloshistory.org.uk/wp-content/uploads/2026/09/GLHAEventsList202609.pdf",
+   "organisation": "Gloucestershire Local History Association",
+   "organisation_url": "https://gloshistory.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://gloshistory.org.uk/wp-content/uploads/2026/09/GLHAEventsList202609.pdf",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-05c2f8558897",
@@ -3602,6 +4356,64 @@
    "last_seen": null
   },
   {
+   "id": "ev-f6dc5a7d41a9",
+   "title": "Chalford Parish Local History",
+   "event_type": "Talk",
+   "date": "2027-04-21",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": null,
+   "county": "Gloucestershire",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://gloshistory.org.uk/wp-content/uploads/2026/09/GLHAEventsList202609.pdf",
+   "organisation": "Gloucestershire Local History Association",
+   "organisation_url": "https://gloshistory.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://gloshistory.org.uk/wp-content/uploads/2026/09/GLHAEventsList202609.pdf",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-6e9b51ce9383",
+   "title": "Cheltenham LHS The Glosters at Waterloo (Andrew Meller) St Luke's Hall 7-30pm",
+   "event_type": "Talk",
+   "date": "2027-04-21",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": null,
+   "county": "Gloucestershire",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://gloshistory.org.uk/wp-content/uploads/2026/09/GLHAEventsList202609.pdf",
+   "organisation": "Gloucestershire Local History Association",
+   "organisation_url": "https://gloshistory.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://gloshistory.org.uk/wp-content/uploads/2026/09/GLHAEventsList202609.pdf",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-2f09581d2387",
    "title": "The History of Brimscombe Mill",
    "event_type": "Talk",
@@ -3628,7 +4440,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-24668aa7b0b3",
@@ -3657,7 +4469,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-437dde856a4b",
@@ -3686,7 +4498,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-3c6e5f18324c",
@@ -3744,7 +4556,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-2ff1a5df1970",
@@ -3773,7 +4585,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-2e1aa53b5e69",
@@ -3802,7 +4614,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-3d940523ac35",
@@ -3831,7 +4643,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-d0a1381d0386",
@@ -3860,7 +4672,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-44a1942b4a19",
@@ -3889,7 +4701,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-cceaf434fcd8",
+   "title": "Cirencester Archaeological &",
+   "event_type": "Talk",
+   "date": "2027-04-28",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": null,
+   "county": "Gloucestershire",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://gloshistory.org.uk/wp-content/uploads/2026/09/GLHAEventsList202609.pdf",
+   "organisation": "Gloucestershire Local History Association",
+   "organisation_url": "https://gloshistory.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://gloshistory.org.uk/wp-content/uploads/2026/09/GLHAEventsList202609.pdf",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-f8cc284ba0e1",
@@ -3976,7 +4817,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-00626a90b1ac",
@@ -4005,7 +4846,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-c9616496a18e",
@@ -4031,10 +4872,68 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://b-i-a-s.org.uk/bias-events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-c18c31383a0b",
+   "title": "Toilets Through Time",
+   "event_type": "Talk",
+   "date": "2027-05-11",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "David Musgrove",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Dursley",
+   "county": "Gloucestershire",
+   "postcode": null,
+   "latitude": 51.6814,
+   "longitude": -2.35378,
+   "event_url": "http://www.dursleyglos.org.uk/downloads/miscellaneous/dandc_programme_2027.pdf",
+   "organisation": "Dursley & Cam Society",
+   "organisation_url": "http://www.dursleyglos.org.uk/html/dursley/clubs/dncsociety/dncsociety.htm",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "http://www.dursleyglos.org.uk/downloads/miscellaneous/dandc_programme_2027.pdf",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-0122e374ae6c",
+   "title": "Traditions of Death and Burial - a talk",
+   "event_type": "Talk",
+   "date": "2027-05-11",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Dr Helen Frisby",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Knowle",
+   "county": "Gloucestershire",
+   "postcode": null,
+   "latitude": 51.43816,
+   "longitude": -2.57523,
+   "event_url": "https://www.knowleandtotterdownhistory.org.uk/events",
+   "organisation": "Knowle & Totterdown Local History Society",
+   "organisation_url": "https://www.knowleandtotterdownhistory.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://www.knowleandtotterdownhistory.org.uk/events",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-21225b07ee89",
@@ -4063,7 +4962,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-3c5a650770ce",
@@ -4095,6 +4994,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-1ef55518b5de",
+   "title": "AGM followed by speaker to be arranged",
+   "event_type": "AGM",
+   "date": "2027-05-12",
+   "end_date": null,
+   "start_time": "19:15",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Stonehouse",
+   "county": "Gloucestershire",
+   "postcode": null,
+   "latitude": 51.74592,
+   "longitude": -2.28244,
+   "event_url": "https://stonehousehistorygroup.org.uk/whats-on",
+   "organisation": "Stonehouse History Group",
+   "organisation_url": "https://stonehousehistorygroup.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate",
+   "source_type": "page",
+   "source_url": "https://stonehousehistorygroup.org.uk/whats-on",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-027a7c611e72",
    "title": "Hidden Symbols in Tudor Art",
    "event_type": "Talk",
@@ -4121,7 +5049,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-07bf46e9b35a",
@@ -4150,7 +5078,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-96402fc729fc",
@@ -4208,7 +5136,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-5979fd0b42ca",
@@ -4240,6 +5168,64 @@
    "last_seen": null
   },
   {
+   "id": "ev-f279040930c8",
+   "title": "A Quiet Corner of Gloucestershire",
+   "event_type": "Talk",
+   "date": "2027-05-19",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": null,
+   "county": "Gloucestershire",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://gloshistory.org.uk/wp-content/uploads/2026/09/GLHAEventsList202609.pdf",
+   "organisation": "Gloucestershire Local History Association",
+   "organisation_url": "https://gloshistory.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://gloshistory.org.uk/wp-content/uploads/2026/09/GLHAEventsList202609.pdf",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-c7184ca71d5c",
+   "title": "Pittville Zoo",
+   "event_type": "AGM",
+   "date": "2027-05-19",
+   "end_date": null,
+   "start_time": "12:00",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": null,
+   "county": "Gloucestershire",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://gloshistory.org.uk/wp-content/uploads/2026/09/GLHAEventsList202609.pdf",
+   "organisation": "Gloucestershire Local History Association",
+   "organisation_url": "https://gloshistory.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": null,
+   "source_type": "page",
+   "source_url": "https://gloshistory.org.uk/wp-content/uploads/2026/09/GLHAEventsList202609.pdf",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-9481c682d5d5",
    "title": "AGM followed by talk on “Pittville Zoo” – Cheltenham’s Zoo Wars of the 1830s",
    "event_type": "AGM",
@@ -4266,7 +5252,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-42af9a452499",
@@ -4327,6 +5313,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-fe00bf0c4bdb",
+   "title": "Rissingtons Local History Society A Medieval Mystery",
+   "event_type": "Talk",
+   "date": "2027-05-21",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": null,
+   "county": "Gloucestershire",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://gloshistory.org.uk/wp-content/uploads/2026/09/GLHAEventsList202609.pdf",
+   "organisation": "Gloucestershire Local History Association",
+   "organisation_url": "https://gloshistory.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://gloshistory.org.uk/wp-content/uploads/2026/09/GLHAEventsList202609.pdf",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-fa43bb345d88",
    "title": "The Market House",
    "event_type": "Talk",
@@ -4353,7 +5368,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-e5dfa6a056a4",
@@ -4382,7 +5397,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-a3e59e6f450d",
@@ -4411,7 +5426,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-67f3a7e73fa9",
@@ -4440,7 +5455,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-5549345fc2a2",
@@ -4469,7 +5484,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-391364700951",
@@ -4498,7 +5513,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-ce2a4ab82c66",
@@ -4527,7 +5542,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-d4f0e84dde78",
@@ -4556,7 +5571,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-9dc12e4d4242",
@@ -4585,7 +5600,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-05a19957d0d2",
@@ -4614,7 +5629,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-3363b2050775",
@@ -4646,6 +5661,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-d064b758aa05",
+   "title": "The Battle of Nibley Green",
+   "event_type": "Talk",
+   "date": "2027-06-08",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Adam Dolling",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Dursley",
+   "county": "Gloucestershire",
+   "postcode": null,
+   "latitude": 51.6814,
+   "longitude": -2.35378,
+   "event_url": "http://www.dursleyglos.org.uk/downloads/miscellaneous/dandc_programme_2027.pdf",
+   "organisation": "Dursley & Cam Society",
+   "organisation_url": "http://www.dursleyglos.org.uk/html/dursley/clubs/dncsociety/dncsociety.htm",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "http://www.dursleyglos.org.uk/downloads/miscellaneous/dandc_programme_2027.pdf",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-2854fcee803d",
    "title": "Yanks in Bristol - a talk from Oliver Davey",
    "event_type": "Talk",
@@ -4672,7 +5716,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-0edb49546792",
+   "title": "The women of Bletchley Park",
+   "event_type": "Talk",
+   "date": "2027-06-09",
+   "end_date": null,
+   "start_time": "19:30",
+   "speaker": "Bill King",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Stonehouse",
+   "county": "Gloucestershire",
+   "postcode": null,
+   "latitude": 51.74592,
+   "longitude": -2.28244,
+   "event_url": "https://stonehousehistorygroup.org.uk/whats-on",
+   "organisation": "Stonehouse History Group",
+   "organisation_url": "https://stonehousehistorygroup.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate",
+   "source_type": "page",
+   "source_url": "https://stonehousehistorygroup.org.uk/whats-on",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-88b9aa6e3a21",
@@ -4698,10 +5771,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://b-i-a-s.org.uk/bias-events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-216cdaff3293",
@@ -4759,7 +5832,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-4ceddeb1026d",
@@ -4788,7 +5861,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-64a1ddc75e0e",
@@ -4817,7 +5890,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-54d325fc7d52",
@@ -4875,7 +5948,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-a3f3159943ed",
@@ -4904,7 +5977,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-759cc4b0eb9b",
@@ -4933,7 +6006,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-71345ba796cc",
@@ -4962,7 +6035,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-d88014fbbd35",
@@ -5020,7 +6093,65 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-82fbdc776a3e",
+   "title": "Southey, the poet, breakfasts at Moreton on a coach journey to Worcester",
+   "event_type": "Talk",
+   "date": "2027-07-08",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Moreton-in-Marsh",
+   "county": "Gloucestershire",
+   "postcode": null,
+   "latitude": 51.98997,
+   "longitude": -1.70324,
+   "event_url": "http://www.moretonhistory.co.uk/Outings.htm",
+   "organisation": "Moreton-in-Marsh & District Local History Society",
+   "organisation_url": "http://www.moretonhistory.co.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "http://www.moretonhistory.co.uk/Outings.htm",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-cb9ae1d46be1",
+   "title": "Tour Leader: Representatives of the Cotswold Canals Trust",
+   "event_type": "Talk",
+   "date": "2027-07-13",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Dursley",
+   "county": "Gloucestershire",
+   "postcode": null,
+   "latitude": 51.6814,
+   "longitude": -2.35378,
+   "event_url": "http://www.dursleyglos.org.uk/downloads/miscellaneous/dandc_programme_2027.pdf",
+   "organisation": "Dursley & Cam Society",
+   "organisation_url": "http://www.dursleyglos.org.uk/html/dursley/clubs/dncsociety/dncsociety.htm",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "http://www.dursleyglos.org.uk/downloads/miscellaneous/dandc_programme_2027.pdf",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-d119369fe6ef",
@@ -5049,7 +6180,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-440298b02ffa",
@@ -5078,7 +6209,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-0ac94dda960e",
@@ -5108,6 +6239,35 @@
    "source_url": null,
    "first_seen": null,
    "last_seen": null
+  },
+  {
+   "id": "ev-05c064506ded",
+   "title": "Tour leader: Isobel Milne and Toby Stride",
+   "event_type": "Visit / outing",
+   "date": "2027-08-10",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Dursley",
+   "county": "Gloucestershire",
+   "postcode": null,
+   "latitude": 51.6814,
+   "longitude": -2.35378,
+   "event_url": "http://www.dursleyglos.org.uk/downloads/miscellaneous/dandc_programme_2027.pdf",
+   "organisation": "Dursley & Cam Society",
+   "organisation_url": "http://www.dursleyglos.org.uk/html/dursley/clubs/dncsociety/dncsociety.htm",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "http://www.dursleyglos.org.uk/downloads/miscellaneous/dandc_programme_2027.pdf",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-5c46ec41c296",
@@ -5165,7 +6325,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-1b3947ddf0b7",
@@ -5194,7 +6354,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-d7369f977e4b",
@@ -5223,36 +6383,65 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
-   "id": "ev-0eb3177cb5eb",
-   "title": "Dates for your diary 2026",
+   "id": "ev-388c730d2997",
+   "title": "Cloth making in Stroud",
+   "event_type": "Talk",
+   "date": "2027-09-08",
+   "end_date": null,
+   "start_time": "19:30",
+   "speaker": "Ann Taylor",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Stonehouse",
+   "county": "Gloucestershire",
+   "postcode": null,
+   "latitude": 51.74592,
+   "longitude": -2.28244,
+   "event_url": "https://stonehousehistorygroup.org.uk/whats-on",
+   "organisation": "Stonehouse History Group",
+   "organisation_url": "https://stonehousehistorygroup.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate",
+   "source_type": "page",
+   "source_url": "https://stonehousehistorygroup.org.uk/whats-on",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-aff17fccd44e",
+   "title": "Tour leader: To be advised",
    "event_type": "Talk",
    "date": "2027-09-14",
    "end_date": null,
-   "start_time": "14:00",
+   "start_time": null,
    "speaker": null,
    "description": null,
    "attendance": "in_person",
    "access": null,
    "venue": null,
-   "town": null,
+   "town": "Dursley",
    "county": "Gloucestershire",
    "postcode": null,
-   "latitude": null,
-   "longitude": null,
-   "event_url": "https://gloshistory.org.uk/forum-meetings/",
-   "organisation": "Gloucestershire Local History Association",
-   "organisation_url": "https://gloshistory.org.uk/",
+   "latitude": 51.6814,
+   "longitude": -2.35378,
+   "event_url": "http://www.dursleyglos.org.uk/downloads/miscellaneous/dandc_programme_2027.pdf",
+   "organisation": "Dursley & Cam Society",
+   "organisation_url": "http://www.dursleyglos.org.uk/html/dursley/clubs/dncsociety/dncsociety.htm",
    "region": "south",
    "checked": false,
    "confidence": "medium",
-   "notes": "year assumed",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "http://www.dursleyglos.org.uk/downloads/miscellaneous/dandc_programme_2027.pdf",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-31c7fcc6c292",
@@ -5281,7 +6470,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-f0e99f1b9940",
@@ -5310,7 +6499,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-112179093d93",
@@ -5368,7 +6557,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-593ba6e6f76d",
@@ -5397,7 +6586,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-6e84eae6b1bc",
@@ -5426,7 +6615,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-1b011bc24ffa",
+   "title": "Growing Up on Snooks Hill (1841-1871)",
+   "event_type": "Talk",
+   "date": "2027-10-12",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Pat Main",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Dursley",
+   "county": "Gloucestershire",
+   "postcode": null,
+   "latitude": 51.6814,
+   "longitude": -2.35378,
+   "event_url": "http://www.dursleyglos.org.uk/downloads/miscellaneous/dandc_programme_2027.pdf",
+   "organisation": "Dursley & Cam Society",
+   "organisation_url": "http://www.dursleyglos.org.uk/html/dursley/clubs/dncsociety/dncsociety.htm",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "http://www.dursleyglos.org.uk/downloads/miscellaneous/dandc_programme_2027.pdf",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-d58f9470cbe1",
@@ -5455,7 +6673,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-942deb1bd764",
+   "title": "Jack Boskett",
+   "event_type": "Talk",
+   "date": "2027-10-13",
+   "end_date": null,
+   "start_time": "19:30",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Stonehouse",
+   "county": "Gloucestershire",
+   "postcode": null,
+   "latitude": 51.74592,
+   "longitude": -2.28244,
+   "event_url": "https://stonehousehistorygroup.org.uk/whats-on",
+   "organisation": "Stonehouse History Group",
+   "organisation_url": "https://stonehousehistorygroup.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate",
+   "source_type": "page",
+   "source_url": "https://stonehousehistorygroup.org.uk/whats-on",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-19a72efbbf22",
@@ -5484,20 +6731,20 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-f4a33608ab41",
-   "title": "Illustrated Talk on Brunelleschi's Dome",
+   "title": "Illustrated Talk on Brunelleschi’s Dome",
    "event_type": "Talk",
    "date": "2027-10-29",
    "end_date": null,
    "start_time": "19:30",
    "speaker": null,
-   "description": "Ross King returns for the fourth year to talk about the history of Brunelleschi’s dome in Florence – the story of how a Renaissance man bent men, materials, and the very forces of nature to build an architectural wonder. Tickets at northleachevents.co.uk and Northleach Post Office",
+   "description": "Ross King returns for the fourth year to talk about the history of Brunelleschi’s dome in Florence - the story of how a Renaissance man bent men, materials, and the very forces of nature to build an architectural wonder. Tickets at northleachevents.co.uk and Northleach Post Office.",
    "attendance": "in_person",
    "access": null,
-   "venue": "Church of St Peter and St Paul, Mill View, Northleach, GL54 3HL",
+   "venue": "Church of St Peter and St Paul, Mill View, Northleach",
    "town": "Northleach",
    "county": "Gloucestershire",
    "postcode": "GL54 3HL",
@@ -5510,10 +6757,39 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://www.northleach.gov.uk/whats-on/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-a02d6469c08c",
+   "title": "Woodmancote Manor – A House and People Through Time",
+   "event_type": "Talk",
+   "date": "2027-11-09",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Paul House",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Dursley",
+   "county": "Gloucestershire",
+   "postcode": null,
+   "latitude": 51.6814,
+   "longitude": -2.35378,
+   "event_url": "http://www.dursleyglos.org.uk/downloads/miscellaneous/dandc_programme_2027.pdf",
+   "organisation": "Dursley & Cam Society",
+   "organisation_url": "http://www.dursleyglos.org.uk/html/dursley/clubs/dncsociety/dncsociety.htm",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "http://www.dursleyglos.org.uk/downloads/miscellaneous/dandc_programme_2027.pdf",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-e5fa7dedf9ce",
@@ -5543,6 +6819,35 @@
    "source_url": null,
    "first_seen": null,
    "last_seen": null
+  },
+  {
+   "id": "ev-b7b928d6d093",
+   "title": "The Gunpowder treason",
+   "event_type": "Talk",
+   "date": "2027-11-10",
+   "end_date": null,
+   "start_time": "19:30",
+   "speaker": "Gareth Howell",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Stonehouse",
+   "county": "Gloucestershire",
+   "postcode": null,
+   "latitude": 51.74592,
+   "longitude": -2.28244,
+   "event_url": "https://stonehousehistorygroup.org.uk/whats-on",
+   "organisation": "Stonehouse History Group",
+   "organisation_url": "https://stonehousehistorygroup.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate",
+   "source_type": "page",
+   "source_url": "https://stonehousehistorygroup.org.uk/whats-on",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-39bffd15b5ed",
@@ -5629,7 +6934,94 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-b34456ff83a5",
+   "title": "A Dickensian Christmas",
+   "event_type": "Talk",
+   "date": "2027-12-08",
+   "end_date": null,
+   "start_time": "19:15",
+   "speaker": "Phil Collins",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Stonehouse",
+   "county": "Gloucestershire",
+   "postcode": null,
+   "latitude": 51.74592,
+   "longitude": -2.28244,
+   "event_url": "https://stonehousehistorygroup.org.uk/whats-on",
+   "organisation": "Stonehouse History Group",
+   "organisation_url": "https://stonehousehistorygroup.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate",
+   "source_type": "page",
+   "source_url": "https://stonehousehistorygroup.org.uk/whats-on",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-ad46531bb10b",
+   "title": "The Market House",
+   "event_type": "Talk",
+   "date": "2027-12-10",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Kirsty Hartsiosis",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Minchinhampton",
+   "county": "Gloucestershire",
+   "postcode": null,
+   "latitude": 51.70538,
+   "longitude": -2.18614,
+   "event_url": "https://www.minchinhamptonlocalhistorygroup.org.uk/",
+   "organisation": "Minchinhampton Local History Group",
+   "organisation_url": "https://www.minchinhamptonlocalhistorygroup.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://www.minchinhamptonlocalhistorygroup.org.uk/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-9046f4572873",
+   "title": "Humorous poetry and readings by Paul Evans with mulled wine and mince pies",
+   "event_type": "Talk",
+   "date": "2027-12-10",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Nailsworth",
+   "county": "Gloucestershire",
+   "postcode": "GL6 0LZ",
+   "latitude": 51.69839,
+   "longitude": -2.22462,
+   "event_url": "http://www.thenailsworthsociety.co.uk/",
+   "organisation": "Nailsworth Society Local History Research Group",
+   "organisation_url": "http://www.thenailsworthsociety.co.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; time not given",
+   "source_type": "page",
+   "source_url": "http://www.thenailsworthsociety.co.uk/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-e0b51e0b4fb0",
@@ -5659,6 +7051,35 @@
    "source_url": null,
    "first_seen": null,
    "last_seen": null
+  },
+  {
+   "id": "ev-4db44f558bca",
+   "title": "WWII Memorial at the War Memorial Recreation Ground",
+   "event_type": "AGM",
+   "date": "2027-12-14",
+   "end_date": null,
+   "start_time": "19:00",
+   "speaker": "Andy Markham",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Dursley Methodist Church",
+   "town": "Dursley",
+   "county": "Gloucestershire",
+   "postcode": null,
+   "latitude": 51.6814,
+   "longitude": -2.35378,
+   "event_url": "http://www.dursleyglos.org.uk/downloads/miscellaneous/dandc_programme_2027.pdf",
+   "organisation": "Dursley & Cam Society",
+   "organisation_url": "http://www.dursleyglos.org.uk/html/dursley/clubs/dncsociety/dncsociety.htm",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate",
+   "source_type": "page",
+   "source_url": "http://www.dursleyglos.org.uk/downloads/miscellaneous/dandc_programme_2027.pdf",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   }
  ]
 }

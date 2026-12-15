@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-14T00:59:52+00:00",
+ "generated": "2026-12-15T13:18:36+00:00",
  "licence": "See LICENCE-DATA.md",
  "source": "Scraped from the organisations' own websites. Always check details on the organiser's page.",
  "county": "Hampshire",
- "count": 180,
+ "count": 196,
  "events": [
   {
    "id": "ev-3ab44e85716b",
@@ -93,133 +93,17 @@
    "last_seen": null
   },
   {
-   "id": "ev-fa318d5f2e29",
-   "title": "Dates for our 2026/27 programme of talks are as follows",
+   "id": "ev-fb8de2a44f72",
+   "title": "Recording and Preserving History",
    "event_type": "Talk",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "end_date": null,
-   "start_time": null,
+   "start_time": "10:00",
    "speaker": null,
    "description": null,
    "attendance": "in_person",
    "access": null,
    "venue": null,
-   "town": "East Meon",
-   "county": "Hampshire",
-   "postcode": null,
-   "latitude": 50.99448,
-   "longitude": -1.03351,
-   "event_url": "https://www.eastmeonhistory.net/history-group-schedule-2002-23/",
-   "organisation": "East Meon History Group",
-   "organisation_url": "https://eastmeonhistory.net",
-   "region": "south",
-   "checked": false,
-   "confidence": "low",
-   "notes": "year assumed; location approximate; time not given",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-de4070a6b035",
-   "title": "James Cook",
-   "event_type": "Talk",
-   "date": "2026-12-14",
-   "end_date": null,
-   "start_time": null,
-   "speaker": null,
-   "description": null,
-   "attendance": "in_person",
-   "access": null,
-   "venue": null,
-   "town": "Fordingbridge",
-   "county": "Hampshire",
-   "postcode": null,
-   "latitude": 50.92753,
-   "longitude": -1.78982,
-   "event_url": "https://fordingbridgehistorysociety.org.uk/?page_id=49",
-   "organisation": "Fordingbridge History Society",
-   "organisation_url": "https://fordingbridgehistorysociety.org.uk",
-   "region": "south",
-   "checked": false,
-   "confidence": "medium",
-   "notes": "location approximate; time not given",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-ce8693242e53",
-   "title": "AGM, followed",
-   "event_type": "AGM",
-   "date": "2026-12-14",
-   "end_date": null,
-   "start_time": null,
-   "speaker": null,
-   "description": null,
-   "attendance": "in_person",
-   "access": null,
-   "venue": null,
-   "town": "Stubbington",
-   "county": "Hampshire",
-   "postcode": null,
-   "latitude": 50.82573,
-   "longitude": -1.21381,
-   "event_url": "http://shhhs.co.uk/meetings.html",
-   "organisation": "Stubbington & Hill Head History Society",
-   "organisation_url": "http://shhhs.co.uk/",
-   "region": "south",
-   "checked": false,
-   "confidence": "medium",
-   "notes": "year assumed; location approximate; time not given",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-e80377643f9c",
-   "title": "A Time at Sea with the British Antarctic Expedition 1976-92",
-   "event_type": "Lecture",
-   "date": "2026-12-14",
-   "end_date": null,
-   "start_time": "14:00",
-   "speaker": "Robin Plumley MBE",
-   "description": "Robin Plumley MBE will recollect his time before satellite navigation, voyaging in the Antarctic. Robin was the first Captain of the \"James Cook\", a vessel that significantly expanded the marine science ability to explore the deep oceans.",
-   "attendance": "in_person",
-   "access": null,
-   "venue": "Avonway Community Centre, 36 Shaftesbury Street, Fordingbridge",
-   "town": "Fordingbridge",
-   "county": "Hampshire",
-   "postcode": "SP6 1JF",
-   "latitude": 50.9271,
-   "longitude": -1.7942,
-   "event_url": "https://www.fordingbridgehistorysociety.org.uk/?page_id=49",
-   "organisation": "Fordingbridge History Society",
-   "organisation_url": "https://www.fordingbridgehistorysociety.org.uk/",
-   "region": "south",
-   "checked": true,
-   "confidence": "high",
-   "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-242abe6c7359",
-   "title": "Christmas Film Show & refreshments",
-   "event_type": "Talk",
-   "date": "2026-12-14",
-   "end_date": null,
-   "start_time": "19:00",
-   "speaker": null,
-   "description": null,
-   "attendance": "in_person",
-   "access": null,
-   "venue": "Town Hall Council Chamber",
    "town": "Romsey",
    "county": "Hampshire",
    "postcode": null,
@@ -231,98 +115,11 @@
    "region": "south",
    "checked": false,
    "confidence": "medium",
-   "notes": "year assumed; location approximate",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-414c04e7d166",
-   "title": "Thatcham Historical Society Christmas SociaL",
-   "event_type": "Talk",
-   "date": "2026-12-14",
-   "end_date": null,
-   "start_time": "19:30",
-   "speaker": null,
-   "description": "A new departure - a Christmas Social with a quiz to take us to the end of the year. All welcome. Doors open at 7pm with refreshments served prior to the meeting. Meetings start at 7.30pm, and the building must be vacated by 9pm. There is parking at the school. Members free, visitors £3. For more…",
-   "attendance": "in_person",
-   "access": null,
-   "venue": "Kennet School, Stoney Lane, Thatcham, RG19 4LL",
-   "town": "Thatcham",
-   "county": "Hampshire",
-   "postcode": "RG19 4LL",
-   "latitude": 51.40174,
-   "longitude": -1.24866,
-   "event_url": "https://westberkshireheritageforum.org.uk/events/2026/12/thatcham-historical-society-christmas-social/",
-   "organisation": "East Woodhay Local History Society",
-   "organisation_url": "https://westberkshireheritageforum.org.uk/organisations/east-woodhay-local-history-society/",
-   "region": "south",
-   "checked": false,
-   "confidence": "high",
-   "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-af8fccc070b6",
-   "title": "Christmas Quiz and Social",
-   "event_type": "Social",
-   "date": "2026-12-14",
-   "end_date": null,
-   "start_time": "19:30",
-   "speaker": null,
-   "description": null,
-   "attendance": "in_person",
-   "access": null,
-   "venue": "Age Concern Eastleigh, 10 Romsey Road, Eastleigh, SO50 9AL",
-   "town": "Eastleigh",
-   "county": "Hampshire",
-   "postcode": "SO50 9AL",
-   "latitude": 50.97081,
-   "longitude": -1.35431,
-   "event_url": "https://eastleighhistory.org.uk/node/32",
-   "organisation": "Eastleigh & District Local History Society",
-   "organisation_url": "https://eastleighhistory.org.uk",
-   "region": "south",
-   "checked": false,
-   "confidence": "high",
-   "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-db687b9a4669",
-   "title": "WARG talk: This Diabolical Sin of Drunkenness by John Lander",
-   "event_type": "Talk",
-   "date": "2026-12-14",
-   "end_date": null,
-   "start_time": "19:30",
-   "speaker": "Revd Basil Wilberforce",
-   "description": "Free to members. Non-members £5. The temperance and teetotal movements that sought to restrict alcohol consumption or to abolish it altogether, came to Hampshire very soon after groups began to be formed in north west England in the early 1830s. A meeting in Portsmouth in late 1831 was followed by…",
-   "attendance": "in_person",
-   "access": null,
-   "venue": "Record Office Winchester, Hampshire Archives Sussex Street, Winchester, Hampshire, SO23 8TH, United Kingdom",
-   "town": "Winchester",
-   "county": "Hampshire",
-   "postcode": "SO23 8TH",
-   "latitude": 51.06612,
-   "longitude": -1.31818,
-   "event_url": "https://www.warg.org.uk/event/warg-talk-drunkenness-lander/",
-   "organisation": "Winchester Archaeology and Local History (WARG)",
-   "organisation_url": "https://warg.org.uk",
-   "region": "south",
-   "checked": false,
-   "confidence": "high",
-   "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "notes": "location approximate",
+   "source_type": "page",
+   "source_url": "https://www.ltvas.org.uk/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-954481160800",
@@ -351,7 +148,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-313a88963c5e",
@@ -380,7 +177,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-a7db4bb3a45b",
@@ -438,7 +235,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-903f684a7ff4",
+   "title": "Christmas cheer and plenty of singing! With the wonderful New Forest Brass Band providing the music",
+   "event_type": "Talk",
+   "date": "2026-12-17",
+   "end_date": null,
+   "start_time": "19:30",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "West End Parish Centre, Chapel Road",
+   "town": "West End",
+   "county": "Hampshire",
+   "postcode": "SO30 3FE",
+   "latitude": 50.92916,
+   "longitude": -1.33575,
+   "event_url": "https://www.westendlhs.co.uk/app/download/36565304/Westender+2026+Winter.pdf",
+   "organisation": "West End Local History Society",
+   "organisation_url": "https://westendlhs.co.uk",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": "year assumed",
+   "source_type": "page",
+   "source_url": "https://www.westendlhs.co.uk/app/download/36565304/Westender+2026+Winter.pdf",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-13c957643f43",
@@ -467,7 +293,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-50030f276908",
@@ -493,10 +319,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://hantsfieldclub.org.uk/schedule-of-events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-4704cd6a597f",
@@ -522,10 +348,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://westberkshireheritageforum.org.uk/organisations/east-woodhay-local-history-society/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-37d1a121ce17",
@@ -586,35 +412,6 @@
    "last_seen": null
   },
   {
-   "id": "ev-760ecaa98f83",
-   "title": "Annual membership (",
-   "event_type": "Talk",
-   "date": "2027-01-01",
-   "end_date": null,
-   "start_time": null,
-   "speaker": null,
-   "description": null,
-   "attendance": "in_person",
-   "access": null,
-   "venue": "Jacklyns Lane",
-   "town": "New Alresford",
-   "county": "Hampshire",
-   "postcode": "SO24 9JJ",
-   "latitude": 51.0889,
-   "longitude": -1.16389,
-   "event_url": "https://www.alresfordhistandlit.co.uk/",
-   "organisation": "Alresford Historical & Literary Society",
-   "organisation_url": "https://www.alresfordhistandlit.co.uk/",
-   "region": "south",
-   "checked": false,
-   "confidence": "medium",
-   "notes": "year assumed; time not given",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
    "id": "ev-8b265ba5f512",
    "title": "Guided Tour: Civic Centre Clock Tower",
    "event_type": "Walk",
@@ -641,7 +438,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-0458c38032fb",
+   "title": "For other times (including evenings) by arrangement",
+   "event_type": "Talk",
+   "date": "2027-01-04",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Romsey",
+   "county": "Hampshire",
+   "postcode": null,
+   "latitude": 50.98911,
+   "longitude": -1.49976,
+   "event_url": "https://www.ltvas.org.uk/",
+   "organisation": "Romsey Local History Society",
+   "organisation_url": "https://www.ltvas.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://www.ltvas.org.uk/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-93d9a2f7c122",
@@ -699,7 +525,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-ed1fb79c2982",
@@ -725,10 +551,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://www.yateleysociety.org.uk/events/?ical=1",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-abe6dfe17354",
@@ -757,7 +583,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-6bf2fde0f5d6",
@@ -786,7 +612,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-5589a7f3f683",
@@ -815,7 +641,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-4eda19d79143",
@@ -844,7 +670,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-f0c437c72f55",
@@ -931,7 +757,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-2f690675c2f3",
@@ -941,7 +767,7 @@
    "end_date": null,
    "start_time": "07:30",
    "speaker": null,
-   "description": null,
+   "description": "@ Add to calendar Google Calendar iCalendar Outlook 365 Outlook Live",
    "attendance": "in_person",
    "access": null,
    "venue": "Record Office Winchester, Hampshire Archives Sussex Street, Winchester",
@@ -957,10 +783,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://www.warg.org.uk/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-991aac97e5c6",
@@ -989,7 +815,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-ae225b66db88",
@@ -1018,7 +844,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-491f49d659cb",
+   "title": "So Drunk He Must Have Been to Romsey",
+   "event_type": "Talk",
+   "date": "2027-01-11",
+   "end_date": null,
+   "start_time": "19:30",
+   "speaker": null,
+   "description": null,
+   "attendance": "online",
+   "access": null,
+   "venue": null,
+   "town": "Romsey",
+   "county": "Hampshire",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://www.ltvas.org.uk/",
+   "organisation": "Romsey Local History Society",
+   "organisation_url": "https://www.ltvas.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": null,
+   "source_type": "page",
+   "source_url": "https://www.ltvas.org.uk/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-d2accc49e2be",
@@ -1076,7 +931,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-f4211b4bbfca",
@@ -1105,7 +960,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-ecc55f82b501",
@@ -1163,7 +1018,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-aaa9b7eb60be",
@@ -1189,35 +1044,6 @@
    "checked": false,
    "confidence": "high",
    "notes": "location approximate",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-dde179f00409",
-   "title": "Programme of Events for 2027",
-   "event_type": "Talk",
-   "date": "2027-01-20",
-   "end_date": null,
-   "start_time": null,
-   "speaker": "Professor Margaret Cox",
-   "description": null,
-   "attendance": "in_person",
-   "access": null,
-   "venue": "Buttons Lane",
-   "town": "West Wellow",
-   "county": "Hampshire",
-   "postcode": "SO51 6BR",
-   "latitude": 50.97402,
-   "longitude": -1.58081,
-   "event_url": "https://wellowhistory.wixsite.com/wellow/programme-2027",
-   "organisation": "Wellow History Society",
-   "organisation_url": "https://wellowhistory.wixsite.com/wellow",
-   "region": "south",
-   "checked": false,
-   "confidence": "low",
-   "notes": "year assumed; time not given",
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
@@ -1250,7 +1076,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-5ea3b7c4958e",
@@ -1279,7 +1105,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-4a85b2cb8813",
@@ -1334,10 +1160,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://emsworthmuseum.org.uk/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-cc6d549013ab",
@@ -1366,7 +1192,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-4a3558572df0",
@@ -1395,7 +1221,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-1fd5be6977b2",
@@ -1424,7 +1250,65 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-98ee2cfbe0a7",
+   "title": "Portsmouth100 talk: Portsmouth Black Stories project",
+   "event_type": "Talk",
+   "date": "2027-01-23",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Portsmouth",
+   "county": "Hampshire",
+   "postcode": null,
+   "latitude": 50.79685,
+   "longitude": -1.09117,
+   "event_url": "https://portsmouthmuseums.co.uk/what-to-see-do/events/",
+   "organisation": "Portsmouth History Centre",
+   "organisation_url": "https://portsmouthmuseums.co.uk",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": "location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://portsmouthmuseums.co.uk/what-to-see-do/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-f97d720007d7",
+   "title": "From Hazelnuts to Marmalade",
+   "event_type": "Talk",
+   "date": "2027-01-28",
+   "end_date": null,
+   "start_time": "19:30",
+   "speaker": null,
+   "description": null,
+   "attendance": "online",
+   "access": null,
+   "venue": null,
+   "town": "Romsey",
+   "county": "Hampshire",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://www.ltvas.org.uk/",
+   "organisation": "Romsey Local History Society",
+   "organisation_url": "https://www.ltvas.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed",
+   "source_type": "page",
+   "source_url": "https://www.ltvas.org.uk/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-05dd4c99311b",
@@ -1453,7 +1337,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-050a56826258",
@@ -1467,11 +1351,11 @@
    "attendance": "in_person",
    "access": null,
    "venue": "Dibden Purlieu",
-   "town": "New Forest",
+   "town": "Brockenhurst",
    "county": "Hampshire",
-   "postcode": null,
-   "latitude": null,
-   "longitude": null,
+   "postcode": "SO42 7WD",
+   "latitude": 50.80714,
+   "longitude": -1.47408,
    "event_url": "https://nfhwa.org/events/",
    "organisation": "New Forest and Hampshire Wartime Association",
    "organisation_url": "https://nfhwa.org",
@@ -1482,7 +1366,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-ea3f9e647378",
@@ -1511,7 +1395,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-384faf6d33e7",
@@ -1569,7 +1453,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-6e386921a22c",
@@ -1598,7 +1482,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-1ec1366db187",
@@ -1627,7 +1511,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-a7ed23e5d8cb",
@@ -1656,7 +1540,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-25c77ca95bcd",
@@ -1685,7 +1569,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-a93abcf69c04",
@@ -1717,6 +1601,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-665e661c0fed",
+   "title": "Next meeting of SORP",
+   "event_type": "Talk",
+   "date": "2027-02-04",
+   "end_date": null,
+   "start_time": "09:30",
+   "speaker": null,
+   "description": null,
+   "attendance": "online",
+   "access": null,
+   "venue": null,
+   "town": "Romsey",
+   "county": "Hampshire",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://www.ltvas.org.uk/",
+   "organisation": "Romsey Local History Society",
+   "organisation_url": "https://www.ltvas.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": null,
+   "source_type": "page",
+   "source_url": "https://www.ltvas.org.uk/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-ea97ff487cc7",
    "title": "Incontinent of Her Body’: Women, Society & Morality in Tudor Southampton",
    "event_type": "Talk",
@@ -1743,7 +1656,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-d72d36ca44e1",
@@ -1772,7 +1685,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-d09c9946dd70",
@@ -1801,7 +1714,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-9d0156201740",
@@ -1830,7 +1743,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-64b584c53a0d",
@@ -1859,7 +1772,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-b0f720205fdb",
@@ -1888,7 +1801,65 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-72c6d35feab7",
+   "title": "Exploring Collage with Jacqui Mair: In response to the exhibition Art Then!",
+   "event_type": "Exhibition",
+   "date": "2027-02-07",
+   "end_date": null,
+   "start_time": "11:00",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "SeaCity Museum, Havelock Road, Southampton",
+   "town": "Southampton",
+   "county": "Hampshire",
+   "postcode": "SO14 7FY",
+   "latitude": 50.90803,
+   "longitude": -1.40769,
+   "event_url": "https://seacitymuseum.co.uk/whats-on/events-and-activities/",
+   "organisation": "Southampton City Museums (SeaCity, Tudor House)",
+   "organisation_url": "https://seacitymuseum.co.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": null,
+   "source_type": "page",
+   "source_url": "https://seacitymuseum.co.uk/whats-on/events-and-activities/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-5d6f4e8e4b40",
+   "title": "The Royal",
+   "event_type": "Talk",
+   "date": "2027-02-08",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Lewis Sharp",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Stubbington",
+   "county": "Hampshire",
+   "postcode": null,
+   "latitude": 50.82573,
+   "longitude": -1.21381,
+   "event_url": "http://shhhs.co.uk/meetings.html",
+   "organisation": "Stubbington & Hill Head History Society",
+   "organisation_url": "http://shhhs.co.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "http://shhhs.co.uk/meetings.html",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-20d2ae45513c",
@@ -1897,7 +1868,7 @@
    "date": "2027-02-08",
    "end_date": null,
    "start_time": "13:30",
-   "speaker": null,
+   "speaker": "Load More",
    "description": null,
    "attendance": "in_person",
    "access": null,
@@ -1917,7 +1888,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-aeff57861c64",
+   "title": "Mexico before the Conquistadors",
+   "event_type": "Talk",
+   "date": "2027-02-08",
+   "end_date": null,
+   "start_time": "19:30",
+   "speaker": null,
+   "description": null,
+   "attendance": "online",
+   "access": null,
+   "venue": null,
+   "town": "Romsey",
+   "county": "Hampshire",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://www.ltvas.org.uk/",
+   "organisation": "Romsey Local History Society",
+   "organisation_url": "https://www.ltvas.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed",
+   "source_type": "page",
+   "source_url": "https://www.ltvas.org.uk/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-8df051c37dda",
@@ -1946,7 +1946,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-7bd7694a26c1",
@@ -1975,7 +1975,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-e3379f842bb9",
@@ -2007,6 +2007,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-ddb13d81535e",
+   "title": "WARG Training Day: Pottery Identification by Dan Carter and Duncan Brown",
+   "event_type": "Workshop",
+   "date": "2027-02-13",
+   "end_date": null,
+   "start_time": "10:15",
+   "speaker": null,
+   "description": "Details coming soon …",
+   "attendance": "in_person",
+   "access": null,
+   "venue": "South Wonstan Village Hall, Downs Road, South Wonston, Winchester",
+   "town": "South Wonston",
+   "county": "Hampshire",
+   "postcode": "SO21 3EW",
+   "latitude": 51.12016,
+   "longitude": -1.33541,
+   "event_url": "https://www.warg.org.uk/event/warg-training-day-pottery-identification-by-dan-carter-and-duncan-brown/",
+   "organisation": "Winchester Archaeology and Local History (WARG)",
+   "organisation_url": "https://warg.org.uk",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "structured",
+   "source_url": "https://www.warg.org.uk/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-e0b825c97b5c",
    "title": "Southampton Docks Electric Cranes – Part 1 The Decision",
    "event_type": "Talk",
@@ -2018,11 +2047,11 @@
    "attendance": "in_person",
    "access": null,
    "venue": "St Mary’s Church, Bishopstoke",
-   "town": null,
+   "town": "Bishopstoke",
    "county": "Hampshire",
-   "postcode": null,
-   "latitude": null,
-   "longitude": null,
+   "postcode": "SO50 6DL",
+   "latitude": 50.97537,
+   "longitude": -1.33589,
    "event_url": "https://hias.org.uk/Focus/Focus%20105%20June%202026.pdf",
    "organisation": "Hampshire Industrial Archaeology Society",
    "organisation_url": "https://hias.org.uk",
@@ -2033,7 +2062,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-d443e95c2491",
@@ -2062,7 +2091,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-6b7469c1d9c5",
@@ -2120,7 +2149,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-28ef3f90987c",
+   "title": "Hands on History: Southampton Through Time (6yrs+)",
+   "event_type": "Talk",
+   "date": "2027-02-16",
+   "end_date": null,
+   "start_time": "10:30",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "SeaCity Museum, Havelock Road, Southampton",
+   "town": "Southampton",
+   "county": "Hampshire",
+   "postcode": "SO14 7FY",
+   "latitude": 50.90803,
+   "longitude": -1.40769,
+   "event_url": "https://seacitymuseum.co.uk/whats-on/events-and-activities/",
+   "organisation": "Southampton City Museums (SeaCity, Tudor House)",
+   "organisation_url": "https://seacitymuseum.co.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": null,
+   "source_type": "page",
+   "source_url": "https://seacitymuseum.co.uk/whats-on/events-and-activities/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-26a103e19eea",
@@ -2149,7 +2207,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-172c6752116f",
@@ -2178,7 +2236,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-529dc67c9239",
@@ -2207,7 +2265,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-366c446108ed",
@@ -2236,7 +2294,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-666820d702ee",
@@ -2265,7 +2323,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-321473ebf094",
+   "title": "Hands on History: Smashing Saxons (6yrs+)",
+   "event_type": "Talk",
+   "date": "2027-02-18",
+   "end_date": null,
+   "start_time": "10:30",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "SeaCity Museum, Havelock Road, Southampton",
+   "town": "Southampton",
+   "county": "Hampshire",
+   "postcode": "SO14 7FY",
+   "latitude": 50.90803,
+   "longitude": -1.40769,
+   "event_url": "https://seacitymuseum.co.uk/whats-on/events-and-activities/",
+   "organisation": "Southampton City Museums (SeaCity, Tudor House)",
+   "organisation_url": "https://seacitymuseum.co.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": null,
+   "source_type": "page",
+   "source_url": "https://seacitymuseum.co.uk/whats-on/events-and-activities/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-dcc01f878283",
@@ -2294,7 +2381,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-a308c62d06bb",
@@ -2323,7 +2410,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-6a342ad23d02",
@@ -2352,7 +2439,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-4ae4812f38ca",
@@ -2410,7 +2497,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-a998e64f7636",
@@ -2439,7 +2526,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-2a05252548e6",
@@ -2468,7 +2555,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-e2d42b724801",
@@ -2497,7 +2584,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-010ed785180e",
@@ -2527,6 +2614,35 @@
    "source_url": null,
    "first_seen": null,
    "last_seen": null
+  },
+  {
+   "id": "ev-3e35afa9420b",
+   "title": "Restoration of the Wey & Arun Canal",
+   "event_type": "Talk",
+   "date": "2027-03-02",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Richard Shenton",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Church Road",
+   "town": "Bishopstoke",
+   "county": "Hampshire",
+   "postcode": "SO50 6DL",
+   "latitude": 50.97537,
+   "longitude": -1.33589,
+   "event_url": "https://www.hias.org.uk/meetings.htm",
+   "organisation": "Hampshire Industrial Archaeology Society",
+   "organisation_url": "https://hias.org.uk",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; time not given",
+   "source_type": "page",
+   "source_url": "https://www.hias.org.uk/meetings.htm",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-7b08167de48a",
@@ -2610,10 +2726,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://emsworthmuseum.org.uk/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-666f675b3556",
@@ -2642,7 +2758,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-a8a5a3945ebb",
+   "title": "Commission of 1859 & Portsdown Hill Forts",
+   "event_type": "Talk",
+   "date": "2027-03-08",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Lewis Sharp",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Stubbington",
+   "county": "Hampshire",
+   "postcode": null,
+   "latitude": 50.82573,
+   "longitude": -1.21381,
+   "event_url": "http://shhhs.co.uk/meetings.html",
+   "organisation": "Stubbington & Hill Head History Society",
+   "organisation_url": "http://shhhs.co.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "http://shhhs.co.uk/meetings.html",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-102a03b96b82",
@@ -2671,7 +2816,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-efdb53d56f44",
@@ -2700,7 +2845,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-0cdd323f1e38",
@@ -2758,7 +2903,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-59a6d5673c69",
@@ -2874,7 +3019,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-8f3f8b4efa28",
@@ -2903,7 +3048,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-027481fe0a67",
@@ -2932,7 +3077,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-d2bc601b8e02",
+   "title": "Woof: Exhibition Talk",
+   "event_type": "Exhibition",
+   "date": "2027-03-18",
+   "end_date": null,
+   "start_time": "17:00",
+   "speaker": "Artist Laura Ford",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "SeaCity Museum, Havelock Road, Southampton",
+   "town": "Southampton",
+   "county": "Hampshire",
+   "postcode": "SO14 7FY",
+   "latitude": 50.90803,
+   "longitude": -1.40769,
+   "event_url": "https://seacitymuseum.co.uk/whats-on/events-and-activities/",
+   "organisation": "Southampton City Museums (SeaCity, Tudor House)",
+   "organisation_url": "https://seacitymuseum.co.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": null,
+   "source_type": "page",
+   "source_url": "https://seacitymuseum.co.uk/whats-on/events-and-activities/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-8561c628c57b",
@@ -2961,7 +3135,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-54cd1c3d402f",
@@ -2990,7 +3164,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-4e72e98ef174",
@@ -3048,7 +3222,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-06f52c591e20",
@@ -3077,7 +3251,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-e842fa0ec47e",
@@ -3106,7 +3280,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-2673c70fe8cb",
@@ -3135,7 +3309,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-d40cb2ef3a55",
+   "title": "Hands on History: WW2 Spies & Ciphers (7yrs+)",
+   "event_type": "Talk",
+   "date": "2027-03-30",
+   "end_date": null,
+   "start_time": "10:30",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "SeaCity Museum, Havelock Road, Southampton",
+   "town": "Southampton",
+   "county": "Hampshire",
+   "postcode": "SO14 7FY",
+   "latitude": 50.90803,
+   "longitude": -1.40769,
+   "event_url": "https://seacitymuseum.co.uk/whats-on/events-and-activities/",
+   "organisation": "Southampton City Museums (SeaCity, Tudor House)",
+   "organisation_url": "https://seacitymuseum.co.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": null,
+   "source_type": "page",
+   "source_url": "https://seacitymuseum.co.uk/whats-on/events-and-activities/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-d6b2ece49e8a",
@@ -3164,7 +3367,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-7d431a2a6fe3",
@@ -3190,10 +3393,39 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://emsworthmuseum.org.uk/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-3b3ab36ef62e",
+   "title": "Hands on History: Knights vs Snails! (5yrs+)",
+   "event_type": "Talk",
+   "date": "2027-04-02",
+   "end_date": null,
+   "start_time": "10:30",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "SeaCity Museum, Havelock Road, Southampton",
+   "town": "Southampton",
+   "county": "Hampshire",
+   "postcode": "SO14 7FY",
+   "latitude": 50.90803,
+   "longitude": -1.40769,
+   "event_url": "https://seacitymuseum.co.uk/whats-on/events-and-activities/",
+   "organisation": "Southampton City Museums (SeaCity, Tudor House)",
+   "organisation_url": "https://seacitymuseum.co.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": null,
+   "source_type": "page",
+   "source_url": "https://seacitymuseum.co.uk/whats-on/events-and-activities/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-e24357bfc217",
@@ -3222,7 +3454,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-e350de2cb342",
@@ -3251,7 +3483,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-71275f7557f1",
@@ -3280,7 +3512,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-7146a425db11",
+   "title": "Hands on History: Sir Bevois and the Dragon (6yrs+)",
+   "event_type": "Talk",
+   "date": "2027-04-06",
+   "end_date": null,
+   "start_time": "10:30",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "SeaCity Museum, Havelock Road, Southampton",
+   "town": "Southampton",
+   "county": "Hampshire",
+   "postcode": "SO14 7FY",
+   "latitude": 50.90803,
+   "longitude": -1.40769,
+   "event_url": "https://seacitymuseum.co.uk/whats-on/events-and-activities/",
+   "organisation": "Southampton City Museums (SeaCity, Tudor House)",
+   "organisation_url": "https://seacitymuseum.co.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": null,
+   "source_type": "page",
+   "source_url": "https://seacitymuseum.co.uk/whats-on/events-and-activities/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-35937efd6b17",
@@ -3312,6 +3573,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-1cf6f2f0c2dc",
+   "title": "Hands On History: Mary Anning: Fossil Hunter (5yrs+)",
+   "event_type": "Talk",
+   "date": "2027-04-08",
+   "end_date": null,
+   "start_time": "10:30",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "SeaCity Museum, Havelock Road, Southampton",
+   "town": "Southampton",
+   "county": "Hampshire",
+   "postcode": "SO14 7FY",
+   "latitude": 50.90803,
+   "longitude": -1.40769,
+   "event_url": "https://seacitymuseum.co.uk/whats-on/events-and-activities/",
+   "organisation": "Southampton City Museums (SeaCity, Tudor House)",
+   "organisation_url": "https://seacitymuseum.co.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": null,
+   "source_type": "page",
+   "source_url": "https://seacitymuseum.co.uk/whats-on/events-and-activities/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-d8e1d5cf4fb0",
    "title": "Tour for All with Imi Brine: Titanic Walking Tour",
    "event_type": "Walk",
@@ -3338,7 +3628,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-898139742b5c",
+   "title": "Titanic 115th Anniversary",
+   "event_type": "Talk",
+   "date": "2027-04-10",
+   "end_date": null,
+   "start_time": "10:30",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "SeaCity Museum",
+   "town": "Southampton",
+   "county": "Hampshire",
+   "postcode": "SO14 7FY",
+   "latitude": 50.90803,
+   "longitude": -1.40769,
+   "event_url": "https://seacitymuseum.co.uk/whats-on/events-and-activities/",
+   "organisation": "Southampton City Museums (SeaCity, Tudor House)",
+   "organisation_url": "https://seacitymuseum.co.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": null,
+   "source_type": "page",
+   "source_url": "https://seacitymuseum.co.uk/whats-on/events-and-activities/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-bcacfcf3025b",
@@ -3396,7 +3715,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-57dbd59c071b",
+   "title": "Georgian Navy - the weird and the wonderful",
+   "event_type": "Talk",
+   "date": "2027-04-12",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Tony Noone",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Stubbington",
+   "county": "Hampshire",
+   "postcode": null,
+   "latitude": 50.82573,
+   "longitude": -1.21381,
+   "event_url": "http://shhhs.co.uk/meetings.html",
+   "organisation": "Stubbington & Hill Head History Society",
+   "organisation_url": "http://shhhs.co.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "http://shhhs.co.uk/meetings.html",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-9eaf663599d8",
@@ -3425,7 +3773,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-39dc213b758f",
@@ -3455,6 +3803,35 @@
    "source_url": null,
    "first_seen": null,
    "last_seen": null
+  },
+  {
+   "id": "ev-415a51053204",
+   "title": "Suporting Farming through the Ages",
+   "event_type": "Talk",
+   "date": "2027-04-13",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Ruth Kerr",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Church Road",
+   "town": "Bishopstoke",
+   "county": "Hampshire",
+   "postcode": "SO50 6DL",
+   "latitude": 50.97537,
+   "longitude": -1.33589,
+   "event_url": "https://www.hias.org.uk/meetings.htm",
+   "organisation": "Hampshire Industrial Archaeology Society",
+   "organisation_url": "https://hias.org.uk",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; time not given",
+   "source_type": "page",
+   "source_url": "https://www.hias.org.uk/meetings.htm",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-1fc8f915ac2e",
@@ -3549,7 +3926,7 @@
    "event_type": "Visit / outing",
    "date": "2027-04-15",
    "end_date": null,
-   "start_time": null,
+   "start_time": "19:30",
    "speaker": null,
    "description": "Details to be confirmed",
    "attendance": "in_person",
@@ -3566,11 +3943,11 @@
    "region": "south",
    "checked": false,
    "confidence": "high",
-   "notes": "time not given",
+   "notes": null,
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-5fdeb811ad2f",
@@ -3599,7 +3976,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-14b537dd2098",
@@ -3628,7 +4005,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-5f5eca56d62a",
@@ -3657,7 +4034,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-25512eaada15",
@@ -3686,7 +4063,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-d376265d24c1",
+   "title": "Southampton Water: Artist Talk",
+   "event_type": "Talk",
+   "date": "2027-04-22",
+   "end_date": null,
+   "start_time": "17:00",
+   "speaker": "Bridget MacDonald",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "SeaCity Museum, Havelock Road, Southampton",
+   "town": "Southampton",
+   "county": "Hampshire",
+   "postcode": "SO14 7FY",
+   "latitude": 50.90803,
+   "longitude": -1.40769,
+   "event_url": "https://seacitymuseum.co.uk/whats-on/events-and-activities/",
+   "organisation": "Southampton City Museums (SeaCity, Tudor House)",
+   "organisation_url": "https://seacitymuseum.co.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": null,
+   "source_type": "page",
+   "source_url": "https://seacitymuseum.co.uk/whats-on/events-and-activities/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-4c5853aad78e",
@@ -3744,7 +4150,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-630bec48143d",
@@ -3773,7 +4179,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-db827fdf8575",
@@ -3802,7 +4208,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-51f42384cbcb",
@@ -3863,6 +4269,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-89c50d31200a",
+   "title": "Wickham Walk",
+   "event_type": "Walk",
+   "date": "2027-05-13",
+   "end_date": null,
+   "start_time": "11:00",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Stubbington",
+   "county": "Hampshire",
+   "postcode": null,
+   "latitude": 50.82573,
+   "longitude": -1.21381,
+   "event_url": "http://shhhs.co.uk/outings.html",
+   "organisation": "Stubbington & Hill Head History Society",
+   "organisation_url": "http://shhhs.co.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate",
+   "source_type": "page",
+   "source_url": "http://shhhs.co.uk/outings.html",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-6ed7c72d8e37",
    "title": "Old Portsmouth – Guided Walk – Part 2",
    "event_type": "Walk",
@@ -3889,7 +4324,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-fbbe36173869",
@@ -3918,7 +4353,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-28bb6dc42f8f",
@@ -3947,7 +4382,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-2c17126ea1fd",
@@ -3976,7 +4411,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-b14b520aaf08",
@@ -4005,7 +4440,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-1abf17ddf1ba",
@@ -4034,7 +4469,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-33412a9be45c",
@@ -4092,36 +4527,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-c73c3c917790",
-   "title": "AGM followed by a lecture",
-   "event_type": "AGM",
-   "date": "2027-06-07",
-   "end_date": null,
-   "start_time": null,
-   "speaker": null,
-   "description": null,
-   "attendance": "in_person",
-   "access": null,
-   "venue": null,
-   "town": "Basingstoke",
-   "county": "Hampshire",
-   "postcode": null,
-   "latitude": 51.26775,
-   "longitude": -1.08834,
-   "event_url": "https://bahsoc.org.uk/whats-on",
-   "organisation": "Basingstoke Archaeological and Historical Society",
-   "organisation_url": "https://bahsoc.org.uk/",
-   "region": "south",
-   "checked": false,
-   "confidence": "medium",
-   "notes": "location approximate; time not given",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-3064bc67067b",
@@ -4150,7 +4556,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-76b9b936432f",
+   "title": "D-Day Logistics in 50 Pictures",
+   "event_type": "Talk",
+   "date": "2027-06-11",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Main Road",
+   "town": "East Boldre",
+   "county": "Hampshire",
+   "postcode": "SO42 7WD",
+   "latitude": 50.80714,
+   "longitude": -1.47408,
+   "event_url": "https://nfhwa.org/events/",
+   "organisation": "New Forest and Hampshire Wartime Association",
+   "organisation_url": "https://nfhwa.org",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://nfhwa.org/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-8663a77e9ffd",
@@ -4166,9 +4601,9 @@
    "venue": "Nightingale Room, Wellow Village Hall",
    "town": "Wellow",
    "county": "Hampshire",
-   "postcode": null,
-   "latitude": null,
-   "longitude": null,
+   "postcode": "SO51 6BR",
+   "latitude": 50.97402,
+   "longitude": -1.58081,
    "event_url": "https://wellowhistory.wixsite.com/wellow/programme-2027",
    "organisation": "Wellow History Society",
    "organisation_url": "https://wellowhistory.wixsite.com/wellow",
@@ -4179,7 +4614,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-d5f252d29ec8",
@@ -4208,7 +4643,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-3fe91eeaf6d7",
@@ -4237,7 +4672,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-549795e6c334",
@@ -4295,7 +4730,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-139ac5ba4a02",
@@ -4324,7 +4759,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-1623911a151e",
@@ -4353,7 +4788,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-4cb888a95ee3",
@@ -4411,7 +4846,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-ba957997216b",
@@ -4440,7 +4875,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-25332c5c3a4d",
@@ -4498,7 +4933,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-0dec3b6ad2c3",
@@ -4527,7 +4962,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-b241f29abdf5",
@@ -4556,7 +4991,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-f02522899bbd",
@@ -4585,7 +5020,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-2e3a6db6f040",
@@ -4614,7 +5049,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-b5a510cb73f0",
@@ -4643,7 +5078,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-9d7d4457594e",
@@ -4672,7 +5107,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-8c981fcd3e23",
@@ -4746,9 +5181,9 @@
    "venue": "Nightingale Room, Wellow Village Hall",
    "town": "Wellow",
    "county": "Hampshire",
-   "postcode": null,
-   "latitude": null,
-   "longitude": null,
+   "postcode": "SO51 6BR",
+   "latitude": 50.97402,
+   "longitude": -1.58081,
    "event_url": "https://wellowhistory.wixsite.com/wellow/programme-2027",
    "organisation": "Wellow History Society",
    "organisation_url": "https://wellowhistory.wixsite.com/wellow",
@@ -4759,7 +5194,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-ee38783d9931",
@@ -4788,7 +5223,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-be878e846248",
@@ -4817,7 +5252,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-26d6c614b4f2",
@@ -4846,7 +5281,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-5029ed482737",
@@ -4933,7 +5368,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-3158c9a6c4c2",
@@ -4962,7 +5397,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-87b304f1e3ae",
@@ -4994,6 +5429,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-722cedf520e4",
+   "title": "Museums and More",
+   "event_type": "Talk",
+   "date": "2027-10-15",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Bishop's Waltham",
+   "county": "Hampshire",
+   "postcode": null,
+   "latitude": 50.95506,
+   "longitude": -1.21296,
+   "event_url": "https://www.bishopswalthamsociety.org.uk/meetings",
+   "organisation": "Bishop's Waltham Society",
+   "organisation_url": "https://bishopswalthamsociety.org.uk",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://www.bishopswalthamsociety.org.uk/meetings",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-bcd1df8b7fc0",
    "title": "English History & Identity by Neil McLocklin",
    "event_type": "Talk",
@@ -5020,7 +5484,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-515779a3aef8",
@@ -5049,7 +5513,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-dc2e932767cb",
@@ -5094,9 +5558,9 @@
    "venue": "Nightingale Room, Wellow Village Hall",
    "town": "Wellow",
    "county": "Hampshire",
-   "postcode": null,
-   "latitude": null,
-   "longitude": null,
+   "postcode": "SO51 6BR",
+   "latitude": 50.97402,
+   "longitude": -1.58081,
    "event_url": "https://wellowhistory.wixsite.com/wellow/programme-2027",
    "organisation": "Wellow History Society",
    "organisation_url": "https://wellowhistory.wixsite.com/wellow",
@@ -5107,7 +5571,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-43c106884ab2",
@@ -5165,7 +5629,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-65038a38cd77",
@@ -5194,7 +5658,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-e55d1fe03527",

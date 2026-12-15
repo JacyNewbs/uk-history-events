@@ -23,7 +23,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:ev-5c9e15e8c02c@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20260731
 DTEND;VALUE=DATE:20270301
 SUMMARY:Childhood in War
@@ -35,7 +35,7 @@ GEO:51.49601;-0.10833
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-7d481d61936e@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20260821
 DTEND;VALUE=DATE:20270412
 SUMMARY:Pressure: The D-Day Decision
@@ -47,7 +47,7 @@ GEO:51.49601;-0.10833
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-290abcbf941d@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20261218
 SUMMARY:E M Forster's Legacy of Connection
@@ -61,7 +61,7 @@ GEO:51.52118;-0.1157
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-e2cc00ce8e64@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20261009T103000
 DTEND;TZID=Europe/London:20261009T120000
 SUMMARY:Presents from the Thames Tunnel
@@ -77,7 +77,7 @@ GEO:51.5016;-0.05294
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-e715b740d80e@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20270322
 SUMMARY:Beyond Bayeux: Tapestry Now
@@ -89,7 +89,7 @@ GEO:51.51528;-0.09191
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-8396fd7f307a@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20270301
 SUMMARY:Battlebridge Basin temporary exhibition
@@ -103,7 +103,7 @@ GEO:51.53422;-0.1203
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-ce9441d387fb@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20270208
 SUMMARY:Nicholas Volley\, Paintings of Tottenham
@@ -118,7 +118,7 @@ GEO:51.59915;-0.07544
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-ba7a1be313d3@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261223
 SUMMARY:Tour: Medieval monastery
@@ -133,7 +133,7 @@ GEO:51.49876;-0.12808
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-0797522a1371@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20270705
 SUMMARY:Exhibition 'In Focus (Dame Elizabeth Anionwu)
@@ -147,7 +147,7 @@ GEO:51.50037;-0.11756
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-b844f499fda0@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261222
 SUMMARY:Gallery tour
@@ -159,7 +159,7 @@ GEO:51.50761;-0.02454
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-27ad4d5779a4@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261229
 SUMMARY:Guided walk
@@ -170,32 +170,8 @@ URL:https://www.londonmuseum.org.uk/whats-on/
 GEO:51.50761;-0.02454
 END:VEVENT
 BEGIN:VEVENT
-UID:ev-f4a4e3a0f721@uk-history-events
-DTSTAMP:20261214T005952Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Beirut\, then a growing port city in the Ottoman Empire (General In
- terest)
-LOCATION:Online
-DESCRIPTION:Historical Association – Beckenham & Bromley Branch\nCheck de
- tails on the organiser's page before travelling.
-URL:https://www.history.org.uk/events/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:ev-12be5eace93e@uk-history-events
-DTSTAMP:20261214T005952Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Explaining the draft Programme of Study for history (Primary Educat
- or)
-LOCATION:Online
-DESCRIPTION:Historical Association – Beckenham & Bromley Branch\nCheck de
- tails on the organiser's page before travelling.
-URL:https://www.history.org.uk/events/calendar
-END:VEVENT
-BEGIN:VEVENT
 UID:ev-8c853dbee762@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20261214T083000
 DTEND;TZID=Europe/London:20261214T100000
 SUMMARY:Tour: Abbey unlocked
@@ -208,41 +184,8 @@ URL:https://www.westminster-abbey.org/abbey-events/special-tours-and-events
 GEO:51.49876;-0.12808
 END:VEVENT
 BEGIN:VEVENT
-UID:ev-bc499d23f693@uk-history-events
-DTSTAMP:20261214T005952Z
-DTSTART;TZID=Europe/London:20261214T193000
-DTEND;TZID=Europe/London:20261214T210000
-SUMMARY:The Smallest Shows on Earth
-LOCATION:2 Dugard Way (off Renfrew Road)\, London\, SE11 4TH
-DESCRIPTION:Cinema Museum\nA celebration of the little\, lost\, ‘fleapit
- ’ cinemas of East London with social historian and Radio 4 presenter Ala
- n Dein. Alan’s fascinating talk will include a screening of The Smallest
-  Show on Earth (1957)\, accompanied by some theatrical surprises along the
-  way.\nCheck details on the organiser's page before travelling.
-URL:https://cinemamuseum.org.uk/scheduled/the-smallest-shows-on-earth/
-GEO:51.49228;-0.10517
-END:VEVENT
-BEGIN:VEVENT
-UID:ev-e3389c0d0d7a@uk-history-events
-DTSTAMP:20261214T005952Z
-DTSTART;TZID=Europe/London:20261214T193000
-DTEND;TZID=Europe/London:20261214T210000
-SUMMARY:The Rude Multitude: Conflict over Enfield Chase in the 17th & 18th 
- centuries (Martin Paine)
-LOCATION:Jubilee Hall\, 2 Parsonage Lane\, Enfield\, Enfield\, EN2 0AJ
-DESCRIPTION:Enfield Society\nTalk by Martin Paine. Contemporary maps\, news
- books and pamphlets depict competing interests at work in Enfield Chase du
- ring a period of rapid transition from its feudal origins as a hunting gro
- und. This talk will provide a richly illustrated window on the past and a 
- tale of extremes of wealth and...\nCheck details on the organiser's page b
- efore travelling.
-URL:https://enfieldsociety.org.uk/event/the-rude-multitude-conflict-over-en
- field-chase-in-the-17th-18th-centuries/
-GEO:51.65926;-0.08612
-END:VEVENT
-BEGIN:VEVENT
 UID:ev-6c093d3f43ea@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Bar brawls and bandits in the (not so) Holy Land ( ) (Knights Behav
@@ -254,7 +197,7 @@ URL:https://www.history.org.uk/events
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-d6ff63f207e7@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Guided walk
@@ -266,7 +209,7 @@ GEO:51.50761;-0.02454
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-6c49ff7cb455@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Tour: Memorials and memory
@@ -281,7 +224,7 @@ GEO:51.49876;-0.12808
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-f4ec50225228@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:An Introduction to Earthly Paradise
@@ -295,8 +238,22 @@ URL:https://www.wmgallery.org.uk/event/an-introduction-to-earthly-paradise-
 GEO:51.59059;-0.01852
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-b7d7a497f810@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Visit William Morris Gallery for a special introduction to Earthly 
+ Paradise with the exhibition curators. A free\, drop-in tour (Mini Morris)
+LOCATION:William Morris Gallery\, Lloyd Park\, Forest Road\, Walthamstow\, 
+ London\, London\, E17 4PP
+DESCRIPTION:William Morris Gallery\nCheck details on the organiser's page b
+ efore travelling.
+URL:https://www.wmgallery.org.uk/whats-on/
+GEO:51.59059;-0.01852
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-f612207c3727@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20261215T110000
 DTEND;TZID=Europe/London:20261215T123000
 SUMMARY:Historic House Tour December 2026
@@ -312,7 +269,7 @@ GEO:51.4490493;0.1614546
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-8c8b384cf568@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20261215T193000
 DTEND;TZID=Europe/London:20261215T210000
 SUMMARY:The Eltham Society
@@ -325,7 +282,7 @@ GEO:51.45035;0.06234
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-93b07d227998@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20261215T193000
 DTEND;TZID=Europe/London:20261215T210000
 SUMMARY:I’m a Firestarter – the amazing story of Leopold Harris. Dick W
@@ -338,7 +295,7 @@ GEO:51.54942;-0.24876
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-f33709c59600@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20261215T201500
 DTEND;TZID=Europe/London:20261215T214500
 SUMMARY:Prof Bill Mcguire (Benfield Hazard Research Centre) (Surviving Arma
@@ -351,7 +308,7 @@ GEO:51.55517;-0.18187
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-edc6f181bad1@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20261215T201500
 DTEND;TZID=Europe/London:20261215T214500
 SUMMARY:Members’ Christmas Social Meeting\, with talks on items of local 
@@ -363,8 +320,20 @@ URL:https://rnelhs.uk/society/lecture-program/
 GEO:51.57715;-0.42521
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-a53f66f2895c@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Professor Sarah Hart
+LOCATION:Barnard's Inn Hall London\, London\, EC1N 2HH
+DESCRIPTION:Gresham College\nCheck details on the organiser's page before t
+ ravelling.
+URL:https://www.gresham.ac.uk/whats-on
+GEO:51.51759;-0.10974
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-f96c556cf968@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Online talk by Prof Vaughn Scribner\, Dept of History\, University 
@@ -376,7 +345,7 @@ URL:https://www.history.org.uk/events/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-e00829f9af18@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Guided Tour: The Second World War
@@ -388,7 +357,7 @@ GEO:51.49601;-0.10833
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-84719d0271cf@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Christmas Special: Christmas Food & Drink Through the Ages
@@ -398,7 +367,7 @@ URL:https://www.rbhistory.org.uk/copy-of-programme-2022
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-d0bcb6700d6e@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20261216T100000
 DTEND;TZID=Europe/London:20261216T113000
 SUMMARY:Flying Stress Temporary Exhibition (Fighter Command)
@@ -416,7 +385,7 @@ GEO:51.62653;-0.33345
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-5aee79c20901@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20261216T110000
 DTEND;TZID=Europe/London:20261216T123000
 SUMMARY:The Lost Priory of the Medieval Order of St John
@@ -429,7 +398,7 @@ GEO:51.52192;-0.10251
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-37931cfef406@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20261216T120000
 DTEND;TZID=Europe/London:20261216T133000
 SUMMARY:Palace in the Park
@@ -442,7 +411,7 @@ GEO:51.5052;-0.18802
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-70c56cedec1e@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20261216T143000
 DTEND;TZID=Europe/London:20261216T160000
 SUMMARY:Knights\, Revellers & Saviours: The Many Lives of St John's Gate
@@ -455,7 +424,7 @@ GEO:51.52192;-0.10251
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-d4b3eee693fa@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20261216T150000
 DTEND;TZID=Europe/London:20261216T163000
 SUMMARY:All I Want for Christmas
@@ -467,7 +436,7 @@ GEO:51.65926;-0.08612
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-e0d2f4d3e4c6@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Londoners on Trial - exhibition
@@ -480,7 +449,7 @@ GEO:51.52506;-0.10724
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-fec9a6c3901a@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Gallery tour
@@ -492,7 +461,7 @@ GEO:51.50761;-0.02454
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-c1131254d50a@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Behind the scenes tours
@@ -505,10 +474,10 @@ GEO:51.48111;-0.27954
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-66c7a48f6458@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20261217T114500
 DTEND;TZID=Europe/London:20261217T131500
-SUMMARY:Three short guided walks (11th\, 16th (General Interest)
+SUMMARY:Three short guided walks (General Interest)
 LOCATION:Bromley
 DESCRIPTION:Historical Association – Beckenham & Bromley Branch\nCheck de
  tails on the organiser's page before travelling.
@@ -517,7 +486,7 @@ GEO:51.52506;-0.01985
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-d07a613db53e@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20261217T190000
 DTEND;TZID=Europe/London:20261217T203000
 SUMMARY:Our Side of the Bridge and Some of the People who Lived There with 
@@ -535,7 +504,7 @@ GEO:51.57998;-0.11763
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-1ddcb1592110@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20261217T193000
 DTEND;TZID=Europe/London:20261217T210000
 SUMMARY:Christmas Social
@@ -548,7 +517,7 @@ GEO:51.52177;-0.02582
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-bfd33c1d43cd@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20261217T200000
 DTEND;TZID=Europe/London:20261217T213000
 SUMMARY:Event |
@@ -559,8 +528,56 @@ URL:https://chelseasociety.org.uk/category/events/
 GEO:51.48747;-0.16817
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-8db17511d549@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20261218T000000
+DTEND;TZID=Europe/London:20261218T013000
+SUMMARY:Singing History: Interdisciplinary Approaches to Ballads and the Pa
+ st – CALL FOR PAPERS
+LOCATION:University College London\, London\, WC1E 6BT
+DESCRIPTION:Royal Historical Society\nCheck details on the organiser's page
+  before travelling.
+URL:https://royalhistsoc.org/events/external/
+GEO:51.52357;-0.1324
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-8adc4685792b@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20261218T100000
+DTEND;TZID=Europe/London:20261218T113000
+SUMMARY:Flying Stress Temporary Exhibition (Fighter Command)
+LOCATION:Bentley Priory Museum\, Mansion House Drive\, Stanmore\, Stanmore\
+ , HA7 3FB
+DESCRIPTION:Bentley Priory Museum\n“ …the fear of being thought a cowar
+ d was more powerful than the fear of death…” Learn more about the ment
+ al health pressures faced by Fighter Command aircrew during the Second Wor
+ ld War through their personal stories and what maintained morale. This pro
+ ject has been funded by The National Lottery…\nCheck details on the orga
+ niser's page before travelling.
+URL:https://bentleypriorymuseum.org.uk/whats-on/flying-stress-temporary-exh
+ ibition-2/2026-12-18/
+GEO:51.62653;-0.33345
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ef1e96aca5c5@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20261218T140000
+DTEND;TZID=Europe/London:20261218T153000
+SUMMARY:Visita guidata: Gradiva
+LOCATION:Freud Museum London\, 20 Maresfield Gardens\, London\, London\, NW
+ 3 5SX
+DESCRIPTION:Freud Museum London\nVisita guidata: Gradiva Alcuni fatti e ane
+ ddoti su Gradiva: il bassorilievo nello studio di Freud\, il suo interesse
+  per il libro di Wilhelm Jensen "Gradiva Una fantasia pompeiana" e il sagg
+ io che scrisse a riguardo: "Il delirio e i sogni nella Gradiva di Jensen".
+  Le origini di Gradiva e... altro…\nCheck details on the organiser's pag
+ e before travelling.
+URL:https://www.freud.org.uk/event/visita-guidata-gradiva-8/
+GEO:51.54884;-0.17742
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-65c226dd1a90@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20261218T180000
 DTEND;TZID=Europe/London:20261218T193000
 SUMMARY:Soane Late: A Georgian Christmas
@@ -573,7 +590,7 @@ GEO:51.51696;-0.11795
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-727c870aefa1@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20261218T183000
 DTEND;TZID=Europe/London:20261218T200000
 SUMMARY:Festivity in Romantic Poetry
@@ -586,7 +603,7 @@ GEO:51.55548;-0.16821
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-759897d046b5@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Watch this family friendly\, Christmas classic in a beautiful histo
@@ -599,7 +616,7 @@ GEO:51.50139;-0.29265
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-ea1d5cf2b790@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Museum of Croydon & Croydon Archives
@@ -611,7 +628,7 @@ GEO:51.37191;-0.09951
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-14a3352459c7@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Surgery and the Victorian Operating Theatre
@@ -626,8 +643,26 @@ URL:https://oldoperatingtheatre.com/event-posts/surgery-and-the-victorian-o
 GEO:51.505;-0.08823
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-1f7467bc5aa5@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20261219T100000
+DTEND;TZID=Europe/London:20261219T113000
+SUMMARY:Flying Stress Temporary Exhibition (Fighter Command)
+LOCATION:Bentley Priory Museum\, Mansion House Drive\, Stanmore\, Stanmore\
+ , HA7 3FB
+DESCRIPTION:Bentley Priory Museum\n“ …the fear of being thought a cowar
+ d was more powerful than the fear of death…” Learn more about the ment
+ al health pressures faced by Fighter Command aircrew during the Second Wor
+ ld War through their personal stories and what maintained morale. This pro
+ ject has been funded by The National Lottery…\nCheck details on the orga
+ niser's page before travelling.
+URL:https://bentleypriorymuseum.org.uk/whats-on/flying-stress-temporary-exh
+ ibition-2/2026-12-19/
+GEO:51.62653;-0.33345
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-a57cd4183592@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20261219T110000
 DTEND;TZID=Europe/London:20261219T123000
 SUMMARY:Museum Tour - Morning
@@ -641,7 +676,7 @@ GEO:51.49228;-0.10517
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-db0f45498e2e@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20261219T110000
 DTEND;TZID=Europe/London:20261219T123000
 SUMMARY:The Duke tour
@@ -654,7 +689,7 @@ GEO:51.5052;-0.18802
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-b3646a73e787@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20261219T173000
 DTEND;TZID=Europe/London:20261219T190000
 SUMMARY:BSL Tour - Michael Landy: Future Ruins (John Wilson)
@@ -666,7 +701,7 @@ GEO:51.51696;-0.11795
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-f27a8705991e@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Secrets of central London walking tour
@@ -680,8 +715,20 @@ URL:https://www.ltmuseum.co.uk/whats-on/hidden-london/secrets-central-londo
 GEO:51.51212;-0.12122
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-f6d09e732330@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261231
+SUMMARY:Guided walk
+LOCATION:No 1 Warehouse\, West India Quay\, London\, E14 4AL
+DESCRIPTION:Museum of London Docklands\nCheck details on the organiser's pa
+ ge before travelling.
+URL:https://www.londonmuseum.org.uk/whats-on/
+GEO:51.50761;-0.02454
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-cd3c8f0844c4@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Body-Snatchers of Southwark: Walking Tour
@@ -697,7 +744,7 @@ GEO:51.505;-0.08823
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-880ab0a72a43@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20261220T100000
 DTEND;TZID=Europe/London:20261220T113000
 SUMMARY:Open Day at Banqueting House
@@ -711,7 +758,7 @@ GEO:51.50454;-0.12593
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-a815c0cf1704@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20261220T120000
 DTEND;TZID=Europe/London:20261220T133000
 SUMMARY:Palace in the Park
@@ -723,8 +770,31 @@ URL:https://www.hrp.org.uk/kensington-palace/whats-on/
 GEO:51.5052;-0.18802
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-c5e94d0823c8@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Gallery tour
+LOCATION:No 1 Warehouse\, West India Quay\, London\, E14 4AL
+DESCRIPTION:Museum of London Docklands\nCheck details on the organiser's pa
+ ge before travelling.
+URL:https://www.londonmuseum.org.uk/whats-on/
+GEO:51.50761;-0.02454
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-789a3f8af528@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20261221T160000
+DTEND;TZID=Europe/London:20261221T173000
+SUMMARY:Vu’s Christmas Pop-Up (Jaegar Festive Camp)
+LOCATION:Denmark Hill Community Centre
+DESCRIPTION:Camberwell Society\nCheck details on the organiser's page befor
+ e travelling.
+URL:https://www.camberwellsociety.org.uk/whats-on-in-december-3/
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-571079fa95ad@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20261222T183000
 DTEND;TZID=Europe/London:20261222T200000
 SUMMARY:Festive Tunnel Walks
@@ -737,7 +807,7 @@ GEO:51.52476;-0.11406
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-f20e1f0849df@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Guided Tour: The Second World War
@@ -748,8 +818,20 @@ URL:https://www.iwm.org.uk/events/guided-tour-the-second-world-war
 GEO:51.49601;-0.10833
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-907f8478af66@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20261223T090000
+DTEND;TZID=Europe/London:20261223T103000
+SUMMARY:Better buses for Camberwell?
+LOCATION:Lyndhurst Primary School\, Camberwell\, SE5 8SN
+DESCRIPTION:Camberwell Society\nCheck details on the organiser's page befor
+ e travelling.
+URL:https://www.camberwellsociety.org.uk/whats-on-in-december-3/
+GEO:51.46952;-0.08711
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-70147dd84af5@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20261227T100000
 DTEND;TZID=Europe/London:20261227T113000
 SUMMARY:House Guided Tour – Last Sunday of the Month
@@ -762,12 +844,24 @@ URL:https://www.strawberryhillhouse.org.uk/whats-on/
 GEO:51.439;-0.33342
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-bee8c11cbb3c@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Guided walk
+LOCATION:No 1 Warehouse\, West India Quay\, London\, E14 4AL
+DESCRIPTION:Museum of London Docklands\nCheck details on the organiser's pa
+ ge before travelling.
+URL:https://www.londonmuseum.org.uk/whats-on/
+GEO:51.50761;-0.02454
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-063460f57a9e@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20261229T100000
 DTEND;TZID=Europe/London:20261229T113000
 SUMMARY:Guided walk
-LOCATION:Barbican\, EC1A 9AG
+LOCATION:No 1 Warehouse\, West India Quay\, Barbican\, EC1A 9AG
 DESCRIPTION:Museum of London Docklands\nCheck details on the organiser's pa
  ge before travelling.
 URL:https://www.londonmuseum.org.uk/whats-on/
@@ -775,7 +869,7 @@ GEO:51.51798;-0.10454
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-bd7bf3a43af3@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Guided Tour: The Second World War
@@ -787,7 +881,7 @@ GEO:51.49601;-0.10833
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-d3364a22244c@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20261230T080000
 DTEND;TZID=Europe/London:20261230T093000
 SUMMARY:Walk: Christmas Scenes in London’s West End (Oxford Circus Statio
@@ -805,7 +899,7 @@ GEO:51.65926;-0.08612
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-c694bb21ecd8@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:A list of events taking place in Kew in December 2026
@@ -815,7 +909,7 @@ URL:https://www.kewsociety.org/events/
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-37cb48a93d8b@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Diary December 2026
@@ -825,7 +919,7 @@ URL:https://www.kewsociety.org/events/events-diary-december-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-c540974ddf4f@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Euston: the lost tunnels
@@ -838,8 +932,32 @@ URL:https://www.ltmuseum.co.uk/whats-on
 GEO:51.51212;-0.12122
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-8d62782ba3f6@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Diarmaid MacCulloch Essay Prize – ESSAY
+LOCATION:University College London\, London\, WC1E 6BT
+DESCRIPTION:Royal Historical Society\nCheck details on the organiser's page
+  before travelling.
+URL:https://royalhistsoc.org/events/external/
+GEO:51.52357;-0.1324
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-a94532ffb603@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20261231T000000
+DTEND;TZID=Europe/London:20261231T013000
+SUMMARY:Church Monuments Society Essay Prize – ESSAY
+LOCATION:University College London\, London\, WC1E 6BT
+DESCRIPTION:Royal Historical Society\nCheck details on the organiser's page
+  before travelling.
+URL:https://royalhistsoc.org/events/external/
+GEO:51.52357;-0.1324
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-4f07790234e7@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20261231T130000
 DTEND;TZID=Europe/London:20261231T143000
 SUMMARY:Highlights Tour
@@ -850,8 +968,18 @@ URL:https://www.soane.org/whats-on/highlights-tour
 GEO:51.51696;-0.11795
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-0c753bbb714b@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20261231T235900
+DTEND;TZID=Europe/London:20270101T012900
+SUMMARY:Why is my dog like this?
+DESCRIPTION:Camberwell Society\nCheck details on the organiser's page befor
+ e travelling.
+URL:https://www.camberwellsociety.org.uk/whats-on-in-december-3/
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-76eb8ab5591b@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Behind-the-Scenes Tours
@@ -868,7 +996,7 @@ GEO:51.50338;-0.07655
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-4566731a1fa0@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270102T110000
 DTEND;TZID=Europe/London:20270102T123000
 SUMMARY:Museum Tour – Morning
@@ -882,7 +1010,7 @@ GEO:51.49228;-0.10517
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-715146b90815@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270102T110000
 DTEND;TZID=Europe/London:20270102T123000
 SUMMARY:The Duke tour
@@ -895,7 +1023,7 @@ GEO:51.5052;-0.18802
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-2f3f4e824796@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:The History of Roman Harrow
@@ -907,7 +1035,7 @@ GEO:51.59369;-0.3527
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-8c42edb64642@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Turning the Page: A History of Reading
@@ -918,20 +1046,8 @@ URL:https://headstonemanor.org/whats-on
 GEO:51.59369;-0.3527
 END:VEVENT
 BEGIN:VEVENT
-UID:ev-d58ea1a4927e@uk-history-events
-DTSTAMP:20261214T005952Z
-DTSTART;VALUE=DATE:20270104
-DTEND;VALUE=DATE:20270105
-SUMMARY:Account (see insert) payment method as
-LOCATION:London
-DESCRIPTION:London Topographical Society\nCheck details on the organiser's 
- page before travelling.
-URL:https://londontopsoc.org/wp-content/uploads/2026/12/Newsletter-No-103-N
- ovember-2026-and-Database-Insert.pdf
-END:VEVENT
-BEGIN:VEVENT
 UID:ev-5091f474000b@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Your Member Account on the database
@@ -943,7 +1059,7 @@ URL:https://londontopsoc.org/wp-content/uploads/2026/12/Newsletter-No-103-N
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-760e92da7f30@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270104T200000
 DTEND;TZID=Europe/London:20270104T213000
 SUMMARY:January Social Evening
@@ -954,8 +1070,31 @@ URL:https://botlhs.co.uk/2026/08/programme-of-talks-oct-2026-may-2027/
 GEO:51.44691;-0.32706
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-3fcfc3d20bd4@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Members Event - Twelfth Night Social
+DESCRIPTION:Battersea Society\nCheck details on the organiser's page before
+  travelling.
+URL:https://www.batterseasociety.org.uk/events
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-f887adb27adf@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:The Vulcan and Cold War Experience
+LOCATION:RAF Museum London\, Grahame Park Way\, Colindale\, London\, London
+ \, NW9 5LL
+DESCRIPTION:RAF Museum London\nCheck details on the organiser's page before
+  travelling.
+URL:https://www.rafmuseum.org.uk/london/whats-going-on/
+GEO:51.59895;-0.23816
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-2872607964ca@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270106T180000
 DTEND;TZID=Europe/London:20270106T193000
 SUMMARY:Members Event (Twelfth Night Social)
@@ -969,7 +1108,7 @@ GEO:51.47261;-0.1659
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-c410abc8d1b8@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270106T183000
 DTEND;TZID=Europe/London:20270106T200000
 SUMMARY:Buildings Panel
@@ -977,10 +1116,11 @@ LOCATION:Online
 DESCRIPTION:Putney Society\nCheck details on the organiser's page before tr
  avelling.
 URL:https://www.putneysociety.org.uk/
+GEO:51.46205;-0.21396
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-76b7e830f771@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Thursday Late: Peter Blake: In the Studio — Curator Tour
@@ -992,7 +1132,7 @@ GEO:51.51091;-0.30709
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-3bf1c1eb99b8@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270107T110000
 DTEND;TZID=Europe/London:20270107T123000
 SUMMARY:Members Event - Book Club — The Battersea Society
@@ -1007,7 +1147,7 @@ GEO:51.47261;-0.1659
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-37af7f7d9a44@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270107T183000
 DTEND;TZID=Europe/London:20270107T200000
 SUMMARY:London in Romantic Poetry
@@ -1020,7 +1160,7 @@ GEO:51.55548;-0.16821
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-1e4b8bc5bb87@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270107T183000
 DTEND;TZID=Europe/London:20270107T200000
 SUMMARY:Aims to protect the commons\, the riverside and other local open sp
@@ -1033,7 +1173,7 @@ GEO:51.46205;-0.21396
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-a51060fc3e72@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Archives on Show: Explore the Diaries of Londoners Past
@@ -1046,7 +1186,7 @@ GEO:51.52506;-0.10724
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-ef36d93bdc00@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Ghosts in the Archives - Gothic Tales from Early Cinema
@@ -1058,8 +1198,21 @@ URL:https://www.cityoflondon.gov.uk/things-to-do/history-and-heritage/londo
 GEO:51.52506;-0.10724
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-98b112314cdf@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Londoners on Trial - exhibition
+LOCATION:40 Northampton Road\, London\, EC1R 0HB
+DESCRIPTION:London Metropolitan Archives\nCheck details on the organiser's 
+ page before travelling.
+URL:https://www.cityoflondon.gov.uk/things-to-do/history-and-heritage/londo
+ n-metropolitan-archives
+GEO:51.52506;-0.10724
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-0fe94855a008@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270108T090000
 DTEND;TZID=Europe/London:20270108T103000
 SUMMARY:Spring 2027: Tai Chi (Michael Moseley)
@@ -1076,7 +1229,7 @@ GEO:51.57035;-0.14822
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-52ad18b9fef6@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270108T200000
 DTEND;TZID=Europe/London:20270108T213000
 SUMMARY:Recent Finds from Roman Vindolanda and Magna (Barbara Birley)
@@ -1088,7 +1241,7 @@ GEO:51.65926;-0.08612
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-4196bb8e9adb@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Cross Stitch Sampler inspired by a Victorian school girl’s work
@@ -1100,7 +1253,7 @@ GEO:51.45883;-0.30651
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-bef55a817812@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Using Discovery\, The National Archives' online catalogue
@@ -1113,7 +1266,7 @@ GEO:51.48111;-0.27954
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-3fd3b688ab34@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270109T110000
 DTEND;TZID=Europe/London:20270109T123000
 SUMMARY:Museum Tour – Morning
@@ -1127,7 +1280,7 @@ GEO:51.49228;-0.10517
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-e98f0a412b02@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270109T110000
 DTEND;TZID=Europe/London:20270109T123000
 SUMMARY:The Duke tour
@@ -1140,7 +1293,7 @@ GEO:51.5052;-0.18802
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-37e05d924b67@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270109T110000
 DTEND;TZID=Europe/London:20270109T123000
 SUMMARY:Along the Thames from Blackfriars to London Bridge
@@ -1152,7 +1305,7 @@ GEO:51.4974;-0.13132
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-b73b33e05e39@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270111T103000
 DTEND;TZID=Europe/London:20270111T120000
 SUMMARY:Members Event (Coffee Meet Up)
@@ -1166,7 +1319,7 @@ GEO:51.47845;-0.16977
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-650ae092e6ad@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270111T140000
 DTEND;TZID=Europe/London:20270111T153000
 SUMMARY:Spring 2027: History - The World of the High Middle Ages (Dr Mark P
@@ -1185,7 +1338,7 @@ GEO:51.57035;-0.14822
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-cc43efac3e43@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270111T140000
 DTEND;TZID=Europe/London:20270111T153000
 SUMMARY:Spring 2027: London Walks (Jenny Mill)
@@ -1202,7 +1355,7 @@ GEO:51.57035;-0.14822
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-99245a3d58c7@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270111T143000
 DTEND;TZID=Europe/London:20270111T160000
 SUMMARY:Camden Town (Paul Baker)
@@ -1214,7 +1367,7 @@ GEO:51.65331;-0.20483
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-47f74e73d231@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270111T190000
 DTEND;TZID=Europe/London:20270111T203000
 SUMMARY:Spring 2027: Musical Theatre Choir
@@ -1231,8 +1384,30 @@ URL:https://hlsi.org.uk/events/spring-2027-musical-theatre-choir/2027-01-11
 GEO:51.57035;-0.14822
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-c8657d913ec9@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:ART AND CRAFT South London Gallery Nairy Baghramian (Sim-Smith Gall
+ ery)
+DESCRIPTION:Camberwell Society\nCheck details on the organiser's page befor
+ e travelling.
+URL:https://www.camberwellsociety.org.uk/tag/whats-on/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-fe1c6cdbc898@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:THE CAMBERWELL NEWSLETTER ART South London Gallery (Nairy Baghramia
+ n)
+DESCRIPTION:Camberwell Society\nCheck details on the organiser's page befor
+ e travelling.
+URL:https://www.camberwellsociety.org.uk/tag/whats-on/
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-400280f073ed@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:The Romantic History of Copyright (Professor Daniel Susskind)
@@ -1244,7 +1419,7 @@ GEO:51.51759;-0.10974
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-7a6d3a474c9d@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:How does music contribute to the performance of the classics? part 
@@ -1257,7 +1432,7 @@ GEO:51.00197;-3.11668
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-956b6a53424c@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:What happens when myth meets modern music? ( ) (Webinar Series)
@@ -1267,8 +1442,8 @@ DESCRIPTION:Historical Association – Beckenham & Bromley Branch\nCheck de
 URL:https://www.history.org.uk/events
 END:VEVENT
 BEGIN:VEVENT
-UID:ev-3aeecc1c889d@uk-history-events
-DTSTAMP:20261214T005952Z
+UID:ev-3506040c11f7@uk-history-events
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270112T090000
 DTEND;TZID=Europe/London:20270112T103000
 SUMMARY:Spring 2027: Fitness for All
@@ -1285,7 +1460,7 @@ GEO:51.57035;-0.14822
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-6cf9c911f579@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270112T103000
 DTEND;TZID=Europe/London:20270112T120000
 SUMMARY:Spring 2027: French Improvers (Philippe Collin)
@@ -1302,7 +1477,7 @@ GEO:51.57035;-0.14822
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-ab28c8fc4a72@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270112T110000
 DTEND;TZID=Europe/London:20270112T123000
 SUMMARY:The story of Florence E. Dugdale & Alfred H. Hyatt (M. Anne Alexand
@@ -1320,7 +1495,7 @@ GEO:51.65926;-0.08612
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-f2411132883d@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270112T122000
 DTEND;TZID=Europe/London:20270112T135000
 SUMMARY:Spring 2027: Italian Higher Intermediate
@@ -1338,7 +1513,7 @@ GEO:51.57035;-0.14822
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-76a3ff5fc1c6@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270112T130900
 DTEND;TZID=Europe/London:20270112T143900
 SUMMARY:Chronological\, substantive and historiographical architecture (Sec
@@ -1350,8 +1525,8 @@ URL:https://www.history.org.uk/events/calendar
 GEO:50.79697;-1.09423
 END:VEVENT
 BEGIN:VEVENT
-UID:ev-43b7af02c9fb@uk-history-events
-DTSTAMP:20261214T005952Z
+UID:ev-3aeecc1c889d@uk-history-events
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270112T133000
 DTEND;TZID=Europe/London:20270112T150000
 SUMMARY:Spring 2027: Life Drawing (Judy Purbeck MA)
@@ -1368,7 +1543,7 @@ GEO:51.57035;-0.14822
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-dda60ff2a2d5@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270112T183000
 DTEND;TZID=Europe/London:20270112T200000
 SUMMARY:Educating Deptford: the Deptford Ragged School and it’s place in 
@@ -1381,7 +1556,7 @@ GEO:51.5199;-0.1034
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-f0df5e466c3a@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270112T194500
 DTEND;TZID=Europe/London:20270112T211500
 SUMMARY:The English Chalk Streams (Doug Kennedy)
@@ -1393,7 +1568,7 @@ GEO:51.38254;-0.06797
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-70bdd8106e84@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270112T200000
 DTEND;TZID=Europe/London:20270112T213000
 SUMMARY:The culture of dictatorships and authoritarianism in German history
@@ -1408,8 +1583,24 @@ URL:https://enfieldsociety.org.uk/event/the-culture-of-dictatorships-and-au
 GEO:51.65926;-0.08612
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-b8fca83fded6@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270112T200000
+DTEND;TZID=Europe/London:20270112T213000
+SUMMARY:Gothic London: the City of Nightmares
+LOCATION:Victoria Hall / Online\, HLSI\, 1 South Grove\, Highgate London\, 
+ London\, London\, N6 6BS
+DESCRIPTION:Highgate Literary & Scientific Institution\nMembers: Free\, Onl
+ ine or Victoria Hall Non-Members: £10\, Online or Victoria Hall. To atten
+ d in person\, please pay on the door Please book\, for online link only\, 
+ by 3pm on the day...\nCheck details on the organiser's page before travell
+ ing.
+URL:https://hlsi.org.uk/events/gothic-london-the-city-of-nightmares/
+GEO:51.57035;-0.14822
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-db637c1de9db@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:New Exhibition: Women of the Wandle
@@ -1421,7 +1612,7 @@ GEO:51.4025;-0.17053
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-38d66977b6fb@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270113T090000
 DTEND;TZID=Europe/London:20270113T103000
 SUMMARY:Spring 2027: Pilates (Weds)
@@ -1437,8 +1628,61 @@ URL:https://hlsi.org.uk/events/spring-2027-pilates-weds/2027-01-13/
 GEO:51.57035;-0.14822
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-97f9ee888fe7@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270113T100000
+DTEND;TZID=Europe/London:20270113T113000
+SUMMARY:Flying Stress Temporary Exhibition (Fighter Command)
+LOCATION:Bentley Priory Museum\, Mansion House Drive\, Stanmore\, HA7 3FB\,
+  United Kingdom\, Stanmore\, HA7 3FB
+DESCRIPTION:Bentley Priory Museum\n“ …the fear of being thought a cowar
+ d was more powerful than the fear of death…” Learn more about the ment
+ al health pressures faced by Fighter Command aircrew during the Second Wor
+ ld War through their personal stories and what maintained morale. This pro
+ ject has been funded by The National Lottery…\nCheck details on the orga
+ niser's page before travelling.
+URL:https://bentleypriorymuseum.org.uk/whats-on/flying-stress-temporary-exh
+ ibition-2/2027-01-13/
+GEO:51.62653;-0.33345
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-55f55dd44ce2@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270113T101500
+DTEND;TZID=Europe/London:20270113T114500
+SUMMARY:Spring 2027: Spanish Intermediate
+LOCATION:Linden Room\, Highgate Literary and Scientific Institution\, 11 So
+ uth Grove\, London\, N6 6BS\, United Kingdom\, London\, N6 6BS
+DESCRIPTION:Highgate Literary & Scientific Institution\nMembers: £170 Non-
+ members: £210 Concessions: £30 (call the office 020 8340 3343) This cour
+ se is for those who are confident with basic conversation and want to impr
+ ove their fluency and accuracy when talking about a wide range of subjects
+ \, and have studied for about 3-4 academic years of…\nCheck details on t
+ he organiser's page before travelling.
+URL:https://hlsi.org.uk/events/spring-2027-spanish-intermediate/2027-01-13/
+GEO:51.57035;-0.14822
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-0586e3cec99e@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270113T103000
+DTEND;TZID=Europe/London:20270113T120000
+SUMMARY:Spring 2027: Music Appreciation (Part 1)
+LOCATION:Victoria Hall\, Highgate Literary and Scientific Institution\, 11 
+ South Grove\, London\, N6 6BS\, United Kingdom\, London\, N6 6BS
+DESCRIPTION:Highgate Literary & Scientific Institution\nMembers: £90 Non-m
+ embers: £110 Concessions: £30 (call the office 020 8340 3343) Five Great
+  Concertos ‎Mozart: Piano Concerto in C minor\, K.491 ‎Beethoven: Viol
+ in Concerto Brahms: Piano Concerto No. 2 Dvořák: Cello Concerto Ravel: P
+ iano Concerto for the Left Hand\nCheck details on the organiser's page bef
+ ore travelling.
+URL:https://hlsi.org.uk/events/spring-2027-music-appreciation-part-1/2027-0
+ 1-13/
+GEO:51.57035;-0.14822
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-2a3278b37335@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270113T190000
 DTEND;TZID=Europe/London:20270113T203000
 SUMMARY:Sir Joseph Bazalgette his story: A ZOOM online talk (Stephen Fieldi
@@ -1451,7 +1695,7 @@ GEO:51.42361;-0.21634
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-ad04191e6144@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270113T200000
 DTEND;TZID=Europe/London:20270113T213000
 SUMMARY:Postcards of West London\, Paul Lang
@@ -1464,7 +1708,7 @@ GEO:51.475;-0.24187
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-9080477c93d1@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Draft National Curriculum for History: Primary listening event (Pri
@@ -1476,7 +1720,7 @@ URL:https://www.history.org.uk/events/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-8e6012a1ee64@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:The Napoleonic Wars: The Soldier's Experience (members-only event) 
@@ -1487,8 +1731,26 @@ DESCRIPTION:Historical Association – Beckenham & Bromley Branch\nCheck de
 URL:https://www.history.org.uk/events/calendar
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-0fae41e562ba@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270114T103000
+DTEND;TZID=Europe/London:20270114T120000
+SUMMARY:Spring 2027: Spanish Higher Intermediate (Elvira Lindo)
+LOCATION:Linden Room\, Highgate Literary and Scientific Institution\, 11 So
+ uth Grove\, London\, N6 6BS\, United Kingdom\, London\, N6 6BS
+DESCRIPTION:Highgate Literary & Scientific Institution\nMembers: £170 Non-
+ members:£210 Concessions: £30 (call the office 020 8340 3343) This cours
+ e is for those who are confident with basic conversation and want to impro
+ ve their fluency and accuracy when talking about a wide range of subjects\
+ , and have studied for 5 or 6 academic years (or equivalent)\,…\nCheck d
+ etails on the organiser's page before travelling.
+URL:https://hlsi.org.uk/events/spring-2027-spanish-higher-intermediate/2027
+ -01-14/
+GEO:51.57035;-0.14822
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-15e2977bd278@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270114T133000
 DTEND;TZID=Europe/London:20270114T150000
 SUMMARY:Days Out On The Elizabeth Line Talk
@@ -1499,8 +1761,27 @@ URL:https://www.haveringmuseum.org.uk/whats-on-events-at-havering-museum/
 GEO:51.57808;0.17999
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-409c0593524f@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270114T140000
+DTEND;TZID=Europe/London:20270114T153000
+SUMMARY:Spring 2027: Ten Houses\, Ten Stories: Real Country Houses on Scree
+ n (Amazon Prime)
+LOCATION:Gosling Room\, 11 South Grove Highgate\, London N6 6BS\, N6 6BS\, 
+ London\, N6 6BS
+DESCRIPTION:Highgate Literary & Scientific Institution\nMembers: £170 Non-
+ members: £210 Concessions: £30 (call the office 020 8340 3343) This cour
+ se combines architectural history with film and television studies to exam
+ ine how British country houses are represented on screen. Each week we wil
+ l discuss a film or television text from a range of genres\,…\nCheck det
+ ails on the organiser's page before travelling.
+URL:https://hlsi.org.uk/events/spring-2027-ten-houses-ten-stories-real-coun
+ try-houses-on-screen/2027-01-14/
+GEO:51.57035;-0.14822
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-eebba425c635@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270116T110000
 DTEND;TZID=Europe/London:20270116T123000
 SUMMARY:Museum Tour – Morning
@@ -1514,7 +1795,7 @@ GEO:51.49228;-0.10517
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-972fb3863af6@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Buildings at Risk talk
@@ -1525,7 +1806,7 @@ URL:https://hackneysociety.org/events/
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-0b2c65b62130@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Explaining ( )
@@ -1536,7 +1817,7 @@ URL:https://www.history.org.uk/events
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-3fe5cd5287e8@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Folklore at the Foundations of Writing History: Herodotus’ Ancien
@@ -1548,7 +1829,7 @@ URL:https://www.history.org.uk/events/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-034f6f2941fc@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270119T180000
 DTEND;TZID=Europe/London:20270119T193000
 SUMMARY:Teddington & The Hampton's Networking Event
@@ -1562,7 +1843,7 @@ GEO:51.41637;-0.37112
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-93bf40dc97cd@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270119T183000
 DTEND;TZID=Europe/London:20270119T200000
 SUMMARY:Uxbridge and the English Civil War\, Nicholas Schofield (Southgate 
@@ -1576,7 +1857,7 @@ GEO:51.52492;-0.13162
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-a016767d2e6b@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270119T200000
 DTEND;TZID=Europe/London:20270119T213000
 SUMMARY:Uxbridge and the English Civil War (Nicholas Schofield)
@@ -1588,7 +1869,7 @@ GEO:51.57715;-0.42521
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-e896b5d47520@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Zoom: Sculptures in the Urban Landscape
@@ -1599,7 +1880,7 @@ URL:https://www.blackheath.org/events-homepage
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-9c28d16e5d66@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Family History Group (Parish Records)
@@ -1611,7 +1892,7 @@ GEO:51.57808;0.17999
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-87e517d43c6c@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Online talk by Dr Mark Merrony\, Supernumerary Fellow\, Wolfson Col
@@ -1624,7 +1905,7 @@ GEO:51.52506;-0.01985
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-527a0a75c094@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Exploring Tudor England
@@ -1637,7 +1918,7 @@ GEO:51.48111;-0.27954
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-e7459ac4f443@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270120T183000
 DTEND;TZID=Europe/London:20270120T200000
 SUMMARY:The Eve of St. Agnes: Reading of John Keats's Poem
@@ -1650,7 +1931,7 @@ GEO:51.55548;-0.16821
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-a1118ed5bdb5@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270120T190000
 DTEND;TZID=Europe/London:20270120T203000
 SUMMARY:Listening Glossary’ with Hannah Kemp-Welch\, Anouchka Grose and A
@@ -1669,7 +1950,7 @@ GEO:51.54884;-0.17742
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-9cf6e47118b5@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270120T193000
 DTEND;TZID=Europe/London:20270120T210000
 SUMMARY:Lowe Ensemble (Shakespeare’s Stage)
@@ -1686,7 +1967,7 @@ GEO:51.57035;-0.14822
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-ec9607e7c9f6@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270120T194500
 DTEND;TZID=Europe/London:20270120T211500
 SUMMARY:Les Capon gives his annual round up to the Society of his Year in A
@@ -1699,7 +1980,7 @@ GEO:51.56952;0.01223
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-4a7fa2b30c7a@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Lee Miller at Farleys House (Ami Bouhassane)
@@ -1714,7 +1995,7 @@ GEO:51.59059;-0.01852
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-ce3de0964cc5@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270121T160000
 DTEND;TZID=Europe/London:20270121T173000
 SUMMARY:Wedlock: How Georgian Britain's Worst Husband Met Her Match (Wendy 
@@ -1730,7 +2011,7 @@ GEO:51.50767;-0.12498
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-49e8827b92ca@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270121T183000
 DTEND;TZID=Europe/London:20270121T200000
 SUMMARY:Magical Unreality on the Thames
@@ -1743,7 +2024,7 @@ GEO:51.52492;-0.13162
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-12986606304b@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270121T193000
 DTEND;TZID=Europe/London:20270121T210000
 SUMMARY:Talk by Jiff Bayliss
@@ -1755,7 +2036,7 @@ GEO:51.63164;0.00221
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-2929ae0521bb@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270121T193000
 DTEND;TZID=Europe/London:20270121T210000
 SUMMARY:A Private Life
@@ -1771,7 +2052,7 @@ GEO:51.57035;-0.14822
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-43db67d26def@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270121T200000
 DTEND;TZID=Europe/London:20270121T213000
 SUMMARY:Galaxies: Collisions\, Cannibals and the Cosmic Web (Jake Foster)
@@ -1783,7 +2064,7 @@ GEO:51.55517;-0.18187
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-ae3b7efb4e2a@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:News Flash
@@ -1795,7 +2076,7 @@ GEO:51.46205;-0.21396
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-3aac8965739a@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:The Tudors (title tbc) (Professor Susan Duran)
@@ -1808,7 +2089,7 @@ GEO:51.51244;-0.13187
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-6405488b7165@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Art and poster store tour
@@ -1821,8 +2102,34 @@ URL:https://www.ltmuseum.co.uk/whats-on
 GEO:51.51212;-0.12122
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-1e4828707369@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270123T110000
+DTEND;TZID=Europe/London:20270123T123000
+SUMMARY:Museum Tour – Morning
+LOCATION:2 Dugard Way (off Renfrew Road)\, London\, SE11 4TH
+DESCRIPTION:Cinema Museum\nA friendly guided tour to the Cinema Museum’s 
+ fascinating collection. The tour lasts for approximately two hours\, inclu
+ ding a screening of about thirty minutes of short films\nCheck details on 
+ the organiser's page before travelling.
+URL:https://cinemamuseum.org.uk/scheduled/museum-tour-morning-33/
+GEO:51.49228;-0.10517
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-bfc8c7036163@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270123T180000
+DTEND;TZID=Europe/London:20270123T193000
+SUMMARY:Twilight Tour
+LOCATION:13 Lincoln’s Inn Fields\, London\, WC2A 3BP
+DESCRIPTION:Sir John Soane's Museum\nCheck details on the organiser's page 
+ before travelling.
+URL:https://www.soane.org/whats-on/twilight-tour-23-jan-2027
+GEO:51.51696;-0.11795
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-e244831f72e3@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270125T183000
 DTEND;TZID=Europe/London:20270125T200000
 SUMMARY:Event |
@@ -1834,7 +2141,7 @@ GEO:51.48747;-0.16817
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-c5c720593ad6@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Penny Matheson - Exhibition
@@ -1846,7 +2153,7 @@ GEO:51.47869;-0.01082
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-93e1b4b19329@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Hackney Buildings and People Book Launch
@@ -1858,7 +2165,7 @@ GEO:51.55274;-0.04978
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-e68f4035f0cb@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Rome Before Rome: The Legends that Shaped the Romans (General Inter
@@ -1871,7 +2178,7 @@ GEO:51.46079;-2.60431
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-8518d0110bbb@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Sources and interpretations ( ) (Short Courses & Webinar Series)
@@ -1881,8 +2188,21 @@ DESCRIPTION:Historical Association – Beckenham & Bromley Branch\nCheck de
 URL:https://www.history.org.uk/events
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-609c60132c9d@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Cold War Cockpits
+LOCATION:RAF Museum London\, Grahame Park Way\, Colindale\, London\, London
+ \, NW9 5LL
+DESCRIPTION:RAF Museum London\nCheck details on the organiser's page before
+  travelling.
+URL:https://www.rafmuseum.org.uk/london/whats-going-on/
+GEO:51.59895;-0.23816
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-4f2f1370fcc8@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:An Introduction to Earthly Paradise
@@ -1896,20 +2216,8 @@ URL:https://www.wmgallery.org.uk/event/an-introduction-to-earthly-paradise-
 GEO:51.59059;-0.01852
 END:VEVENT
 BEGIN:VEVENT
-UID:ev-82dc0fdb8622@uk-history-events
-DTSTAMP:20261214T005952Z
-DTSTART;TZID=Europe/London:20270126T193000
-DTEND;TZID=Europe/London:20270126T210000
-SUMMARY:The 2023 Programme – at Stephens House
-LOCATION:Stephens House\, East End Road\, London\, N3 3QE
-DESCRIPTION:Finchley Society\nCheck details on the organiser's page before 
- travelling.
-URL:https://www.finchleysociety.org.uk/meetings/
-GEO:51.59687;-0.19623
-END:VEVENT
-BEGIN:VEVENT
 UID:ev-6df0feaca6cf@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270126T194500
 DTEND;TZID=Europe/London:20270126T211500
 SUMMARY:Ham House and Garden\, Serrie Meakins
@@ -1921,8 +2229,25 @@ URL:https://www.lamas.org.uk/history-and-archaeology-society-talks-and-even
 GEO:51.56952;0.01223
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-90555cdc60d0@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270126T200000
+DTEND;TZID=Europe/London:20270126T213000
+SUMMARY:Battle of the Arctic (Nazi Germany)
+LOCATION:Victoria Hall / Online\, HLSI\, 1 South Grove\, Highgate London\, 
+ London\, N6 6BS\, United Kingdom\, London\, N6 6BS
+DESCRIPTION:Highgate Literary & Scientific Institution\nMembers: Free\, Onl
+ ine or Victoria Hall Non-Members: £10\, Online or Victoria Hall. To atten
+ d in person\, please pay on the door Please book\, for online link only\, 
+ by 3pm on the day of the event Please join us for a drink in the Members
+ ’ Room after the lecture Battle of the Arctic The so-called…\nCheck de
+ tails on the organiser's page before travelling.
+URL:https://hlsi.org.uk/events/battle-of-the-arctic/
+GEO:51.57035;-0.14822
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-11d97e7699d0@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Aldwych: the end of the line
@@ -1936,7 +2261,7 @@ GEO:51.51212;-0.12122
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-455c31c567a6@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:The Great Stink of 1858
@@ -1946,7 +2271,7 @@ URL:https://www.rbhistory.org.uk/copy-of-programme-2022
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-60ac12f2e212@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270127T190000
 DTEND;TZID=Europe/London:20270127T203000
 SUMMARY:First Aid for Troops and Citizens
@@ -1959,7 +2284,7 @@ GEO:51.52192;-0.10251
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-bb74b0dd984a@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270127T193000
 DTEND;TZID=Europe/London:20270127T210000
 SUMMARY:Top of the Greasy Pole
@@ -1972,8 +2297,21 @@ URL:https://teddingtonsociety.org/our-events/top-of-the-greasy-pole?format=
 GEO:51.42647;-0.33588
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-1d07c83d68ef@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Monthly Museum Late - Museum Highlights Tour
+LOCATION:Florence Nightingale Museum\, Lambeth Palace Road\, London\, Londo
+ n\, SE1 7EP
+DESCRIPTION:Florence Nightingale Museum\nCheck details on the organiser's p
+ age before travelling.
+URL:https://www.florence-nightingale.co.uk/whats-on/
+GEO:51.50037;-0.11756
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-1a6ab3d75935@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:The Secret Royals: Spying and the Crown: Victoria to Diana (West Mi
@@ -1985,8 +2323,26 @@ URL:https://www.history.org.uk/events/calendar
 GEO:51.58576;-0.19681
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-e59df05f8c2e@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270128T110000
+DTEND;TZID=Europe/London:20270128T123000
+SUMMARY:Necessary Women: Stories of Parliament’s Working Women (Mari Taka
+ yanagi)
+LOCATION:Jubilee Hall\, 2 Parsonage Lane\, Enfield\, Enfield\, EN2 0AJ
+DESCRIPTION:Enfield Society\nTalk by Mari Takayanagi. Mari Takayanagi will 
+ explore stories of women workers in Parliament in the 19th and early 20th 
+ centuries from her book\, \\'Necessary Women: the Untold Story of Parliame
+ nt\\'s Working Women\\'\, co-authored with Elizabeth Hallam Smith. Come an
+ d hear about the cook immortalised…\nCheck details on the organiser's pa
+ ge before travelling.
+URL:https://enfieldsociety.org.uk/event/necessary-women-stories-of-parliame
+ nts-working-women/
+GEO:51.65926;-0.08612
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-e48bdb959181@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270128T113000
 DTEND;TZID=Europe/London:20270128T130000
 SUMMARY:Behind the Scenes at Sinfonia Smith Square
@@ -1998,7 +2354,7 @@ GEO:51.49609;-0.12694
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-3553fe5c3dcb@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270128T180000
 DTEND;TZID=Europe/London:20270128T193000
 SUMMARY:Freudian Research Seminar – The Photographic Afterlife: Desire\, 
@@ -2016,7 +2372,7 @@ GEO:51.54884;-0.17742
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-3810b4529dfe@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Defending the realm: the story of the Mary Rose
@@ -2030,7 +2386,7 @@ GEO:51.48111;-0.27954
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-81e79cc638e8@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270129T110000
 DTEND;TZID=Europe/London:20270129T123000
 SUMMARY:Friday Morning Talks: 'Ginger' Lacey (Dom Pound)
@@ -2048,7 +2404,7 @@ GEO:51.62653;-0.33345
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-2e3917ccaf16@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270129T110000
 DTEND;TZID=Europe/London:20270129T123000
 SUMMARY:Open Friday: The Fabric of Britain
@@ -2060,7 +2416,7 @@ GEO:51.50873;-0.13975
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-7b7db25817b3@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270129T183000
 DTEND;TZID=Europe/London:20270129T200000
 SUMMARY:The Whitechapel Society
@@ -2072,21 +2428,8 @@ URL:https://www.lamas.org.uk/history-and-archaeology-society-talks-and-even
 GEO:51.52492;-0.13162
 END:VEVENT
 BEGIN:VEVENT
-UID:ev-cd3204c8a5f0@uk-history-events
-DTSTAMP:20261214T005952Z
-DTSTART;VALUE=DATE:20270130
-DTEND;VALUE=DATE:20270131
-SUMMARY:Explore Croydon’s history by visiting us for free in the Croydon 
- Clocktower\, open Wednesdays - Saturdays
-LOCATION:Croydon Clocktower\, Katharine Street\, Croydon\, CR9 1ET
-DESCRIPTION:Museum of Croydon\nCheck details on the organiser's page before
-  travelling.
-URL:https://museumofcroydon.com/
-GEO:51.37191;-0.09951
-END:VEVENT
-BEGIN:VEVENT
 UID:ev-91dd2803b872@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270130T110000
 DTEND;TZID=Europe/London:20270130T123000
 SUMMARY:Sound Bath (Monika Gago)
@@ -2104,7 +2447,7 @@ GEO:51.62653;-0.33345
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-849a5e581811@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270130T153000
 DTEND;TZID=Europe/London:20270130T170000
 SUMMARY:The Strand and its heroes through time\, Geoffrey Browell
@@ -2117,7 +2460,7 @@ GEO:51.46264;-0.26262
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-0abf18feb8b9@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270130T170000
 DTEND;TZID=Europe/London:20270130T183000
 SUMMARY:The exhibition Peter Blake: In the Studio remains fully accessible\
@@ -2130,7 +2473,7 @@ GEO:51.51091;-0.30709
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-b84f9587d58d@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270130T180000
 DTEND;TZID=Europe/London:20270130T193000
 SUMMARY:Members Event (Twelfth Night Social)
@@ -2140,7 +2483,7 @@ URL:https://www.batterseasociety.org.uk/the-battersea-society-events
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-bc8968912346@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:First World War Tour
@@ -2154,7 +2497,7 @@ GEO:51.59895;-0.23816
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-7f80f0448564@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270131T194500
 DTEND;TZID=Europe/London:20270131T211500
 SUMMARY:Marianne North: A Victorian Lady Traveller and her gallery at Kew G
@@ -2167,7 +2510,7 @@ GEO:51.38254;-0.06797
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-caa83fd33550@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270201T200000
 DTEND;TZID=Europe/London:20270201T213000
 SUMMARY:Prince George and Master Frederick (Rosalind Freeborn)
@@ -2179,7 +2522,7 @@ GEO:51.44691;-0.32706
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-aa99a9886bdc@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:English Churches in Turkey: the architectural and social history of
@@ -2191,7 +2534,7 @@ URL:https://www.history.org.uk/events/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-8d057d981591@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:The Myth of the Golden Age from Greece to Rome ( ) (Short Courses &
@@ -2203,7 +2546,7 @@ URL:https://www.history.org.uk/events/categories/general
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-24feb4c06b60@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Why do classical authors use metals to explain the different ages? 
@@ -2217,7 +2560,7 @@ GEO:51.46079;-2.60431
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-5fc8a912b3ef@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270202T130000
 DTEND;TZID=Europe/London:20270202T143000
 SUMMARY:Fellows' Tour (Dr Michael Carter FSA FRHistS)
@@ -2228,8 +2571,24 @@ URL:https://www.sal.org.uk/events/
 GEO:51.50873;-0.13975
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-3899f3baf092@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270202T200000
+DTEND;TZID=Europe/London:20270202T213000
+SUMMARY:True Crime in Camden
+LOCATION:Victoria Hall / Online\, HLSI\, 1 South Grove\, Highgate London\, 
+ London\, London\, N6 6BS
+DESCRIPTION:Highgate Literary & Scientific Institution\nMembers: Free\, Onl
+ ine or Victoria Hall Non-Members: £10\, Online or Victoria Hall. To atten
+ d in person\, please pay on the door Please book\, for online link only\, 
+ by 3pm on the day...\nCheck details on the organiser's page before travell
+ ing.
+URL:https://hlsi.org.uk/events/true-crime-in-camden/
+GEO:51.57035;-0.14822
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-252a15649427@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270204T110000
 DTEND;TZID=Europe/London:20270204T123000
 SUMMARY:FOR FELLOWS: A chance for Fellows to join us for an introductory to
@@ -2241,8 +2600,20 @@ URL:https://www.sal.org.uk/events/
 GEO:51.50873;-0.13975
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-d12cf9e97d5d@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270204T170000
+DTEND;TZID=Europe/London:20270204T183000
+SUMMARY:Odium Genealogicum
+LOCATION:Burlington House\, Piccadilly\, London\, W1J 0BE
+DESCRIPTION:Society of Antiquaries of London\nCheck details on the organise
+ r's page before travelling.
+URL:https://www.sal.org.uk/events/
+GEO:51.50873;-0.13975
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-1c6d1e77f5bd@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270204T200000
 DTEND;TZID=Europe/London:20270204T213000
 SUMMARY:History of Kodak in Harrow\, Tony Earle
@@ -2254,7 +2625,7 @@ GEO:51.59406;-0.38328
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-ea2258a2bd8b@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Sisters\, rivals\, queens: the reigns of Mary I and Elizabeth I
@@ -2267,25 +2638,38 @@ URL:https://www.nationalarchives.gov.uk/whats-on/events/sisters-rivals-quee
 GEO:51.48111;-0.27954
 END:VEVENT
 BEGIN:VEVENT
-UID:ev-d93c4168ab2c@uk-history-events
-DTSTAMP:20261214T005952Z
-DTSTART;TZID=Europe/London:20270205T130000
-DTEND;TZID=Europe/London:20270205T143000
-SUMMARY:Philip Diggle: yes I said yes I will Yes
-LOCATION:Victoria Hall\, Highgate Literary and Scientific Institution\, 11 
- South Grove\, London\, London\, N6 6BS
-DESCRIPTION:Highgate Literary & Scientific Institution\nGallery times Wedne
- sdays to Fridays 13:00-17:00 Saturdays & Sundays 10:00-16:00 Mondays & Tue
- sdays closed Private View: Friday 5 February Philip Diggle returns to High
- gate Gallery for his ninth show displaying...\nCheck details on the organi
- ser's page before travelling.
-URL:https://hlsi.org.uk/events/philip-diggle-yes-i-said-yes-i-will-yes-2-2/
- 2027-02-05/
-GEO:51.57035;-0.14822
+UID:ev-b094af498d9b@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270205T110000
+DTEND;TZID=Europe/London:20270205T123000
+SUMMARY:Friday Morning Talks: A Year on the BBMF
+LOCATION:Bentley Priory Museum\, Mansion House Drive\, Stanmore\, HA7 3FB\,
+  United Kingdom\, Stanmore\, HA7 3FB
+DESCRIPTION:Bentley Priory Museum\nJoin us at the Museum for our Friday Mor
+ ning Talk\, where former Flt Lt. Chris ‘Stradders’ Stradling MBE\, wil
+ l be talking to us about everything involved with operating the BBMF (Batt
+ le of Britain Memorial Flight) for the year. Having served for 3 years as 
+ Bomber Navigator on the Battle of Britain…\nCheck details on the organis
+ er's page before travelling.
+URL:https://bentleypriorymuseum.org.uk/whats-on/friday-morning-talks-a-year
+ -on-the-bbmf-with-chris-stradling/
+GEO:51.62653;-0.33345
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-68740204bf04@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270205T180000
+DTEND;TZID=Europe/London:20270205T193000
+SUMMARY:Recent RHS Events: July to November 2026
+LOCATION:Online
+DESCRIPTION:Royal Historical Society\nCheck details on the organiser's page
+  before travelling.
+URL:https://royalhistsoc.org/events/
+GEO:51.52357;-0.1324
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-c9ddf8104803@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Print Making inspired by our exhibition From the Stores
@@ -2297,7 +2681,7 @@ GEO:51.45883;-0.30651
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-d2d0dacaa5d6@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270206T110000
 DTEND;TZID=Europe/London:20270206T123000
 SUMMARY:The Real Gems of London
@@ -2308,8 +2692,26 @@ URL:https://thethorneyislandsociety.org.uk/ttis/index.php/events
 GEO:51.4974;-0.13132
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-932053972f64@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270206T133000
+DTEND;TZID=Europe/London:20270206T150000
+SUMMARY:Creative Writing (Rachel Barnett Jones)
+LOCATION:Bentley Priory Museum\, Mansion House Drive\, Stanmore\, HA7 3FB\,
+  United Kingdom\, Stanmore\, HA7 3FB
+DESCRIPTION:Bentley Priory Museum\nAn afternoon of allowing your creativity
+  to flow in words! Come and join local writer Rachel Barnett-Jones in this
+  interactive workshop where you create a character and write a monologue f
+ or them – all while playing games and having fun. Suitable for anyone ag
+ ed 10 to 110. Adults and children…\nCheck details on the organiser's pag
+ e before travelling.
+URL:https://bentleypriorymuseum.org.uk/whats-on/creative-writing-with-rache
+ l-barnett-jones/
+GEO:51.62653;-0.33345
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-5123ee405fbd@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270208T143000
 DTEND;TZID=Europe/London:20270208T160000
 SUMMARY:Who was St Albans? His life and time in Roman Verulamium (Neill San
@@ -2321,8 +2723,20 @@ URL:https://www.barnetmuseum.co.uk/lecture-programme.html
 GEO:51.65331;-0.20483
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-75bf3f090549@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:The Great Green Mirage (Public Health)
+LOCATION:Barnard's Inn Hall London\, London\, EC1N 2HH
+DESCRIPTION:Gresham College\nCheck details on the organiser's page before t
+ ravelling.
+URL:https://www.gresham.ac.uk/whats-on
+GEO:51.51759;-0.10974
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-ea2346c9fbf5@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:War\, Cookbooks\, and a Leicestershire Lass: Networks of Identity a
@@ -2334,7 +2748,7 @@ URL:https://www.history.org.uk/events/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-ce2575586d3a@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270209T140000
 DTEND;TZID=Europe/London:20270209T153000
 SUMMARY:The Kerley Collection: A Journey Through Harrow’s Railway History
@@ -2346,11 +2760,11 @@ GEO:51.59369;-0.3527
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-b78861315e0a@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270209T183000
 DTEND;TZID=Europe/London:20270209T200000
 SUMMARY:AGM and Presidential Address – The Great Fire did not take place
- …quite as you thought it did… (View Lecture)
+ …quite as you thought it did (View Lecture)
 LOCATION:Clerkenwell\, EC1M 6EL
 DESCRIPTION:London & Middlesex Archaeological Society\nCheck details on the
   organiser's page before travelling.
@@ -2358,8 +2772,22 @@ URL:https://www.lamas.org.uk/lectures-lamas/
 GEO:51.5199;-0.1034
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-c87a6117ed6c@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270209T200000
+DTEND;TZID=Europe/London:20270209T213000
+SUMMARY:Henry V (Illustrated) (Professor Anne Curry)
+LOCATION:Jubilee Hall\, 2 Parsonage Lane\, Enfield\, Enfield\, EN2 0AJ
+DESCRIPTION:Enfield Society\nTalk by Professor Anne Curry\, University of S
+ outhampton. Historical Association talks are free to HA members. Non-membe
+ rs are welcome for £2 each\, payable at the door. No need to book.\nCheck
+  details on the organiser's page before travelling.
+URL:https://enfieldsociety.org.uk/event/henry-v-illustrated-2/
+GEO:51.65926;-0.08612
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-209c0be17af3@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270209T200000
 DTEND;TZID=Europe/London:20270209T213000
 SUMMARY:2027 Lectures (Han Li)
@@ -2370,8 +2798,27 @@ URL:https://www.hadas.org.uk/annual-programme/
 GEO:51.59687;-0.19623
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-6b16708ac240@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270209T200000
+DTEND;TZID=Europe/London:20270209T213000
+SUMMARY:After 100 years of serving the public\, does the BBC have a future?
+  (Judith Townend)
+LOCATION:Victoria Hall / Online\, HLSI\, 1 South Grove\, Highgate London\, 
+ London\, N6 6BS\, United Kingdom\, London\, N6 6BS
+DESCRIPTION:Highgate Literary & Scientific Institution\nMembers: Free\, Onl
+ ine or Victoria Hall Non-Members: £10\, Online or Victoria Hall. To atten
+ d in person\, please pay on the door Please book\, for online link only\, 
+ by 3pm on the day of the event Please join us for a drink in the Members
+ ’ Room after the lecture After 100 years of serving the public\,…\nChe
+ ck details on the organiser's page before travelling.
+URL:https://hlsi.org.uk/events/after-100-years-of-serving-the-public-does-t
+ he-bbc-have-a-future/
+GEO:51.57035;-0.14822
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-2e6132c51158@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Walk & Talk: Highgate
@@ -2381,7 +2828,7 @@ URL:https://www.blackheath.org/events-homepage
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-57f071245a5e@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Big Little Lives: Recovering the Histories of Everyone Else
@@ -2392,8 +2839,20 @@ URL:https://www.gresham.ac.uk/whats-on/big-little-lives
 GEO:51.51759;-0.10974
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-3d83a4da61d0@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Hallie Rubenhold
+LOCATION:Barnard's Inn Hall London\, London\, EC1N 2HH
+DESCRIPTION:Gresham College\nCheck details on the organiser's page before t
+ ravelling.
+URL:https://www.gresham.ac.uk/whats-on
+GEO:51.51759;-0.10974
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-796968ee7abe@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:Elizabeth I and William Cecil\, Lord Burghley: two minds or one? (m
@@ -2407,7 +2866,7 @@ GEO:51.73816;0.46339
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-704e737503a1@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270211T193000
 DTEND;TZID=Europe/London:20270211T210000
 SUMMARY:The Great Exhibition of 1851\, a talk (Jef Page)
@@ -2419,22 +2878,24 @@ GEO:51.63164;0.00221
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-262f74b9401c@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270211T193000
 DTEND;TZID=Europe/London:20270211T210000
 SUMMARY:La Grazia
 LOCATION:Victoria Hall\, Highgate Literary and Scientific Institution\, 11 
- South Grove\, London\, London\, N6 6BS
+ South Grove\, London\, N6 6BS\, United Kingdom\, London\, N6 6BS
 DESCRIPTION:Highgate Literary & Scientific Institution\nIndividual Films: H
  LSI Members: £11 / Non-Members £15 Please note that this event will be t
  aking place in our Victoria Hall\, which is step free. From the award-winn
- ing director...\nCheck details on the organiser's page before travelling.
+ ing director of The Great Beauty\, this latest film is a poetic meditation
+  and exploration of love\, duty and personal freedom. A…\nCheck details 
+ on the organiser's page before travelling.
 URL:https://hlsi.org.uk/events/la-grazia/
 GEO:51.57035;-0.14822
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-0e16f565e586@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270211T201500
 DTEND;TZID=Europe/London:20270211T214500
 SUMMARY:Professor Ian Mills (University of Reading) (Scientific Measurement
@@ -2447,7 +2908,7 @@ GEO:51.55517;-0.18187
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-e2a2399dfea4@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:The Spanish Armada: 1588 in the archives
@@ -2459,8 +2920,20 @@ URL:https://www.nationalarchives.gov.uk/whats-on/events/the-spanish-armada/
 GEO:51.48111;-0.27954
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-3c3773d3896e@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270212T200000
+DTEND;TZID=Europe/London:20270212T213000
+SUMMARY:Recent Finds from Roman Vindolanda and Magna (Barbara Birley)
+LOCATION:Jubilee Hall\, Parsonage Lane\, Enfield\, EN2 0AJ
+DESCRIPTION:Enfield Archaeological Society\nCheck details on the organiser'
+ s page before travelling.
+URL:https://enfarchsoc.org/lectures/
+GEO:51.65926;-0.08612
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-4ee82820be70@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270212T200000
 DTEND;TZID=Europe/London:20270212T213000
 SUMMARY:The Excavation of a Roman Villa and Estate at Newhall Harlow (Ian H
@@ -2472,8 +2945,33 @@ URL:https://enfarchsoc.org/lectures/
 GEO:51.65926;-0.08612
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-32ada5b8d602@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Imperial War Museums home (Load More)
+LOCATION:Lambeth Road London\, London\, SE1 6HZ
+DESCRIPTION:Imperial War Museums (London sites)\nCheck details on the organ
+ iser's page before travelling.
+URL:https://www.iwm.org.uk/whats-on
+GEO:51.49601;-0.10833
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-9a4086f14d00@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270213T180000
+DTEND;TZID=Europe/London:20270213T193000
+SUMMARY:Candlelit Late: Medieval Valentine
+LOCATION:Strawberry Hill House & Garden\, 268 Waldegrave Road\, Twickenham\
+ , Twickenham\, TW1 4ST
+DESCRIPTION:Strawberry Hill House & Garden\nCheck details on the organiser'
+ s page before travelling.
+URL:https://www.strawberryhillhouse.org.uk/whats-on/
+GEO:51.439;-0.33342
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-554fcbf9c4f4@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Behind-the-Scenes Tour (British Sign Language Interpretation)
@@ -2488,7 +2986,7 @@ GEO:51.50338;-0.07655
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-3061dc4ed93f@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270214T201500
 DTEND;TZID=Europe/London:20270214T214500
 SUMMARY:Prof. Oliver Rackham (Corpus Christi)
@@ -2500,7 +2998,7 @@ GEO:51.55517;-0.18187
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-3fb7ea40fca7@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270215T183000
 DTEND;TZID=Europe/London:20270215T200000
 SUMMARY:Event | (Sir Simon Jenkins)
@@ -2512,7 +3010,7 @@ GEO:51.48747;-0.16817
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-26445803ccb0@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270215T200000
 DTEND;TZID=Europe/London:20270215T213000
 SUMMARY:Make Your Own Way
@@ -2523,8 +3021,41 @@ URL:https://pinnerlhs.org.uk/programme/
 GEO:51.59406;-0.38328
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-d7d2e3fce42b@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:A visit to the ruins of the Roman Temple of Mithras in the heart of
+  the City of London
+DESCRIPTION:Battersea Society\nCheck details on the organiser's page before
+  travelling.
+URL:https://www.batterseasociety.org.uk/events
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-1cc98aa29637@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Visit to the London Mithraeum
+DESCRIPTION:Battersea Society\nCheck details on the organiser's page before
+  travelling.
+URL:https://www.batterseasociety.org.uk/events
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-4ffe511dc077@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Journalism as a Public Good
+LOCATION:Barnard's Inn Hall London\, London\, EC1N 2HH
+DESCRIPTION:Gresham College\nCheck details on the organiser's page before t
+ ravelling.
+URL:https://www.gresham.ac.uk/whats-on
+GEO:51.51759;-0.10974
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-aa88c90b3207@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270216T194500
 DTEND;TZID=Europe/London:20270216T211500
 SUMMARY:National Trust archaeology in London (Nathalie Cohen)
@@ -2535,8 +3066,26 @@ URL:https://cnhss.co.uk/our-event-programme/
 GEO:51.38254;-0.06797
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-5eee7260d0a1@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270216T200000
+DTEND;TZID=Europe/London:20270216T213000
+SUMMARY:A Year with Gilbert White: The First Great Nature Writer
+LOCATION:Victoria Hall / Online\, HLSI\, 1 South Grove\, Highgate London\, 
+ London\, N6 6BS\, United Kingdom\, London\, N6 6BS
+DESCRIPTION:Highgate Literary & Scientific Institution\nMembers: Free\, Onl
+ ine or Victoria Hall Non-Members: £10\, Online or Victoria Hall. To atten
+ d in person\, please pay on the door Please book\, for online link only\, 
+ by 3pm on the day of the event Please join us for a drink in the Members
+ ’ Room after the lecture A Year with Gilbert White: The First…\nCheck 
+ details on the organiser's page before travelling.
+URL:https://hlsi.org.uk/events/a-year-with-gilbert-white-the-first-great-na
+ ture-writer/
+GEO:51.57035;-0.14822
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-bf2fca78fa8e@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270216T201500
 DTEND;TZID=Europe/London:20270216T214500
 SUMMARY:Dr Mike Porter (University College London)
@@ -2548,7 +3097,7 @@ GEO:51.55517;-0.18187
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-916a717357ad@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270216T201500
 DTEND;TZID=Europe/London:20270216T214500
 SUMMARY:Clerkenwell and the City of London – a Major Medieval Monastic Ce
@@ -2561,7 +3110,7 @@ GEO:51.57715;-0.42521
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-d8622aeb01fa@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:Online talk by Prof Richard Overy\, Professor of Archaeology and Hi
@@ -2573,7 +3122,7 @@ URL:https://www.history.org.uk/events/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-c9bd3b14239a@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270217T194500
 DTEND;TZID=Europe/London:20270217T211500
 SUMMARY:The Livery Companies of the City of London (David Williams)
@@ -2584,8 +3133,20 @@ URL:http://www.leytonhistorysociety.org/
 GEO:51.56952;0.01223
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-61c464136911@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Professor Mícheál Ó Mainnín
+LOCATION:Barnard's Inn Hall London\, London\, EC1N 2HH
+DESCRIPTION:Gresham College\nCheck details on the organiser's page before t
+ ravelling.
+URL:https://www.gresham.ac.uk/whats-on
+GEO:51.51759;-0.10974
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-9b49055b411a@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270218T153000
 DTEND;TZID=Europe/London:20270218T170000
 SUMMARY:India Wright at isw28@cam.ac.uk
@@ -2597,7 +3158,7 @@ URL:https://londontopsoc.org/wp-content/uploads/2026/12/Newsletter-No-103-N
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-247481ea4ec6@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270218T200000
 DTEND;TZID=Europe/London:20270218T213000
 SUMMARY:Geography of Lanzarote and the science of Xenoliths (Clarissa Mitch
@@ -2610,7 +3171,7 @@ GEO:51.55517;-0.18187
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-8719ea41fb2e@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270218T201500
 DTEND;TZID=Europe/London:20270218T214500
 SUMMARY:Tony Mann (University of Greenwich)
@@ -2622,7 +3183,7 @@ GEO:51.55517;-0.18187
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-c9719fdc03d8@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Queerness and the Cambridge Spies
@@ -2636,11 +3197,11 @@ GEO:51.48111;-0.27954
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-e982f1a6ce94@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270221T100000
 DTEND;TZID=Europe/London:20270221T113000
 SUMMARY:Be guided around the exhibition in the photographers’ own words\,
-  with detailed…
+  with detailed
 LOCATION:100 London Road\, Forest Hill\, SE23 3PQ
 DESCRIPTION:Horniman Museum\nCheck details on the organiser's page before t
  ravelling.
@@ -2649,7 +3210,7 @@ GEO:51.44113;-0.06074
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-8287399f6f6c@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270221T201500
 DTEND;TZID=Europe/London:20270221T214500
 SUMMARY:Dr. David Bailin (University of Sussex)
@@ -2660,8 +3221,21 @@ URL:https://www.hampsteadscience.ac.uk/talks.html
 GEO:51.55517;-0.18187
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-dc6fb5a4ab88@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270222T100000
+DTEND;TZID=Europe/London:20270222T113000
+SUMMARY:House Guided Tour – Last Sunday of the Month
+LOCATION:Strawberry Hill House & Garden\, 268 Waldegrave Road\, Twickenham\
+ , Twickenham\, TW1 4ST
+DESCRIPTION:Strawberry Hill House & Garden\nCheck details on the organiser'
+ s page before travelling.
+URL:https://www.strawberryhillhouse.org.uk/whats-on/
+GEO:51.439;-0.33342
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-dc1190b65654@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270222T160000
 DTEND;TZID=Europe/London:20270222T173000
 SUMMARY:Impact of the English Reformation on Cathedral Communities in the M
@@ -2675,7 +3249,7 @@ GEO:50.37544;-4.13794
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-e38507e87f70@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270222T201500
 DTEND;TZID=Europe/London:20270222T214500
 SUMMARY:Dr Chris Welch (Kingston University) (Space Kites)
@@ -2686,8 +3260,20 @@ URL:https://www.hampsteadscience.ac.uk/talks.html
 GEO:51.55517;-0.18187
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-f951e54a7fee@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:How to Socialise with the Dead (Public Health)
+LOCATION:Barnard's Inn Hall London\, London\, EC1N 2HH
+DESCRIPTION:Gresham College\nCheck details on the organiser's page before t
+ ravelling.
+URL:https://www.gresham.ac.uk/whats-on
+GEO:51.51759;-0.10974
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-22848601cc40@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
 SUMMARY:An Introduction to Earthly Paradise
@@ -2702,7 +3288,7 @@ GEO:51.59059;-0.01852
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-470ebca33a00@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270223T193000
 DTEND;TZID=Europe/London:20270223T210000
 SUMMARY:Petrie’s People – Famous People in Barnet (Hugh Petrie)
@@ -2713,8 +3299,25 @@ URL:https://www.finchleysociety.org.uk/meetings/
 GEO:51.59687;-0.19623
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-ed489614bc96@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270223T200000
+DTEND;TZID=Europe/London:20270223T213000
+SUMMARY:The Observer Reborn
+LOCATION:Victoria Hall / Online\, HLSI\, 1 South Grove\, Highgate London\, 
+ London\, N6 6BS\, United Kingdom\, London\, N6 6BS
+DESCRIPTION:Highgate Literary & Scientific Institution\nMembers: Free\, Onl
+ ine or Victoria Hall Non-Members: £10\, Online or Victoria Hall. To atten
+ d in person\, please pay on the door Please book\, for online link only\, 
+ by 3pm on the day of the event Please join us for a drink in the Members
+ ’ Room after the lecture The Observer Reborn James Harding is…\nCheck 
+ details on the organiser's page before travelling.
+URL:https://hlsi.org.uk/events/the-observer-reborn/
+GEO:51.57035;-0.14822
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-d34f9a0d2443@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270223T201500
 DTEND;TZID=Europe/London:20270223T214500
 SUMMARY:Dr Philip Jones (MBDA) (Satellite Navigation)
@@ -2726,7 +3329,7 @@ GEO:51.55517;-0.18187
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-512cfa2ef924@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:A cleaner and greener borough
@@ -2737,7 +3340,7 @@ URL:https://www.kensingtonsociety.org/eventpage/
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-e8e4902f57b7@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:Introduction to Art History: Short Course
@@ -2749,7 +3352,7 @@ GEO:51.51091;-0.30709
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-0c21a0a83b2e@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:The 2000 year history of London in 12 Secret Places
@@ -2758,8 +3361,29 @@ DESCRIPTION:Rotherhithe and Bermondsey Local History Society\nCheck details
 URL:https://www.rbhistory.org.uk/copy-of-programme-2022
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-4b7ba178ff02@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:A special screening of the 1957 classic courtroom drama Witness for
+  the Prosecution
+DESCRIPTION:Battersea Society\nCheck details on the organiser's page before
+  travelling.
+URL:https://www.batterseasociety.org.uk/events
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-82b6c1625d44@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Film Night at the RCA
+DESCRIPTION:Battersea Society\nCheck details on the organiser's page before
+  travelling.
+URL:https://www.batterseasociety.org.uk/events
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-706a99942442@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:James VI/I (West Midlands)
@@ -2771,7 +3395,7 @@ GEO:51.44838;-0.95439
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-c04da2ba31d8@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:Current exhibition
@@ -2784,7 +3408,7 @@ GEO:51.52506;-0.10724
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-80f607f4d361@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270225T120000
 DTEND;TZID=Europe/London:20270225T133000
 SUMMARY:Transport: Westminster
@@ -2796,7 +3420,7 @@ GEO:51.42361;-0.21634
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-7ca8f81df7d8@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270225T180000
 DTEND;TZID=Europe/London:20270225T193000
 SUMMARY:Freudian Research Seminar – The Consoling Eidolon: A Psychoanalyt
@@ -2814,7 +3438,7 @@ GEO:51.54884;-0.17742
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-82ad1dfb7e01@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270225T193000
 DTEND;TZID=Europe/London:20270225T210000
 SUMMARY:Trent Park House\, Its History and Secrets (Sue Elliott)
@@ -2826,7 +3450,7 @@ GEO:51.59687;-0.19623
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-f74296774424@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270226T110000
 DTEND;TZID=Europe/London:20270226T123000
 SUMMARY:Open Friday: Medieval Lincoln
@@ -2838,7 +3462,7 @@ GEO:51.50873;-0.13975
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-8a32d3343017@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270227T140000
 DTEND;TZID=Europe/London:20270227T153000
 SUMMARY:BSL Tours of The Postal Museum
@@ -2851,7 +3475,7 @@ GEO:51.52476;-0.11406
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-349d20b28beb@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Zoom: Tropical Medicine on the Thames\; The Seaman's Hospital
@@ -2861,8 +3485,20 @@ DESCRIPTION:Blackheath Society\nCheck details on the organiser's page befor
 URL:https://www.blackheath.org/events-homepage
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-68e8f2f063b0@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:AI as Companion? From Digital Pets to Simulated Empathy
+LOCATION:Barnard's Inn Hall London\, London\, EC1N 2HH
+DESCRIPTION:Gresham College\nCheck details on the organiser's page before t
+ ravelling.
+URL:https://www.gresham.ac.uk/whats-on
+GEO:51.51759;-0.10974
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-3cbc145d7c63@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270301T100000
 DTEND;TZID=Europe/London:20270301T113000
 SUMMARY:J W M Turner Living and Painting in Middlesex
@@ -2873,8 +3509,69 @@ URL:https://botlhs.co.uk/2026/08/programme-of-talks-oct-2026-may-2027/
 GEO:51.44691;-0.32706
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-fcca6b0d914f@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Cloudy\, with a Chance of Orange Rain (Artificial Intelligence)
+LOCATION:Barnard's Inn Hall London\, London\, EC1N 2HH
+DESCRIPTION:Gresham College\nCheck details on the organiser's page before t
+ ravelling.
+URL:https://www.gresham.ac.uk/whats-on
+GEO:51.51759;-0.10974
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-b64363d15b8e@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270302T200000
+DTEND;TZID=Europe/London:20270302T213000
+SUMMARY:The Making of Manderley Press (Rebeka Russell)
+LOCATION:Victoria Hall / Online\, HLSI\, 1 South Grove\, Highgate London\, 
+ London\, N6 6BS\, United Kingdom\, London\, N6 6BS
+DESCRIPTION:Highgate Literary & Scientific Institution\nMembers: Free\, Onl
+ ine or Victoria Hall Non-Members: £10\, Online or Victoria Hall. To atten
+ d in person\, please pay on the door Please book\, for online link only\, 
+ by 3pm on the day of the event Please join us for a drink in the Members
+ ’ Room after the lecture The Making of Manderley Press Speaker:…\nChec
+ k details on the organiser's page before travelling.
+URL:https://hlsi.org.uk/events/the-making-of-manderley-press/
+GEO:51.57035;-0.14822
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-914f79eadf60@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Battersea Society Small Talk - On this Day
+DESCRIPTION:Battersea Society\nCheck details on the organiser's page before
+  travelling.
+URL:https://www.batterseasociety.org.uk/events
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-5a1145ef4599@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Battersea Sportswomen past and present
+DESCRIPTION:Battersea Society\nCheck details on the organiser's page before
+  travelling.
+URL:https://www.batterseasociety.org.uk/events
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-598f0aed6325@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Climate change
+LOCATION:Barnard's Inn Hall London\, London\, EC1N 2HH
+DESCRIPTION:Gresham College\nCheck details on the organiser's page before t
+ ravelling.
+URL:https://www.gresham.ac.uk/whats-on
+GEO:51.51759;-0.10974
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-8f96e5731aee@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:Hidden in plain sight: Mathilda I and the Norman Conquest
@@ -2888,7 +3585,7 @@ GEO:51.48111;-0.27954
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-dabeb1e7449e@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270304T133000
 DTEND;TZID=Europe/London:20270304T150000
 SUMMARY:Whitehall Historic House\, Cheam
@@ -2900,7 +3597,7 @@ GEO:51.35972;-0.21743
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-35d8e3e7ce55@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270304T200000
 DTEND;TZID=Europe/London:20270304T213000
 SUMMARY:Research Group Presentation\, PLHS Research Group
@@ -2912,7 +3609,7 @@ GEO:51.59406;-0.38328
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-7f09f0c05800@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270305T103000
 DTEND;TZID=Europe/London:20270305T120000
 SUMMARY:Spring 2027: Graham Greene in the Cinema (Carol Reed)
@@ -2929,7 +3626,7 @@ GEO:51.57035;-0.14822
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-73a359e5a946@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270305T130000
 DTEND;TZID=Europe/London:20270305T143000
 SUMMARY:Paul Hiles: Between Horizons
@@ -2946,7 +3643,7 @@ GEO:51.57035;-0.14822
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-9437fbd50068@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270305T183000
 DTEND;TZID=Europe/London:20270305T200000
 SUMMARY:Part 2 (Past Events)
@@ -2956,7 +3653,7 @@ URL:https://hackneyhistory.org/events/
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-d6a92400cc7c@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270306T100000
 DTEND;TZID=Europe/London:20270306T113000
 SUMMARY:Audio-Described Tour of The Postal Museum
@@ -2968,8 +3665,21 @@ URL:https://www.postalmuseum.org/event/audio-described-tours/
 GEO:51.52476;-0.11406
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-ef394b86bbd9@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270307T140000
+DTEND;TZID=Europe/London:20270307T153000
+SUMMARY:The Hair We Keep: Death\, Distance and Remembrance at Kensal Green 
+ (Tour\, Lunch and Workshop)
+LOCATION:Harrow Road\, London\, W10 4RA
+DESCRIPTION:Friends of Kensal Green Cemetery\nCheck details on the organise
+ r's page before travelling.
+URL:https://www.kensalgreen.co.uk/events.php
+GEO:51.52796;-0.21666
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-66320577eed2@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270308T143000
 DTEND;TZID=Europe/London:20270308T160000
 SUMMARY:Wicked Ladies and Pie-Men Highway Robbery in Hertfordshire (Nick Bl
@@ -2981,8 +3691,20 @@ URL:https://www.barnetmuseum.co.uk/lecture-programme.html
 GEO:51.65331;-0.20483
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-410b5869ed45@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270308T183000
+DTEND;TZID=Europe/London:20270308T200000
+SUMMARY:Event |
+LOCATION:Chelsea Old Town Hall\, London\, SW3 5EE
+DESCRIPTION:Chelsea Society\nCheck details on the organiser's page before t
+ ravelling.
+URL:https://chelseasociety.org.uk/category/events/
+GEO:51.48747;-0.16817
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-e4c84aeb89f3@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
 SUMMARY:The Commonwealth War Graves Commission (General Interest)
@@ -2993,7 +3715,7 @@ URL:https://www.history.org.uk/events/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-c3065fdc2c25@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270309T170000
 DTEND;TZID=Europe/London:20270309T183000
 SUMMARY:Empress Theodora: from courtesan to queen (General Interest)
@@ -3004,7 +3726,7 @@ URL:https://www.history.org.uk/events/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-ed56f018e51d@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270309T183000
 DTEND;TZID=Europe/London:20270309T200000
 SUMMARY:Making ‘our houses their own biographers’ 160 years of London
@@ -3016,8 +3738,24 @@ URL:https://www.lamas.org.uk/lectures-lamas/
 GEO:51.5199;-0.1034
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-98d324d7931e@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270309T200000
+DTEND;TZID=Europe/London:20270309T213000
+SUMMARY:Henry III and Westminster Abbey (Illustrated) (Professor David Carp
+ enter)
+LOCATION:Jubilee Hall\, 2 Parsonage Lane\, Enfield\, Enfield\, EN2 0AJ
+DESCRIPTION:Enfield Society\nHistorical Association talk by Professor David
+  Carpenter\, Kings College London. HA talks are free to HA members. Non-me
+ mbers are welcome for £2 each payable at the door. No need to book.\nChec
+ k details on the organiser's page before travelling.
+URL:https://enfieldsociety.org.uk/event/henry-iii-and-westminster-abbey-ill
+ ustrated/
+GEO:51.65926;-0.08612
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-1c66b419f142@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270309T200000
 DTEND;TZID=Europe/London:20270309T213000
 SUMMARY:James Bromwich – Great archaeological discoveries and great archa
@@ -3029,8 +3767,25 @@ URL:https://www.hadas.org.uk/annual-programme/
 GEO:51.59687;-0.19623
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-7e3dd38c1cac@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270309T200000
+DTEND;TZID=Europe/London:20270309T213000
+SUMMARY:What did the Deep Sea Say? (Marion Coutts)
+LOCATION:Victoria Hall / Online\, HLSI\, 1 South Grove\, Highgate London\, 
+ London\, N6 6BS\, United Kingdom\, London\, N6 6BS
+DESCRIPTION:Highgate Literary & Scientific Institution\nMembers: Free\, Onl
+ ine or Victoria Hall Non-Members: £10\, Online or Victoria Hall. To atten
+ d in person\, please pay on the door Please book\, for online link only\, 
+ by 3pm on the day of the event Please join us for a drink in the Members
+ ’ Room after the lecture What did the deep sea say? Speaker:…\nCheck d
+ etails on the organiser's page before travelling.
+URL:https://hlsi.org.uk/events/what-did-the-deep-sea-say/
+GEO:51.57035;-0.14822
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-6ffdddbc30b2@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:Becoming an effective primary history subject leader (Spring cohort
@@ -3043,7 +3798,7 @@ GEO:51.52506;-0.01985
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-d1216679868c@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:Parliament in ten Acts
@@ -3057,7 +3812,7 @@ GEO:51.48111;-0.27954
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-1ae20c403c05@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:In Conversation: Maggi Hambling – The Lasting Legacy of Benton En
@@ -3072,7 +3827,7 @@ GEO:51.59059;-0.01852
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-e6100e182583@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270311T193000
 DTEND;TZID=Europe/London:20270311T210000
 SUMMARY:All That's Left Of You
@@ -3089,7 +3844,7 @@ GEO:51.57035;-0.14822
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-a6e9d7c6cb65@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270311T201500
 DTEND;TZID=Europe/London:20270311T214500
 SUMMARY:Greg Turner (Veolia Water Industrial Outsourcing Ltd.) (Water Desal
@@ -3102,7 +3857,7 @@ GEO:51.55517;-0.18187
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-eafe36968488@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:Humble beginnings: the British women's suffrage petition
@@ -3116,25 +3871,25 @@ GEO:51.48111;-0.27954
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-350ac0c65e1b@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270312T103000
 DTEND;TZID=Europe/London:20270312T120000
-SUMMARY:Spring 2027: An introduction to Anthony Trollope's Bartsetshire
+SUMMARY:Spring 2027: An introduction to Anthony Trollope's Barsetshire
 LOCATION:Gosling Room\, 11 South Grove Highgate\, London N6 6BS\, N6 6BS\, 
  London\, N6 6BS
 DESCRIPTION:Highgate Literary & Scientific Institution\nMembers: £60 Non-m
  embers: £70 Concessions: £30 (call the office 020 8340 3343) This one-da
- y course introduces the six witty\, social-comedy Chronicles of Bartsetshi
- re novels set in Trollope’s fictional county. We will analyse in detail 
- the first novel in the series\, The Warden (1855)\, and explore…\nCheck 
- details on the organiser's page before travelling.
+ y course introduces the six witty\, social-comedy Chronicles of Barsetshir
+ e novels set in Trollope’s fictional county. We will analyse in detail t
+ he first novel in the series\, The Warden (1855)\, and explore…\nCheck d
+ etails on the organiser's page before travelling.
 URL:https://hlsi.org.uk/events/spring-2027-an-introduction-to-anthony-troll
- opes-bartsetshire/
+ opes-barsetshire/
 GEO:51.57035;-0.14822
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-a892dbc0f749@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270312T110000
 DTEND;TZID=Europe/London:20270312T123000
 SUMMARY:Open Friday: William Morris Day
@@ -3146,7 +3901,7 @@ GEO:51.50873;-0.13975
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-e960013cf144@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:A dip into the Archives
@@ -3156,7 +3911,7 @@ URL:https://www.blackheath.org/events-homepage
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-2ed511d723c6@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270315T200000
 DTEND;TZID=Europe/London:20270315T213000
 SUMMARY:Zoroastrian Centre formerly a Cinema in Rayners Lane
@@ -3168,7 +3923,7 @@ GEO:51.59406;-0.38328
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-02384803e4a5@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270315T201500
 DTEND;TZID=Europe/London:20270315T214500
 SUMMARY:Prof. Tony Watts (Dept of Earth Sciences\, University of Oxford)
@@ -3180,7 +3935,7 @@ GEO:51.55517;-0.18187
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-49a61c2de8c5@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270412
 SUMMARY:Cripping Breath: Towards a New Cultural Politics of Respiration
@@ -3192,8 +3947,25 @@ URL:https://www.florence-nightingale.co.uk/cripping-breath/
 GEO:51.50037;-0.11756
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-8954884cbf1a@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270316T200000
+DTEND;TZID=Europe/London:20270316T213000
+SUMMARY:This\, my Second Life (St Ives)
+LOCATION:Victoria Hall / Online\, HLSI\, 1 South Grove\, Highgate London\, 
+ London\, N6 6BS\, United Kingdom\, London\, N6 6BS
+DESCRIPTION:Highgate Literary & Scientific Institution\nMembers: Free\, Onl
+ ine or Victoria Hall Non-Members: £10\, Online or Victoria Hall. To atten
+ d in person\, please pay on the door Please book\, for online link only\, 
+ by 3pm on the day of the event Please join us for a drink in the Members
+ ’ Room after the lecture ‘This\, my Second Life’ Patrick…\nCheck d
+ etails on the organiser's page before travelling.
+URL:https://hlsi.org.uk/events/13228/
+GEO:51.57035;-0.14822
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-98e2c4e59c27@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270316T201500
 DTEND;TZID=Europe/London:20270316T214500
 SUMMARY:Archaeology at Marble Hill (Thomas Cromwell)
@@ -3205,7 +3977,7 @@ GEO:51.57715;-0.42521
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-897f9e6f83e6@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:Online talk by Prof Aleks Pluskowski\, Department of Archaeology\, 
@@ -3217,7 +3989,7 @@ URL:https://www.history.org.uk/events/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-c3e70cc3f158@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:Piccadilly Circus: the heart of London
@@ -3230,7 +4002,7 @@ GEO:51.51212;-0.12122
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-f8766f51869c@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270317T194500
 DTEND;TZID=Europe/London:20270317T211500
 SUMMARY:Jef Page presents The Life and Times of Oscar Wilde
@@ -3242,7 +4014,7 @@ GEO:51.56952;0.01223
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-eef6da656544@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270317T201500
 DTEND;TZID=Europe/London:20270317T214500
 SUMMARY:Dr David Rowley (University College\, London)) (Global Warming)
@@ -3253,8 +4025,18 @@ URL:https://www.hampsteadscience.ac.uk/talks.html
 GEO:51.55517;-0.18187
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-c0244cab2def@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Battersea Society Pub Quiz
+DESCRIPTION:Battersea Society\nCheck details on the organiser's page before
+  travelling.
+URL:https://www.batterseasociety.org.uk/events
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-81499ad06333@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:Walk & Talk: 4 Canals from Pudding Mill
@@ -3264,7 +4046,7 @@ URL:https://www.blackheath.org/events-homepage
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-01b4e6a6de61@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:Search our collections\, with over 3.5 million documents\, images\,
@@ -3277,8 +4059,20 @@ URL:https://www.cityoflondon.gov.uk/things-to-do/history-and-heritage/londo
 GEO:51.52506;-0.10724
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-21398b46e55c@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:The National Archives\, Kew
+LOCATION:The National Archives Ruskin Avenue Kew\, Kew\, TW9 4DU
+DESCRIPTION:The National Archives\nCheck details on the organiser's page be
+ fore travelling.
+URL:https://www.nationalarchives.gov.uk/whats-on/talks-and-tours/
+GEO:51.48111;-0.27954
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-0ac585e7dea8@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270318T193000
 DTEND;TZID=Europe/London:20270318T210000
 SUMMARY:Talk by Joanna Moncrieff
@@ -3290,7 +4084,7 @@ GEO:51.63164;0.00221
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-9a8eaf0e788d@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270318T201500
 DTEND;TZID=Europe/London:20270318T214500
 SUMMARY:Dr Roland Jackson (Chief Executive of the British Association)
@@ -3302,7 +4096,7 @@ GEO:51.55517;-0.18187
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-37c5eb59266d@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:Battersea Society Pub Quiz
@@ -3312,7 +4106,7 @@ URL:https://www.batterseasociety.org.uk/the-battersea-society-events
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-707e8be61d23@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:Who killed Charles I?
@@ -3326,7 +4120,7 @@ GEO:51.48111;-0.27954
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-eab29a7a89fd@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270321T201500
 DTEND;TZID=Europe/London:20270321T214500
 SUMMARY:(SCIENCE WEEK)8:15 pm
@@ -3338,7 +4132,7 @@ GEO:51.55517;-0.18187
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-8b341d967a4c@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270322T201500
 DTEND;TZID=Europe/London:20270322T214500
 SUMMARY:Dr. Pamela Greenwell (University of Westminster) (Molecular Biology
@@ -3351,7 +4145,7 @@ GEO:51.55517;-0.18187
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-151ef0d92531@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270324
 SUMMARY:An Introduction to Earthly Paradise
@@ -3365,8 +4159,20 @@ URL:https://www.wmgallery.org.uk/event/an-introduction-to-earthly-paradise-
 GEO:51.59059;-0.01852
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-f4d3545e6b68@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270324T193000
+DTEND;TZID=Europe/London:20270324T210000
+SUMMARY:AGM and President’s Address (Anthony Cross)
+LOCATION:James Wolfe School\, Royal Hill\, London\, SE10 8RZ
+DESCRIPTION:Greenwich Historical Society\nCheck details on the organiser's 
+ page before travelling.
+URL:https://www.ghsoc.co.uk/programme/
+GEO:51.47686;-0.00885
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-ead2fbef5746@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20271108
 SUMMARY:Meet Mary
@@ -3379,7 +4185,7 @@ GEO:51.5052;-0.18802
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-4536e80f7145@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
 SUMMARY:Company halls and aristocratic residences
@@ -3391,7 +4197,7 @@ URL:https://londontopsoc.org/wp-content/uploads/2026/05/LTS-Newsletter-AGM-
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-e2f9ed91173f@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270325T180000
 DTEND;TZID=Europe/London:20270325T193000
 SUMMARY:Freudian Research Seminar – Shockerlebnis and the Second Concept 
@@ -3410,7 +4216,7 @@ GEO:51.54884;-0.17742
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-0bbb61d16e7a@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270325T193000
 DTEND;TZID=Europe/London:20270325T210000
 SUMMARY:An Audience with Florence Nightingale (John Drewry)
@@ -3422,7 +4228,7 @@ GEO:51.59687;-0.19623
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-666be3a13a5f@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270330
 DTEND;VALUE=DATE:20270331
 SUMMARY:The hidden women of Hoxton (FoHA Talks)
@@ -3432,7 +4238,7 @@ URL:https://hackneyhistory.org/events/
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-05c7372da7f7@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:History of Leather sellers’ College
@@ -3442,7 +4248,7 @@ URL:https://www.rbhistory.org.uk/copy-of-programme-2022
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-cb4dfc44cb00@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Coffee & Chat
@@ -3454,7 +4260,7 @@ GEO:51.47869;-0.01082
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-0d02fab66bb0@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270401T200000
 DTEND;TZID=Europe/London:20270401T213000
 SUMMARY:From Boxes to Stories
@@ -3465,8 +4271,22 @@ URL:https://pinnerlhs.org.uk/programme/
 GEO:51.59406;-0.38328
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-b56baec8f53c@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270402T193000
+DTEND;TZID=Europe/London:20270402T210000
+SUMMARY:An exclusive private tour of the RNLI’s Tower Lifeboat Station 
+ – a truly unique floating station on the River Thames (Victoria Embankme
+ nt)
+LOCATION:Wimbledon Museum\, 22 Ridgway\, London\, SW19 4QN
+DESCRIPTION:Wimbledon Society\nCheck details on the organiser's page before
+  travelling.
+URL:https://wimbledonsociety.org.uk/whats-on/
+GEO:51.42361;-0.21634
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-e8c22280d983@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270402T193000
 DTEND;TZID=Europe/London:20270402T210000
 SUMMARY:Transport: Cheam station or bus (RNLI Tower Lifeboat Station)
@@ -3478,7 +4298,7 @@ GEO:51.42361;-0.21634
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-25e7e6e04fdd@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270405T200000
 DTEND;TZID=Europe/London:20270405T213000
 SUMMARY:Dr Helen Brown (Habitats and Heritage) (Lady Isabel Burton)
@@ -3489,8 +4309,27 @@ URL:https://botlhs.co.uk/2026/08/programme-of-talks-oct-2026-may-2027/
 GEO:51.44691;-0.32706
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-6836db1645a8@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270406T200000
+DTEND;TZID=Europe/London:20270406T213000
+SUMMARY:Safe Haven: The UK’s investigations into Nazi collaborators and t
+ he failure of justice (Jon Silverman)
+LOCATION:Victoria Hall / Online\, HLSI\, 1 South Grove\, Highgate London\, 
+ London\, N6 6BS\, United Kingdom\, London\, N6 6BS
+DESCRIPTION:Highgate Literary & Scientific Institution\nMembers: Free\, Onl
+ ine or Victoria Hall Non-Members: £10\, Online or Victoria Hall. To atten
+ d in person\, please pay on the door Please book\, for online link only\, 
+ by 3pm on the day of the event Please join us for a drink in the Members
+ ’ Room after the lecture Safe Haven: The UK’s investigations into…\n
+ Check details on the organiser's page before travelling.
+URL:https://hlsi.org.uk/events/safe-haven-the-uks-investigations-into-nazi-
+ collaborators-and-the-failure-of-justice/
+GEO:51.57035;-0.14822
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-40875aaa9099@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270409T130000
 DTEND;TZID=Europe/London:20270409T143000
 SUMMARY:June Collier: Moving Moments
@@ -3507,7 +4346,7 @@ GEO:51.57035;-0.14822
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-f97a2b34969a@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:The Bayeux Tapestry (Professor David Bates)
@@ -3519,8 +4358,34 @@ URL:https://www.history.org.uk/student/resource/1433/central-london-branch-
 GEO:51.51244;-0.13187
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-272e8c8b9af7@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270411T100000
+DTEND;TZID=Europe/London:20270411T113000
+SUMMARY:Medi-Culture Walk (Sign Up Now)
+LOCATION:Florence Nightingale Museum\, Lambeth Palace Road\, London\, Londo
+ n\, SE1 7EP
+DESCRIPTION:Florence Nightingale Museum\nCheck details on the organiser's p
+ age before travelling.
+URL:https://www.florence-nightingale.co.uk/whats-on/
+GEO:51.50037;-0.11756
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-8c5130afb27b@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+SUMMARY:Private Professionally Guided Tours
+LOCATION:Florence Nightingale Museum\, Lambeth Palace Road\, London\, Londo
+ n\, SE1 7EP
+DESCRIPTION:Florence Nightingale Museum\nCheck details on the organiser's p
+ age before travelling.
+URL:https://www.florence-nightingale.co.uk/whats-on/
+GEO:51.50037;-0.11756
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-03a45f6a4552@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270412
 DTEND;VALUE=DATE:20270413
 SUMMARY:Visit to Fulham Cemetery
@@ -3532,7 +4397,7 @@ GEO:51.47163;-0.21125
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-51f7e2b77073@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270412T143000
 DTEND;TZID=Europe/London:20270412T160000
 SUMMARY:On the Beat in Hatton Garden (Chris Foster)
@@ -3544,7 +4409,7 @@ GEO:51.65331;-0.20483
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-822848b6f68d@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270413T183000
 DTEND;TZID=Europe/London:20270413T200000
 SUMMARY:MOLA excavations at 50 Fenchurch Street. A post-excavation assessme
@@ -3557,7 +4422,7 @@ GEO:51.5199;-0.1034
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-06a922398a71@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270413T200000
 DTEND;TZID=Europe/London:20270413T213000
 SUMMARY:Les Capon (AOC Archaeology) – How we date buildings
@@ -3569,7 +4434,7 @@ GEO:51.59687;-0.19623
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-ac68d5993c0b@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270414T201500
 DTEND;TZID=Europe/London:20270414T214500
 SUMMARY:Professor Michael Crawford (Imperial College\, London)
@@ -3581,7 +4446,7 @@ GEO:51.55517;-0.18187
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-369eba78f85f@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270415T110000
 DTEND;TZID=Europe/London:20270415T123000
 SUMMARY:FOR FELLOWS: A chance for Fellows to join us for an introductory to
@@ -3594,7 +4459,7 @@ GEO:51.50873;-0.13975
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-3f4bbcc432e3@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270415T193000
 DTEND;TZID=Europe/London:20270415T210000
 SUMMARY:Ahead of the World in Everything
@@ -3607,7 +4472,7 @@ GEO:51.49229;-0.25718
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-f693eff7edde@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270415T193000
 DTEND;TZID=Europe/London:20270415T210000
 SUMMARY:Burying Enza: The 1918 Spanish Flu Pandemic and Burial of the Dead 
@@ -3620,7 +4485,7 @@ GEO:51.63164;0.00221
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-5a32ccf93f92@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270415T193000
 DTEND;TZID=Europe/London:20270415T210000
 SUMMARY:Father Mother Sister Brother (Jim Jarmusch)
@@ -3637,7 +4502,7 @@ GEO:51.57035;-0.14822
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-c932d5a8101e@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270415T200000
 DTEND;TZID=Europe/London:20270415T213000
 SUMMARY:50 Years Ago - Did Viking find Life on Mars? (Kevin Devine)
@@ -3649,7 +4514,7 @@ GEO:51.55517;-0.18187
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-cd45bdd8ef69@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270415T200000
 DTEND;TZID=Europe/London:20270415T213000
 SUMMARY:Workshops | Maritime history (Free Entry)
@@ -3659,7 +4524,7 @@ URL:https://www.rmg.co.uk/whats-on
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-421cc1e126e7@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270415T201500
 DTEND;TZID=Europe/London:20270415T214500
 SUMMARY:Dr Paul Upchurch (Department of Earth Sciences\, UCL)
@@ -3671,7 +4536,7 @@ GEO:51.55517;-0.18187
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-dd54f7ed7623@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Upcycled Brooches inspired by a World War Two information leaflet
@@ -3683,7 +4548,7 @@ GEO:51.45883;-0.30651
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-813437f3226e@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270417T150000
 DTEND;TZID=Europe/London:20270417T163000
 SUMMARY:Visit to Paddington Old Cemetery
@@ -3695,7 +4560,7 @@ GEO:51.54942;-0.24876
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-d991070546d7@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270418T201500
 DTEND;TZID=Europe/London:20270418T214500
 SUMMARY:Dr. Jamie Barras (Kings College\, London) (Radio Security Systems)
@@ -3707,7 +4572,7 @@ GEO:51.55517;-0.18187
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-641e59c4c751@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270419T160000
 DTEND;TZID=Europe/London:20270419T173000
 SUMMARY:Notes from Antiquity: Glaukos of Rhegion on Ancient Greek Music (Ea
@@ -3720,7 +4585,7 @@ GEO:51.46079;-2.60431
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-4f11b35c9acd@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270419T201500
 DTEND;TZID=Europe/London:20270419T214500
 SUMMARY:Dr Eleanor Stride (University College London) (Medical Use Of Micro
@@ -3732,8 +4597,27 @@ URL:https://www.hampsteadscience.ac.uk/talks.html
 GEO:51.55517;-0.18187
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-8afbc5ef8222@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270420T200000
+DTEND;TZID=Europe/London:20270420T213000
+SUMMARY:Margaret Lloyd George - her political life and welfare work (Richar
+ d Rhys O’Brien)
+LOCATION:Victoria Hall / Online\, HLSI\, 1 South Grove\, Highgate London\, 
+ London\, N6 6BS\, United Kingdom\, London\, N6 6BS
+DESCRIPTION:Highgate Literary & Scientific Institution\nMembers: Free\, Onl
+ ine or Victoria Hall Non-Members: £10\, Online or Victoria Hall. To atten
+ d in person\, please pay on the door Please book\, for online link only\, 
+ by 3pm on the day of the event Please join us for a drink in the Members
+ ’ Room after the lecture Margaret Lloyd George – her political…\nChe
+ ck details on the organiser's page before travelling.
+URL:https://hlsi.org.uk/events/margaret-lloyd-george-her-political-life-and
+ -welfare-work/
+GEO:51.57035;-0.14822
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-948fe74fe753@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270420T201500
 DTEND;TZID=Europe/London:20270420T214500
 SUMMARY:Harefield Local History Society (Robert Goodchild)
@@ -3745,7 +4629,7 @@ GEO:51.57715;-0.42521
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-e4b4d13a0227@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 SUMMARY:Hustings for the local elections
@@ -3754,8 +4638,18 @@ DESCRIPTION:Battersea Society\nCheck details on the organiser's page before
 URL:https://www.batterseasociety.org.uk/the-battersea-society-events
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-42cbf5322673@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:Tarot Card designer Pamela Colman Smith (Emma Anthony)
+DESCRIPTION:Battersea Society\nCheck details on the organiser's page before
+  travelling.
+URL:https://www.batterseasociety.org.uk/events
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-750818078353@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 SUMMARY:Annual General Meeting
@@ -3771,7 +4665,7 @@ GEO:51.47157;-0.08929
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-51dd35dd8427@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 SUMMARY:Screening Irish Evictions: Photography and the “Irish Question”
@@ -3784,7 +4678,7 @@ GEO:51.38306;-2.36431
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-4904f71f7468@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270421T194500
 DTEND;TZID=Europe/London:20270421T211500
 SUMMARY:Anne Arthbutnot talks about The History of Copped Hall
@@ -3796,7 +4690,7 @@ GEO:51.56952;0.01223
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-35536a4235ae@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270421T201500
 DTEND;TZID=Europe/London:20270421T214500
 SUMMARY:Is Pluto A Planet?
@@ -3807,8 +4701,21 @@ URL:https://www.hampsteadscience.ac.uk/talks.html
 GEO:51.55517;-0.18187
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-30a7d39df484@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270422T193000
+DTEND;TZID=Europe/London:20270422T210000
+SUMMARY:The History of the Woolwich Rotunda and Royal Military Repository. 
+ (tbc). Emily Cole and Sarah Newsome
+LOCATION:James Wolfe School\, Royal Hill\, London\, SE10 8RZ
+DESCRIPTION:Greenwich Historical Society\nCheck details on the organiser's 
+ page before travelling.
+URL:https://www.ghsoc.co.uk/programme/
+GEO:51.47686;-0.00885
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-975680edd88b@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270422T201500
 DTEND;TZID=Europe/London:20270422T214500
 SUMMARY:Matthew Hepburn (Polytechnic of North London Astronomy Forum)
@@ -3820,7 +4727,7 @@ GEO:51.55517;-0.18187
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-083a3bddb001@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
 SUMMARY:Tour of recently restored Jacobean Boston Manor House
@@ -3830,7 +4737,7 @@ URL:https://www.batterseasociety.org.uk/the-battersea-society-events
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-0d6750687ecc@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270424T103000
 DTEND;TZID=Europe/London:20270424T120000
 SUMMARY:To Her (Emma Liggins)
@@ -3842,7 +4749,7 @@ GEO:51.52796;-0.21666
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-903baaf7ecfb@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270425T201500
 DTEND;TZID=Europe/London:20270425T214500
 SUMMARY:Does Alternative Medicine Exist? (Michael van Straten)
@@ -3854,7 +4761,7 @@ GEO:51.55517;-0.18187
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-a244f7c9ce81@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270426T201500
 DTEND;TZID=Europe/London:20270426T214500
 SUMMARY:Dr Jamie Nelson (Hampstead Scientific Society) (Real Or Fake)
@@ -3866,7 +4773,7 @@ GEO:51.55517;-0.18187
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-7c4971a82333@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270427T193000
 DTEND;TZID=Europe/London:20270427T210000
 SUMMARY:H. G. Pélissier – A Famous Son of Finchley (Anthony Binns)
@@ -3878,7 +4785,7 @@ GEO:51.59687;-0.19623
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-f230ade06336@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270429
 SUMMARY:Members Event - Private guided tour of Boston Manor House
@@ -3888,7 +4795,7 @@ URL:https://www.batterseasociety.org.uk/the-battersea-society-events
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-34b6c93ce6c4@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270429
 SUMMARY:Intrigue and Espionage in Rotherhithe during the Spanish-Anglo Conf
@@ -3899,7 +4806,7 @@ URL:https://www.rbhistory.org.uk/copy-of-programme-2022
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-8326cba21def@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270429T180000
 DTEND;TZID=Europe/London:20270429T193000
 SUMMARY:Freudian Research Seminar – Infantile Helplessness and a Prosthet
@@ -3917,7 +4824,7 @@ GEO:51.54884;-0.17742
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-647fd1873654@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270429T193000
 DTEND;TZID=Europe/London:20270429T210000
 SUMMARY:A Bit of a Reputation (Hugh Petrie)
@@ -3929,7 +4836,7 @@ GEO:51.59687;-0.19623
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-5bab4f3bb45a@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270507
 SUMMARY:Upcoming Exhibition
@@ -3941,7 +4848,7 @@ GEO:51.51091;-0.30709
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-be7f17be892a@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270506T200000
 DTEND;TZID=Europe/London:20270506T213000
 SUMMARY:The Grenvilles of Pinner
@@ -3953,7 +4860,7 @@ GEO:51.59406;-0.38328
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-d495fe00ce19@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270507T130000
 DTEND;TZID=Europe/London:20270507T143000
 SUMMARY:Bodenpress: The Words
@@ -3970,7 +4877,7 @@ GEO:51.57035;-0.14822
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-eb595ce339e0@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270510
 DTEND;VALUE=DATE:20270513
 SUMMARY:Hackney History Festival (Past Events)
@@ -3980,7 +4887,7 @@ URL:https://hackneyhistory.org/events/
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-e88ded356a4b@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270510
 DTEND;VALUE=DATE:20270513
 SUMMARY:The enigmatic John Marshall of Hackney (Liz Rushen)
@@ -3990,7 +4897,7 @@ URL:https://hackneyhistory.org/events/
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-fc13fe7846fd@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270510T143000
 DTEND;TZID=Europe/London:20270510T160000
 SUMMARY:Brocket Babies and Beyond Herts Home Front in WW2 (Helen George)
@@ -4002,7 +4909,7 @@ GEO:51.65331;-0.20483
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-009d975eb3da@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270510T200000
 DTEND;TZID=Europe/London:20270510T213000
 SUMMARY:A.G.M. followed by a short talk
@@ -4014,7 +4921,7 @@ GEO:51.44691;-0.32706
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-aa6aed53197a@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270512
 SUMMARY:The Bombing of Battersea Talk
@@ -4024,7 +4931,7 @@ URL:https://www.batterseasociety.org.uk/the-battersea-society-events
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-873964497bbf@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270512
 SUMMARY:Radioactive Lincolnshire: Fulbeck\, Community Protest\, and the Pol
@@ -4036,7 +4943,7 @@ URL:https://www.history.org.uk/events/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-0c07d6594eb5@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270511T183000
 DTEND;TZID=Europe/London:20270511T200000
 SUMMARY:The Roy Hidson Lecture – The Hornsey Historical Society: A Histor
@@ -4049,7 +4956,7 @@ GEO:51.5199;-0.1034
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-935cab6787aa@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270511T200000
 DTEND;TZID=Europe/London:20270511T213000
 SUMMARY:Harvey Sheldon – Why did the Romans come here?
@@ -4060,8 +4967,21 @@ URL:https://www.hadas.org.uk/annual-programme/
 GEO:51.59687;-0.19623
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-8b7f6f106850@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+SUMMARY:A Joint Symposium convened by The Georgian Group and the Victoria a
+ nd Albert Museum to be held at The Lydia and Manfred (Event Details)
+LOCATION:6 Fitzroy Square\, London\, W1T 5DX
+DESCRIPTION:Georgian Group\nCheck details on the organiser's page before tr
+ avelling.
+URL:https://georgiangroup.org.uk/
+GEO:51.5234;-0.13951
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-ef62a6f7053d@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270512
 DTEND;VALUE=DATE:20270513
 SUMMARY:Call for Papers
@@ -4073,7 +4993,7 @@ GEO:51.5234;-0.13951
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-6a289f9ccd01@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
 SUMMARY:The Korean War (West Midlands)
@@ -4086,7 +5006,7 @@ GEO:51.73816;0.46339
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-a83ecd4954e3@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270513T193000
 DTEND;TZID=Europe/London:20270513T210000
 SUMMARY:My Father's Shadow (Akinola Davies Jr)
@@ -4103,7 +5023,7 @@ GEO:51.57035;-0.14822
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-af38f0d758b4@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270513T201500
 DTEND;TZID=Europe/London:20270513T214500
 SUMMARY:Dr. Chris Duffin (Ravensbourne Geological Society)
@@ -4115,7 +5035,7 @@ GEO:51.55517;-0.18187
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-e7f27bacdb14@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Mini leather-bound books inspired by Virginia Woolf & The Hogarth P
@@ -4128,7 +5048,7 @@ GEO:51.45883;-0.30651
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-d1192e6fdea6@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270516T201500
 DTEND;TZID=Europe/London:20270516T214500
 SUMMARY:Dr John Eyre (University College London) (Design Of Engineering Str
@@ -4141,7 +5061,7 @@ GEO:51.55517;-0.18187
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-f745d4c87f87@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270517T110000
 DTEND;TZID=Europe/London:20270517T123000
 SUMMARY:Fulham Society walk around Sands End\, led by Caroline Macmillan. T
@@ -4154,7 +5074,7 @@ GEO:51.47163;-0.21125
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-92ed16f1ce57@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270517T201500
 DTEND;TZID=Europe/London:20270517T214500
 SUMMARY:Prof. Richard Nelson (Queen Mary\, University of London)
@@ -4166,7 +5086,7 @@ GEO:51.55517;-0.18187
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-b18c915a8fef@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270519
 DTEND;VALUE=DATE:20270520
 SUMMARY:How One Woman Conquered Mexico: the legacy of Malintzin/Doña Marin
@@ -4179,7 +5099,7 @@ GEO:51.40712;-0.0264
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-f89f3602f87f@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270519T194500
 DTEND;TZID=Europe/London:20270519T211500
 SUMMARY:Aerial Adventures on Wanstead Flats (Andrew Cole)
@@ -4191,7 +5111,7 @@ GEO:51.56952;0.01223
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-0ba0bb88d9b8@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270519T201500
 DTEND;TZID=Europe/London:20270519T214500
 SUMMARY:Prof Mitchell Berger (University College London) (Applied Topology)
@@ -4203,7 +5123,7 @@ GEO:51.55517;-0.18187
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-72917f9fe9e7@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270521
 SUMMARY:Battersea Society AGM
@@ -4213,7 +5133,7 @@ URL:https://www.batterseasociety.org.uk/the-battersea-society-events
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-353361b67ac0@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270520T200000
 DTEND;TZID=Europe/London:20270520T213000
 SUMMARY:Recent talks this season (Developmental Neuroscience)
@@ -4225,7 +5145,7 @@ GEO:51.55517;-0.18187
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-e4c3203f1450@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270520T201500
 DTEND;TZID=Europe/London:20270520T214500
 SUMMARY:Dr Gerald Roberts (Birkbeck College)
@@ -4237,7 +5157,7 @@ GEO:51.55517;-0.18187
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-46d6dc2efc88@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270521T100000
 DTEND;TZID=Europe/London:20270521T113000
 SUMMARY:Festival of the Gothic Imagination
@@ -4251,7 +5171,7 @@ GEO:51.439;-0.33342
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-7af2c6414d30@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270523T201500
 DTEND;TZID=Europe/London:20270523T214500
 SUMMARY:Mr. Ian Sabin (The Wellington Hospital) (Gamma Knife Surgery)
@@ -4263,7 +5183,7 @@ GEO:51.55517;-0.18187
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-7359ee5d8565@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270524
 DTEND;VALUE=DATE:20270525
 SUMMARY:Practical approaches to teaching primary history (Primary Educator)
@@ -4275,7 +5195,7 @@ GEO:51.46202;-0.30334
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-3251096590b0@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270524T201500
 DTEND;TZID=Europe/London:20270524T214500
 SUMMARY:Dr Nick Ward (Institute of Neurology\, University College London)
@@ -4287,7 +5207,7 @@ GEO:51.55517;-0.18187
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-19a583c6aab9@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270525T183000
 DTEND;TZID=Europe/London:20270525T200000
 SUMMARY:H. G. Pélissier – A Famous Son of Finchley (Anthony Binns)
@@ -4299,7 +5219,7 @@ GEO:51.59687;-0.19623
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-4a2956777585@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270526
 DTEND;VALUE=DATE:20270527
 SUMMARY:Intrigue and Espionage in Rotherhithe during the Spanish-Anglo Conf
@@ -4310,7 +5230,7 @@ URL:https://www.rbhistory.org.uk/copy-of-programme-2022
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-b3363e57eddc@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270527T180000
 DTEND;TZID=Europe/London:20270527T193000
 SUMMARY:Freudian Research Seminar – Masculine ‘Plight’: Freudian Phal
@@ -4328,7 +5248,7 @@ GEO:51.54884;-0.17742
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-14737f8cb6b6@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
 SUMMARY:Commemorative Plaque unveiling to celebrate the Branson Family
@@ -4338,7 +5258,7 @@ URL:https://www.batterseasociety.org.uk/the-battersea-society-events
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-de56a265c258@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270530
 SUMMARY:Powering the Post: The Hidden World of Postal Engineering
@@ -4353,7 +5273,7 @@ GEO:51.52476;-0.11406
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-e5a09d28a328@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 SUMMARY:Commemorative Plaque Unveiling to the Branson Family
@@ -4362,8 +5282,19 @@ DESCRIPTION:Battersea Society\nCheck details on the organiser's page before
 URL:https://www.batterseasociety.org.uk/the-battersea-society-events
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-b9f7458b704a@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:The Kilburn High Road Project Exhibition
+DESCRIPTION:Brent Museum and Archives\nCheck details on the organiser's pag
+ e before travelling.
+URL:https://www.brent.gov.uk/libraries-arts-and-heritage/brent-museum-and-a
+ rchives
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-35f76626bec1@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270603
 DTEND;VALUE=DATE:20270604
 SUMMARY:Listen to the Woman with the Basket! Caroline Ganley and the Co-ope
@@ -4374,7 +5305,7 @@ URL:https://www.batterseasociety.org.uk/the-battersea-society-events
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-3fd16297ebd5@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270603T200000
 DTEND;TZID=Europe/London:20270603T213000
 SUMMARY:Make Your Own Way
@@ -4387,7 +5318,7 @@ GEO:51.59406;-0.38328
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-0c7bba87c07b@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270605
 DTEND;VALUE=DATE:20270606
 SUMMARY:Ukraine in the 20th Century (title tbc) (Professor Kristina Spohr)
@@ -4400,7 +5331,7 @@ GEO:51.51244;-0.13187
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-7ce1a32954f4@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270607
 DTEND;VALUE=DATE:20270608
 SUMMARY:Pattern Cutters: An Exhibition in Four Chapters
@@ -4412,7 +5343,7 @@ GEO:51.51946;-0.03587
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-beafeaf4e774@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270611T130000
 DTEND;TZID=Europe/London:20270611T143000
 SUMMARY:Nathaniel Boyd: The Art of Music
@@ -4429,7 +5360,7 @@ GEO:51.57035;-0.14822
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-f887535013ea@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270612
 DTEND;VALUE=DATE:20270613
 SUMMARY:Bloomsbury Style Painting inspired by Virginia Woolf & The Hogarth 
@@ -4441,8 +5372,21 @@ URL:https://www.museumofrichmond.com/whats-on/coffee-and-crafting/
 GEO:51.45883;-0.30651
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-bbb7ff6a0623@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270615T193000
+DTEND;TZID=Europe/London:20270615T210000
+SUMMARY:Westminster and Wimbledon: A Remarkable Connection Through the Cent
+ uries
+LOCATION:Wimbledon Museum\, 22 Ridgway\, London\, SW19 4QN
+DESCRIPTION:Wimbledon Society\nCheck details on the organiser's page before
+  travelling.
+URL:https://wimbledonsociety.org.uk/whats-on/
+GEO:51.42361;-0.21634
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-e383f554ad11@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270616T193000
 DTEND;TZID=Europe/London:20270616T210000
 SUMMARY:New venue (Follow Us)
@@ -4454,7 +5398,7 @@ GEO:51.50421;-0.30625
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-5b90ac2068be@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270616T194500
 DTEND;TZID=Europe/London:20270616T211500
 SUMMARY:East London's Links to the ill-fated RMS Titanic (Beth Cody)
@@ -4466,7 +5410,7 @@ GEO:51.56952;0.01223
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-b0e3a994f1c0@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270616T200000
 DTEND;TZID=Europe/London:20270616T213000
 SUMMARY:AGM: Wine & Cheese £2 + scientific entertainment
@@ -4478,7 +5422,7 @@ GEO:51.55517;-0.18187
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-09edbc329c9e@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270617T193000
 DTEND;TZID=Europe/London:20270617T210000
 SUMMARY:Civic Day (Philippa Dolphin)
@@ -4490,7 +5434,7 @@ GEO:51.50421;-0.30625
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-13bd3b6e33aa@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270617T193000
 DTEND;TZID=Europe/London:20270617T210000
 SUMMARY:In The Mood For Love (Wong Kar Wai)
@@ -4507,7 +5451,7 @@ GEO:51.57035;-0.14822
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-f2d42a253b62@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270617T200000
 DTEND;TZID=Europe/London:20270617T213000
 SUMMARY:AGM: Wine & Cheese £2 + scientific entertainment
@@ -4519,7 +5463,7 @@ GEO:51.55517;-0.18187
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-80d670369e78@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270620T200000
 DTEND;TZID=Europe/London:20270620T213000
 SUMMARY:AGM: Wine & Cheese £3 + scientific entertainment
@@ -4531,7 +5475,7 @@ GEO:51.55517;-0.18187
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-f9235c162789@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270621T200000
 DTEND;TZID=Europe/London:20270621T213000
 SUMMARY:AGM: Wine & Cheese £2 + scientific entertainment
@@ -4543,7 +5487,7 @@ GEO:51.55517;-0.18187
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-5ee0c79d1eba@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270623T200000
 DTEND;TZID=Europe/London:20270623T213000
 SUMMARY:AGM: Wine & Cheese £3 + scientific entertainment
@@ -4555,7 +5499,7 @@ GEO:51.55517;-0.18187
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-7fe5b34df612@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270624T180000
 DTEND;TZID=Europe/London:20270624T193000
 SUMMARY:Freudian Research Seminar – The Dark Side of the Rainbow: Gay Sub
@@ -4575,7 +5519,7 @@ GEO:51.54884;-0.17742
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-418a36a080e8@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270624T201500
 DTEND;TZID=Europe/London:20270624T214500
 SUMMARY:AGM: Wine & Cheese £2 + scientific entertainment
@@ -4587,7 +5531,7 @@ GEO:51.55517;-0.18187
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-a1acf2e79c90@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270628
 DTEND;VALUE=DATE:20270629
 SUMMARY:FoHA Visit to St Andrews\, Bethune Rd (Past Events)
@@ -4597,7 +5541,7 @@ URL:https://hackneyhistory.org/events/
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-d2aefefb4df7@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270629T193000
 DTEND;TZID=Europe/London:20270629T210000
 SUMMARY:A Tour of Avenue House and Gardens
@@ -4609,7 +5553,7 @@ GEO:51.59687;-0.19623
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-706893097e5c@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Boat Trip down the Thames. Subject Waterman
@@ -4618,20 +5562,8 @@ DESCRIPTION:Rotherhithe and Bermondsey Local History Society\nCheck details
 URL:https://www.rbhistory.org.uk/copy-of-programme-2022
 END:VEVENT
 BEGIN:VEVENT
-UID:ev-e63bbb7016ae@uk-history-events
-DTSTAMP:20261214T005952Z
-DTSTART;TZID=Europe/London:20270630T100000
-DTEND;TZID=Europe/London:20270630T113000
-SUMMARY:Christmas Miscellany & Mulled Wine Reception
-LOCATION:Burlington House\, Piccadilly\, London\, W1J 0BE
-DESCRIPTION:Society of Antiquaries of London\nCheck details on the organise
- r's page before travelling.
-URL:https://www.sal.org.uk/events/
-GEO:51.50873;-0.13975
-END:VEVENT
-BEGIN:VEVENT
 UID:ev-493984607919@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270630T180000
 DTEND;TZID=Europe/London:20270630T193000
 SUMMARY:Get tickets for this event
@@ -4643,7 +5575,7 @@ GEO:51.5234;-0.13951
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-7884267f2d68@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270705
 DTEND;VALUE=DATE:20270706
 SUMMARY:Thessaly Road Artists Walk
@@ -4653,7 +5585,7 @@ URL:https://www.batterseasociety.org.uk/the-battersea-society-events
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-9c214fe84a38@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270705
 DTEND;VALUE=DATE:20270717
 SUMMARY:Festival of History 2027 (General Interest)
@@ -4666,7 +5598,7 @@ GEO:51.52506;-0.01985
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-dbabab0d68f4@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270706
 DTEND;VALUE=DATE:20270707
 SUMMARY:Spotlight on Medieval London
@@ -4679,7 +5611,7 @@ GEO:51.52506;-0.10724
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-0cd4520fcbf6@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270709
 DTEND;VALUE=DATE:20270710
 SUMMARY:Annual Summer Party
@@ -4689,7 +5621,7 @@ URL:https://www.batterseasociety.org.uk/the-battersea-society-events
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-1f0c9a79ab7f@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270709T130000
 DTEND;TZID=Europe/London:20270709T143000
 SUMMARY:Tom Scase: Big Bang
@@ -4706,7 +5638,7 @@ GEO:51.57035;-0.14822
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-299436ebec25@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270709T193000
 DTEND;TZID=Europe/London:20270709T210000
 SUMMARY:Annual lecture (Philippa Dolphin)
@@ -4718,7 +5650,7 @@ GEO:51.50421;-0.30625
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-ceaf8672e868@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270712T143000
 DTEND;TZID=Europe/London:20270712T160000
 SUMMARY:London’s Underground (David LeBoff)
@@ -4730,7 +5662,7 @@ GEO:51.65331;-0.20483
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-8ccd9994e0ea@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270716
 DTEND;VALUE=DATE:20270717
 SUMMARY:Battersea Society Summer Party
@@ -4740,7 +5672,7 @@ URL:https://www.batterseasociety.org.uk/the-battersea-society-events
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-19464e87c659@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270721
 DTEND;VALUE=DATE:20270722
 SUMMARY:Visit and private tour to Merton Priory Chapter House Museum
@@ -4750,7 +5682,7 @@ URL:https://www.batterseasociety.org.uk/the-battersea-society-events
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-e52ef83b691f@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270721T194500
 DTEND;TZID=Europe/London:20270721T211500
 SUMMARY:Previous events have included (Rosalind Freeborn)
@@ -4762,7 +5694,7 @@ GEO:51.56952;0.01223
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-b1b79aa34904@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270722T193000
 DTEND;TZID=Europe/London:20270722T210000
 SUMMARY:Annual Lunch
@@ -4774,7 +5706,7 @@ GEO:51.59687;-0.19623
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-a76cf5a3d0a9@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270723
 DTEND;VALUE=DATE:20270724
 SUMMARY:Hurlingham Club Garden Tour
@@ -4786,7 +5718,7 @@ GEO:51.47163;-0.21125
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-124335556d32@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270724T103000
 DTEND;TZID=Europe/London:20270724T120000
 SUMMARY:The Grave of the Forsaken
@@ -4798,7 +5730,7 @@ GEO:51.52796;-0.21666
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-b7888989f226@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270728
 DTEND;VALUE=DATE:20270729
 SUMMARY:Grand Surrey Canal (Amanda Squires)
@@ -4807,8 +5739,20 @@ DESCRIPTION:Rotherhithe and Bermondsey Local History Society\nCheck details
 URL:https://www.rbhistory.org.uk/copy-of-programme-2022
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-2f032d3a9c34@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270730T100000
+DTEND;TZID=Europe/London:20270730T113000
+SUMMARY:Open Friday: The Fabric of Britain
+LOCATION:Burlington House\, Piccadilly\, London\, W1J 0BE
+DESCRIPTION:Society of Antiquaries of London\nCheck details on the organise
+ r's page before travelling.
+URL:https://www.sal.org.uk/events/
+GEO:51.50873;-0.13975
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-a4f926956cea@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270808
 DTEND;VALUE=DATE:20270809
 SUMMARY:Upcoming Exhibition (Many Stories)
@@ -4820,7 +5764,7 @@ GEO:51.51091;-0.30709
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-1ff186e54b8d@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270817
 DTEND;VALUE=DATE:20270818
 SUMMARY:Member's Event - Social
@@ -4830,7 +5774,7 @@ URL:https://www.batterseasociety.org.uk/the-battersea-society-events
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-74753236e145@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270822T170000
 DTEND;TZID=Europe/London:20270822T183000
 SUMMARY:Dress code: Georgian attire or Black Tie (Event Details)
@@ -4842,7 +5786,7 @@ GEO:51.5234;-0.13951
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-9284f4029817@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270825T190000
 DTEND;TZID=Europe/London:20270825T203000
 SUMMARY:An introduction to the history of Hackney (Past Events)
@@ -4852,7 +5796,7 @@ URL:https://hackneyhistory.org/events/
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-69d510beeb78@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270904T193000
 DTEND;TZID=Europe/London:20270904T210000
 SUMMARY:… Continued (Follow Us)
@@ -4863,32 +5807,8 @@ URL:https://ealingcivicsociety.org/category/events/page/4/
 GEO:51.50421;-0.30625
 END:VEVENT
 BEGIN:VEVENT
-UID:ev-d5bc7df6ca36@uk-history-events
-DTSTAMP:20261214T005952Z
-DTSTART;TZID=Europe/London:20270905T120000
-DTEND;TZID=Europe/London:20270905T133000
-SUMMARY:12:00 pm (6) Book Now
-LOCATION:6 Fitzroy Square\, London\, W1T 5DX
-DESCRIPTION:Georgian Group\nCheck details on the organiser's page before tr
- avelling.
-URL:https://georgiangroup.org.uk/events-2/
-GEO:51.5234;-0.13951
-END:VEVENT
-BEGIN:VEVENT
-UID:ev-59c35e1eb92d@uk-history-events
-DTSTAMP:20261214T005952Z
-DTSTART;TZID=Europe/London:20270906T120000
-DTEND;TZID=Europe/London:20270906T133000
-SUMMARY:12:00 pm (6) Book Now (Event Details)
-LOCATION:6 Fitzroy Square\, London\, W1T 5DX
-DESCRIPTION:Georgian Group\nCheck details on the organiser's page before tr
- avelling.
-URL:https://georgiangroup.org.uk/events-2/
-GEO:51.5234;-0.13951
-END:VEVENT
-BEGIN:VEVENT
 UID:ev-ad53feff0edb@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270910
 DTEND;VALUE=DATE:20270911
 SUMMARY:Members Event -Visit to Chiswick House
@@ -4898,7 +5818,7 @@ URL:https://www.batterseasociety.org.uk/the-battersea-society-events
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-67b18b4d0c7d@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270912
 DTEND;VALUE=DATE:20270913
 SUMMARY:Inspiring Women of Battersea Walk
@@ -4908,7 +5828,7 @@ URL:https://www.batterseasociety.org.uk/the-battersea-society-events
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-ddbedd621e7e@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270912T140000
 DTEND;TZID=Europe/London:20270912T153000
 SUMMARY:The history centre for Twickenham\, Whitton\, Teddington and the Ha
@@ -4922,7 +5842,7 @@ GEO:51.44651;-0.32611
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-e5e2eb44b156@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270914T143000
 DTEND;TZID=Europe/London:20270914T160000
 SUMMARY:Pilgrimage to Walsingham (Martin Russell)
@@ -4934,7 +5854,7 @@ GEO:51.65331;-0.20483
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-83e0b9644edd@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270916T201500
 DTEND;TZID=Europe/London:20270916T214500
 SUMMARY:Prof. Igor Aleksander (Imperial College)
@@ -4946,7 +5866,7 @@ GEO:51.55517;-0.18187
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-d9c73a597f5e@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270918T190000
 DTEND;TZID=Europe/London:20270918T203000
 SUMMARY:Roman bath-house and Cripplegate Fort
@@ -4957,8 +5877,19 @@ URL:https://www.colas.org.uk/events/
 GEO:51.51087;-0.07993
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-1b3bb5a97a48@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20270928
+SUMMARY:ART AND CRAFT South London Gallery Nairy Baghramian (Jumbled Alphab
+ et)
+DESCRIPTION:Camberwell Society\nCheck details on the organiser's page befor
+ e travelling.
+URL:https://www.camberwellsociety.org.uk/tag/whats-on/
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-06f4dcb15b56@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270929
 DTEND;VALUE=DATE:20270930
 SUMMARY:George Saumarez Smith\, The Romance of Classicism (Event Details)
@@ -4970,7 +5901,7 @@ GEO:51.5234;-0.13951
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-8676ec3922ad@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270929
 DTEND;VALUE=DATE:20270930
 SUMMARY:AGM & Movie Night
@@ -4979,8 +5910,20 @@ DESCRIPTION:Rotherhithe and Bermondsey Local History Society\nCheck details
 URL:https://www.rbhistory.org.uk/copy-of-programme-2022
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-ee974a4bcf3d@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Call for Papers
+LOCATION:University College London\, London\, WC1E 6BT
+DESCRIPTION:Royal Historical Society\nCheck details on the organiser's page
+  before travelling.
+URL:https://royalhistsoc.org/events/external/
+GEO:51.52357;-0.1324
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-6cdcf14ecd61@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20271005
 DTEND;VALUE=DATE:20271006
 SUMMARY:An informal talk on Battersea Sportswomen past and present (Coffee 
@@ -4991,7 +5934,7 @@ URL:https://www.batterseasociety.org.uk/the-battersea-society-events
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-ce337fddfcb2@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20271007T110000
 DTEND;TZID=Europe/London:20271007T123000
 SUMMARY:FOR FELLOWS: A chance for Fellows to join us for an introductory to
@@ -5004,7 +5947,7 @@ GEO:51.50873;-0.13975
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-cf7dd031786e@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20271011T163000
 DTEND;TZID=Europe/London:20271011T180000
 SUMMARY:The Gunpowder Plot (Gary Fisher)
@@ -5016,7 +5959,7 @@ GEO:51.65282;-0.20247
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-065f2dd4851d@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20271014T201500
 DTEND;TZID=Europe/London:20271014T214500
 SUMMARY:Prof John Bowyer (Royal Holloway University of London)
@@ -5027,8 +5970,20 @@ URL:https://www.hampsteadscience.ac.uk/talks.html
 GEO:51.55517;-0.18187
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-cde9f21c8e71@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:College of Arms (Bluemantle Pursuivant)
+LOCATION:6 Fitzroy Square\, London\, W1T 5DX
+DESCRIPTION:Georgian Group\nCheck details on the organiser's page before tr
+ avelling.
+URL:https://georgiangroup.org.uk/events-2/
+GEO:51.5234;-0.13951
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-4357241f3bcd@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20271016
 DTEND;VALUE=DATE:20271017
 SUMMARY:Dorset Buttons inspired by a Georgian era waistcoat
@@ -5040,7 +5995,7 @@ GEO:51.45883;-0.30651
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-8a72ac7738e4@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20271021T201500
 DTEND;TZID=Europe/London:20271021T214500
 SUMMARY:Prof. Leon Freris (Loughborough University)
@@ -5052,7 +6007,7 @@ GEO:51.55517;-0.18187
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-ac7f0d01b9b6@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20271027
 DTEND;VALUE=DATE:20271028
 SUMMARY:Monstrous Murders in the Metropolis
@@ -5062,7 +6017,7 @@ URL:https://www.rbhistory.org.uk/copy-of-programme-2022
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-238242004de6@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20271113T201500
 DTEND;TZID=Europe/London:20271113T214500
 SUMMARY:H.S.S. Centenary Dinner
@@ -5074,7 +6029,7 @@ GEO:51.55517;-0.18187
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-38c2f0720246@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20271118T201500
 DTEND;TZID=Europe/London:20271118T214500
 SUMMARY:Prof Xiao Guo (Queen Mary University of London)
@@ -5086,7 +6041,7 @@ GEO:51.55517;-0.18187
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-7df4b895954b@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20271124
 DTEND;VALUE=DATE:20271125
 SUMMARY:Coming Soon\, Stay Tuned Dec 2027
@@ -5096,7 +6051,7 @@ URL:https://www.rbhistory.org.uk/copy-of-programme-2022
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-39d743aae8ba@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20271209T201500
 DTEND;TZID=Europe/London:20271209T214500
 SUMMARY:Jerry Workman (British Astronomical Assoc. and H.S.S.) (Mars Revisi
@@ -5109,11 +6064,11 @@ GEO:51.55517;-0.18187
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-a2065a023afb@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20271211
 DTEND;VALUE=DATE:20271212
 SUMMARY:Origami Gift Boxes inspired by a WWI era Princess Mary Gift Box
-LOCATION:Richmond\, TW9 1TP
+LOCATION:2nd Floor\, Old Town Hall\, Whittaker Avenue\, Richmond\, TW9 1TP
 DESCRIPTION:Museum of Richmond\nCheck details on the organiser's page befor
  e travelling.
 URL:https://www.museumofrichmond.com/whats-on/coffee-and-crafting/
@@ -5121,7 +6076,7 @@ GEO:51.45883;-0.30651
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-22b1846d74cb@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20271216T201500
 DTEND;TZID=Europe/London:20271216T214500
 SUMMARY:Peter Stern (Hampstead Scientific Society)

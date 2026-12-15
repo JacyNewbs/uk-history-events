@@ -1,126 +1,10 @@
 {
- "generated": "2026-12-14T00:59:52+00:00",
+ "generated": "2026-12-15T13:18:36+00:00",
  "licence": "See LICENCE-DATA.md",
  "source": "Scraped from the organisations' own websites. Always check details on the organiser's page.",
  "county": "Hertfordshire",
- "count": 78,
+ "count": 84,
  "events": [
-  {
-   "id": "ev-866463ad3c51",
-   "title": "Members' Christmas Evening",
-   "event_type": "Talk",
-   "date": "2026-12-14",
-   "end_date": null,
-   "start_time": null,
-   "speaker": "Delva O'Regan and Trevor Baker",
-   "description": null,
-   "attendance": "in_person",
-   "access": "Members & guests",
-   "venue": "Gallows Hill Lane",
-   "town": "Abbots Langley",
-   "county": "Hertfordshire",
-   "postcode": "WD5 0DD",
-   "latitude": 51.70209,
-   "longitude": -0.42806,
-   "event_url": "https://www.allhs.org.uk/programme/programmetalks.htm",
-   "organisation": "Abbots Langley Local History Society",
-   "organisation_url": "https://www.allhs.org.uk/",
-   "region": "south",
-   "checked": false,
-   "confidence": "medium",
-   "notes": "time not given",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-a2c4edd477d9",
-   "title": "A History of Local War Memories by Mike Allen followed by Christmas eats and drinks",
-   "event_type": "Talk",
-   "date": "2026-12-14",
-   "end_date": null,
-   "start_time": null,
-   "speaker": null,
-   "description": null,
-   "attendance": "in_person",
-   "access": null,
-   "venue": "245 Darkes Lane",
-   "town": "Potters Bar",
-   "county": "Hertfordshire",
-   "postcode": "EN6 1BZ",
-   "latitude": 51.7026,
-   "longitude": -0.18659,
-   "event_url": "https://www.pottersbarmuseum.org.uk/pddhs-meetings-and-talks/",
-   "organisation": "Potters Bar Museum",
-   "organisation_url": "https://www.pottersbarmuseum.org.uk/",
-   "region": "south",
-   "checked": false,
-   "confidence": "low",
-   "notes": "year assumed; time not given",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-dd2defaa18ae",
-   "title": "Pigeon Hut Open 2pm",
-   "event_type": "Talk",
-   "date": "2026-12-14",
-   "end_date": null,
-   "start_time": "16:00",
-   "speaker": null,
-   "description": null,
-   "attendance": "in_person",
-   "access": null,
-   "venue": null,
-   "town": null,
-   "county": "Hertfordshire",
-   "postcode": null,
-   "latitude": null,
-   "longitude": null,
-   "event_url": "https://walkernhistorysociety.co.uk/community-events/",
-   "organisation": "Walkern Local History Society",
-   "organisation_url": "http://www.walkernhistorysociety.co.uk",
-   "region": "south",
-   "checked": false,
-   "confidence": "medium",
-   "notes": "year assumed",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-d67636b37d46",
-   "title": "Hatfield and Western Hertfordshire during the British Civil Wars 1642-1651",
-   "event_type": "Talk",
-   "date": "2026-12-14",
-   "end_date": null,
-   "start_time": "19:30",
-   "speaker": "Dr John Morewood",
-   "description": null,
-   "attendance": "in_person",
-   "access": null,
-   "venue": "St John's Church Hall, Bishops Rise",
-   "town": "Hatfield",
-   "county": "Hertfordshire",
-   "postcode": "AL10 9BZ",
-   "latitude": 51.74814,
-   "longitude": -0.2348,
-   "event_url": "https://www.hatfieldhistory.uk/gallery/home/meetings/",
-   "organisation": "Hatfield Local History Society",
-   "organisation_url": "https://www.hatfieldhistory.uk/",
-   "region": "south",
-   "checked": false,
-   "confidence": "medium",
-   "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
   {
    "id": "ev-8a043c2821d0",
    "title": "Members Christmas social evening",
@@ -148,65 +32,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
-   "id": "ev-eafdf389de85",
-   "title": "To be announced",
+   "id": "ev-74b422ba34b0",
+   "title": "Talk: Timber in the Aircraft Industry",
    "event_type": "Talk",
    "date": "2026-12-16",
    "end_date": null,
-   "start_time": null,
-   "speaker": null,
-   "description": null,
+   "start_time": "11:30",
+   "speaker": "Terry Pankhurst",
+   "description": "Museum volunteer and aircraft restorer, Terry Pankhurst will give a talk on the use of timber in the aircraft industry. The history, the techniques and fascinating facts of engineering with timber. The talk is included with Museum admission. Donations are welcome.",
    "attendance": "in_person",
    "access": null,
-   "venue": "East Lane",
-   "town": "Wheathampstead",
-   "county": "Hertfordshire",
-   "postcode": "AL4 8BP",
-   "latitude": 51.81278,
-   "longitude": -0.29252,
-   "event_url": "http://www.wheathampsteadheritage.org.uk/history-society-events.asp",
-   "organisation": "Wheathampstead History Society",
-   "organisation_url": "http://www.wheathampsteadheritage.org.uk/history-society.asp",
-   "region": "south",
-   "checked": false,
-   "confidence": "medium",
-   "notes": "year assumed; time not given",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-b72333228b5c",
-   "title": "HHS News and Events",
-   "event_type": "Talk",
-   "date": "2026-12-16",
-   "end_date": null,
-   "start_time": "19:15",
-   "speaker": "HHS News",
-   "description": null,
-   "attendance": "in_person",
-   "access": null,
-   "venue": "The Sun Hotel, Hitchin. Please",
+   "venue": null,
    "town": null,
    "county": "Hertfordshire",
    "postcode": null,
    "latitude": null,
    "longitude": null,
-   "event_url": "https://www.hitchinhistoricals.org.uk/news-events/committee-meetings/",
-   "organisation": "Hitchin Historical Society",
-   "organisation_url": "http://www.hitchinhistoricals.org.uk",
+   "event_url": "https://www.dehavillandmuseum.co.uk/event/talk-timber-in-the-aircraft-industry/",
+   "organisation": "de Havilland Aircraft Museum",
+   "organisation_url": "http://www.dehavillandmuseum.co.uk",
    "region": "south",
    "checked": false,
-   "confidence": "medium",
+   "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "http://www.dehavillandmuseum.co.uk/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-26425102f1ed",
@@ -220,11 +75,11 @@
    "attendance": "in_person",
    "access": null,
    "venue": null,
-   "town": null,
+   "town": "Bishops Stortford",
    "county": "Hertfordshire",
-   "postcode": null,
-   "latitude": null,
-   "longitude": null,
+   "postcode": "CM23 2ND",
+   "latitude": 51.87058,
+   "longitude": 0.15572,
    "event_url": "https://www.bishopsstortfordhistorysociety.org.uk/programme/",
    "organisation": "Bishop's Stortford History Society",
    "organisation_url": "https://www.bishopsstortfordhistorysociety.org.uk/",
@@ -235,7 +90,94 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-e0ba8b981d8a",
+   "title": "Domestic Life",
+   "event_type": "Talk",
+   "date": "2026-12-19",
+   "end_date": null,
+   "start_time": "14:30",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": null,
+   "county": "Hertfordshire",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "http://www.stalbanstourguides.co.uk/",
+   "organisation": "St Albans Tour Guides",
+   "organisation_url": "http://www.stalbanstourguides.co.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed",
+   "source_type": "page",
+   "source_url": "http://www.stalbanstourguides.co.uk/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-0ae7e40fbc1b",
+   "title": "Christmas in Medieval St Albans",
+   "event_type": "Talk",
+   "date": "2026-12-20",
+   "end_date": null,
+   "start_time": "11:00",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": null,
+   "county": "Hertfordshire",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "http://www.stalbanstourguides.co.uk/",
+   "organisation": "St Albans Tour Guides",
+   "organisation_url": "http://www.stalbanstourguides.co.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed",
+   "source_type": "page",
+   "source_url": "http://www.stalbanstourguides.co.uk/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-b80010009e11",
+   "title": "Death and Burial",
+   "event_type": "Walk",
+   "date": "2026-12-20",
+   "end_date": null,
+   "start_time": "14:30",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": null,
+   "county": "Hertfordshire",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "http://www.stalbanstourguides.co.uk/",
+   "organisation": "St Albans Tour Guides",
+   "organisation_url": "http://www.stalbanstourguides.co.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed",
+   "source_type": "page",
+   "source_url": "http://www.stalbanstourguides.co.uk/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-9811a8cdb2d4",
@@ -264,7 +206,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-e850a9d344ae",
@@ -278,11 +220,11 @@
    "attendance": "in_person",
    "access": null,
    "venue": null,
-   "town": null,
+   "town": "Walkern",
    "county": "Hertfordshire",
    "postcode": null,
-   "latitude": null,
-   "longitude": null,
+   "latitude": 51.91695,
+   "longitude": -0.12853,
    "event_url": "https://walkernhistorysociety.co.uk/community-events/",
    "organisation": "Walkern Local History Society",
    "organisation_url": "http://www.walkernhistorysociety.co.uk",
@@ -293,7 +235,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-6f5365d11409",
@@ -322,7 +264,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-082833a9097b",
@@ -351,7 +293,65 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-434d577c26a5",
+   "title": "Pigeon Hut Open 2pm",
+   "event_type": "Talk",
+   "date": "2026-12-28",
+   "end_date": null,
+   "start_time": "16:00",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Walkern",
+   "county": "Hertfordshire",
+   "postcode": null,
+   "latitude": 51.91695,
+   "longitude": -0.12853,
+   "event_url": "https://walkernhistorysociety.co.uk/community-events/",
+   "organisation": "Walkern Local History Society",
+   "organisation_url": "http://www.walkernhistorysociety.co.uk",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate",
+   "source_type": "page",
+   "source_url": "https://walkernhistorysociety.co.uk/community-events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-9f51840a9a8e",
+   "title": "Pigeon Hut Open 2pm",
+   "event_type": "Talk",
+   "date": "2027-01-04",
+   "end_date": null,
+   "start_time": "16:00",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Walkern",
+   "county": "Hertfordshire",
+   "postcode": null,
+   "latitude": 51.91695,
+   "longitude": -0.12853,
+   "event_url": "https://walkernhistorysociety.co.uk/community-events/",
+   "organisation": "Walkern Local History Society",
+   "organisation_url": "http://www.walkernhistorysociety.co.uk",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate",
+   "source_type": "page",
+   "source_url": "https://walkernhistorysociety.co.uk/community-events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-da7627aa2b28",
@@ -380,7 +380,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-d03a83adc4d6",
@@ -409,7 +409,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-05f1de37c5c0",
@@ -438,7 +438,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-ee00e9e32792",
@@ -496,7 +496,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-664bd14e0287",
@@ -525,7 +525,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-ae3337ac5b8f",
@@ -539,11 +539,11 @@
    "attendance": "in_person",
    "access": null,
    "venue": null,
-   "town": null,
+   "town": "Bishops Stortford",
    "county": "Hertfordshire",
-   "postcode": null,
-   "latitude": null,
-   "longitude": null,
+   "postcode": "CM23 2ND",
+   "latitude": 51.87058,
+   "longitude": 0.15572,
    "event_url": "https://www.bishopsstortfordhistorysociety.org.uk/programme/",
    "organisation": "Bishop's Stortford History Society",
    "organisation_url": "https://www.bishopsstortfordhistorysociety.org.uk/",
@@ -554,7 +554,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-bc64ea5f1ea7",
@@ -612,7 +612,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-cd52d1caa337",
+   "title": "Talk on Knebworth House",
+   "event_type": "Talk",
+   "date": "2027-01-28",
+   "end_date": null,
+   "start_time": "19:00",
+   "speaker": "Craig Angus",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "The Hailey Centre, Bell Street Car Park, Sawbridgeworth",
+   "town": "Sawbridgeworth",
+   "county": "Hertfordshire",
+   "postcode": "CM21 9AN",
+   "latitude": 51.8124,
+   "longitude": 0.14949,
+   "event_url": "https://sbwhistory.com/event/talk-on-knebworth-house-by-craig-angus/",
+   "organisation": "Sawbridgeworth Local History Society",
+   "organisation_url": "http://www.sbwhistory.com/",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "structured",
+   "source_url": "https://sbwhistory.com/our-current-programme-2/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-d08b8cc6fac5",
@@ -641,7 +670,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-df0ef3d49c36",
@@ -670,7 +699,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-92624a1ce639",
@@ -699,7 +728,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-291eab71faf9",
@@ -728,7 +757,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-6415a17f122c",
@@ -757,7 +786,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-ebae5ce10a88",
@@ -786,7 +815,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-3436f56f9c82",
@@ -844,7 +873,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-52ca8d1b4621",
+   "title": "Talk on Hayters Mowers History",
+   "event_type": "Talk",
+   "date": "2027-02-25",
+   "end_date": null,
+   "start_time": "19:00",
+   "speaker": "Craig Hoare",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "The Hailey Centre, Bell Street Car Park, Sawbridgeworth",
+   "town": "Sawbridgeworth",
+   "county": "Hertfordshire",
+   "postcode": "CM21 9AN",
+   "latitude": 51.8124,
+   "longitude": 0.14949,
+   "event_url": "https://sbwhistory.com/event/talk-on-hayters-mowers-history-by-craig-hoare/",
+   "organisation": "Sawbridgeworth Local History Society",
+   "organisation_url": "http://www.sbwhistory.com/",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "structured",
+   "source_url": "https://sbwhistory.com/our-current-programme-2/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-5fa7c2921ea6",
@@ -873,7 +931,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-b8de09707877",
+   "title": "Who Owns The Archive?",
+   "event_type": "Talk",
+   "date": "2027-02-27",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "St Albans",
+   "county": "Hertfordshire",
+   "postcode": "AL1 3DH",
+   "latitude": 51.7526,
+   "longitude": -0.33907,
+   "event_url": "https://www.stalbansmuseums.org.uk/whats-on/by?category=8",
+   "organisation": "Museum of St Albans & Verulamium Museum",
+   "organisation_url": "http://www.stalbansmuseums.org.uk",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": "year assumed; time not given",
+   "source_type": "page",
+   "source_url": "https://www.stalbansmuseums.org.uk/whats-on/by?category=8",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-c7c2f6f56443",
@@ -902,7 +989,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-7a3704ee6bb1",
@@ -931,7 +1018,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-76008dc86f40",
@@ -960,7 +1047,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-5ad9ec32e178",
@@ -1047,7 +1134,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-cc1e33b06c8e",
@@ -1076,7 +1163,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-9da88fd031a2",
@@ -1105,7 +1192,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-d95519ed503e",
@@ -1134,7 +1221,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-64e1af37c597",
@@ -1163,36 +1250,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-9b80f7231dc7",
-   "title": "WW2 Book",
-   "event_type": "AGM",
-   "date": "2027-03-20",
-   "end_date": null,
-   "start_time": "19:00",
-   "speaker": null,
-   "description": null,
-   "attendance": "in_person",
-   "access": null,
-   "venue": "The Forebury",
-   "town": "Sawbridgeworth",
-   "county": "Hertfordshire",
-   "postcode": "CM21 9BD",
-   "latitude": 51.81354,
-   "longitude": 0.15545,
-   "event_url": "https://sbwhistory.com/wp-content/uploads/2024/03/Copy-of-Flyer-A5-2025.pdf-12.pdf",
-   "organisation": "Sawbridgeworth Local History Society",
-   "organisation_url": "http://www.sbwhistory.com/",
-   "region": "south",
-   "checked": false,
-   "confidence": "medium",
-   "notes": "year assumed",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-92eb3db8aa2b",
@@ -1221,7 +1279,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-281ed3670509",
+   "title": "Talk on History of Hallingbury Place",
+   "event_type": "Talk",
+   "date": "2027-03-25",
+   "end_date": null,
+   "start_time": "19:00",
+   "speaker": "Philip Hays",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "The Forebury",
+   "town": "Sawbridgeworth",
+   "county": "Hertfordshire",
+   "postcode": "CM21 9BD",
+   "latitude": 51.81354,
+   "longitude": 0.15545,
+   "event_url": "https://sbwhistory.com/event/talk-on-history-of-hallingbury-place-by-philip-hays/",
+   "organisation": "Sawbridgeworth Local History Society",
+   "organisation_url": "http://www.sbwhistory.com/",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "structured",
+   "source_url": "https://sbwhistory.com/our-current-programme-2/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-d7cbc6a23169",
@@ -1250,7 +1337,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-7bdf0e92dbfa",
@@ -1279,7 +1366,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-96bb1e04dd0f",
@@ -1308,7 +1395,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-8cc3643d721d",
@@ -1337,7 +1424,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-b55c0c84a39d",
@@ -1351,11 +1438,11 @@
    "attendance": "in_person",
    "access": null,
    "venue": null,
-   "town": null,
+   "town": "Bishops Stortford",
    "county": "Hertfordshire",
-   "postcode": null,
-   "latitude": null,
-   "longitude": null,
+   "postcode": "CM23 2ND",
+   "latitude": 51.87058,
+   "longitude": 0.15572,
    "event_url": "https://www.bishopsstortfordhistorysociety.org.uk/programme/",
    "organisation": "Bishop's Stortford History Society",
    "organisation_url": "https://www.bishopsstortfordhistorysociety.org.uk/",
@@ -1366,7 +1453,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-f00d30b98106",
@@ -1395,7 +1482,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-0d92029484e5",
@@ -1424,7 +1511,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-4e6b4181bdbc",
@@ -1453,7 +1540,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-2b448530ae1f",
@@ -1482,7 +1569,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-1b9ffeb39a2b",
@@ -1511,7 +1598,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-bb521304a04f",
+   "title": "Talk on Henry Moore Foundation",
+   "event_type": "Talk",
+   "date": "2027-04-29",
+   "end_date": null,
+   "start_time": "19:00",
+   "speaker": "Emma Sharples",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "The Forebury",
+   "town": "Sawbridgeworth",
+   "county": "Hertfordshire",
+   "postcode": "CM21 9BD",
+   "latitude": 51.81354,
+   "longitude": 0.15545,
+   "event_url": "https://sbwhistory.com/event/talk-on-henry-moore-foundation-by-emma-sharples/",
+   "organisation": "Sawbridgeworth Local History Society",
+   "organisation_url": "http://www.sbwhistory.com/",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "structured",
+   "source_url": "https://sbwhistory.com/our-current-programme-2/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-4be463eec4c8",
@@ -1540,7 +1656,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-cd3d147962da",
@@ -1569,7 +1685,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-4f895069bd0f",
@@ -1598,7 +1714,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-a67e054ec7b8",
@@ -1656,7 +1772,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-9d33fa1dfe6a",
@@ -1688,6 +1804,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-b5453ff7fe6a",
+   "title": "Pigeon Hut",
+   "event_type": "Visit / outing",
+   "date": "2027-05-15",
+   "end_date": null,
+   "start_time": "19:30",
+   "speaker": "HALH Spring Meeting",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Hertford",
+   "county": "Hertfordshire",
+   "postcode": null,
+   "latitude": 51.79697,
+   "longitude": -0.07677,
+   "event_url": "https://www.halh.org.uk/events.html",
+   "organisation": "Hertfordshire Association for Local History",
+   "organisation_url": "https://www.halh.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate",
+   "source_type": "page",
+   "source_url": "https://www.halh.org.uk/events.html",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-e14155532190",
    "title": "Snippets of Shillington",
    "event_type": "Talk",
@@ -1714,7 +1859,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-898d0eccbf0a",
@@ -1743,7 +1888,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-20973d595d1b",
@@ -1772,7 +1917,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-6a7907be0d9d",
+   "title": "Talk on Easton Lodge and Daisy Greville (mistress of Edward V111)",
+   "event_type": "Talk",
+   "date": "2027-05-27",
+   "end_date": null,
+   "start_time": "19:00",
+   "speaker": "Gary Matthews",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "The Forebury",
+   "town": "Sawbridgeworth",
+   "county": "Hertfordshire",
+   "postcode": "CM21 9BD",
+   "latitude": 51.81354,
+   "longitude": 0.15545,
+   "event_url": "https://sbwhistory.com/event/talk-on-easton-lodge-and-daisy-greville-mistress-of-edward-v111-by-gary-matthews/",
+   "organisation": "Sawbridgeworth Local History Society",
+   "organisation_url": "http://www.sbwhistory.com/",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "structured",
+   "source_url": "https://sbwhistory.com/our-current-programme-2/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-51ad0bd33454",
@@ -1801,7 +1975,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-ba80e9a2c67e",
@@ -1830,7 +2004,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-0c0f859a3a0a",
@@ -1859,7 +2033,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-c88c97fe14b4",
@@ -1888,7 +2062,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-f37b064fca1f",
@@ -1917,7 +2091,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-984098bf8dc9",
+   "title": "Tour and History of Great St. Mary’s Church",
+   "event_type": "Talk",
+   "date": "2027-06-24",
+   "end_date": null,
+   "start_time": "19:00",
+   "speaker": "Di Kitson",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Great Saint Mary’s, Church St, Sawbridgeworth, CM21 9AJ",
+   "town": "Sawbridgeworth",
+   "county": "Hertfordshire",
+   "postcode": "CM21 9AJ",
+   "latitude": 51.81194,
+   "longitude": 0.15197,
+   "event_url": "https://sbwhistory.com/event/tour-and-history-of-great-st-marys-church-by-di-kitson-2/",
+   "organisation": "Sawbridgeworth Local History Society",
+   "organisation_url": "http://www.sbwhistory.com/",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "calendar",
+   "source_url": "https://sbwhistory.com/events/?ical=1",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-d325971a4e4c",
@@ -1946,7 +2149,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-e7bcfb6b5993",
@@ -1975,7 +2178,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-3e0d58ae8d66",
@@ -2004,7 +2207,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-1ce3176704db",
@@ -2033,7 +2236,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-b620f16c4908",
@@ -2062,7 +2265,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-5a79d3936da6",
@@ -2091,7 +2294,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-578039f9c573",
@@ -2120,7 +2323,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-4d27d469cdb1",
@@ -2149,7 +2352,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-93e91a6593ae",
@@ -2178,7 +2381,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-3d3863bbdab0",
@@ -2207,7 +2410,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-fdcff85fe8ec",
@@ -2236,36 +2439,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-c31ac4f1d56d",
-   "title": "Storyboat Trips Christmas 2026",
-   "event_type": "Talk",
-   "date": "2027-12-31",
-   "end_date": null,
-   "start_time": null,
-   "speaker": null,
-   "description": null,
-   "attendance": "in_person",
-   "access": null,
-   "venue": null,
-   "town": null,
-   "county": "Hertfordshire",
-   "postcode": null,
-   "latitude": null,
-   "longitude": null,
-   "event_url": "http://www.rwt.org.uk/events/",
-   "organisation": "Rickmansworth Waterways Trust",
-   "organisation_url": "http://www.rwt.org.uk",
-   "region": "south",
-   "checked": false,
-   "confidence": "low",
-   "notes": "time not given",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   }
  ]
 }

@@ -23,7 +23,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:ev-31378d896100@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20261017T090000
 DTEND;TZID=Europe/London:20261017T103000
 SUMMARY:ChichestHER: Their Story\, Our Inspiration
@@ -37,7 +37,7 @@ GEO:50.8373;-0.78152
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-faa10238a1fc@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20270201
 SUMMARY:Shoreham Fort - Past\, Present and Future - A hidden gem in Sussex
@@ -54,58 +54,8 @@ URL:https://www.rustingtonmuseum.org/exhibition/shoreham-fort-past-present-
 GEO:50.80942;-0.50504
 END:VEVENT
 BEGIN:VEVENT
-UID:ev-23bb532bb223@uk-history-events
-DTSTAMP:20261214T005952Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Share on Facebook (Opens in new window)
-LOCATION:Lewes
-DESCRIPTION:Lewes History Group\nCheck details on the organiser's page befo
- re travelling.
-URL:https://leweshistory.org.uk/meetings/
-GEO:50.87314;0.0104
-END:VEVENT
-BEGIN:VEVENT
-UID:ev-aa6fbb2f2938@uk-history-events
-DTSTAMP:20261214T005952Z
-DTSTART;TZID=Europe/London:20261214T190000
-DTEND;TZID=Europe/London:20261214T203000
-SUMMARY:George Crawley and Crowhurst Place\; The work of an architect\, art
- ist or archaeologist? (Chris Reynolds)
-LOCATION:Online
-DESCRIPTION:Wealden Buildings Study Group\nA talk on the history and contex
- t of the Grade I listed Crowhurst Place in Surrey\, and the early 20th-cen
- tury alterations made by Crawley\nCheck details on the organiser's page be
- fore travelling.
-URL:https://wealdenbuildings.org.uk/events/meetings-and-workshops
-END:VEVENT
-BEGIN:VEVENT
-UID:ev-d3023d5f1392@uk-history-events
-DTSTAMP:20261214T005952Z
-DTSTART;TZID=Europe/London:20261214T190000
-DTEND;TZID=Europe/London:20261214T203000
-SUMMARY:Late C16th and C17th Decorative Wall Painting (Andrea Kirkham)
-LOCATION:Online
-DESCRIPTION:Wealden Buildings Study Group\nA talk on recent investigations 
- in three buildings in Sussex and Kent\, by a professional wall painting co
- nservator\nCheck details on the organiser's page before travelling.
-URL:https://wealdenbuildings.org.uk/events/meetings-and-workshops
-END:VEVENT
-BEGIN:VEVENT
-UID:ev-8af2b00c4544@uk-history-events
-DTSTAMP:20261214T005952Z
-DTSTART;TZID=Europe/London:20261214T193000
-DTEND;TZID=Europe/London:20261214T210000
-SUMMARY:Invited presentations scheduled for January – December 2026
-LOCATION:Lewes
-DESCRIPTION:Lewes History Group\nCheck details on the organiser's page befo
- re travelling.
-URL:https://leweshistory.org.uk/meetings/
-GEO:50.87314;0.0104
-END:VEVENT
-BEGIN:VEVENT
 UID:ev-9c012433dab4@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:International Merthyr Tydfil: Iron\, Royalty and the Mabinogion (Ge
@@ -119,7 +69,7 @@ GEO:50.83796;-0.77538
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-413d3533232a@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20261216T190000
 DTEND;TZID=Europe/London:20261216T203000
 SUMMARY:Historic Portslade: More than you'd expect (John Shepherd)
@@ -133,7 +83,7 @@ GEO:50.82678;-0.17188
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-f8703f3bd9c4@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20261216T200000
 DTEND;TZID=Europe/London:20261216T213000
 SUMMARY:Show and Tell
@@ -149,7 +99,7 @@ GEO:50.87354;0.01039
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-7aee81dfbaa0@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20261217T193000
 DTEND;TZID=Europe/London:20261217T210000
 SUMMARY:Christmas meeting
@@ -162,7 +112,7 @@ GEO:50.91846;0.48229
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-ce1a30d165d4@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20261218T190000
 DTEND;TZID=Europe/London:20261218T203000
 SUMMARY:Annual Christmas Supper (Normandy Dining)
@@ -175,8 +125,18 @@ URL:https://steyningsociety.org.uk/events/
 GEO:50.88886;-0.32978
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-4df850cbb41a@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20261219T100000
+DTEND;TZID=Europe/London:20261219T113000
+SUMMARY:Tudor festivities at Anne of Cleves House this Christmas
+DESCRIPTION:Sussex Archaeological Society (Sussex Past)\nCheck details on t
+ he organiser's page before travelling.
+URL:https://sussexpast.co.uk/whats-on/
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-dece0e527b80@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270107T190000
 DTEND;TZID=Europe/London:20270107T203000
 SUMMARY:Resorting To The Coast- Aspects Of Holiday History (Dr Geoffrey Mea
@@ -191,7 +151,7 @@ GEO:50.96887;0.09563
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-419fe7e42f44@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Orkney Rock Art (Antonia Thomas)
@@ -202,7 +162,7 @@ URL:https://www.brightonarch.org.uk/4.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-daef84cea0c6@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270108T200000
 DTEND;TZID=Europe/London:20270108T213000
 SUMMARY:Silly Sussex - County tales & legends (John Lawrenson)
@@ -214,8 +174,28 @@ URL:https://burgesshillheritagehistory.org.uk/index.php/talks-and-events/
 GEO:50.95661;-0.13367
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-7a793c8a82aa@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270109T150000
+DTEND;TZID=Europe/London:20270109T163000
+SUMMARY:Traditional Tudor Wassail
+DESCRIPTION:Sussex Archaeological Society (Sussex Past)\nCheck details on t
+ he organiser's page before travelling.
+URL:https://sussexpast.co.uk/whats-on/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-07e42f79f2e9@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270109T180000
+DTEND;TZID=Europe/London:20270109T193000
+SUMMARY:Online Talk: The Dark Little History of Sussex (Kevin Newman)
+DESCRIPTION:Sussex Archaeological Society (Sussex Past)\nCheck details on t
+ he organiser's page before travelling.
+URL:https://sussexpast.co.uk/whats-on/
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-a1fe9038236c@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270111T193000
 DTEND;TZID=Europe/London:20270111T210000
 SUMMARY:The Story of English Freedom (Andy Thomas)
@@ -227,8 +207,21 @@ URL:https://bognormuseum.org/diary.html
 GEO:50.7844;-0.67069
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-6989685b1e25@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:A Sporting History of Sussex
+LOCATION:Ashurst Wood
+DESCRIPTION:Ashurst Wood Historians\nCheck details on the organiser's page 
+ before travelling.
+URL:https://awhistorians.wordpress.com/wp-content/uploads/2026/08/programme
+ 2026-27-copy.pdf
+GEO:51.1108;0.02627
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-6931cb9cfc5c@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Farmers on the Move - Migration from the West Country to Sussex (Ma
@@ -242,7 +235,7 @@ GEO:51.1108;0.02627
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-bed01a8a6bfc@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:The Climping Funeral Urn and Early Roman Settlement on the Sussex C
@@ -255,8 +248,25 @@ URL:https://worthingarchaeological.org/events/
 GEO:50.81426;-0.37122
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-c2c3127f875a@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270114T190000
+DTEND;TZID=Europe/London:20270114T203000
+SUMMARY:Peter Jerrome Memorial Lecture at Leconfield Hall
+LOCATION:Leconfield Hall\, Market Square\, Petworth\, Petworth\, GU28 0AH
+DESCRIPTION:Petworth Society\nPETER JERROME MEMORIAL LECTURE “Bygone Suss
+ ex through the camera lens” THURSDAY 14th JANUARY – LECONFIELD HALL 7 
+ pm Admission is free for members and £10 for non members unless joining o
+ n the day. Prior booking not required. Refreshments available. Doors open 
+ 6.30 pm. This illustrated talk…\nCheck details on the organiser's page b
+ efore travelling.
+URL:https://petworthsociety.co.uk/events/peter-jerrome-memorial-lecture-at-
+ leconfield-hall/
+GEO:50.98652;-0.61017
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-3c300a36554d@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Tour of the whole island of Great Britain (Dr Geoffrey Mead)
@@ -268,7 +278,7 @@ GEO:50.87314;0.0104
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-10d55a46b4e5@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270115T193000
 DTEND;TZID=Europe/London:20270115T210000
 SUMMARY:Auntie's Bloomers (Nigel Hartley)
@@ -282,7 +292,7 @@ GEO:50.88886;-0.32978
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-b94b87a4bb26@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:The working coast (Dr Geoffrey Mead)
@@ -294,7 +304,7 @@ GEO:50.82237;-0.13768
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-f67fe57aaa1b@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Open Meeting
@@ -306,7 +316,7 @@ GEO:50.86178;-0.9255
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-49e75711d18c@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Some Westbourne Bankrupts
@@ -318,7 +328,7 @@ GEO:50.86178;-0.9255
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-6af610ea67be@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270119T134500
 DTEND;TZID=Europe/London:20270119T151500
 SUMMARY:Charlotte Turner Smith (1749-1806): a Sussex poet and novelist
@@ -331,22 +341,36 @@ URL:https://www.chichesterwomenshistorygroup.org/talks-and-events/women-and
 GEO:50.83719;-0.77861
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-5e344981cf93@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270119T193000
+DTEND;TZID=Europe/London:20270119T210000
+SUMMARY:Online Talk: The Dark Little History of Sussex (Kevin Newman)
+DESCRIPTION:Sussex Archaeological Society (Sussex Past)\nCheck details on t
+ he organiser's page before travelling.
+URL:https://sussexpast.co.uk/whats-on/
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-4d15ff32ef28@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270120T140000
 DTEND;TZID=Europe/London:20270120T153000
-SUMMARY:TALK- Jane Austen and the Worthing Connection
+SUMMARY:TALK- Jane Austen and the Worthing Connection (Susan Belton)
 LOCATION:Samuel Wickens Centre\, Rustington Museum\, Broadmark Parade\, Rus
  tington\, West Sussex\, BN16 2NW\, United Kingdom\, Rustington\, BN16 2NW
-DESCRIPTION:Rustington Heritage Association\nCheck details on the organiser
- 's page before travelling.
+DESCRIPTION:Rustington Heritage Association\nA talk by Susan Belton and Dav
+ id Clark from The Worthing Society. Jane Austen\, one of the greatest writ
+ ers in the English Language\, arrived at Stanford Cottage Worthing (now Pi
+ zza Express) on 18th September\,1805\, aged 29 and as yet unpublished. The
+  future famous novelist had journeyed with her…\nCheck details on the or
+ ganiser's page before travelling.
 URL:https://www.rustingtonmuseum.org/exhibition/jane-austen-and-the-worthin
  g-connection/
 GEO:50.80942;-0.50504
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-ca9f5100ece7@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270120T190000
 DTEND;TZID=Europe/London:20270120T203000
 SUMMARY:Conventions and innovations: Photography in Brighton in the 19th ce
@@ -359,23 +383,10 @@ URL:https://regencysociety.org/events/event/conventions-and-innovations-pho
  tography-in-brighton-in-the-19th-century
 END:VEVENT
 BEGIN:VEVENT
-UID:ev-d5fbce24733d@uk-history-events
-DTSTAMP:20261214T005952Z
-DTSTART;TZID=Europe/London:20270120T194500
-DTEND;TZID=Europe/London:20270120T211500
-SUMMARY:Surprise us again Antony! (Antony Smith)
-LOCATION:Sharpthorne Church Hall\, Station Road\, RH19 4NY\, West Hoathly\,
-  RH19 4NY
-DESCRIPTION:West Hoathly Local History Group\nCheck details on the organise
- r's page before travelling.
-URL:https://whhistory.org.uk/events.php
-GEO:51.07625;-0.04194
-END:VEVENT
-BEGIN:VEVENT
 UID:ev-09b2ad509666@uk-history-events
-DTSTAMP:20261214T005952Z
-DTSTART;TZID=Europe/London:20270120T200000
-DTEND;TZID=Europe/London:20270120T213000
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270120T193000
+DTEND;TZID=Europe/London:20270120T210000
 SUMMARY:Britain’s Cold War ROTOR air defence radar systems – and RAF Wa
  rtling (John Smiles)
 LOCATION:Lewes Town Hall\, High Street\, Lewes\, Lewes\, BN7 2QS
@@ -390,8 +401,21 @@ URL:https://sussexmilitary.com/event/britains-cold-war-rotor-air-defence-ra
 GEO:50.87354;0.01039
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-d5fbce24733d@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270120T194500
+DTEND;TZID=Europe/London:20270120T211500
+SUMMARY:Surprise us again Antony! (Antony Smith)
+LOCATION:Sharpthorne Church Hall\, Station Road\, RH19 4NY\, West Hoathly\,
+  RH19 4NY
+DESCRIPTION:West Hoathly Local History Group\nCheck details on the organise
+ r's page before travelling.
+URL:https://whhistory.org.uk/events.php
+GEO:51.07625;-0.04194
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-24258b2b96a2@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:The Norman Conquest’s Importance to English Law (Tom McAuliffe)
@@ -404,7 +428,7 @@ GEO:50.91846;0.48229
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-982d7c241e3c@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270122T100000
 DTEND;TZID=Europe/London:20270122T113000
 SUMMARY:With very best wishes from our committee (Jean Wright)
@@ -416,7 +440,7 @@ GEO:50.98535;-0.37077
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-4b7c8d09cf5e@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270122T193000
 DTEND;TZID=Europe/London:20270122T210000
 SUMMARY:Roman Settlement at Hassocks (Chris Butler)
@@ -430,7 +454,7 @@ GEO:50.7664;0.28089
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-e5f0f071350b@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270123T140000
 DTEND;TZID=Europe/London:20270123T153000
 SUMMARY:Harold Frankland\, My Fascinating Neighbour
@@ -444,7 +468,7 @@ GEO:50.84555;-0.18536
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-ae7219b660bc@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270127T200000
 DTEND;TZID=Europe/London:20270127T213000
 SUMMARY:Sussex Village Names & their Meanings (Simon Mansfield)
@@ -456,8 +480,20 @@ URL:http://www.mayfieldlhs.org.uk/MLHS_events.html
 GEO:51.02017;0.259
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-28c8a15de364@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Georgian and Regency Brighton from 1740 to 1840
+LOCATION:Lewes
+DESCRIPTION:Lewes History Group\nCheck details on the organiser's page befo
+ re travelling.
+URL:https://leweshistory.org.uk/meetings/
+GEO:50.87314;0.0104
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-996bfbab0406@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270130T100000
 DTEND;TZID=Europe/London:20270130T113000
 SUMMARY:Georgian and Regency Brighton from 1740 to 1840—from declining to
@@ -474,7 +510,7 @@ GEO:50.82248;-0.14143
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-0e3fd96636a9@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270130T193000
 DTEND;TZID=Europe/London:20270130T210000
 SUMMARY:Tom Cole at Bridge Cottage
@@ -486,7 +522,7 @@ GEO:50.96887;0.09563
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-6f526df3de0b@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270204T190000
 DTEND;TZID=Europe/London:20270204T203000
 SUMMARY:Polgate Windmill (Multiple Dates)
@@ -499,7 +535,7 @@ GEO:50.96887;0.09563
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-66e09c7bafec@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270208T193000
 DTEND;TZID=Europe/London:20270208T210000
 SUMMARY:Witches\, Warlocks and Wellingtons: the ritual protection of the ho
@@ -512,8 +548,21 @@ URL:https://bognormuseum.org/diary.html
 GEO:50.7844;-0.67069
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-7a73eeba2829@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Ashdown Forest
+LOCATION:Ashurst Wood
+DESCRIPTION:Ashurst Wood Historians\nCheck details on the organiser's page 
+ before travelling.
+URL:https://awhistorians.wordpress.com/wp-content/uploads/2026/08/programme
+ 2026-27-copy.pdf
+GEO:51.1108;0.02627
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-284bdf97d8e6@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Farmers on the Move - Migration from the West Country to Sussex (Ma
@@ -527,12 +576,12 @@ GEO:51.1108;0.02627
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-6001887cfbee@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:The John Pull Memorial Lecture: The Archaeology of the Arun Valley 
  from Burpham to Pulborough (James Sainsbury)
-LOCATION:Worthing
+LOCATION:Worthing Museum\, Worthing
 DESCRIPTION:Worthing Archaeological Society\nThe archaeology of the Arun va
  lley across all periods\, from Palaeolithic to Anglo-Saxon\, focusing on h
  istoric finds and recent metal-detecting discoveries\nCheck details on the
@@ -542,7 +591,7 @@ GEO:50.81426;-0.37122
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-9702d79b147f@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:The Spitalfields Charnel House (Jane Sidell)
@@ -553,7 +602,7 @@ URL:https://www.brightonarch.org.uk/4.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-e8a5ea89ca38@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270212T200000
 DTEND;TZID=Europe/London:20270212T213000
 SUMMARY:The Romans in Burgess Hill & Mid Sussex (David Rudling)
@@ -567,7 +616,7 @@ GEO:50.95661;-0.13367
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-7d2f97e0892a@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Pam\, explaining some of the history of the Forest
@@ -579,7 +628,7 @@ GEO:51.1108;0.02627
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-ce159a899784@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270216T193000
 DTEND;TZID=Europe/London:20270216T210000
 SUMMARY:Winter Talk (Zoom) (Tanya Szendeffy)
@@ -590,7 +639,7 @@ URL:https://friends-of-lewes.org.uk/diary/
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-7bb0646b3574@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:Wednesday 17th (Goo Coomber)
@@ -602,7 +651,7 @@ GEO:51.07661;-0.0556
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-b74f14589659@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270217T140000
 DTEND;TZID=Europe/London:20270217T153000
 SUMMARY:TALK- The Bayeux Tapestry
@@ -618,24 +667,24 @@ URL:https://www.rustingtonmuseum.org/exhibition/talk-the-bayeux-tapestry/
 GEO:50.80942;-0.50504
 END:VEVENT
 BEGIN:VEVENT
-UID:ev-9e3a3b634554@uk-history-events
-DTSTAMP:20261214T005952Z
-DTSTART;TZID=Europe/London:20270217T200000
-DTEND;TZID=Europe/London:20270217T213000
-SUMMARY:The Battle of Dorking – Nick Cook (George Tomkyns Chesney)
+UID:ev-e27f41f779d8@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270217T193000
+DTEND;TZID=Europe/London:20270217T210000
+SUMMARY:Corregidor\, the Gibraltar of the East
 LOCATION:Lewes Town Hall\, High Street\, Lewes\, Lewes\, BN7 2QS
-DESCRIPTION:Sussex Military History Society\nThe Battle of Dorking (1871) b
- y George Tomkyns Chesney is one of the most influential works of early inv
- asion literature—a vivid and unsettling fictional account of Britain’s
-  sudden defeat by a technologically advanced European power. Written in th
- e aftermath of the Franco-Prussian War\, it…\nCheck details on the organ
- iser's page before travelling.
-URL:https://sussexmilitary.com/event/the-battle-of-dorking-nick-cook/
+DESCRIPTION:Sussex Military History Society\nA talk by a new member\, Guy H
+ all. The talk covers the American takeover and development of Corregidor f
+ rom the 1900s and also the other three islands in Manila Bay in The Philli
+ ppines. Guy writes: “The armament\, buildings\, the extensive tramway an
+ d the colonial lifestyle will be covered\, as well…\nCheck details on th
+ e organiser's page before travelling.
+URL:https://sussexmilitary.com/event/corregidor-the-gibraltar-of-the-east/
 GEO:50.87354;0.01039
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-412b4c6db1bc@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270219T193000
 DTEND;TZID=Europe/London:20270219T210000
 SUMMARY:The Archaeology of Bodiam Castle (Dr Nathalie Cohen)
@@ -649,10 +698,10 @@ GEO:50.87314;0.0104
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-f63b0d868308@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-SUMMARY:Chris Littledale (Founder
+SUMMARY:Chris Littledale
 LOCATION:Brighton
 DESCRIPTION:Brighton & Hove Archaeological Society\nCheck details on the or
  ganiser's page before travelling.
@@ -661,7 +710,7 @@ GEO:50.82237;-0.13768
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-1f1235e94fc9@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Open Meeting (Recent Comments)
@@ -673,7 +722,7 @@ GEO:50.86178;-0.9255
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-19ad9eeb0a96@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270223T134500
 DTEND;TZID=Europe/London:20270223T151500
 SUMMARY:Women of Courage: Stories from RAF Tangmere
@@ -687,7 +736,7 @@ GEO:50.83719;-0.77861
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-c8a623fa70ed@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:Including murder\, poisonings\, prison escapes and much more! (Rich
@@ -700,7 +749,7 @@ GEO:51.02017;0.259
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-8e998e89d837@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270224T140000
 DTEND;TZID=Europe/London:20270224T153000
 SUMMARY:Frances Farrer Brown: The Greatest Treasure House in England (Petwo
@@ -714,7 +763,7 @@ GEO:51.0621;-0.3281
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-c0945324175a@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270226T193000
 DTEND;TZID=Europe/London:20270226T210000
 SUMMARY:The Stiances Archaeological Project (Simon Stevens)
@@ -731,7 +780,7 @@ GEO:50.7664;0.28089
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-be546c537fa4@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270227T193000
 DTEND;TZID=Europe/London:20270227T210000
 SUMMARY:Emerald Hill at Bridge Cottage
@@ -743,7 +792,7 @@ GEO:50.96887;0.09563
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-20bbe94c7ed5@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270304T190000
 DTEND;TZID=Europe/London:20270304T203000
 SUMMARY:Religion and Disposal of the Dead in Roman Sussex (David Rudling)
@@ -757,7 +806,7 @@ GEO:50.96887;0.09563
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-6f587b5f097f@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270308T193000
 DTEND;TZID=Europe/London:20270308T210000
 SUMMARY:Talk (topic to be announced)
@@ -770,7 +819,7 @@ GEO:50.7844;-0.67069
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-ad6f4b072887@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
 SUMMARY:A Tale of Two Cities: Pompeii and Herculaneum (Dr David Rudling FSA
@@ -784,7 +833,7 @@ GEO:50.81426;-0.37122
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-b572795ce1a5@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270309T193000
 DTEND;TZID=Europe/London:20270309T210000
 SUMMARY:Radio Warfare from Ashdown Forest' - an Illustrated talk by Rob Bri
@@ -798,7 +847,7 @@ GEO:51.1108;0.02627
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-e9ef0ef37def@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:A good opportunity to review some of our records\, supplemented by 
@@ -810,8 +859,21 @@ URL:https://awhistorians.wordpress.com/recent-events/
 GEO:51.1108;0.02627
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-a6cfd7616db9@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270311T193000
+DTEND;TZID=Europe/London:20270311T210000
+SUMMARY:The Story of English Freedom (Andy Thomas)
+LOCATION:Commemoration Hall\, High Street\, Wadhurst\, Wadhurst\, TN5 6AP
+DESCRIPTION:Wadhurst History Society\nSpeaker Andy Thomas\nCheck details on
+  the organiser's page before travelling.
+URL:https://www.wadhursthistorysociety.org/event/the-story-of-english-freed
+ om/
+GEO:51.06174;0.3401
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-5b7236aa073c@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270312T200000
 DTEND;TZID=Europe/London:20270312T213000
 SUMMARY:A family story - The Ashdown Forest dispute (Helen Rimmer)
@@ -825,7 +887,7 @@ GEO:50.95661;-0.13367
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-1ee64a2078d7@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:Wednesday 17th (Katherine Ferry)
@@ -837,7 +899,7 @@ GEO:51.07661;-0.0556
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-db7c8ab8b346@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270317T140000
 DTEND;TZID=Europe/London:20270317T153000
 SUMMARY:TALK- Toys\, Games and Haunted Dolls: The Folklore of Our Early Yea
@@ -854,8 +916,26 @@ URL:https://www.rustingtonmuseum.org/exhibition/talk-childhood-folklore/
 GEO:50.80942;-0.50504
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-88f7f6e99823@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270317T193000
+DTEND;TZID=Europe/London:20270317T210000
+SUMMARY:Defending the UK against invasion\, understanding Home Forces in Se
+ ptember 1940
+LOCATION:Lewes Town Hall\, High Street\, Lewes\, Lewes\, BN7 2QS
+DESCRIPTION:Sussex Military History Society\nTHE HOME GUARD 1939-1945 A tal
+ k by member Mike Anton. Mike writes: “Drawing on primary sources my talk
+  will give an overview of what forces were deployed where in South East En
+ gland\, with an emphasis on the British and Commonwealth Army units. For t
+ his exercise I have chosen the \\'Cromwell Alert\\'…\nCheck details on t
+ he organiser's page before travelling.
+URL:https://sussexmilitary.com/event/defending-the-uk-against-invasion-unde
+ rstanding-home-forces-in-september-1940/
+GEO:50.87354;0.01039
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-2fe8256442bd@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Palmeira Mansions history and update (Jackie Marsh-Hobbs)
@@ -867,7 +947,7 @@ GEO:50.82237;-0.13768
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-da8596ec0f42@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270326T193000
 DTEND;TZID=Europe/London:20270326T210000
 SUMMARY:Recent Research at Bodiam Castle (Nathalie Cohen)
@@ -881,7 +961,7 @@ GEO:50.7664;0.28089
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-d3e8ede6b9c8@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270327T193000
 DTEND;TZID=Europe/London:20270327T210000
 SUMMARY:Jason McNiff at Bridge Cottage
@@ -893,7 +973,7 @@ GEO:50.96887;0.09563
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-19c1d33b9510@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270331T200000
 DTEND;TZID=Europe/London:20270331T213000
 SUMMARY:Gun Founding in the Weald (Jeremy Hodgkinson)
@@ -907,8 +987,20 @@ URL:http://www.mayfieldlhs.org.uk/MLHS_events.html
 GEO:51.02017;0.259
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-c22436fb80d8@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270401T190000
+DTEND;TZID=Europe/London:20270401T203000
+SUMMARY:King Henry III and the Battle of Lewes (James Dickinson)
+LOCATION:Uckfield\, TN22 1AZ
+DESCRIPTION:Uckfield and District Preservation Society\nCheck details on th
+ e organiser's page before travelling.
+URL:https://www.uckfieldheritage.co.uk/
+GEO:50.96887;0.09563
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-016aba42dbdc@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270406T190000
 DTEND;TZID=Europe/London:20270406T203000
 SUMMARY:A Supreme Eastbourne Architect (Peter Dulvey Stonham)
@@ -920,7 +1012,7 @@ GEO:50.76644;0.27813
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-d8ea7132d357@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270409T200000
 DTEND;TZID=Europe/London:20270409T213000
 SUMMARY:St Wilfrid - North & South (Melvyn Walmsley)
@@ -934,7 +1026,7 @@ GEO:50.95661;-0.13367
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-8158fa6b32f0@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270413
 DTEND;VALUE=DATE:20270414
 SUMMARY:Radio Warfare from Ashdown Forest (Rob Bright)
@@ -947,7 +1039,7 @@ GEO:51.1108;0.02627
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-4b34b02e9e60@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270413
 DTEND;VALUE=DATE:20270414
 SUMMARY:Recording our Past: Recent finds from the Portable Antiquities Sche
@@ -961,7 +1053,7 @@ GEO:50.81426;-0.37122
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-548b39b957b8@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270416T190000
 DTEND;TZID=Europe/London:20270416T203000
 SUMMARY:Flanders and the Somme – Then and Now (Ian Everest)
@@ -975,7 +1067,7 @@ GEO:50.88886;-0.32978
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-342c0fa99a05@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270416T193000
 DTEND;TZID=Europe/London:20270416T210000
 SUMMARY:Uncovering the Archaeology of Prehistoric Pevensey (Dr Jon Baczkows
@@ -990,7 +1082,7 @@ GEO:50.87314;0.0104
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-3fa1ce8938de@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270421T140000
 DTEND;TZID=Europe/London:20270421T153000
 SUMMARY:TALK- A Sussex farm during the 1950s
@@ -1007,7 +1099,7 @@ GEO:50.80942;-0.50504
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-05ec00aa1514@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270421T193000
 DTEND;TZID=Europe/London:20270421T210000
 SUMMARY:The Building Materials That Shaped the Town
@@ -1019,7 +1111,7 @@ GEO:50.87314;0.0104
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-4220d134e877@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270421T193000
 DTEND;TZID=Europe/London:20270421T210000
 SUMMARY:AGM & talk by Simon Machin: Dorothy L. Sayers
@@ -1032,7 +1124,7 @@ GEO:51.0621;-0.3281
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-9be6861c588a@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270423T193000
 DTEND;TZID=Europe/London:20270423T210000
 SUMMARY:AGM. Speaker TBA
@@ -1047,7 +1139,7 @@ GEO:50.7664;0.28089
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-0a50a8d9f77a@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270426T193000
 DTEND;TZID=Europe/London:20270426T210000
 SUMMARY:Notice of the 156th Annual General Meeting of the Eastbourne Natura
@@ -1059,8 +1151,20 @@ URL:https://www.eastbournearchaeology.com/
 GEO:50.76516;0.28274
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-f8a149ae567e@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270506T190000
+DTEND;TZID=Europe/London:20270506T203000
+SUMMARY:The Normans in Kent (Sue Flipping)
+LOCATION:Uckfield\, TN22 1AZ
+DESCRIPTION:Uckfield and District Preservation Society\nCheck details on th
+ e organiser's page before travelling.
+URL:https://www.uckfieldheritage.co.uk/
+GEO:50.96887;0.09563
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-b31c24fc1cc3@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270512
 SUMMARY:Radio Warfare from Ashdown Forest (Rob Bright)
@@ -1072,8 +1176,21 @@ URL:https://awhistorians.wordpress.com/wp-content/uploads/2026/08/programme
 GEO:51.1108;0.02627
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-9e689dd04dad@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+SUMMARY:Sussex Scrapbook 2
+LOCATION:Ashurst Wood
+DESCRIPTION:Ashurst Wood Historians\nCheck details on the organiser's page 
+ before travelling.
+URL:https://awhistorians.wordpress.com/wp-content/uploads/2026/08/programme
+ 2026-27-copy.pdf
+GEO:51.1108;0.02627
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-66ffc2c205d4@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270514T200000
 DTEND;TZID=Europe/London:20270514T213000
 SUMMARY:The History of The British Empire at Newtimber Church (Prof. Alan L
@@ -1088,7 +1205,7 @@ GEO:50.95661;-0.13367
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-0192e768f9e0@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270519T140000
 DTEND;TZID=Europe/London:20270519T153000
 SUMMARY:TALK- 100 Years of the Menin Gate Memorial
@@ -1105,7 +1222,7 @@ GEO:50.80942;-0.50504
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-0b1e84a20acc@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270608
 DTEND;VALUE=DATE:20270609
 SUMMARY:Radio Warfare from Ashdown Forest (Rob Bright)
@@ -1118,7 +1235,7 @@ GEO:51.1108;0.02627
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-a23ed56a6688@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270609T193000
 DTEND;TZID=Europe/London:20270609T210000
 SUMMARY:Alan Barwick: Horsham to Shoreham Railway
@@ -1130,8 +1247,21 @@ URL:https://friendsofhorshammuseum.co.uk/friends-calendar-of-events-2024/
 GEO:51.0621;-0.3281
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-2004eb1f2b31@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270610T193000
+DTEND;TZID=Europe/London:20270610T210000
+SUMMARY:The Changing Fortunes of the Cinque Ports (James Dickinson)
+LOCATION:Commemoration Hall\, High Street\, Wadhurst\, Wadhurst\, TN5 6AP
+DESCRIPTION:Wadhurst History Society\nSpeaker: James Dickinson\nCheck detai
+ ls on the organiser's page before travelling.
+URL:https://www.wadhursthistorysociety.org/event/the-changing-fortunes-of-t
+ he-cinque-ports/
+GEO:51.06174;0.3401
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-9e37e4cc6957@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270611T200000
 DTEND;TZID=Europe/London:20270611T213000
 SUMMARY:Sussex Literary Landscapes (Geoffrey Mead)
@@ -1144,7 +1274,7 @@ GEO:50.95661;-0.13367
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-4b26a7c6b701@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270616T140000
 DTEND;TZID=Europe/London:20270616T153000
 SUMMARY:TALK- The Day that Sussex Died - The Battle of the Boar's Head
@@ -1162,7 +1292,7 @@ GEO:50.80942;-0.50504
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-3ecc588fa49a@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270627
 DTEND;VALUE=DATE:20270628
 SUMMARY:1-"rida.y Evening
@@ -1175,7 +1305,7 @@ GEO:51.02892;0.056
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-ccb92cfe75b6@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270709T200000
 DTEND;TZID=Europe/London:20270709T213000
 SUMMARY:Mysteries of Sussex (Chris Horlock)
@@ -1189,7 +1319,7 @@ GEO:50.95661;-0.13367
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-942361f00c5d@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270721T140000
 DTEND;TZID=Europe/London:20270721T153000
 SUMMARY:TALK- Out & About with Gideon Mantell 1819-1834
@@ -1207,7 +1337,7 @@ GEO:50.80942;-0.50504
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-50f1ea7dbf55@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270818T140000
 DTEND;TZID=Europe/London:20270818T153000
 SUMMARY:Agatha Christie’s Apothecary of Death: An A–Z of Poisons
@@ -1225,7 +1355,7 @@ GEO:50.80942;-0.50504
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-8718067ee901@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270825T140000
 DTEND;TZID=Europe/London:20270825T153000
 SUMMARY:Dr. Clive Webb: The History of Sussex in the Museums of the UK
@@ -1238,7 +1368,7 @@ GEO:51.0621;-0.3281
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-16c850166995@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270828T143000
 DTEND;TZID=Europe/London:20270828T160000
 SUMMARY:Discovering Old Bourne Manor (Harriet Tait)
@@ -1250,7 +1380,7 @@ GEO:50.77273;0.26706
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-1226dada5929@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270904
 DTEND;VALUE=DATE:20270905
 SUMMARY:Societies Fair – Lewes Town Hall / Corn Exchange
@@ -1262,7 +1392,7 @@ GEO:50.87314;0.0104
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-4dd7d48607c5@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270910T200000
 DTEND;TZID=Europe/London:20270910T213000
 SUMMARY:Gideon Mantell - Dinosaur hunter of Lewes (Ray Hale)
@@ -1276,7 +1406,7 @@ GEO:50.95661;-0.13367
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-6d246fc87efa@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270912
 DTEND;VALUE=DATE:20270913
 SUMMARY:Ceremonial tree planting to mark the 75th Anniversary of Friends of
@@ -1289,7 +1419,7 @@ GEO:50.87314;0.0104
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-b96af8de0fd4@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270915T140000
 DTEND;TZID=Europe/London:20270915T153000
 SUMMARY:TALK- Resistance is Futile?
@@ -1306,7 +1436,7 @@ GEO:50.80942;-0.50504
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-6eb04b72a721@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270920
 DTEND;VALUE=DATE:20270921
 SUMMARY:Sunday 13th or
@@ -1317,8 +1447,20 @@ URL:https://www.uckfieldheritage.co.uk/
 GEO:51.04077;0.06591
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-da3de7569a1a@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270920T110000
+DTEND;TZID=Europe/London:20270920T123000
+SUMMARY:Lewes Town Walk\, 11am
+LOCATION:Danehill
+DESCRIPTION:Danehill Parish Historical Society\nCheck details on the organi
+ ser's page before travelling.
+URL:https://danehillhistory.org/programme.html
+GEO:51.02573;0.00112
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-bb293b9aa095@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270922T193000
 DTEND;TZID=Europe/London:20270922T210000
 SUMMARY:Richard Shenton: The Wey and Arun Canal Trust
@@ -1330,8 +1472,20 @@ URL:https://friendsofhorshammuseum.co.uk/friends-calendar-of-events-2024/
 GEO:51.0621;-0.3281
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-0df851a04124@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270925
+SUMMARY:Research Meetings + Courses 2024
+LOCATION:Lewes
+DESCRIPTION:Lewes History Group\nCheck details on the organiser's page befo
+ re travelling.
+URL:https://leweshistory.org.uk/meetings/research-meetings/
+GEO:50.87314;0.0104
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-de4febebc2be@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20271008T200000
 DTEND;TZID=Europe/London:20271008T213000
 SUMMARY:A dark little history of Sussex (Kevin Newmans)
@@ -1344,8 +1498,33 @@ URL:https://burgesshillheritagehistory.org.uk/index.php/talks-and-events/
 GEO:50.95661;-0.13367
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-5adb551b3e7a@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:A Wealden Woman’s War—a talk (Penny Harris)
+LOCATION:Ashurst Wood
+DESCRIPTION:Ashurst Wood Historians\nCheck details on the organiser's page 
+ before travelling.
+URL:https://awhistorians.wordpress.com/recent-events/
+GEO:51.1108;0.02627
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-5075e59a43f3@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20271014T193000
+DTEND;TZID=Europe/London:20271014T210000
+SUMMARY:Knole and the £20million Project (Gilly Halcrow)
+LOCATION:Commemoration Hall\, High Street\, Wadhurst\, Wadhurst\, TN5 6AP
+DESCRIPTION:Wadhurst History Society\nSpeaker: Gilly Halcrow\nCheck details
+  on the organiser's page before travelling.
+URL:https://www.wadhursthistorysociety.org/event/knole-and-the-20million-pr
+ oject-2/
+GEO:51.06174;0.3401
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-e8f9ecd50c58@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20271020T140000
 DTEND;TZID=Europe/London:20271020T153000
 SUMMARY:TALK- Sussex Witchcraft
@@ -1359,5 +1538,55 @@ DESCRIPTION:Rustington Heritage Association\nThis talk focuses on the histo
  aniser's page before travelling.
 URL:https://www.rustingtonmuseum.org/exhibition/talk-sussex-witchcraft/
 GEO:50.80942;-0.50504
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d4ac30018d49@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20271112T193000
+DTEND;TZID=Europe/London:20271112T210000
+SUMMARY:Piddinghoe & it's people - a village through time
+LOCATION:Burgess Hill
+DESCRIPTION:Burgess Hill Heritage and History Association\nCheck details on
+  the organiser's page before travelling.
+URL:https://burgesshillheritagehistory.org.uk/index.php/talks-and-events/
+GEO:50.95661;-0.13367
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-bea63e955c81@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20271113T193000
+DTEND;TZID=Europe/London:20271113T210000
+SUMMARY:Costume Talk: Subject currently under wraps
+LOCATION:Commemoration Hall\, High Street\, Wadhurst\, Wadhurst\, TN5 6AP
+DESCRIPTION:Wadhurst History Society\nActor: Tony Harris\nCheck details on 
+ the organiser's page before travelling.
+URL:https://www.wadhursthistorysociety.org/event/costume-talk-subject-curre
+ ntly-under-wraps/
+GEO:51.06174;0.3401
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-445c568a2ccb@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20271209T193000
+DTEND;TZID=Europe/London:20271209T210000
+SUMMARY:AGM\, mulled wine\, mince pies and Christmas Entertainment
+LOCATION:Commemoration Hall\, High Street\, Wadhurst\, Wadhurst\, TN5 6AP
+DESCRIPTION:Wadhurst History Society\nCheck details on the organiser's page
+  before travelling.
+URL:https://www.wadhursthistorysociety.org/event/agm-mulled-wine-mince-pies
+ -and-christmas-entertainment/
+GEO:51.06174;0.3401
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-a7903fd2f1cd@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20271210
+DTEND;VALUE=DATE:20271211
+SUMMARY:Members' Christmas Social -details to be advised (Janet Pennington)
+LOCATION:Burgess Hill
+DESCRIPTION:Burgess Hill Heritage and History Association\nCheck details on
+  the organiser's page before travelling.
+URL:https://burgesshillheritagehistory.org.uk/index.php/talks-and-events/
+GEO:50.95661;-0.13367
 END:VEVENT
 END:VCALENDAR

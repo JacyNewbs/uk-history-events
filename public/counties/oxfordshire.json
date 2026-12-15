@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-14T00:59:52+00:00",
+ "generated": "2026-12-15T13:18:36+00:00",
  "licence": "See LICENCE-DATA.md",
  "source": "Scraped from the organisations' own websites. Always check details on the organiser's page.",
  "county": "Oxfordshire",
- "count": 155,
+ "count": 162,
  "events": [
   {
    "id": "ev-4e9d12aa4e40",
@@ -29,10 +29,10 @@
    "checked": false,
    "confidence": "high",
    "notes": "time not given",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://museumofoxford.org/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-f8e4c742576c",
@@ -93,64 +93,6 @@
    "last_seen": null
   },
   {
-   "id": "ev-0658a439f93f",
-   "title": "Christingle service",
-   "event_type": "Talk",
-   "date": "2026-12-14",
-   "end_date": null,
-   "start_time": "14:45",
-   "speaker": null,
-   "description": null,
-   "attendance": "in_person",
-   "access": null,
-   "venue": "Acre Ditch",
-   "town": "Sibford Gower",
-   "county": "Oxfordshire",
-   "postcode": "OX15 5RW",
-   "latitude": 52.03805,
-   "longitude": -1.4857,
-   "event_url": "https://thesibfords.uk/calendar/2026-12",
-   "organisation": "Sibfords History Society",
-   "organisation_url": "https://thesibfords.uk/clubs/shs",
-   "region": "south",
-   "checked": false,
-   "confidence": "medium",
-   "notes": "year assumed",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-6ceea2c34ae4",
-   "title": "Abingdon Astronomical Society",
-   "event_type": "Talk",
-   "date": "2026-12-14",
-   "end_date": null,
-   "start_time": "20:00",
-   "speaker": "Dave Shave-Wall",
-   "description": "Abingdon Astronomical Society has a meeting on Monday 14th December. There will be a talk by Dave Shave-Wall (Basingstoke Astronomical Society) titled ‘Adventures with a 22″ Obsession Telescope’. The meeting starts at 8.00pm. All welcome, no need to book, just turn up. First meeting is free. We…",
-   "attendance": "in_person",
-   "access": null,
-   "venue": "Methodist Church Hall, Dorchester Crescent OX14 2AH",
-   "town": "Abingdon on Thames",
-   "county": "Oxfordshire",
-   "postcode": "OX14 2AH",
-   "latitude": 51.68148,
-   "longitude": -1.2721,
-   "event_url": "https://www.abingdon.gov.uk/event/abingdon-astronomical-society-28",
-   "organisation": "Abingdon County Hall Museum",
-   "organisation_url": "https://www.abingdon.gov.uk/abingdon-county-hall-museum",
-   "region": "south",
-   "checked": false,
-   "confidence": "high",
-   "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
    "id": "ev-5acf9281fbbd",
    "title": "St Giles’ Fair and other Seasonal Sprees",
    "event_type": "Talk",
@@ -177,7 +119,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-25f97dfab233",
@@ -206,7 +148,65 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-a2aaa8a79b1b",
+   "title": "Aston Art Group Exhibition",
+   "event_type": "Exhibition",
+   "date": "2026-12-15",
+   "end_date": null,
+   "start_time": "09:30",
+   "speaker": null,
+   "description": "We're excited to be welcoming a new group to exhibit at the Museum; Aston Art Group Thursday 8th October 2026 - Saturday 2nd January 2027 There will be selected artworks available to purchase and new pieces added when items are sold. So make sure to visit a few times to get the full experience.…",
+   "attendance": "online",
+   "access": null,
+   "venue": "Vale & Downland Museum, Church Street",
+   "town": "Wantage",
+   "county": "Oxfordshire",
+   "postcode": "OX12 8BL",
+   "latitude": 51.58782,
+   "longitude": -1.42767,
+   "event_url": "https://valeanddownlandmuseum.org.uk/my-calendar/?mc_id=6150",
+   "organisation": "Wantage and Vale of White Horse Local History Group",
+   "organisation_url": "https://www.valeanddownlandmuseum.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "structured",
+   "source_url": "https://www.valeanddownlandmuseum.org.uk/whats-on/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-6168fc5bf29f",
+   "title": "Aston Art Group Exhibition",
+   "event_type": "Exhibition",
+   "date": "2026-12-16",
+   "end_date": null,
+   "start_time": "09:30",
+   "speaker": null,
+   "description": "We're excited to be welcoming a new group to exhibit at the Museum; Aston Art Group Thursday 8th October 2026 - Saturday 2nd January 2027 There will be selected artworks available to purchase and new pieces added when items are sold. So make sure to visit a few times to get the full experience.…",
+   "attendance": "online",
+   "access": null,
+   "venue": "Vale & Downland Museum, Church Street",
+   "town": "Wantage",
+   "county": "Oxfordshire",
+   "postcode": "OX12 8BL",
+   "latitude": 51.58782,
+   "longitude": -1.42767,
+   "event_url": "https://valeanddownlandmuseum.org.uk/my-calendar/?mc_id=6151",
+   "organisation": "Wantage and Vale of White Horse Local History Group",
+   "organisation_url": "https://www.valeanddownlandmuseum.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "structured",
+   "source_url": "https://www.valeanddownlandmuseum.org.uk/whats-on/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-a9e98306c2bf",
@@ -235,7 +235,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-b37ce53287d4",
@@ -264,7 +264,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-73660049bd30",
@@ -293,7 +293,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-812d67856820",
@@ -319,10 +319,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://www.deddington.org.uk/events",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-b659d3a635cb",
@@ -354,6 +354,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-8b047bb88c6b",
+   "title": "Aston Art Group Exhibition",
+   "event_type": "Exhibition",
+   "date": "2026-12-17",
+   "end_date": null,
+   "start_time": "09:30",
+   "speaker": null,
+   "description": "We're excited to be welcoming a new group to exhibit at the Museum; Aston Art Group Thursday 8th October 2026 - Saturday 2nd January 2027 There will be selected artworks available to purchase and new pieces added when items are sold. So make sure to visit a few times to get the full experience.…",
+   "attendance": "online",
+   "access": null,
+   "venue": "Vale & Downland Museum, Church Street",
+   "town": "Wantage",
+   "county": "Oxfordshire",
+   "postcode": "OX12 8BL",
+   "latitude": 51.58782,
+   "longitude": -1.42767,
+   "event_url": "https://valeanddownlandmuseum.org.uk/my-calendar/?mc_id=6152",
+   "organisation": "Wantage and Vale of White Horse Local History Group",
+   "organisation_url": "https://www.valeanddownlandmuseum.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "structured",
+   "source_url": "https://www.valeanddownlandmuseum.org.uk/whats-on/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-224be34c1c29",
    "title": "Art class",
    "event_type": "Talk",
@@ -380,7 +409,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-787a31eca553",
@@ -406,10 +435,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://www.valeanddownlandmuseum.org.uk/whats-on/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-889f878da469",
@@ -441,6 +470,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-b87651dbe6a1",
+   "title": "Aston Art Group Exhibition",
+   "event_type": "Exhibition",
+   "date": "2026-12-19",
+   "end_date": null,
+   "start_time": "09:30",
+   "speaker": null,
+   "description": "We're excited to be welcoming a new group to exhibit at the Museum; Aston Art Group Thursday 8th October 2026 - Saturday 2nd January 2027 There will be selected artworks available to purchase and new pieces added when items are sold. So make sure to visit a few times to get the full experience.…",
+   "attendance": "online",
+   "access": null,
+   "venue": "Vale & Downland Museum, Church Street",
+   "town": "Wantage",
+   "county": "Oxfordshire",
+   "postcode": "OX12 8BL",
+   "latitude": 51.58782,
+   "longitude": -1.42767,
+   "event_url": "https://valeanddownlandmuseum.org.uk/my-calendar/?mc_id=6154",
+   "organisation": "Wantage and Vale of White Horse Local History Group",
+   "organisation_url": "https://www.valeanddownlandmuseum.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "structured",
+   "source_url": "https://www.valeanddownlandmuseum.org.uk/whats-on/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-47b81d7e2199",
    "title": "Inside the Oxford Town Hall",
    "event_type": "Talk",
@@ -464,10 +522,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://museumofoxford.org/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-2b4e59e682b2",
@@ -496,7 +554,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-4aa1103329f5",
@@ -525,7 +583,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-962b1a8b36aa",
@@ -554,7 +612,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-f0783f9a0522",
@@ -580,10 +638,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://museumofoxford.org/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-f45cb0d368fb",
@@ -609,39 +667,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-def4d24a43be",
-   "title": "Blue, Silver & Brown bin collection",
-   "event_type": "Talk",
-   "date": "2026-12-22",
-   "end_date": null,
-   "start_time": "07:00",
-   "speaker": null,
-   "description": null,
-   "attendance": "in_person",
-   "access": null,
-   "venue": "Acre Ditch",
-   "town": "Sibford Gower",
-   "county": "Oxfordshire",
-   "postcode": "OX15 5RW",
-   "latitude": 52.03805,
-   "longitude": -1.4857,
-   "event_url": "https://thesibfords.uk/calendar/2026-12",
-   "organisation": "Sibfords History Society",
-   "organisation_url": "https://thesibfords.uk/clubs/shs",
-   "region": "south",
-   "checked": false,
-   "confidence": "medium",
-   "notes": "year assumed",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://www.blhs.org.uk/uploads/ics/BLHS-Talk-A-17th-Century-Christmas_d337f24c399e125ee4fade8fa8a4ea1b.ics",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-3c52864c1107",
@@ -667,10 +696,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://www.deddington.org.uk/events",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-87ea0bff81a5",
@@ -699,7 +728,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-9449d4f6a1cb",
@@ -725,10 +754,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://museumofoxford.org/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-764baab7273b",
@@ -757,7 +786,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-a176c049755c",
@@ -786,7 +815,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-5ae5230fad53",
@@ -844,7 +873,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-fe26f4c96911",
@@ -873,7 +902,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-15e94faaa8c5",
@@ -899,39 +928,10 @@
    "checked": false,
    "confidence": "high",
    "notes": "time not given",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-01304b79d7ad",
-   "title": "Green & Silver bin collection",
-   "event_type": "Talk",
-   "date": "2026-12-29",
-   "end_date": null,
-   "start_time": "07:00",
-   "speaker": null,
-   "description": null,
-   "attendance": "in_person",
-   "access": null,
-   "venue": "Acre Ditch",
-   "town": "Sibford Gower",
-   "county": "Oxfordshire",
-   "postcode": "OX15 5RW",
-   "latitude": 52.03805,
-   "longitude": -1.4857,
-   "event_url": "https://thesibfords.uk/calendar/2026-12",
-   "organisation": "Sibfords History Society",
-   "organisation_url": "https://thesibfords.uk/clubs/shs",
-   "region": "south",
-   "checked": false,
-   "confidence": "medium",
-   "notes": "year assumed",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://museumofoxford.org/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-6cb28761f8db",
@@ -960,7 +960,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-152185f1c083",
@@ -1018,7 +1018,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-eb536955431f",
@@ -1047,7 +1047,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-d83df46e2813",
@@ -1076,7 +1076,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-bef4ccf9d55d",
@@ -1105,7 +1105,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-3ffe84202b33",
@@ -1134,7 +1134,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-6c784a7116a7",
@@ -1163,7 +1163,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-0ef3880bbf7d",
@@ -1192,7 +1192,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-04cdb13d5497",
@@ -1221,7 +1221,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-92b8fe279a9a",
@@ -1247,10 +1247,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://friendsoftom.org.uk/talks-events/event-five-nycll-e686k-4ryn5-zkssr-wpwn7-ap92j-cd658-pzfym-262yj-tkncl-wateh-9nldb-mfkhl-yfsl9-4rlc4-shfxe-pf6gr-bg6ml-hdp2e-4zglw-2e7f6-3mzjc-etm45-gxepm?format=ical",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-959082fb59f7",
@@ -1263,12 +1263,12 @@
    "description": null,
    "attendance": "online",
    "access": null,
-   "venue": null,
-   "town": null,
+   "venue": "Browns Lane",
+   "town": "Charlbury",
    "county": "Oxfordshire",
-   "postcode": null,
-   "latitude": null,
-   "longitude": null,
+   "postcode": "OX7 3QW",
+   "latitude": 51.87335,
+   "longitude": -1.48191,
    "event_url": "https://www.charlburysociety.org.uk/",
    "organisation": "Charlbury Society",
    "organisation_url": "https://www.charlburysociety.org.uk/",
@@ -1279,7 +1279,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-f627db590aca",
@@ -1322,22 +1322,22 @@
    "attendance": "in_person",
    "access": null,
    "venue": "Orchard Hall",
-   "town": null,
+   "town": "Harwell",
    "county": "Oxfordshire",
    "postcode": null,
-   "latitude": null,
-   "longitude": null,
+   "latitude": 51.59885,
+   "longitude": -1.29204,
    "event_url": "https://www.harwellvillagehall.co.uk/event/bbc-any-questions/",
    "organisation": "Harwell Parish History Group",
    "organisation_url": "https://www.harwellvillagehall.co.uk/history-group/",
    "region": "south",
    "checked": false,
    "confidence": "high",
-   "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "notes": "location approximate",
+   "source_type": "structured",
+   "source_url": "https://www.harwellvillagehall.co.uk/history-group/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-9995cd1b8ba6",
@@ -1395,7 +1395,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-68efffa1387f",
@@ -1421,10 +1421,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://www.radleyhistoryclub.org.uk/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-e0390ce30354",
@@ -1453,7 +1453,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-08f487f3de1c",
@@ -1482,7 +1482,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-fc4ef4e2c421",
@@ -1511,7 +1511,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-17d6efb0244c",
@@ -1524,7 +1524,7 @@
    "description": "Chocolate Anny Sharman Tea hostesses: Kate Williams & Susan Twiddy Vote of Thanks: Moira Byast",
    "attendance": "in_person",
    "access": null,
-   "venue": "Holly Tree Hall, OX15 0SH",
+   "venue": "Holly Tree Hall",
    "town": "Deddington",
    "county": "Oxfordshire",
    "postcode": "OX15 0SH",
@@ -1537,10 +1537,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://www.deddington.org.uk/events",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-75b1db4c40e6",
@@ -1569,7 +1569,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-d749a8fd5ec1",
@@ -1627,7 +1627,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-0a3b2e091171",
@@ -1656,7 +1656,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-56d3dc3c7930",
@@ -1670,22 +1670,22 @@
    "attendance": "in_person",
    "access": null,
    "venue": "Orchard Hall",
-   "town": null,
+   "town": "Harwell",
    "county": "Oxfordshire",
    "postcode": null,
-   "latitude": null,
-   "longitude": null,
+   "latitude": 51.59885,
+   "longitude": -1.29204,
    "event_url": "https://www.harwellvillagehall.co.uk/event/orchard-film-club-midwinter-break-12/",
    "organisation": "Harwell Parish History Group",
    "organisation_url": "https://www.harwellvillagehall.co.uk/history-group/",
    "region": "south",
    "checked": false,
    "confidence": "high",
-   "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "notes": "location approximate",
+   "source_type": "structured",
+   "source_url": "https://www.harwellvillagehall.co.uk/history-group/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-39776ef29c42",
@@ -1717,6 +1717,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-a679848d0c13",
+   "title": "Jain Art in India Exhibition Curator Tour",
+   "event_type": "Exhibition",
+   "date": "2027-01-19",
+   "end_date": null,
+   "start_time": "16:00",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Ashmolean Museum, Beaumont Street",
+   "town": "Oxford",
+   "county": "Oxfordshire",
+   "postcode": "OX1 2PH",
+   "latitude": 51.75553,
+   "longitude": -1.26045,
+   "event_url": "https://www.ashmolean.org/",
+   "organisation": "Ashmolean Museum",
+   "organisation_url": "https://www.ashmolean.org/",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": null,
+   "source_type": "page",
+   "source_url": "https://www.ashmolean.org/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-953f363c8802",
    "title": "Lunchtime Talk: 'Dancing to the Sounds of the City: A history of some of the pubs, clubs, and venues that made Oxford rock",
    "event_type": "Talk",
@@ -1740,10 +1769,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://museumofoxford.org/?post_type=tribe_events&ical=1&eventDisplay=list",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-20d27523ae70",
@@ -1757,11 +1786,11 @@
    "attendance": "in_person",
    "access": null,
    "venue": "House",
-   "town": null,
+   "town": "Aston",
    "county": "Oxfordshire",
-   "postcode": null,
-   "latitude": null,
-   "longitude": null,
+   "postcode": "OX18 2DU",
+   "latitude": 51.7253,
+   "longitude": -1.50541,
    "event_url": "https://astonhistorygroup.org/meetings/",
    "organisation": "Aston History Group",
    "organisation_url": "https://astonhistorygroup.org/",
@@ -1772,7 +1801,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-736562cf8928",
@@ -1801,7 +1830,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-2b7f55dc4d40",
@@ -1830,7 +1859,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-e903f5bd1c40",
@@ -1859,7 +1888,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-b68de38f56ce",
+   "title": "People’s Emergency Briefing, the second showing",
+   "event_type": "Talk",
+   "date": "2027-01-25",
+   "end_date": null,
+   "start_time": "19:00",
+   "speaker": null,
+   "description": "Click on the link for details and to sign up Doors open 6.45",
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Deddington Primary School",
+   "town": null,
+   "county": "Oxfordshire",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://www.deddington.org.uk/event/peoples-emergency-briefing-the-second-showing/",
+   "organisation": "Deddington & District History Society",
+   "organisation_url": "https://www.deddington.org.uk/directory/clubs-societies/history-society-deddington-district/",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "structured",
+   "source_url": "https://www.deddington.org.uk/events",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-88b8e9e432ea",
@@ -1888,7 +1946,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-e657b09a1583",
@@ -1917,7 +1975,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-0bbaab8e8e2e",
@@ -1946,7 +2004,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-aa479d7fa9fc",
@@ -1975,7 +2033,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-47d51972cc43",
@@ -2004,7 +2062,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-03122797aff9",
@@ -2036,35 +2094,6 @@
    "last_seen": null
   },
   {
-   "id": "ev-46cf0d39f1eb",
-   "title": "He is the Patron",
-   "event_type": "Talk",
-   "date": "2027-02-03",
-   "end_date": null,
-   "start_time": null,
-   "speaker": null,
-   "description": null,
-   "attendance": "in_person",
-   "access": null,
-   "venue": "Acre Ditch",
-   "town": "Sibford Gower",
-   "county": "Oxfordshire",
-   "postcode": "OX15 5RW",
-   "latitude": 52.03805,
-   "longitude": -1.4857,
-   "event_url": "https://thesibfords.uk/sib2/wp-content/uploads/2024/03/2024-quiz-booklet.pdf",
-   "organisation": "Sibfords History Society",
-   "organisation_url": "https://thesibfords.uk/clubs/shs",
-   "region": "south",
-   "checked": false,
-   "confidence": "medium",
-   "notes": "year assumed; time not given",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
    "id": "ev-9e31548dae69",
    "title": "Swalcliffe Barn, Behind the Scenes",
    "event_type": "Talk",
@@ -2088,10 +2117,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://friendsoftom.org.uk/talks-events/event-five-nycll-e686k-4ryn5-zkssr-wpwn7-ap92j-cd658-pzfym-262yj-tkncl-wateh-9nldb-mfkhl-yfsl9-4rlc4-shfxe-pf6gr-bg6ml-hdp2e-4zglw-2e7f6-3mzjc-etm45?format=ical",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-7225e2c61695",
@@ -2104,12 +2133,12 @@
    "description": null,
    "attendance": "online",
    "access": null,
-   "venue": null,
-   "town": null,
+   "venue": "Browns Lane",
+   "town": "Charlbury",
    "county": "Oxfordshire",
-   "postcode": null,
-   "latitude": null,
-   "longitude": null,
+   "postcode": "OX7 3QW",
+   "latitude": 51.87335,
+   "longitude": -1.48191,
    "event_url": "https://www.charlburysociety.org.uk/",
    "organisation": "Charlbury Society",
    "organisation_url": "https://www.charlburysociety.org.uk/",
@@ -2120,7 +2149,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-5d68c93a0462",
@@ -2192,22 +2221,22 @@
    "attendance": "in_person",
    "access": null,
    "venue": "Orchard Hall",
-   "town": null,
+   "town": "Harwell",
    "county": "Oxfordshire",
    "postcode": null,
-   "latitude": null,
-   "longitude": null,
+   "latitude": 51.59885,
+   "longitude": -1.29204,
    "event_url": "https://www.harwellvillagehall.co.uk/event/orchard-film-club-dream-horse-pg/",
    "organisation": "Harwell Parish History Group",
    "organisation_url": "https://www.harwellvillagehall.co.uk/history-group/",
    "region": "south",
    "checked": false,
    "confidence": "high",
-   "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "notes": "location approximate",
+   "source_type": "structured",
+   "source_url": "https://www.harwellvillagehall.co.uk/history-group/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-9cc9ebfe111e",
@@ -2236,7 +2265,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-f6b25e420d29",
@@ -2262,10 +2291,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://www.radleyhistoryclub.org.uk/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-99fe9b7602fc",
@@ -2294,7 +2323,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-1159205e8024",
@@ -2320,10 +2349,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://museumofoxford.org/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-440bc6437abf",
@@ -2336,7 +2365,7 @@
    "description": "Do women make better Spies than men? Melanie King Tea hostesses: Anne Anderson & Yvonne Twomey Vote of Thanks: Susan Twiddy",
    "attendance": "in_person",
    "access": null,
-   "venue": "Holly Tree Hall, OX15 0SH",
+   "venue": "Holly Tree Hall",
    "town": "Deddington",
    "county": "Oxfordshire",
    "postcode": "OX15 0SH",
@@ -2349,10 +2378,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://www.deddington.org.uk/events",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-f59b2ba9258d",
@@ -2381,7 +2410,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-f02d9d28b374",
@@ -2410,7 +2439,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-7a10e19f82b1",
@@ -2439,7 +2468,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-950303d59fe0",
@@ -2449,7 +2478,7 @@
    "end_date": null,
    "start_time": "19:30",
    "speaker": null,
-   "description": "Join social historian and author Melanie King on a journey into the secret world of Britainâ€™s ice houses. Discover how these remarkable structures worked, where their precious ice came from, and why wealthy families were prepared to go to extraordinary lengths to keep it frozen",
+   "description": "Join social historian and author Melanie King on a journey into the secret world of Britain’s ice houses. Discover how these remarkable structures worked, where their precious ice came from, and why wealthy families were prepared to go to extraordinary lengths to keep it frozen",
    "attendance": "in_person",
    "access": null,
    "venue": "Clifton Centre, Ashdene Road, Bicester. OX26 2BH",
@@ -2465,10 +2494,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://www.blhs.org.uk/uploads/ics/BLHS-Talk-Cold-Comforts-The-Hidden-Ice-Houses-of-Britain_22c763ac2c479c4f4fbd1ea0a1d2d502.ics",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-aed658a13134",
@@ -2497,7 +2526,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-a9716f3f4379",
@@ -2526,7 +2555,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-bfac7edb0657",
@@ -2555,7 +2584,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-35681a9d2de9",
@@ -2584,7 +2613,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-0b87d4a9a6a1",
@@ -2616,6 +2645,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-c62845c62f77",
+   "title": "Site map",
+   "event_type": "Talk",
+   "date": "2027-02-18",
+   "end_date": null,
+   "start_time": "19:00",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Acre Ditch",
+   "town": "Sibford Gower",
+   "county": "Oxfordshire",
+   "postcode": "OX15 5RW",
+   "latitude": 52.03805,
+   "longitude": -1.4857,
+   "event_url": "https://thesibfords.uk/event/shs-social-evening",
+   "organisation": "Sibfords History Society",
+   "organisation_url": "https://thesibfords.uk/clubs/shs",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": null,
+   "source_type": "page",
+   "source_url": "https://thesibfords.uk/event/shs-social-evening",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-0e79842c6783",
    "title": "Caring for the Wonder Horse: Five Decades on White Horse Hill",
    "event_type": "Talk",
@@ -2642,7 +2700,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-a4cab49877aa",
@@ -2671,7 +2729,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-639c76696397",
@@ -2700,7 +2758,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-dd6e80520ed7",
@@ -2729,7 +2787,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-31ac2a634b85",
@@ -2758,7 +2816,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-807be08da31f",
@@ -2787,7 +2845,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-57127ecb5730",
+   "title": "Sounds of the City: Live & in Conversation",
+   "event_type": "Talk",
+   "date": "2027-02-25",
+   "end_date": null,
+   "start_time": "19:00",
+   "speaker": "Alex West of BBC Introducing",
+   "description": "Join us in the Oxford Town Hall for an evening of live music performances and panel talks, sponsored by WeGotTickets. This exciting evening event will celebrate the Oxford music scene past, present, and future – marking both the conclusion of MOX’s Sounds of the City project, as well as 30 years…",
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Oxford Town Hall, Oxford Town Hall, Oxford, Choose County, 0X1 1DE, United Kingdom",
+   "town": null,
+   "county": "Oxfordshire",
+   "postcode": "0X1 1DE",
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://museumofoxford.org/event/sounds-of-the-city-live-in-conversation/",
+   "organisation": "Museum of Oxford",
+   "organisation_url": "https://www.museumofoxford.org/",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "calendar",
+   "source_url": "https://museumofoxford.org/?post_type=tribe_events&ical=1&eventDisplay=list",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-d692275a8768",
@@ -2816,7 +2903,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-2fe62c6b854c",
@@ -2842,10 +2929,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://friendsoftom.org.uk/talks-events/event-five-nycll-e686k-4ryn5-zkssr-wpwn7-ap92j-cd658-pzfym-262yj-tkncl-wateh-9nldb-mfkhl-yfsl9-4rlc4-shfxe-pf6gr-bg6ml-hdp2e-4zglw-2e7f6-3mzjc-etm45-gxepm-tfxb2?format=ical",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-47c99d8d84dd",
@@ -2874,7 +2961,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-84179b5e5d67",
@@ -2929,10 +3016,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://www.radleyhistoryclub.org.uk/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-6e305a68e9aa",
@@ -2961,7 +3048,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-dee9a5161028",
@@ -2987,10 +3074,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://museumofoxford.org/?post_type=tribe_events&ical=1&eventDisplay=list",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-cc4683779c74",
@@ -3003,7 +3090,7 @@
    "description": "Annual Meeting Tea hostesses: Committee",
    "attendance": "in_person",
    "access": null,
-   "venue": "Holly Tree Hall, OX15 0SH",
+   "venue": "Holly Tree Hall",
    "town": "Deddington",
    "county": "Oxfordshire",
    "postcode": "OX15 0SH",
@@ -3016,10 +3103,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://www.deddington.org.uk/events",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-340b6478a533",
@@ -3048,7 +3135,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-0b11872f3183",
@@ -3074,10 +3161,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://www.blhs.org.uk/uploads/ics/BLHS-Talk-Women-in-the-First-World-War_297ebbc9b7d90e4fba4bf9bf8f018326.ics",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-8b692b4336dc",
@@ -3106,7 +3193,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-4049d9c219b8",
@@ -3164,7 +3251,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-c66b82c9bbbb",
@@ -3193,7 +3280,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-2eb6a730b809",
@@ -3222,7 +3309,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-ae042c5138e8",
@@ -3251,7 +3338,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-2ec83060c684",
@@ -3309,7 +3396,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-513918f03af2",
@@ -3367,7 +3454,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-f66a6d47aa00",
@@ -3396,7 +3483,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-5a97b8187325",
@@ -3422,10 +3509,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://www.radleyhistoryclub.org.uk/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-991e4b13b4b4",
@@ -3439,11 +3526,11 @@
    "attendance": "in_person",
    "access": null,
    "venue": null,
-   "town": null,
+   "town": "Milton-under-Wychwood",
    "county": "Oxfordshire",
    "postcode": null,
-   "latitude": null,
-   "longitude": null,
+   "latitude": 51.86287,
+   "longitude": -1.61688,
    "event_url": "https://wychwoodshistory.uk/events-evening-talks-this-season/",
    "organisation": "Wychwoods Local History Society",
    "organisation_url": "http://www.wychwoodshistory.uk",
@@ -3454,7 +3541,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-9393d8c4994f",
@@ -3486,6 +3573,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-0cce3ba067f0",
+   "title": "Guests £5",
+   "event_type": "Talk",
+   "date": "2027-04-15",
+   "end_date": null,
+   "start_time": "19:30",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Acre Ditch",
+   "town": "Sibford Gower",
+   "county": "Oxfordshire",
+   "postcode": "OX15 5RW",
+   "latitude": 52.03805,
+   "longitude": -1.4857,
+   "event_url": "https://thesibfords.uk/event/shs-christopher-wrens-oxford",
+   "organisation": "Sibfords History Society",
+   "organisation_url": "https://thesibfords.uk/clubs/shs",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": null,
+   "source_type": "page",
+   "source_url": "https://thesibfords.uk/event/shs-christopher-wrens-oxford",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-7623cccb33e2",
    "title": "Religious Lifestyles of Controversy: Monks and Friars in Medieval Abingdon and Oxford",
    "event_type": "Talk",
@@ -3512,7 +3628,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-9afb3dbc2dd9",
@@ -3541,7 +3657,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-0e918713caab",
@@ -3570,7 +3686,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-3f952f215b7c",
@@ -3599,7 +3715,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-271a357073cc",
@@ -3628,7 +3744,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-48d3b08e19a2",
@@ -3657,7 +3773,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-8d2ed58b7227",
@@ -3686,7 +3802,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-bfaa06186698",
@@ -3715,7 +3831,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-18e059a02e05",
@@ -3728,7 +3844,7 @@
    "description": null,
    "attendance": "in_person",
    "access": null,
-   "venue": null,
+   "venue": "Cote Road",
    "town": "Bampton",
    "county": "Oxfordshire",
    "postcode": "OX18 2DU",
@@ -3744,7 +3860,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-6d9d161387f9",
@@ -3831,7 +3947,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-72a52f3fff4d",
@@ -3860,7 +3976,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-46d67e3dc687",
@@ -3886,10 +4002,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://www.radleyhistoryclub.org.uk/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-98ca07691142",
@@ -3903,11 +4019,11 @@
    "attendance": "in_person",
    "access": null,
    "venue": null,
-   "town": null,
+   "town": "Milton-under-Wychwood",
    "county": "Oxfordshire",
    "postcode": null,
-   "latitude": null,
-   "longitude": null,
+   "latitude": 51.86287,
+   "longitude": -1.61688,
    "event_url": "https://wychwoodshistory.uk/events-evening-talks-this-season/",
    "organisation": "Wychwoods Local History Society",
    "organisation_url": "http://www.wychwoodshistory.uk",
@@ -3918,7 +4034,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-4d8b1a02dae8",
@@ -3947,7 +4063,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-e07be314753e",
@@ -3976,7 +4092,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-e6a7dd019387",
@@ -4005,7 +4121,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-ab228b980e15",
@@ -4034,7 +4150,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-4b7815d4b9da",
@@ -4063,7 +4179,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-5f1eca41d213",
@@ -4121,7 +4237,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-7068d2aa88da",
+   "title": "Big Ginger Tom Music Presents – TBA",
+   "event_type": "Talk",
+   "date": "2027-05-21",
+   "end_date": null,
+   "start_time": "19:00",
+   "speaker": null,
+   "description": "Subscribe to the Big Ginger Tom Music newsletter to get early news of what is coming to Harwell Village Hall - e-mail biggingertommusic@gmail.com to be added to the mailing list.",
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Orchard Hall",
+   "town": "Harwell",
+   "county": "Oxfordshire",
+   "postcode": null,
+   "latitude": 51.59885,
+   "longitude": -1.29204,
+   "event_url": "https://www.harwellvillagehall.co.uk/event/big-ginger-tom-music-presents-tba/",
+   "organisation": "Harwell Parish History Group",
+   "organisation_url": "https://www.harwellvillagehall.co.uk/history-group/",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": "location approximate",
+   "source_type": "structured",
+   "source_url": "https://www.harwellvillagehall.co.uk/history-group/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-f49967d44055",
@@ -4179,7 +4324,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-8c206593a731",
+   "title": "Bellringing and Charlbury's bells",
+   "event_type": "Talk",
+   "date": "2027-06-03",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Neil Wilson",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Browns Lane",
+   "town": "Charlbury",
+   "county": "Oxfordshire",
+   "postcode": "OX7 3QW",
+   "latitude": 51.87335,
+   "longitude": -1.48191,
+   "event_url": "https://www.charlburysociety.org.uk/",
+   "organisation": "Charlbury Society",
+   "organisation_url": "https://www.charlburysociety.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://www.charlburysociety.org.uk/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-5c054b05b72b",
@@ -4208,7 +4382,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-62f3650ceb9e",
@@ -4234,10 +4408,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://www.radleyhistoryclub.org.uk/events/?ical=1",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-eea038ec35e5",
@@ -4295,7 +4469,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-326e345ed2a1",
@@ -4321,10 +4495,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://www.radleyhistoryclub.org.uk/events/?ical=1",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-266532c1976a",
@@ -4353,7 +4527,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-100db6d2c07b",
@@ -4411,7 +4585,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-5d5689f619db",
@@ -4437,10 +4611,39 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://www.radleyhistoryclub.org.uk/events/?ical=1",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-ec4a8ebdbf12",
+   "title": "Big Ginger Tom Music Presents – TBA",
+   "event_type": "Talk",
+   "date": "2027-09-17",
+   "end_date": null,
+   "start_time": "19:00",
+   "speaker": null,
+   "description": "Subscribe to the Big Ginger Tom Music newsletter to get early news of what is coming to Harwell Village Hall - e-mail biggingertommusic@gmail.com to be added to the mailing list.",
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Orchard Hall",
+   "town": "Harwell",
+   "county": "Oxfordshire",
+   "postcode": null,
+   "latitude": 51.59885,
+   "longitude": -1.29204,
+   "event_url": "https://www.harwellvillagehall.co.uk/event/big-ginger-tom-music-presents-tba-2/",
+   "organisation": "Harwell Parish History Group",
+   "organisation_url": "https://www.harwellvillagehall.co.uk/history-group/",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": "location approximate",
+   "source_type": "structured",
+   "source_url": "https://www.harwellvillagehall.co.uk/history-group/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-02303dbd7fd8",
@@ -4469,7 +4672,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-d134c8052d1d",
@@ -4498,7 +4701,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   }
  ]
 }

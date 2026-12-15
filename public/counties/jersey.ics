@@ -23,7 +23,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:ev-df44ddf619d4@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20260501
 DTEND;VALUE=DATE:20270101
 SUMMARY:Seeing the Light
@@ -35,22 +35,8 @@ URL:https://www.jerseyheritage.org/visit/whats-on/seeing-the-light/
 GEO:49.186;-2.106
 END:VEVENT
 BEGIN:VEVENT
-UID:ev-e1e68949bd6f@uk-history-events
-DTSTAMP:20261214T005952Z
-DTSTART;TZID=Europe/London:20261214T193000
-DTEND;TZID=Europe/London:20261214T210000
-SUMMARY:Christmas Party and Quiz (Members Only)
-LOCATION:St Helier
-DESCRIPTION:Channel Islands Family History Society\nA festive Christmas gat
- hering with a fun quiz for members only\nCheck details on the organiser's 
- page before travelling.
-URL:https://www.jerseyfamilyhistory.org/christmas-party-and-quiz-members-on
- ly-214
-GEO:49.186;-2.106
-END:VEVENT
-BEGIN:VEVENT
 UID:ev-eb98acc1c989@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20261215T171500
 DTEND;TZID=Europe/London:20261215T184500
 SUMMARY:History Section Meeting
@@ -63,7 +49,7 @@ GEO:49.186;-2.106
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-5de7e0d6f1ee@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20261216T131000
 DTEND;TZID=Europe/London:20261216T144000
 SUMMARY:The Life of General Touzel
@@ -75,8 +61,20 @@ URL:https://www.eventbrite.co.uk/e/the-life-of-general-touzel-tickets-20015
 GEO:49.186;-2.106
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-0eb091a811b9@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270112T190000
+DTEND;TZID=Europe/London:20270112T203000
+SUMMARY:12 JanuaryTuesday (Botany Section Meeting)
+LOCATION:St Helier
+DESCRIPTION:Société Jersiaise\nCheck details on the organiser's page befo
+ re travelling.
+URL:https://www.eventbrite.co.uk/o/31541269105
+GEO:49.186;-2.106
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-55bd6c2e23b7@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270120T190000
 DTEND;TZID=Europe/London:20270120T203000
 SUMMARY:Numismatics Section Meeting
@@ -88,8 +86,19 @@ URL:https://www.eventbrite.co.uk/e/numismatics-section-meeting-tickets-5043
 GEO:49.186;-2.106
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-1d74c10f0e77@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270121T190000
+DTEND;TZID=Europe/London:20270121T203000
+SUMMARY:21 JanuaryThursday (Architecture Section Meeting)
+LOCATION:Online
+DESCRIPTION:Société Jersiaise\nCheck details on the organiser's page befo
+ re travelling.
+URL:https://www.eventbrite.co.uk/o/31541269105
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-a2ceeb04a10e@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270125T193000
 DTEND;TZID=Europe/London:20270125T210000
 SUMMARY:Family history and Economic history: Breton migrants to Jersey
@@ -102,7 +111,7 @@ GEO:49.186;-2.106
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-d95fb3701abb@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:Death by a Deadly Brew
@@ -113,8 +122,32 @@ URL:https://www.jerseyheritage.org/visit/whats-on/death-by-a-deadly-brew/
 GEO:49.186;-2.106
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-83d23edb247e@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:An immersive Victorian murder mystery
+LOCATION:St Helier
+DESCRIPTION:Jersey Heritage\nCheck details on the organiser's page before t
+ ravelling.
+URL:https://www.jerseyheritage.org/visit/whats-on
+GEO:49.186;-2.106
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-94f1e6e91ce6@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Norman Invasion!
+LOCATION:St Helier
+DESCRIPTION:Jersey Heritage\nCheck details on the organiser's page before t
+ ravelling.
+URL:https://www.jerseyheritage.org/visit/whats-on
+GEO:49.186;-2.106
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-8cfe8724de55@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270222T193000
 DTEND;TZID=Europe/London:20270222T210000
 SUMMARY:Lost Heirs and Unexpected Inheritances: Administering Intestate Est
@@ -127,8 +160,45 @@ URL:https://www.jerseyfamilyhistory.org/lost-heirs-and-unexpected-inheritan
 GEO:49.186;-2.106
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-efba169ca65a@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270322T193000
+DTEND;TZID=Europe/London:20270322T210000
+SUMMARY:49th Annual General Meeting
+LOCATION:St Helier
+DESCRIPTION:Channel Islands Family History Society\nCheck details on the or
+ ganiser's page before travelling.
+URL:https://www.jerseyfamilyhistory.org/events
+GEO:49.186;-2.106
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-22d408f86c3e@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:A family-friendly\, self-guided trail across Jersey Heritage visito
+ r sites that shares some of the Island’s curious customs
+LOCATION:St Helier
+DESCRIPTION:Jersey Heritage\nCheck details on the organiser's page before t
+ ravelling.
+URL:https://www.jerseyheritage.org/visit/whats-on
+GEO:49.186;-2.106
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-0597c744e8fe@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270426T193000
+DTEND;TZID=Europe/London:20270426T210000
+SUMMARY:Jersey Buildings and Identifying Builders and Owners
+LOCATION:St Helier
+DESCRIPTION:Channel Islands Family History Society\nCheck details on the or
+ ganiser's page before travelling.
+URL:https://www.jerseyfamilyhistory.org/events
+GEO:49.186;-2.106
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-272b29837049@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270716
 DTEND;VALUE=DATE:20271101
 SUMMARY:The Abbey of St Helier: Jersey in the Norman World
@@ -143,7 +213,7 @@ GEO:49.186;-2.106
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-cf68a75cc90a@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270816
 DTEND;VALUE=DATE:20271101
 SUMMARY:Playmobile Battle of Hastings
@@ -157,7 +227,7 @@ GEO:49.186;-2.106
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-4acafcd2b397@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20271005
 DTEND;VALUE=DATE:20280101
 SUMMARY:Unknown Normandy
@@ -170,7 +240,7 @@ GEO:49.186;-2.106
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-c80bd67249d1@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20271006
 DTEND;VALUE=DATE:20271007
 SUMMARY:Wace at Lunchtime (Geraint Jennings)
@@ -179,6 +249,19 @@ DESCRIPTION:Jersey Heritage\nCome and listen to our Jèrriais Language Offi
  cer\, Geraint Jennings\, read aloud in Jèrriais from the 12th-century wor
  ks of Wace\nCheck details on the organiser's page before travelling.
 URL:https://www.jerseyheritage.org/visit/whats-on/wace-at-lunchtime/
+GEO:49.186;-2.106
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-175e896a3b66@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:An exhibition inspired by the exceptional properties of the light i
+ n Jersey (Jersey’s Royal Charters)
+LOCATION:St Helier
+DESCRIPTION:Jersey Heritage\nCheck details on the organiser's page before t
+ ravelling.
+URL:https://www.jerseyheritage.org/visit/whats-on
 GEO:49.186;-2.106
 END:VEVENT
 END:VCALENDAR

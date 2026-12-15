@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-14T00:59:52+00:00",
+ "generated": "2026-12-15T13:18:36+00:00",
  "licence": "See LICENCE-DATA.md",
  "source": "Scraped from the organisations' own websites. Always check details on the organiser's page.",
  "county": "Sussex",
- "count": 97,
+ "count": 115,
  "events": [
   {
    "id": "ev-31378d896100",
@@ -29,10 +29,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://www.chichesterwomenshistorygroup.org/talks-and-events/chichesther-novium-museum?format=ical",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-faa10238a1fc",
@@ -58,126 +58,10 @@
    "checked": false,
    "confidence": "high",
    "notes": "time not given",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-23bb532bb223",
-   "title": "Share on Facebook (Opens in new window)",
-   "event_type": "AGM",
-   "date": "2026-12-14",
-   "end_date": null,
-   "start_time": null,
-   "speaker": null,
-   "description": null,
-   "attendance": "in_person",
-   "access": null,
-   "venue": null,
-   "town": "Lewes",
-   "county": "Sussex",
-   "postcode": null,
-   "latitude": 50.87314,
-   "longitude": 0.0104,
-   "event_url": "https://leweshistory.org.uk/meetings/",
-   "organisation": "Lewes History Group",
-   "organisation_url": "https://leweshistory.org.uk",
-   "region": "south",
-   "checked": false,
-   "confidence": "medium",
-   "notes": "year assumed; location approximate; time not given",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-aa6fbb2f2938",
-   "title": "George Crawley and Crowhurst Place; The work of an architect, artist or archaeologist?",
-   "event_type": "Talk",
-   "date": "2026-12-14",
-   "end_date": null,
-   "start_time": "19:00",
-   "speaker": "Chris Reynolds",
-   "description": "A talk on the history and context of the Grade I listed Crowhurst Place in Surrey, and the early 20th-century alterations made by Crawley",
-   "attendance": "online",
-   "access": "Members & guests",
-   "venue": null,
-   "town": "Wealden",
-   "county": "Sussex",
-   "postcode": null,
-   "latitude": null,
-   "longitude": null,
-   "event_url": "https://wealdenbuildings.org.uk/events/meetings-and-workshops",
-   "organisation": "Wealden Buildings Study Group",
-   "organisation_url": "https://wealdenbuildings.org.uk/",
-   "region": "south",
-   "checked": false,
-   "confidence": "high",
-   "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-d3023d5f1392",
-   "title": "Late C16th and C17th Decorative Wall Painting",
-   "event_type": "Talk",
-   "date": "2026-12-14",
-   "end_date": null,
-   "start_time": "19:00",
-   "speaker": "Andrea Kirkham",
-   "description": "A talk on recent investigations in three buildings in Sussex and Kent, by a professional wall painting conservator",
-   "attendance": "online",
-   "access": "Members & guests",
-   "venue": null,
-   "town": "Wealden",
-   "county": "Sussex",
-   "postcode": null,
-   "latitude": null,
-   "longitude": null,
-   "event_url": "https://wealdenbuildings.org.uk/events/meetings-and-workshops",
-   "organisation": "Wealden Buildings Study Group",
-   "organisation_url": "https://wealdenbuildings.org.uk/",
-   "region": "south",
-   "checked": false,
-   "confidence": "high",
-   "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-8af2b00c4544",
-   "title": "Invited presentations scheduled for January – December 2026",
-   "event_type": "Talk",
-   "date": "2026-12-14",
-   "end_date": null,
-   "start_time": "19:30",
-   "speaker": null,
-   "description": null,
-   "attendance": "in_person",
-   "access": null,
-   "venue": null,
-   "town": "Lewes",
-   "county": "Sussex",
-   "postcode": null,
-   "latitude": 50.87314,
-   "longitude": 0.0104,
-   "event_url": "https://leweshistory.org.uk/meetings/",
-   "organisation": "Lewes History Group",
-   "organisation_url": "https://leweshistory.org.uk",
-   "region": "south",
-   "checked": false,
-   "confidence": "medium",
-   "notes": "year assumed; location approximate",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://www.rustingtonmuseum.org/exhibitions/?ical=1",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-9c012433dab4",
@@ -261,10 +145,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://sussexmilitary.com/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-7aee81dfbaa0",
@@ -325,6 +209,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-4df850cbb41a",
+   "title": "Tudor festivities at Anne of Cleves House this Christmas",
+   "event_type": "Talk",
+   "date": "2026-12-19",
+   "end_date": "2026-12-20",
+   "start_time": "10:00",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": null,
+   "county": "Sussex",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://sussexpast.co.uk/whats-on/",
+   "organisation": "Sussex Archaeological Society (Sussex Past)",
+   "organisation_url": "https://sussexpast.co.uk",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": null,
+   "source_type": "page",
+   "source_url": "https://sussexpast.co.uk/whats-on/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-dece0e527b80",
    "title": "Resorting To The Coast- Aspects Of Holiday History",
    "event_type": "Talk",
@@ -351,7 +264,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-419fe7e42f44",
@@ -409,7 +322,65 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-7a793c8a82aa",
+   "title": "Traditional Tudor Wassail",
+   "event_type": "Talk",
+   "date": "2027-01-09",
+   "end_date": null,
+   "start_time": "15:00",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": null,
+   "county": "Sussex",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://sussexpast.co.uk/whats-on/",
+   "organisation": "Sussex Archaeological Society (Sussex Past)",
+   "organisation_url": "https://sussexpast.co.uk",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": null,
+   "source_type": "page",
+   "source_url": "https://sussexpast.co.uk/whats-on/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-07e42f79f2e9",
+   "title": "Online Talk: The Dark Little History of Sussex",
+   "event_type": "Talk",
+   "date": "2027-01-09",
+   "end_date": null,
+   "start_time": "18:00",
+   "speaker": "Kevin Newman",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": null,
+   "county": "Sussex",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://sussexpast.co.uk/whats-on/",
+   "organisation": "Sussex Archaeological Society (Sussex Past)",
+   "organisation_url": "https://sussexpast.co.uk",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": null,
+   "source_type": "page",
+   "source_url": "https://sussexpast.co.uk/whats-on/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-a1fe9038236c",
@@ -439,6 +410,35 @@
    "source_url": null,
    "first_seen": null,
    "last_seen": null
+  },
+  {
+   "id": "ev-6989685b1e25",
+   "title": "A Sporting History of Sussex",
+   "event_type": "Talk",
+   "date": "2027-01-12",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Ashurst Wood",
+   "county": "Sussex",
+   "postcode": null,
+   "latitude": 51.1108,
+   "longitude": 0.02627,
+   "event_url": "https://awhistorians.wordpress.com/wp-content/uploads/2026/08/programme2026-27-copy.pdf",
+   "organisation": "Ashurst Wood Historians",
+   "organisation_url": "https://awhistorians.wordpress.com/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://awhistorians.wordpress.com/wp-content/uploads/2026/08/programme2026-27-copy.pdf",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-6931cb9cfc5c",
@@ -499,6 +499,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-c2c3127f875a",
+   "title": "Peter Jerrome Memorial Lecture at Leconfield Hall",
+   "event_type": "Lecture",
+   "date": "2027-01-14",
+   "end_date": null,
+   "start_time": "19:00",
+   "speaker": null,
+   "description": "PETER JERROME MEMORIAL LECTURE “Bygone Sussex through the camera lens” THURSDAY 14th JANUARY – LECONFIELD HALL 7 pm Admission is free for members and £10 for non members unless joining on the day. Prior booking not required. Refreshments available. Doors open 6.30 pm. This illustrated talk…",
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Leconfield Hall, Market Square, Petworth",
+   "town": "Petworth",
+   "county": "Sussex",
+   "postcode": "GU28 0AH",
+   "latitude": 50.98652,
+   "longitude": -0.61017,
+   "event_url": "https://petworthsociety.co.uk/events/peter-jerrome-memorial-lecture-at-leconfield-hall/",
+   "organisation": "Petworth Society",
+   "organisation_url": "https://petworthsociety.co.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "structured",
+   "source_url": "https://petworthsociety.co.uk/events/peter-jerrome-memorial-lecture-at-leconfield-hall/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-3c300a36554d",
    "title": "Tour of the whole island of Great Britain",
    "event_type": "Visit / outing",
@@ -525,7 +554,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-10d55a46b4e5",
@@ -612,7 +641,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-49e75711d18c",
@@ -641,7 +670,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-6af610ea67be",
@@ -667,10 +696,39 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://www.chichesterwomenshistorygroup.org/talks-and-events/women-and-evacuation-gsrbx?format=ical",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-5e344981cf93",
+   "title": "Online Talk: The Dark Little History of Sussex",
+   "event_type": "Talk",
+   "date": "2027-01-19",
+   "end_date": null,
+   "start_time": "19:30",
+   "speaker": "Kevin Newman",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": null,
+   "county": "Sussex",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://sussexpast.co.uk/whats-on/",
+   "organisation": "Sussex Archaeological Society (Sussex Past)",
+   "organisation_url": "https://sussexpast.co.uk",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": null,
+   "source_type": "page",
+   "source_url": "https://sussexpast.co.uk/whats-on/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-4d15ff32ef28",
@@ -679,8 +737,8 @@
    "date": "2027-01-20",
    "end_date": null,
    "start_time": "14:00",
-   "speaker": null,
-   "description": null,
+   "speaker": "Susan Belton",
+   "description": "A talk by Susan Belton and David Clark from The Worthing Society. Jane Austen, one of the greatest writers in the English Language, arrived at Stanford Cottage Worthing (now Pizza Express) on 18th September,1805, aged 29 and as yet unpublished. The future famous novelist had journeyed with her…",
    "attendance": "in_person",
    "access": null,
    "venue": "Samuel Wickens Centre, Rustington Museum, Broadmark Parade, Rustington, West Sussex, BN16 2NW, United Kingdom",
@@ -696,10 +754,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://www.rustingtonmuseum.org/exhibitions/?ical=1",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-ca9f5100ece7",
@@ -731,6 +789,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-09b2ad509666",
+   "title": "Britain’s Cold War ROTOR air defence radar systems – and RAF Wartling",
+   "event_type": "Talk",
+   "date": "2027-01-20",
+   "end_date": null,
+   "start_time": "19:30",
+   "speaker": "John Smiles",
+   "description": "John has led the volunteer group which cares for the remains of RAF Wartling near Pevensey for the past 23 years since he first organised the effort to pump out around 25 million litres of water. He has been the site’s guardian for approximately twice as long as the RAF operated the site! John is…",
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Lewes Town Hall, High Street, Lewes",
+   "town": "Lewes",
+   "county": "Sussex",
+   "postcode": "BN7 2QS",
+   "latitude": 50.87354,
+   "longitude": 0.01039,
+   "event_url": "https://sussexmilitary.com/event/britains-cold-war-rotor-air-defence-radar-systems-and-raf-wartling-by-john-smiles/",
+   "organisation": "Sussex Military History Society",
+   "organisation_url": "https://sussexmilitary.org.uk",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "structured",
+   "source_url": "https://sussexmilitary.com/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-d5fbce24733d",
    "title": "Surprise us again Antony!",
    "event_type": "Talk",
@@ -757,36 +844,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-09b2ad509666",
-   "title": "Britain’s Cold War ROTOR air defence radar systems – and RAF Wartling",
-   "event_type": "Talk",
-   "date": "2027-01-20",
-   "end_date": null,
-   "start_time": "20:00",
-   "speaker": "John Smiles",
-   "description": "John has led the volunteer group which cares for the remains of RAF Wartling near Pevensey for the past 23 years since he first organised the effort to pump out around 25 million litres of water. He has been the site’s guardian for approximately twice as long as the RAF operated the site! John is…",
-   "attendance": "in_person",
-   "access": null,
-   "venue": "Lewes Town Hall, High Street, Lewes",
-   "town": "Lewes",
-   "county": "Sussex",
-   "postcode": "BN7 2QS",
-   "latitude": 50.87354,
-   "longitude": 0.01039,
-   "event_url": "https://sussexmilitary.com/event/britains-cold-war-rotor-air-defence-radar-systems-and-raf-wartling-by-john-smiles/",
-   "organisation": "Sussex Military History Society",
-   "organisation_url": "https://sussexmilitary.org.uk",
-   "region": "south",
-   "checked": false,
-   "confidence": "high",
-   "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-24258b2b96a2",
@@ -844,7 +902,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-4b7c8d09cf5e",
@@ -873,7 +931,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-e5f0f071350b",
@@ -931,7 +989,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-28c8a15de364",
+   "title": "Georgian and Regency Brighton from 1740 to 1840",
+   "event_type": "Talk",
+   "date": "2027-01-30",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Lewes",
+   "county": "Sussex",
+   "postcode": null,
+   "latitude": 50.87314,
+   "longitude": 0.0104,
+   "event_url": "https://leweshistory.org.uk/meetings/",
+   "organisation": "Lewes History Group",
+   "organisation_url": "https://leweshistory.org.uk",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://leweshistory.org.uk/meetings/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-996bfbab0406",
@@ -989,7 +1076,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-6f526df3de0b",
@@ -1018,7 +1105,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-66e09c7bafec",
@@ -1048,6 +1135,35 @@
    "source_url": null,
    "first_seen": null,
    "last_seen": null
+  },
+  {
+   "id": "ev-7a73eeba2829",
+   "title": "Ashdown Forest",
+   "event_type": "Talk",
+   "date": "2027-02-09",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Ashurst Wood",
+   "county": "Sussex",
+   "postcode": null,
+   "latitude": 51.1108,
+   "longitude": 0.02627,
+   "event_url": "https://awhistorians.wordpress.com/wp-content/uploads/2026/08/programme2026-27-copy.pdf",
+   "organisation": "Ashurst Wood Historians",
+   "organisation_url": "https://awhistorians.wordpress.com/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://awhistorians.wordpress.com/wp-content/uploads/2026/08/programme2026-27-copy.pdf",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-284bdf97d8e6",
@@ -1089,7 +1205,7 @@
    "description": "The archaeology of the Arun valley across all periods, from Palaeolithic to Anglo-Saxon, focusing on historic finds and recent metal-detecting discoveries",
    "attendance": "in_person",
    "access": null,
-   "venue": null,
+   "venue": "Worthing Museum",
    "town": "Worthing",
    "county": "Sussex",
    "postcode": null,
@@ -1105,7 +1221,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-9702d79b147f",
@@ -1163,7 +1279,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-7d2f97e0892a",
@@ -1192,7 +1308,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-ce159a899784",
@@ -1221,7 +1337,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-7bb0646b3574",
@@ -1250,7 +1366,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-b74f14589659",
@@ -1276,20 +1392,20 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://www.rustingtonmuseum.org/exhibitions/?ical=1",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
-   "id": "ev-9e3a3b634554",
-   "title": "The Battle of Dorking – Nick Cook",
+   "id": "ev-e27f41f779d8",
+   "title": "Corregidor, the Gibraltar of the East",
    "event_type": "Talk",
    "date": "2027-02-17",
    "end_date": null,
-   "start_time": "20:00",
-   "speaker": "George Tomkyns Chesney",
-   "description": "The Battle of Dorking (1871) by George Tomkyns Chesney is one of the most influential works of early invasion literature—a vivid and unsettling fictional account of Britain’s sudden defeat by a technologically advanced European power. Written in the aftermath of the Franco-Prussian War, it…",
+   "start_time": "19:30",
+   "speaker": null,
+   "description": "A talk by a new member, Guy Hall. The talk covers the American takeover and development of Corregidor from the 1900s and also the other three islands in Manila Bay in The Phillippines. Guy writes: “The armament, buildings, the extensive tramway and the colonial lifestyle will be covered, as well…",
    "attendance": "in_person",
    "access": null,
    "venue": "Lewes Town Hall, High Street, Lewes",
@@ -1298,17 +1414,17 @@
    "postcode": "BN7 2QS",
    "latitude": 50.87354,
    "longitude": 0.01039,
-   "event_url": "https://sussexmilitary.com/event/the-battle-of-dorking-nick-cook/",
+   "event_url": "https://sussexmilitary.com/event/corregidor-the-gibraltar-of-the-east/",
    "organisation": "Sussex Military History Society",
    "organisation_url": "https://sussexmilitary.org.uk",
    "region": "south",
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://sussexmilitary.com/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-412b4c6db1bc",
@@ -1337,11 +1453,11 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-f63b0d868308",
-   "title": "Chris Littledale (Founder",
+   "title": "Chris Littledale",
    "event_type": "Talk",
    "date": "2027-02-20",
    "end_date": null,
@@ -1395,7 +1511,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-19ad9eeb0a96",
@@ -1421,10 +1537,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://www.chichesterwomenshistorygroup.org/talks-and-events/women-of-courage-stories-part-two-talk?format=ical",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-c8a623fa70ed",
@@ -1453,7 +1569,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-8e998e89d837",
@@ -1482,7 +1598,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-c0945324175a",
@@ -1511,7 +1627,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-be546c537fa4",
@@ -1540,7 +1656,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-20bbe94c7ed5",
@@ -1569,7 +1685,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-6f587b5f097f",
@@ -1627,7 +1743,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-b572795ce1a5",
@@ -1656,7 +1772,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-e9ef0ef37def",
@@ -1688,6 +1804,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-a6cfd7616db9",
+   "title": "The Story of English Freedom",
+   "event_type": "Talk",
+   "date": "2027-03-11",
+   "end_date": null,
+   "start_time": "19:30",
+   "speaker": "Andy Thomas",
+   "description": "Speaker Andy Thomas",
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Commemoration Hall, High Street, Wadhurst",
+   "town": "Wadhurst",
+   "county": "Sussex",
+   "postcode": "TN5 6AP",
+   "latitude": 51.06174,
+   "longitude": 0.3401,
+   "event_url": "https://www.wadhursthistorysociety.org/event/the-story-of-english-freedom/",
+   "organisation": "Wadhurst History Society",
+   "organisation_url": "https://balh.org.uk/societies-wadhurst-history-society",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "structured",
+   "source_url": "https://www.wadhursthistorysociety.org/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-5b7236aa073c",
    "title": "A family story - The Ashdown Forest dispute",
    "event_type": "Talk",
@@ -1714,7 +1859,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-1ee64a2078d7",
@@ -1743,7 +1888,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-db7c8ab8b346",
@@ -1769,10 +1914,39 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://www.rustingtonmuseum.org/exhibitions/?ical=1",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-88f7f6e99823",
+   "title": "Defending the UK against invasion, understanding Home Forces in September 1940",
+   "event_type": "Talk",
+   "date": "2027-03-17",
+   "end_date": null,
+   "start_time": "19:30",
+   "speaker": null,
+   "description": "THE HOME GUARD 1939-1945 A talk by member Mike Anton. Mike writes: “Drawing on primary sources my talk will give an overview of what forces were deployed where in South East England, with an emphasis on the British and Commonwealth Army units. For this exercise I have chosen the \\'Cromwell Alert\\'…",
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Lewes Town Hall, High Street, Lewes",
+   "town": "Lewes",
+   "county": "Sussex",
+   "postcode": "BN7 2QS",
+   "latitude": 50.87354,
+   "longitude": 0.01039,
+   "event_url": "https://sussexmilitary.com/event/defending-the-uk-against-invasion-understanding-home-forces-in-september-1940/",
+   "organisation": "Sussex Military History Society",
+   "organisation_url": "https://sussexmilitary.org.uk",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "structured",
+   "source_url": "https://sussexmilitary.com/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-2fe8256442bd",
@@ -1830,7 +2004,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-d3e8ede6b9c8",
@@ -1859,7 +2033,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-19c1d33b9510",
@@ -1888,7 +2062,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-c22436fb80d8",
+   "title": "King Henry III and the Battle of Lewes",
+   "event_type": "Talk",
+   "date": "2027-04-01",
+   "end_date": null,
+   "start_time": "19:00",
+   "speaker": "James Dickinson",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Uckfield",
+   "county": "Sussex",
+   "postcode": "TN22 1AZ",
+   "latitude": 50.96887,
+   "longitude": 0.09563,
+   "event_url": "https://www.uckfieldheritage.co.uk/",
+   "organisation": "Uckfield and District Preservation Society",
+   "organisation_url": "https://udps.co.uk",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": null,
+   "source_type": "page",
+   "source_url": "https://www.uckfieldheritage.co.uk/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-016aba42dbdc",
@@ -1917,7 +2120,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-d8ea7132d357",
@@ -1946,7 +2149,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-8158fa6b32f0",
@@ -2004,7 +2207,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-548b39b957b8",
@@ -2062,7 +2265,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-3fa1ce8938de",
@@ -2088,10 +2291,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://www.rustingtonmuseum.org/exhibitions/?ical=1",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-05ec00aa1514",
@@ -2120,7 +2323,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-4220d134e877",
@@ -2149,7 +2352,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-9be6861c588a",
@@ -2178,7 +2381,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-0a50a8d9f77a",
@@ -2207,7 +2410,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-f8a149ae567e",
+   "title": "The Normans in Kent",
+   "event_type": "Talk",
+   "date": "2027-05-06",
+   "end_date": null,
+   "start_time": "19:00",
+   "speaker": "Sue Flipping",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Uckfield",
+   "county": "Sussex",
+   "postcode": "TN22 1AZ",
+   "latitude": 50.96887,
+   "longitude": 0.09563,
+   "event_url": "https://www.uckfieldheritage.co.uk/",
+   "organisation": "Uckfield and District Preservation Society",
+   "organisation_url": "https://udps.co.uk",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": null,
+   "source_type": "page",
+   "source_url": "https://www.uckfieldheritage.co.uk/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-b31c24fc1cc3",
@@ -2239,6 +2471,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-9e689dd04dad",
+   "title": "Sussex Scrapbook 2",
+   "event_type": "Talk",
+   "date": "2027-05-11",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Ashurst Wood",
+   "county": "Sussex",
+   "postcode": null,
+   "latitude": 51.1108,
+   "longitude": 0.02627,
+   "event_url": "https://awhistorians.wordpress.com/wp-content/uploads/2026/08/programme2026-27-copy.pdf",
+   "organisation": "Ashurst Wood Historians",
+   "organisation_url": "https://awhistorians.wordpress.com/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://awhistorians.wordpress.com/wp-content/uploads/2026/08/programme2026-27-copy.pdf",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-66ffc2c205d4",
    "title": "The History of The British Empire at Newtimber Church",
    "event_type": "Talk",
@@ -2265,7 +2526,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-0192e768f9e0",
@@ -2291,10 +2552,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://www.rustingtonmuseum.org/exhibitions/?ical=1",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-0b1e84a20acc",
@@ -2352,7 +2613,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-2004eb1f2b31",
+   "title": "The Changing Fortunes of the Cinque Ports",
+   "event_type": "Talk",
+   "date": "2027-06-10",
+   "end_date": null,
+   "start_time": "19:30",
+   "speaker": "James Dickinson",
+   "description": "Speaker: James Dickinson",
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Commemoration Hall, High Street, Wadhurst",
+   "town": "Wadhurst",
+   "county": "Sussex",
+   "postcode": "TN5 6AP",
+   "latitude": 51.06174,
+   "longitude": 0.3401,
+   "event_url": "https://www.wadhursthistorysociety.org/event/the-changing-fortunes-of-the-cinque-ports/",
+   "organisation": "Wadhurst History Society",
+   "organisation_url": "https://balh.org.uk/societies-wadhurst-history-society",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "structured",
+   "source_url": "https://www.wadhursthistorysociety.org/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-9e37e4cc6957",
@@ -2381,7 +2671,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-4b26a7c6b701",
@@ -2407,10 +2697,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://www.rustingtonmuseum.org/exhibitions/?ical=1",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-3ecc588fa49a",
@@ -2468,7 +2758,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-942361f00c5d",
@@ -2494,10 +2784,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://www.rustingtonmuseum.org/exhibitions/?ical=1",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-50f1ea7dbf55",
@@ -2523,10 +2813,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://www.rustingtonmuseum.org/exhibitions/?ical=1",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-8718067ee901",
@@ -2555,7 +2845,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-16c850166995",
@@ -2584,7 +2874,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-1226dada5929",
@@ -2613,7 +2903,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-4dd7d48607c5",
@@ -2642,7 +2932,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-6d246fc87efa",
@@ -2671,7 +2961,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-b96af8de0fd4",
@@ -2697,10 +2987,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://www.rustingtonmuseum.org/exhibitions/?ical=1",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-6eb04b72a721",
@@ -2729,7 +3019,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-da3de7569a1a",
+   "title": "Lewes Town Walk, 11am",
+   "event_type": "Walk",
+   "date": "2027-09-20",
+   "end_date": null,
+   "start_time": "11:00",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Danehill",
+   "county": "Sussex",
+   "postcode": null,
+   "latitude": 51.02573,
+   "longitude": 0.00112,
+   "event_url": "https://danehillhistory.org/programme.html",
+   "organisation": "Danehill Parish Historical Society",
+   "organisation_url": "https://danehillhistory.org/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate",
+   "source_type": "page",
+   "source_url": "https://danehillhistory.org/programme.html",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-bb293b9aa095",
@@ -2758,7 +3077,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-0df851a04124",
+   "title": "Research Meetings + Courses 2024",
+   "event_type": "Talk",
+   "date": "2027-09-24",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Lewes",
+   "county": "Sussex",
+   "postcode": null,
+   "latitude": 50.87314,
+   "longitude": 0.0104,
+   "event_url": "https://leweshistory.org.uk/meetings/research-meetings/",
+   "organisation": "Lewes History Group",
+   "organisation_url": "https://leweshistory.org.uk",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://leweshistory.org.uk/meetings/research-meetings/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-de4febebc2be",
@@ -2787,7 +3135,65 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-5adb551b3e7a",
+   "title": "A Wealden Woman’s War—a talk",
+   "event_type": "Talk",
+   "date": "2027-10-11",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Penny Harris",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Ashurst Wood",
+   "county": "Sussex",
+   "postcode": null,
+   "latitude": 51.1108,
+   "longitude": 0.02627,
+   "event_url": "https://awhistorians.wordpress.com/recent-events/",
+   "organisation": "Ashurst Wood Historians",
+   "organisation_url": "https://awhistorians.wordpress.com/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://awhistorians.wordpress.com/recent-events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-5075e59a43f3",
+   "title": "Knole and the £20million Project",
+   "event_type": "Talk",
+   "date": "2027-10-14",
+   "end_date": null,
+   "start_time": "19:30",
+   "speaker": "Gilly Halcrow",
+   "description": "Speaker: Gilly Halcrow",
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Commemoration Hall, High Street, Wadhurst",
+   "town": "Wadhurst",
+   "county": "Sussex",
+   "postcode": "TN5 6AP",
+   "latitude": 51.06174,
+   "longitude": 0.3401,
+   "event_url": "https://www.wadhursthistorysociety.org/event/knole-and-the-20million-project-2/",
+   "organisation": "Wadhurst History Society",
+   "organisation_url": "https://balh.org.uk/societies-wadhurst-history-society",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "structured",
+   "source_url": "https://www.wadhursthistorysociety.org/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-e8f9ecd50c58",
@@ -2813,10 +3219,126 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://www.rustingtonmuseum.org/exhibitions/?ical=1",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-d4ac30018d49",
+   "title": "Piddinghoe & it's people - a village through time",
+   "event_type": "AGM",
+   "date": "2027-11-12",
+   "end_date": null,
+   "start_time": "19:30",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Burgess Hill",
+   "county": "Sussex",
+   "postcode": null,
+   "latitude": 50.95661,
+   "longitude": -0.13367,
+   "event_url": "https://burgesshillheritagehistory.org.uk/index.php/talks-and-events/",
+   "organisation": "Burgess Hill Heritage and History Association",
+   "organisation_url": "https://burgesshillheritagehistory.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "location approximate",
+   "source_type": "page",
+   "source_url": "https://burgesshillheritagehistory.org.uk/index.php/talks-and-events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-bea63e955c81",
+   "title": "Costume Talk: Subject currently under wraps",
+   "event_type": "Talk",
+   "date": "2027-11-13",
+   "end_date": null,
+   "start_time": "19:30",
+   "speaker": null,
+   "description": "Actor: Tony Harris",
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Commemoration Hall, High Street, Wadhurst",
+   "town": "Wadhurst",
+   "county": "Sussex",
+   "postcode": "TN5 6AP",
+   "latitude": 51.06174,
+   "longitude": 0.3401,
+   "event_url": "https://www.wadhursthistorysociety.org/event/costume-talk-subject-currently-under-wraps/",
+   "organisation": "Wadhurst History Society",
+   "organisation_url": "https://balh.org.uk/societies-wadhurst-history-society",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "structured",
+   "source_url": "https://www.wadhursthistorysociety.org/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-445c568a2ccb",
+   "title": "AGM, mulled wine, mince pies and Christmas Entertainment",
+   "event_type": "AGM",
+   "date": "2027-12-09",
+   "end_date": null,
+   "start_time": "19:30",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Commemoration Hall, High Street, Wadhurst",
+   "town": "Wadhurst",
+   "county": "Sussex",
+   "postcode": "TN5 6AP",
+   "latitude": 51.06174,
+   "longitude": 0.3401,
+   "event_url": "https://www.wadhursthistorysociety.org/event/agm-mulled-wine-mince-pies-and-christmas-entertainment/",
+   "organisation": "Wadhurst History Society",
+   "organisation_url": "https://balh.org.uk/societies-wadhurst-history-society",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "structured",
+   "source_url": "https://www.wadhursthistorysociety.org/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-a7903fd2f1cd",
+   "title": "Members' Christmas Social -details to be advised",
+   "event_type": "Talk",
+   "date": "2027-12-10",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Janet Pennington",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Burgess Hill",
+   "county": "Sussex",
+   "postcode": null,
+   "latitude": 50.95661,
+   "longitude": -0.13367,
+   "event_url": "https://burgesshillheritagehistory.org.uk/index.php/talks-and-events/",
+   "organisation": "Burgess Hill Heritage and History Association",
+   "organisation_url": "https://burgesshillheritagehistory.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://burgesshillheritagehistory.org.uk/index.php/talks-and-events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   }
  ]
 }

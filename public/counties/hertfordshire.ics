@@ -22,56 +22,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ev-866463ad3c51@uk-history-events
-DTSTAMP:20261214T005952Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Members' Christmas Evening (Delva O'Regan and Trevor Baker)
-LOCATION:Gallows Hill Lane\, Abbots Langley\, WD5 0DD
-DESCRIPTION:Abbots Langley Local History Society\nCheck details on the orga
- niser's page before travelling.
-URL:https://www.allhs.org.uk/programme/programmetalks.htm
-GEO:51.70209;-0.42806
-END:VEVENT
-BEGIN:VEVENT
-UID:ev-a2c4edd477d9@uk-history-events
-DTSTAMP:20261214T005952Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:A History of Local War Memories by Mike Allen followed by Christmas
-  eats and drinks
-LOCATION:245 Darkes Lane\, Potters Bar\, EN6 1BZ
-DESCRIPTION:Potters Bar Museum\nCheck details on the organiser's page befor
- e travelling.
-URL:https://www.pottersbarmuseum.org.uk/pddhs-meetings-and-talks/
-GEO:51.7026;-0.18659
-END:VEVENT
-BEGIN:VEVENT
-UID:ev-dd2defaa18ae@uk-history-events
-DTSTAMP:20261214T005952Z
-DTSTART;TZID=Europe/London:20261214T160000
-DTEND;TZID=Europe/London:20261214T173000
-SUMMARY:Pigeon Hut Open 2pm
-DESCRIPTION:Walkern Local History Society\nCheck details on the organiser's
-  page before travelling.
-URL:https://walkernhistorysociety.co.uk/community-events/
-END:VEVENT
-BEGIN:VEVENT
-UID:ev-d67636b37d46@uk-history-events
-DTSTAMP:20261214T005952Z
-DTSTART;TZID=Europe/London:20261214T193000
-DTEND;TZID=Europe/London:20261214T210000
-SUMMARY:Hatfield and Western Hertfordshire during the British Civil Wars 16
- 42-1651 (Dr John Morewood)
-LOCATION:St John's Church Hall\, Bishops Rise\, Hatfield\, AL10 9BZ
-DESCRIPTION:Hatfield Local History Society\nCheck details on the organiser'
- s page before travelling.
-URL:https://www.hatfieldhistory.uk/gallery/home/meetings/
-GEO:51.74814;-0.2348
-END:VEVENT
-BEGIN:VEVENT
 UID:ev-8a043c2821d0@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Members Christmas social evening
@@ -80,41 +32,64 @@ DESCRIPTION:Watford & District Industrial History Society\nCheck details on
 URL:http://www.wadihs.org.uk/images/2026 wadihs programme.pdf
 END:VEVENT
 BEGIN:VEVENT
-UID:ev-eafdf389de85@uk-history-events
-DTSTAMP:20261214T005952Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:To be announced
-LOCATION:East Lane\, Wheathampstead\, AL4 8BP
-DESCRIPTION:Wheathampstead History Society\nCheck details on the organiser'
- s page before travelling.
-URL:http://www.wheathampsteadheritage.org.uk/history-society-events.asp
-GEO:51.81278;-0.29252
-END:VEVENT
-BEGIN:VEVENT
-UID:ev-b72333228b5c@uk-history-events
-DTSTAMP:20261214T005952Z
-DTSTART;TZID=Europe/London:20261216T191500
-DTEND;TZID=Europe/London:20261216T204500
-SUMMARY:HHS News and Events
-LOCATION:The Sun Hotel\, Hitchin. Please
-DESCRIPTION:Hitchin Historical Society\nCheck details on the organiser's pa
- ge before travelling.
-URL:https://www.hitchinhistoricals.org.uk/news-events/committee-meetings/
+UID:ev-74b422ba34b0@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20261216T113000
+DTEND;TZID=Europe/London:20261216T130000
+SUMMARY:Talk: Timber in the Aircraft Industry (Terry Pankhurst)
+DESCRIPTION:de Havilland Aircraft Museum\nMuseum volunteer and aircraft res
+ torer\, Terry Pankhurst will give a talk on the use of timber in the aircr
+ aft industry. The history\, the techniques and fascinating facts of engine
+ ering with timber. The talk is included with Museum admission. Donations a
+ re welcome.\nCheck details on the organiser's page before travelling.
+URL:https://www.dehavillandmuseum.co.uk/event/talk-timber-in-the-aircraft-i
+ ndustry/
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-26425102f1ed@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Miracle of the Ring (Simon Coxall)
+LOCATION:Bishops Stortford\, CM23 2ND
 DESCRIPTION:Bishop's Stortford History Society\nCheck details on the organi
  ser's page before travelling.
 URL:https://www.bishopsstortfordhistorysociety.org.uk/programme/
+GEO:51.87058;0.15572
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e0ba8b981d8a@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20261219T143000
+DTEND;TZID=Europe/London:20261219T160000
+SUMMARY:Domestic Life
+DESCRIPTION:St Albans Tour Guides\nCheck details on the organiser's page be
+ fore travelling.
+URL:http://www.stalbanstourguides.co.uk/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-0ae7e40fbc1b@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20261220T110000
+DTEND;TZID=Europe/London:20261220T123000
+SUMMARY:Christmas in Medieval St Albans
+DESCRIPTION:St Albans Tour Guides\nCheck details on the organiser's page be
+ fore travelling.
+URL:http://www.stalbanstourguides.co.uk/
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-b80010009e11@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20261220T143000
+DTEND;TZID=Europe/London:20261220T160000
+SUMMARY:Death and Burial
+DESCRIPTION:St Albans Tour Guides\nCheck details on the organiser's page be
+ fore travelling.
+URL:http://www.stalbanstourguides.co.uk/
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-9811a8cdb2d4@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Share page
@@ -124,17 +99,19 @@ URL:http://www.rwt.org.uk/events/
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-e850a9d344ae@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20261221T160000
 DTEND;TZID=Europe/London:20261221T173000
 SUMMARY:Pigeon Hut Open 2pm
+LOCATION:Walkern
 DESCRIPTION:Walkern Local History Society\nCheck details on the organiser's
   page before travelling.
 URL:https://walkernhistorysociety.co.uk/community-events/
+GEO:51.91695;-0.12853
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-6f5365d11409@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Monday 21st and Tuesday 22nd and now
@@ -144,7 +121,7 @@ URL:https://rwt.org.uk/events/special-story-boat-trips-for-christmas-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-082833a9097b@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20261227T200000
 DTEND;TZID=Europe/London:20261227T213000
 SUMMARY:December 2026 talk
@@ -153,8 +130,32 @@ DESCRIPTION:Hertford & Ware Local History Society\nCheck details on the org
 URL:http://www.hertfordwarehistory.org.uk/programme.php
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-434d577c26a5@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20261228T160000
+DTEND;TZID=Europe/London:20261228T173000
+SUMMARY:Pigeon Hut Open 2pm
+LOCATION:Walkern
+DESCRIPTION:Walkern Local History Society\nCheck details on the organiser's
+  page before travelling.
+URL:https://walkernhistorysociety.co.uk/community-events/
+GEO:51.91695;-0.12853
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-9f51840a9a8e@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270104T160000
+DTEND;TZID=Europe/London:20270104T173000
+SUMMARY:Pigeon Hut Open 2pm
+LOCATION:Walkern
+DESCRIPTION:Walkern Local History Society\nCheck details on the organiser's
+  page before travelling.
+URL:https://walkernhistorysociety.co.uk/community-events/
+GEO:51.91695;-0.12853
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-da7627aa2b28@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270104T194500
 DTEND;TZID=Europe/London:20270104T211500
 SUMMARY:Human-Dog Relationships in the Palaeolithic: a talk (Elizabeth Hodg
@@ -167,7 +168,7 @@ GEO:51.79774;-0.0817
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-d03a83adc4d6@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Pirton Castle: New Archaeological Discoveries (Kris Lockyear)
@@ -177,7 +178,7 @@ URL:http://codicotelocalhistorysociety.co.uk/programme-2026-27.html
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-05f1de37c5c0@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270113T200000
 DTEND;TZID=Europe/London:20270113T213000
 SUMMARY:An important talk about ‘ The history of Berkhamsted Common’ th
@@ -191,7 +192,7 @@ GEO:51.75997;-0.56419
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-ee00e9e32792@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Progamme 2027
@@ -202,7 +203,7 @@ URL:http://www.hertfordwarehistory.org.uk/programme/programme-2026-27.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-5e2ed43c8fd1@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:The Metropolitan Railway during the first World War (Richard Dennis
@@ -213,7 +214,7 @@ URL:http://www.wadihs.org.uk/images/2026 wadihs programme.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-664bd14e0287@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270120T200000
 DTEND;TZID=Europe/London:20270120T213000
 SUMMARY:Too Marvellous for Words (Wendy Morrison)
@@ -225,17 +226,19 @@ GEO:51.79326;-0.66352
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-ae3337ac5b8f@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:A History of Matching Airfield (Mark Ratcliff)
+LOCATION:Bishops Stortford\, CM23 2ND
 DESCRIPTION:Bishop's Stortford History Society\nCheck details on the organi
  ser's page before travelling.
 URL:https://www.bishopsstortfordhistorysociety.org.uk/programme/
+GEO:51.87058;0.15572
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-bc64ea5f1ea7@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Winter Traditions
@@ -247,7 +250,7 @@ GEO:51.70209;-0.42806
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-3f2d4bd95f22@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Motoring Through Time in Hitchin (Stephen Bradford Best)
@@ -258,8 +261,21 @@ URL:https://www.hitchinhistoricals.org.uk/news-events/
 GEO:51.94851;-0.27752
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-cd52d1caa337@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270128T190000
+DTEND;TZID=Europe/London:20270128T203000
+SUMMARY:Talk on Knebworth House (Craig Angus)
+LOCATION:The Hailey Centre\, Bell Street Car Park\, Sawbridgeworth\, Sawbri
+ dgeworth\, CM21 9AN
+DESCRIPTION:Sawbridgeworth Local History Society\nCheck details on the orga
+ niser's page before travelling.
+URL:https://sbwhistory.com/event/talk-on-knebworth-house-by-craig-angus/
+GEO:51.8124;0.14949
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-d08b8cc6fac5@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270201T194500
 DTEND;TZID=Europe/London:20270201T211500
 SUMMARY:Verlamion to Verulamium: why AD 43 is only half the story
@@ -271,7 +287,7 @@ GEO:51.79774;-0.0817
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-df0ef3d49c36@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Local History Talks
@@ -281,7 +297,7 @@ URL:https://www.stalbansmuseums.org.uk/whats-on/by?category=8
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-92624a1ce639@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Pirton Castle: New Archaeological Discoveries‘ by Kris Lockyear (
@@ -292,7 +308,7 @@ URL:http://codicotelocalhistorysociety.co.uk/programme-2026-27.html
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-291eab71faf9@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270210T200000
 DTEND;TZID=Europe/London:20270210T213000
 SUMMARY:History of the Grand Junction Canal (Fabian Hiscock)
@@ -304,7 +320,7 @@ GEO:51.75997;-0.56419
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-6415a17f122c@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270211T200000
 DTEND;TZID=Europe/London:20270211T213000
 SUMMARY:An Act of Faith: the building of All Saints Church\, Croxley Green\
@@ -317,7 +333,7 @@ GEO:51.63916;-0.46802
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-ebae5ce10a88@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Wedgewood not just a potter (Arthur Cunningham)
@@ -327,7 +343,7 @@ URL:http://www.wadihs.org.uk/images/2026 wadihs programme.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-3436f56f9c82@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270222
 DTEND;VALUE=DATE:20270223
 SUMMARY:Talk by Jessica Hughes
@@ -339,7 +355,7 @@ GEO:51.70209;-0.42806
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-76861ce6bc4a@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270224T200000
 DTEND;TZID=Europe/London:20270224T213000
 SUMMARY:History of Wodson Park
@@ -350,8 +366,22 @@ URL:https://waresociety.org.uk/index.php?id=diary
 GEO:51.811;-0.03497
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-52ca8d1b4621@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270225T190000
+DTEND;TZID=Europe/London:20270225T203000
+SUMMARY:Talk on Hayters Mowers History (Craig Hoare)
+LOCATION:The Hailey Centre\, Bell Street Car Park\, Sawbridgeworth\, Sawbri
+ dgeworth\, CM21 9AN
+DESCRIPTION:Sawbridgeworth Local History Society\nCheck details on the orga
+ niser's page before travelling.
+URL:https://sbwhistory.com/event/talk-on-hayters-mowers-history-by-craig-ho
+ are/
+GEO:51.8124;0.14949
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-5fa7c2921ea6@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Post Roman Recession
@@ -362,8 +392,20 @@ URL:https://www.history.org.uk/resource/1375/hertfordshire-branch-programme
 GEO:51.7961;-0.2175
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-b8de09707877@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Who Owns The Archive?
+LOCATION:St Albans\, AL1 3DH
+DESCRIPTION:Museum of St Albans & Verulamium Museum\nCheck details on the o
+ rganiser's page before travelling.
+URL:https://www.stalbansmuseums.org.uk/whats-on/by?category=8
+GEO:51.7526;-0.33907
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-c7c2f6f56443@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270301T194500
 DTEND;TZID=Europe/London:20270301T211500
 SUMMARY:Digging for Gold(ingtons): two seasons of community excavation at S
@@ -376,7 +418,7 @@ GEO:51.79774;-0.0817
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-7a3704ee6bb1@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270308T193000
 DTEND;TZID=Europe/London:20270308T210000
 SUMMARY:Entrance to meetings is £2 for members\, £3 for non-members (Chri
@@ -389,7 +431,7 @@ GEO:51.74814;-0.2348
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-76008dc86f40@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
 SUMMARY:Annual General Meeting plus short talks
@@ -399,7 +441,7 @@ URL:http://codicotelocalhistorysociety.co.uk/programme-2026-27.html
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-5ad9ec32e178@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270310T200000
 DTEND;TZID=Europe/London:20270310T213000
 SUMMARY:Recent discoveries in Eastern Buckingham due to HS2. An update on d
@@ -413,7 +455,7 @@ GEO:51.75997;-0.56419
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-a3e517a1267d@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:SOE in Hertfordshire (Guy Thomas)
@@ -424,7 +466,7 @@ URL:http://www.hertfordwarehistory.org.uk/programme/programme-2026-27.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-1bffbd988498@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270311T073000
 DTEND;TZID=Europe/London:20270311T090000
 SUMMARY:Marvels of the World: Dragons\, Jewels and Miracles in the Tales of
@@ -438,7 +480,7 @@ GEO:51.74987;-0.34155
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-cc1e33b06c8e@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270313T110000
 DTEND;TZID=Europe/London:20270313T123000
 SUMMARY:Open Day highlighting the Home Sweet Home exhibition – for furthe
@@ -451,7 +493,7 @@ GEO:51.64552;-0.36524
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-9da88fd031a2@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270317
 SUMMARY:Allo\, Allo\, The Story of Communication Part 2 (Jeremy Batch)
@@ -461,7 +503,7 @@ URL:http://www.wadihs.org.uk/images/2026 wadihs programme.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-d95519ed503e@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270317T200000
 DTEND;TZID=Europe/London:20270317T213000
 SUMMARY:William Huckvale and Tring (Tim Amsden)
@@ -473,7 +515,7 @@ GEO:51.79326;-0.66352
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-64e1af37c597@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Professor Bryan Ward-Perkins\, Emeritus Fellow\, Trinity College\, 
@@ -485,21 +527,8 @@ URL:https://www.history.org.uk/resource/1375/hertfordshire-branch-programme
 GEO:51.7961;-0.2175
 END:VEVENT
 BEGIN:VEVENT
-UID:ev-9b80f7231dc7@uk-history-events
-DTSTAMP:20261214T005952Z
-DTSTART;TZID=Europe/London:20270320T190000
-DTEND;TZID=Europe/London:20270320T203000
-SUMMARY:WW2 Book
-LOCATION:The Forebury\, Sawbridgeworth\, CM21 9BD
-DESCRIPTION:Sawbridgeworth Local History Society\nCheck details on the orga
- niser's page before travelling.
-URL:https://sbwhistory.com/wp-content/uploads/2024/03/Copy-of-Flyer-A5-2025
- .pdf-12.pdf
-GEO:51.81354;0.15545
-END:VEVENT
-BEGIN:VEVENT
 UID:ev-92eb3db8aa2b@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270323
 SUMMARY:Chenies Manor and the Russells
@@ -510,8 +539,21 @@ URL:https://www.allhs.org.uk/programme/programmetalks.htm
 GEO:51.70209;-0.42806
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-281ed3670509@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270325T190000
+DTEND;TZID=Europe/London:20270325T203000
+SUMMARY:Talk on History of Hallingbury Place (Philip Hays)
+LOCATION:The Forebury\, Sawbridgeworth\, CM21 9BD
+DESCRIPTION:Sawbridgeworth Local History Society\nCheck details on the orga
+ niser's page before travelling.
+URL:https://sbwhistory.com/event/talk-on-history-of-hallingbury-place-by-ph
+ ilip-hays/
+GEO:51.81354;0.15545
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-d7cbc6a23169@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Easter holidays
@@ -521,7 +563,7 @@ URL:https://rwt.org.uk/events/events-for-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-7bdf0e92dbfa@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270331T200000
 DTEND;TZID=Europe/London:20270331T213000
 SUMMARY:Down the Line to London
@@ -533,7 +575,7 @@ GEO:51.811;-0.03497
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-96bb1e04dd0f@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Easter Story Boat Trips
@@ -543,7 +585,7 @@ URL:https://rwt.org.uk/events/events-for-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-8cc3643d721d@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270413
 DTEND;VALUE=DATE:20270414
 SUMMARY:A Big Bridge over a Tiny River - The Digswell Viaduct (Paul Jiggins
@@ -554,17 +596,19 @@ URL:http://codicotelocalhistorysociety.co.uk/programme-2026-27.html
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-b55c0c84a39d@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:Charles II and the Restoration (Dr David Smith)
+LOCATION:Bishops Stortford\, CM23 2ND
 DESCRIPTION:Bishop's Stortford History Society\nCheck details on the organi
  ser's page before travelling.
 URL:https://www.bishopsstortfordhistorysociety.org.uk/programme/
+GEO:51.87058;0.15572
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-f00d30b98106@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:The Revolting French (Professor Pamela Pilbeam)
@@ -576,7 +620,7 @@ GEO:51.7961;-0.2175
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-0d92029484e5@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270421
 SUMMARY:The De Havilland Comet (Rudi Newman)
@@ -586,7 +630,7 @@ URL:http://www.wadihs.org.uk/images/2026 wadihs programme.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-4e6b4181bdbc@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270424T110000
 DTEND;TZID=Europe/London:20270424T123000
 SUMMARY:History Day tbc
@@ -596,7 +640,7 @@ URL:http://codicotelocalhistorysociety.co.uk/programme-2026-27.html
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-2b448530ae1f@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270426
 DTEND;VALUE=DATE:20270427
 SUMMARY:Buckinghamshire and Hertfordshire in the Domesday Book (Clive Clark
@@ -609,7 +653,7 @@ GEO:51.70209;-0.42806
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-1b9ffeb39a2b@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270428T200000
 DTEND;TZID=Europe/London:20270428T213000
 SUMMARY:Why Allen & Hanburys came to Ware
@@ -620,8 +664,21 @@ URL:https://waresociety.org.uk/index.php?id=diary
 GEO:51.811;-0.03497
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-bb521304a04f@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270429T190000
+DTEND;TZID=Europe/London:20270429T203000
+SUMMARY:Talk on Henry Moore Foundation (Emma Sharples)
+LOCATION:The Forebury\, Sawbridgeworth\, CM21 9BD
+DESCRIPTION:Sawbridgeworth Local History Society\nCheck details on the orga
+ niser's page before travelling.
+URL:https://sbwhistory.com/event/talk-on-henry-moore-foundation-by-emma-sha
+ rples/
+GEO:51.81354;0.15545
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-4be463eec4c8@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270503T100000
 DTEND;TZID=Europe/London:20270503T113000
 SUMMARY:Beating the Bounds of Codicote
@@ -631,7 +688,7 @@ URL:http://codicotelocalhistorysociety.co.uk/programme-2026-27.html
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-cd3d147962da@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270512
 SUMMARY:Snippets of Shillington (Andy Gibbs)
@@ -641,7 +698,7 @@ URL:http://codicotelocalhistorysociety.co.uk/programme-2026-27.html
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-4f895069bd0f@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270511T190000
 DTEND;TZID=Europe/London:20270511T203000
 SUMMARY:The History of Leavesden Hospital Part 2
@@ -653,7 +710,7 @@ GEO:51.64341;-0.36229
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-a67e054ec7b8@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
 SUMMARY:Speakers: Sue and Peter Garside
@@ -664,7 +721,7 @@ URL:http://www.hertfordwarehistory.org.uk/programme/programme-2026-27.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-695bec622a18@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270513T200000
 DTEND;TZID=Europe/London:20270513T213000
 SUMMARY:Finding Cassio – the early history of the Cassiobury Estate (Laur
@@ -677,7 +734,7 @@ GEO:51.63916;-0.46802
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-9d33fa1dfe6a@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270515T193000
 DTEND;TZID=Europe/London:20270515T210000
 SUMMARY:Looking for a local history society or group?
@@ -688,8 +745,20 @@ URL:https://www.halh.org.uk/
 GEO:51.79697;-0.07677
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-b5453ff7fe6a@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270515T193000
+DTEND;TZID=Europe/London:20270515T210000
+SUMMARY:Pigeon Hut (HALH Spring Meeting)
+LOCATION:Hertford
+DESCRIPTION:Hertfordshire Association for Local History\nCheck details on t
+ he organiser's page before travelling.
+URL:https://www.halh.org.uk/events.html
+GEO:51.79697;-0.07677
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-e14155532190@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:Snippets of Shillington
@@ -699,7 +768,7 @@ URL:http://codicotelocalhistorysociety.co.uk/programme-2026-27.html
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-898d0eccbf0a@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270519T200000
 DTEND;TZID=Europe/London:20270519T213000
 SUMMARY:Frogmore Paper Mill (Peter Burford)
@@ -711,7 +780,7 @@ GEO:51.79326;-0.66352
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-20973d595d1b@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270524
 DTEND;VALUE=DATE:20270525
 SUMMARY:AGM followed by The Shaws: George Bernard and Charlotte
@@ -722,8 +791,22 @@ URL:https://www.allhs.org.uk/programme/programmetalks.htm
 GEO:51.70209;-0.42806
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-6a7907be0d9d@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270527T190000
+DTEND;TZID=Europe/London:20270527T203000
+SUMMARY:Talk on Easton Lodge and Daisy Greville (mistress of Edward V111) (
+ Gary Matthews)
+LOCATION:The Forebury\, Sawbridgeworth\, CM21 9BD
+DESCRIPTION:Sawbridgeworth Local History Society\nCheck details on the orga
+ niser's page before travelling.
+URL:https://sbwhistory.com/event/talk-on-easton-lodge-and-daisy-greville-mi
+ stress-of-edward-v111-by-gary-matthews/
+GEO:51.81354;0.15545
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-51ad0bd33454@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270608T192000
 DTEND;TZID=Europe/London:20270608T205000
 SUMMARY:Tour of Barkway Village and Museum
@@ -733,7 +816,7 @@ URL:http://codicotelocalhistorysociety.co.uk/programme-2026-27.html
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-ba80e9a2c67e@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270610T200000
 DTEND;TZID=Europe/London:20270610T213000
 SUMMARY:The Brocket Babes – a wartime Maternity Hospital (Helen George)
@@ -745,7 +828,7 @@ GEO:51.63916;-0.46802
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-0c0f859a3a0a@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270611
 DTEND;VALUE=DATE:20270612
 SUMMARY:Friday evenings in summer
@@ -755,7 +838,7 @@ URL:https://rwt.org.uk/events/events-for-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-c88c97fe14b4@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270614T193000
 DTEND;TZID=Europe/London:20270614T210000
 SUMMARY:AGM followed by Talk tbd
@@ -767,7 +850,7 @@ GEO:51.74814;-0.2348
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-f37b064fca1f@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270619T143000
 DTEND;TZID=Europe/London:20270619T160000
 SUMMARY:Recent volumes from the society (Volume XL)
@@ -777,8 +860,22 @@ DESCRIPTION:Hertfordshire Record Society\nCheck details on the organiser's
 URL:http://www.hrsociety.org.uk/index.html
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-984098bf8dc9@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;TZID=Europe/London:20270624T190000
+DTEND;TZID=Europe/London:20270624T203000
+SUMMARY:Tour and History of Great St. Mary’s Church (Di Kitson)
+LOCATION:Great Saint Mary’s\, Church St\, Sawbridgeworth\, CM21 9AJ\, Saw
+ bridgeworth\, CM21 9AJ
+DESCRIPTION:Sawbridgeworth Local History Society\nCheck details on the orga
+ niser's page before travelling.
+URL:https://sbwhistory.com/event/tour-and-history-of-great-st-marys-church-
+ by-di-kitson-2/
+GEO:51.81194;0.15197
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-d325971a4e4c@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270713T192000
 DTEND;TZID=Europe/London:20270713T205000
 SUMMARY:Tour of Codicote Church Tower and Bells ... and another elsewhere
@@ -788,7 +885,7 @@ URL:http://codicotelocalhistorysociety.co.uk/programme-2026-27.html
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-e7bcfb6b5993@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270719
 DTEND;VALUE=DATE:20270720
 SUMMARY:A talk based around the work of Humphrey Repton in the design of th
@@ -801,7 +898,7 @@ GEO:51.7026;-0.18659
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-3e0d58ae8d66@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270728
 DTEND;VALUE=DATE:20270729
 SUMMARY:Summer holiday Wednesdays
@@ -811,7 +908,7 @@ URL:https://rwt.org.uk/events/events-for-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-1ce3176704db@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270820T160000
 DTEND;TZID=Europe/London:20270820T173000
 SUMMARY:Every Friday
@@ -821,7 +918,7 @@ URL:https://rwt.org.uk/events/events-for-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-b620f16c4908@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270825
 DTEND;VALUE=DATE:20270826
 SUMMARY:Every Wednesday
@@ -831,7 +928,7 @@ URL:https://rwt.org.uk/events/events-for-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-5a79d3936da6@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270910T200000
 DTEND;TZID=Europe/London:20270910T213000
 SUMMARY:Watch out for details of HODs between (Like Loading)
@@ -843,7 +940,7 @@ GEO:51.75997;-0.56419
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-578039f9c573@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270913T193000
 DTEND;TZID=Europe/London:20270913T210000
 SUMMARY:AGM followed by Talk tbd
@@ -855,7 +952,7 @@ GEO:51.74814;-0.2348
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-4d27d469cdb1@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20271002
 DTEND;VALUE=DATE:20271003
 SUMMARY:Art exhibitions (several per year – art@gravellybarn) (Bi-annual 
@@ -867,7 +964,7 @@ URL:https://www.braughing.org.uk/wellbeing/local-events
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-93e91a6593ae@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20271007T073000
 DTEND;TZID=Europe/London:20271007T090000
 SUMMARY:The Norman Conquest: Why Does It Matter? (Dr Marc Morris)
@@ -881,7 +978,7 @@ GEO:51.74987;-0.34155
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-3d3863bbdab0@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20271220
 DTEND;VALUE=DATE:20271221
 SUMMARY:Christmas holidays
@@ -891,22 +988,12 @@ URL:https://rwt.org.uk/events/events-for-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-fdcff85fe8ec@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20271222
 DTEND;VALUE=DATE:20271223
 SUMMARY:Xmas Story Boat Trips
 DESCRIPTION:Rickmansworth Waterways Trust\nCheck details on the organiser's
   page before travelling.
 URL:https://rwt.org.uk/events/events-for-2027/
-END:VEVENT
-BEGIN:VEVENT
-UID:ev-c31ac4f1d56d@uk-history-events
-DTSTAMP:20261214T005952Z
-DTSTART;VALUE=DATE:20271231
-DTEND;VALUE=DATE:20280101
-SUMMARY:Storyboat Trips Christmas 2026
-DESCRIPTION:Rickmansworth Waterways Trust\nCheck details on the organiser's
-  page before travelling.
-URL:http://www.rwt.org.uk/events/
 END:VEVENT
 END:VCALENDAR

@@ -23,7 +23,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:ev-15f735f4d4a2@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20261003
 DTEND;VALUE=DATE:20270322
 SUMMARY:The Biba Look: Photography and Fashion
@@ -37,7 +37,7 @@ GEO:50.82199;-0.13821
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-6e51cbde5ca3@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20261003
 DTEND;VALUE=DATE:20270301
 SUMMARY:Where are all the Lesbians?
@@ -51,7 +51,7 @@ GEO:50.82199;-0.13821
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-78cfdd51cd40@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20261219T140000
 DTEND;TZID=Europe/London:20261219T153000
 SUMMARY:Official Tour of the Royal Pavilion
@@ -64,7 +64,7 @@ GEO:50.82199;-0.13821
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-0eec9c18877b@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20261226T140000
 DTEND;TZID=Europe/London:20261226T153000
 SUMMARY:Official Tour of the Royal Pavilion
@@ -77,7 +77,7 @@ GEO:50.82199;-0.13821
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-7f9d884ce8e8@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;TZID=Europe/London:20270102T140000
 DTEND;TZID=Europe/London:20270102T153000
 SUMMARY:Official Tour of the Royal Pavilion
@@ -90,7 +90,7 @@ GEO:50.82199;-0.13821
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-e5b7d76dcf12@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Where are all the Lesbians? Talk and tour (Lisa Hinkins)
@@ -104,7 +104,7 @@ GEO:50.82199;-0.13821
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-4aeacb67dc3d@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Secrets of the Royal Pavilion
@@ -117,7 +117,7 @@ GEO:50.82199;-0.13821
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-6fbf83c6f345@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Basement & Tunnel Tours
@@ -131,7 +131,7 @@ GEO:50.82199;-0.13821
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-7c0934a857cb@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270419
 SUMMARY:Seaside Memories: Photographs (Anne Braybon)
@@ -144,7 +144,7 @@ GEO:50.82199;-0.13821
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-2935b1fd8b27@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Behind-the-Scenes at Booth Museum
@@ -157,7 +157,7 @@ GEO:50.82199;-0.13821
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-633ca08a1e7d@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Royal Romance: The Complicated Love Life of George IV
@@ -170,8 +170,21 @@ URL:https://brightonmuseums.org.uk/whats-on/
 GEO:50.82199;-0.13821
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-5c07f696c531@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Where are all the Lesbians? Talk and tour
+LOCATION:Royal Pavilion\, 4/5 Pavilion Buildings\, Brighton\, Brighton\, BN
+ 1 1EE
+DESCRIPTION:Brighton & Hove Museums (Royal Pavilion\, Preston Manor)\nCheck
+  details on the organiser's page before travelling.
+URL:https://brightonmuseums.org.uk/whats-on/
+GEO:50.82199;-0.13821
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-0f0b3344cb3c@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:FEAST!
@@ -184,8 +197,21 @@ URL:https://brightonmuseums.org.uk/whats-on/
 GEO:50.82199;-0.13821
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-806c1585cb3b@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Booth Museum of Natural History
+LOCATION:Royal Pavilion\, 4/5 Pavilion Buildings\, Brighton\, Brighton\, BN
+ 1 1EE
+DESCRIPTION:Brighton & Hove Museums (Royal Pavilion\, Preston Manor)\nCheck
+  details on the organiser's page before travelling.
+URL:https://brightonmuseums.org.uk/whats-on/
+GEO:50.82199;-0.13821
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-91111687bd5e@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261215T131836Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Victorian Cookery Club for Adults
@@ -193,6 +219,19 @@ LOCATION:Preston Manor & Gardens\, Brighton\, BN1 1EE
 DESCRIPTION:Brighton & Hove Museums (Royal Pavilion\, Preston Manor)\nLearn
   the secrets of a Victorian Kitchen at Easter\nCheck details on the organi
  ser's page before travelling.
+URL:https://brightonmuseums.org.uk/whats-on/
+GEO:50.82199;-0.13821
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-bb14b768792b@uk-history-events
+DTSTAMP:20261215T131836Z
+DTSTART;VALUE=DATE:20280116
+DTEND;VALUE=DATE:20280117
+SUMMARY:Official Tour of the Royal Pavilion
+LOCATION:Royal Pavilion\, 4/5 Pavilion Buildings\, Brighton\, Brighton\, BN
+ 1 1EE
+DESCRIPTION:Brighton & Hove Museums (Royal Pavilion\, Preston Manor)\nCheck
+  details on the organiser's page before travelling.
 URL:https://brightonmuseums.org.uk/whats-on/
 GEO:50.82199;-0.13821
 END:VEVENT

@@ -1,97 +1,10 @@
 {
- "generated": "2026-12-14T00:59:52+00:00",
+ "generated": "2026-12-15T13:18:36+00:00",
  "licence": "See LICENCE-DATA.md",
  "source": "Scraped from the organisations' own websites. Always check details on the organiser's page.",
  "county": "Kent",
- "count": 180,
+ "count": 203,
  "events": [
-  {
-   "id": "ev-9bb7a77d15c2",
-   "title": "Firefighting in Maidstone since the Second World War",
-   "event_type": "Talk",
-   "date": "2026-12-14",
-   "end_date": null,
-   "start_time": null,
-   "speaker": "Peter Pearce",
-   "description": null,
-   "attendance": "in_person",
-   "access": null,
-   "venue": "Heath Road",
-   "town": "Maidstone",
-   "county": "Kent",
-   "postcode": "ME16 9JU",
-   "latitude": 51.26798,
-   "longitude": 0.47725,
-   "event_url": "https://sites.google.com/site/barminghistorysociety/home/events",
-   "organisation": "Barming History Society",
-   "organisation_url": "https://sites.google.com/site/barminghistorysociety/home",
-   "region": "south",
-   "checked": false,
-   "confidence": "medium",
-   "notes": "year assumed; time not given",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-88bbf3005181",
-   "title": "The Secrets of the Bayeux Tapestry",
-   "event_type": "Talk",
-   "date": "2026-12-14",
-   "end_date": null,
-   "start_time": null,
-   "speaker": "Martin Heard",
-   "description": "Meetings will be held at St Mary's Church Hall, Wrotham Road, Gravesend. Visitors are welcome, voluntary donation £5",
-   "attendance": "in_person",
-   "access": "Members & guests",
-   "venue": "St Mary's Church Hall, Wrotham Road, Gravesend, DA11 7LL",
-   "town": "Gravesend",
-   "county": "Kent",
-   "postcode": "DA11 7LL",
-   "latitude": 51.42929,
-   "longitude": 0.36405,
-   "event_url": "https://ghs.org.uk/programmme_2016-17.html",
-   "organisation": "Gravesend Historical Society",
-   "organisation_url": "https://ghs.org.uk/",
-   "region": "south",
-   "checked": false,
-   "confidence": "high",
-   "notes": "time not given",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-537024d888a6",
-   "title": "EHS Christmas Meal at the King's Arms",
-   "event_type": "Social",
-   "date": "2026-12-14",
-   "end_date": null,
-   "start_time": "19:00",
-   "speaker": "Full Details TBC",
-   "description": "Society Christmas meal at the King's Arms. Full details to be confirmed",
-   "attendance": "in_person",
-   "access": "Members only",
-   "venue": "King's Arms, Elham",
-   "town": "Elham",
-   "county": "Kent",
-   "postcode": null,
-   "latitude": 51.15396,
-   "longitude": 1.11149,
-   "event_url": "http://www.ehs.elham.co.uk/calendar/default.html",
-   "organisation": "Elham Historical Society",
-   "organisation_url": "https://balh.org.uk/societies-elham-historical-society",
-   "region": "south",
-   "checked": false,
-   "confidence": "medium",
-   "notes": "year assumed; location approximate",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
   {
    "id": "ev-676ecf80d2fd",
    "title": "Christmas in the Kent Workhouses",
@@ -119,7 +32,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-199d008e9986",
@@ -177,36 +90,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-ab965f43174c",
-   "title": "Everyone Is Welcome at Our Meetings!",
-   "event_type": "Talk",
-   "date": "2026-12-21",
-   "end_date": null,
-   "start_time": "19:30",
-   "speaker": null,
-   "description": null,
-   "attendance": "in_person",
-   "access": null,
-   "venue": null,
-   "town": "Ashford",
-   "county": "Kent",
-   "postcode": null,
-   "latitude": 51.14844,
-   "longitude": 0.87109,
-   "event_url": "https://ashfordarchhist.org/events/",
-   "organisation": "Ashford Archaeological Society",
-   "organisation_url": "https://kentarchaeology.org.uk/affiliate/category/Ashford+Archaeological+Society",
-   "region": "south",
-   "checked": false,
-   "confidence": "medium",
-   "notes": "location approximate",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-f75d9ba60e30",
@@ -235,7 +119,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-9e914a9ea3d9",
@@ -293,7 +177,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-846e9704e2e7",
@@ -351,7 +235,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-7c5bca283b05",
@@ -380,7 +264,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-acdafd13d1f1",
@@ -441,6 +325,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-a54cdcc97c11",
+   "title": "An exhibition celebrating ten years or creativity by blind and visually impaired members of the... Read more",
+   "event_type": "Exhibition",
+   "date": "2027-01-10",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "The Beaney House of Art & Knowledge, 18 High Street, Canterbury",
+   "town": "Canterbury",
+   "county": "Kent",
+   "postcode": "CT1 2RA",
+   "latitude": 51.27963,
+   "longitude": 1.07923,
+   "event_url": "https://canterburymuseums.co.uk/whats-on/",
+   "organisation": "The Beaney House of Art & Knowledge",
+   "organisation_url": "https://canterburymuseums.co.uk/thebeaney/",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": null,
+   "source_type": "page",
+   "source_url": "https://canterburymuseums.co.uk/whats-on/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-7841a23e908d",
    "title": "A History of Aviation in Kent",
    "event_type": "Talk",
@@ -467,7 +380,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-13fe8c948248",
@@ -496,7 +409,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-3a0ea5c12757",
@@ -528,6 +441,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-e2feecf93d67",
+   "title": "The Friends of Medway Archives (FOMA) Logo",
+   "event_type": "Talk",
+   "date": "2027-01-11",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Strood High Street",
+   "town": "Strood",
+   "county": "Kent",
+   "postcode": "ME2 4TR",
+   "latitude": 51.3961,
+   "longitude": 0.4933,
+   "event_url": "https://foma-lsc.org",
+   "organisation": "Friends of Medway Archives",
+   "organisation_url": "https://foma-lsc.org",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://foma-lsc.org",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-e119fb3bde4d",
    "title": "Community Archaeology Update",
    "event_type": "Talk",
@@ -554,7 +496,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-ec7576666539",
@@ -583,7 +525,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-fdd69aec71d7",
@@ -612,7 +554,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-0aa6e7d0c610",
+   "title": "Guy Bartlett will speak on the invention of British RADAR",
+   "event_type": "Talk",
+   "date": "2027-01-13",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Guy Bartlett",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "King George V Hall, Loose",
+   "town": "Loose",
+   "county": "Kent",
+   "postcode": null,
+   "latitude": 51.24015,
+   "longitude": 0.51713,
+   "event_url": "https://www.looseareahistorysociety.org.uk/?page_id=1165",
+   "organisation": "Loose Area History Society",
+   "organisation_url": "https://www.looseareahistorysociety.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://www.looseareahistorysociety.org.uk/?page_id=1165",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-40c4520e741b",
@@ -641,7 +612,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-4d3ee0eeb759",
@@ -670,7 +641,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-527f0ff5864f",
@@ -699,7 +670,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-a602f8082fdc",
@@ -728,7 +699,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-d299e625d991",
@@ -757,7 +728,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-012d98c1ac3a",
@@ -844,7 +815,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-d9d81801f5ee",
@@ -870,10 +841,39 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://www.leighhistorical.org.uk/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-dec85ae00af8",
+   "title": "Gary Martin",
+   "event_type": "Talk",
+   "date": "2027-01-22",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Commonwealth War Graves Commission",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Hildenborough",
+   "county": "Kent",
+   "postcode": null,
+   "latitude": 51.2166,
+   "longitude": 0.24049,
+   "event_url": "https://hildenboroughhistorysociety.weebly.com/minutes-of-meetings-2026.html",
+   "organisation": "Hildenborough History Society",
+   "organisation_url": "https://hildenboroughhistorysociety.weebly.com/",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": "location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://hildenboroughhistorysociety.weebly.com/minutes-of-meetings-2026.html",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-6c14fa6a3424",
@@ -902,7 +902,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-24609c792fc1",
@@ -1018,7 +1018,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-19fc20111827",
@@ -1047,7 +1047,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-be1047276705",
@@ -1105,7 +1105,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-933f7a36b52e",
@@ -1134,7 +1134,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-597844574d58",
@@ -1163,7 +1163,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-eef3be200aac",
@@ -1192,7 +1192,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-fe2d8ee611d3",
+   "title": "George IV the Prince Regent – Connoisseur or Conman?",
+   "event_type": "Talk",
+   "date": "2027-02-10",
+   "end_date": null,
+   "start_time": "19:00",
+   "speaker": "Martin Heard",
+   "description": "Avenue of Remembrance Poppies – 31st October 2026 On Saturday 31st October 2026, HRGS volunteers once again placed poppies on each of the memorial trees in the Avenue of Remembrance.The Avenue is a unique living memorial commemorating 182 fallen men of Sittingbourne from the First World War, each…",
+   "attendance": "in_person",
+   "access": null,
+   "venue": "The Avenue Theatre @ Avenue of Remembrance, Sittingbourne, ME10 4DN",
+   "town": "Sittingbourne",
+   "county": "Kent",
+   "postcode": "ME10 4DN",
+   "latitude": 51.33782,
+   "longitude": 0.73689,
+   "event_url": "https://hrgs.co.uk/event/feb_george_iv/",
+   "organisation": "Historical Research Group of Sittingbourne",
+   "organisation_url": "https://hrgs.co.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "calendar",
+   "source_url": "https://hrgs.co.uk/?plugin=all-in-one-event-calendar&controller=ai1ec_exporter_controller&action=export_events&no_html=true",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-fbef2500e93c",
@@ -1221,7 +1250,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-ad5a70fc6510",
@@ -1250,7 +1279,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-0c8512d5c973",
@@ -1279,7 +1308,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-4fd6ca55e461",
@@ -1308,7 +1337,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-09101a518da2",
@@ -1337,7 +1366,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-47f68a79f476",
@@ -1363,39 +1392,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-56440d29dc15",
-   "title": "Welcome to the home page of Halling Historical Society's web-site",
-   "event_type": "AGM",
-   "date": "2027-02-15",
-   "end_date": null,
-   "start_time": "21:00",
-   "speaker": null,
-   "description": null,
-   "attendance": "in_person",
-   "access": null,
-   "venue": null,
-   "town": "Halling",
-   "county": "Kent",
-   "postcode": null,
-   "latitude": 51.35124,
-   "longitude": 0.44534,
-   "event_url": "http://www.hallinghistory.co.uk/community/halling-historical-society-18475/home/",
-   "organisation": "Halling Historical Society",
-   "organisation_url": "http://www.hallinghistory.co.uk/community/halling-historical-society-18475/home/",
-   "region": "south",
-   "checked": false,
-   "confidence": "medium",
-   "notes": "location approximate",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://www.leighhistorical.org.uk/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-5503563240ba",
@@ -1424,7 +1424,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-6293372577cc",
+   "title": "Hartley Church: History, Archaeology & Geology",
+   "event_type": "Talk",
+   "date": "2027-02-19",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Dartford",
+   "county": "Kent",
+   "postcode": null,
+   "latitude": 51.4561,
+   "longitude": 0.24675,
+   "event_url": "https://dartfordhistorical.org.uk/annual-programme/",
+   "organisation": "Dartford Historical and Antiquarian Society",
+   "organisation_url": "https://dartfordhistorical.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://dartfordhistorical.org.uk/annual-programme/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-49261b90cb7f",
@@ -1453,7 +1482,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-949c374e7654",
@@ -1543,6 +1572,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-519cb0c7d12e",
+   "title": "The Glenn Miller Orchestra - Official UK Tour",
+   "event_type": "Talk",
+   "date": "2027-02-20",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Rochester Cathedral, Garth House, The Precinct, Rochester",
+   "town": "Rochester",
+   "county": "Kent",
+   "postcode": "ME1 1SX",
+   "latitude": 51.38792,
+   "longitude": 0.50325,
+   "event_url": "https://www.rochestercathedral.org/whatson",
+   "organisation": "Rochester Cathedral",
+   "organisation_url": "https://www.rochestercathedral.org/",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://www.rochestercathedral.org/whatson",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-b0ae55143fa3",
    "title": "Tidal Thames",
    "event_type": "Talk",
@@ -1569,7 +1627,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-bd0abe9232ea",
@@ -1627,7 +1685,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-d6279ff2f450",
@@ -1643,9 +1701,9 @@
    "venue": "Shepherdswell Village Hall",
    "town": "Shepherdswell",
    "county": "Kent",
-   "postcode": null,
-   "latitude": null,
-   "longitude": null,
+   "postcode": "CT15 7NN",
+   "latitude": 51.18618,
+   "longitude": 1.2293,
    "event_url": "https://shepherdswellhistory.org/wp-content/uploads/2026/01/2026-programme-FINAL.pdf",
    "organisation": "Shepherdswell & Coldred History Society",
    "organisation_url": "https://shepherdswellhistory.org/",
@@ -1656,7 +1714,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-cd464572666a",
@@ -1743,7 +1801,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-d52402021663",
@@ -1772,7 +1830,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-91851e9d16df",
+   "title": "New members and visitors are always welcome",
+   "event_type": "Talk",
+   "date": "2027-03-02",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Melanie Gibson-Barton",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Lyminge",
+   "county": "Kent",
+   "postcode": null,
+   "latitude": 51.12693,
+   "longitude": 1.0876,
+   "event_url": "https://www.lymingehistoricalsociety.co.uk/events/",
+   "organisation": "Lyminge Historical Society",
+   "organisation_url": "https://www.lymingehistoricalsociety.co.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://www.lymingehistoricalsociety.co.uk/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-2bc92f4c0575",
@@ -1801,7 +1888,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-e726a1e36c8e",
@@ -1830,7 +1917,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-0dc34eb97c84",
@@ -1914,10 +2001,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://museum.maidstone.gov.uk/?post_type=tribe_events&ical=1&eventDisplay=list",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-5bb33c08e302",
@@ -1946,7 +2033,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-6a613df17de9",
@@ -1975,7 +2062,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-b667ac591d34",
@@ -2004,7 +2091,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-1bb1f812ea7d",
@@ -2033,7 +2120,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-74288940e385",
@@ -2091,7 +2178,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-6616211e288c",
@@ -2120,7 +2207,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-f8794d514b75",
@@ -2149,7 +2236,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-d080db2ab38f",
@@ -2178,7 +2265,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-15ccdd4170e0",
@@ -2207,7 +2294,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-4d7a60594ad3",
@@ -2236,7 +2323,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-1ca085f1afa0",
@@ -2265,7 +2352,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-3f92fc54a488",
@@ -2294,7 +2381,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-bbbb65d99786",
@@ -2320,10 +2407,39 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://www.leighhistorical.org.uk/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-2eeeef651009",
+   "title": "What links Thomas Becket, a dragon and the only two brothers to be awarded the VC in the Great War?",
+   "event_type": "Talk",
+   "date": "2027-03-17",
+   "end_date": null,
+   "start_time": "19:00",
+   "speaker": "Elizabeth Mouland",
+   "description": "Avenue of Remembrance Poppies – 31st October 2026 On Saturday 31st October 2026, HRGS volunteers once again placed poppies on each of the memorial trees in the Avenue of Remembrance.The Avenue is a unique living memorial commemorating 182 fallen men of Sittingbourne from the First World War, each…",
+   "attendance": "in_person",
+   "access": null,
+   "venue": "The Avenue Theatre @ Avenue of Remembrance, Sittingbourne, ME10 4DN",
+   "town": "Sittingbourne",
+   "county": "Kent",
+   "postcode": "ME10 4DN",
+   "latitude": 51.33782,
+   "longitude": 0.73689,
+   "event_url": "https://hrgs.co.uk/event/feb_george_iv-2/",
+   "organisation": "Historical Research Group of Sittingbourne",
+   "organisation_url": "https://hrgs.co.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "calendar",
+   "source_url": "https://hrgs.co.uk/?plugin=all-in-one-event-calendar&controller=ai1ec_exporter_controller&action=export_events&no_html=true",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-9823652bd0bf",
@@ -2352,7 +2468,65 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-74f26f426261",
+   "title": "Swanscombe and Greenhithe’s Fight for Independence",
+   "event_type": "Talk",
+   "date": "2027-03-19",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Dartford",
+   "county": "Kent",
+   "postcode": null,
+   "latitude": 51.4561,
+   "longitude": 0.24675,
+   "event_url": "https://dartfordhistorical.org.uk/annual-programme/",
+   "organisation": "Dartford Historical and Antiquarian Society",
+   "organisation_url": "https://dartfordhistorical.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://dartfordhistorical.org.uk/annual-programme/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-7cf3b2041ab3",
+   "title": "April - David Killingray, The Slave Trade and Colonial Slavery in the Sevenoaks Area c1700 - 1860. Date to be confirmed",
+   "event_type": "AGM",
+   "date": "2027-03-19",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Mark Lewis",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Shoreham",
+   "county": "Kent",
+   "postcode": null,
+   "latitude": 51.33337,
+   "longitude": 0.17986,
+   "event_url": "https://shorehamkenthistory.weebly.com/programme.html",
+   "organisation": "Shoreham & District Historical Society",
+   "organisation_url": "https://shorehamkenthistory.weebly.com/",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://shorehamkenthistory.weebly.com/programme.html",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-27ebe6b965f9",
@@ -2468,7 +2642,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-b220dd0d0992",
+   "title": "The Dark History of Maidstone - Walking Tour",
+   "event_type": "Talk",
+   "date": "2027-03-27",
+   "end_date": null,
+   "start_time": "19:00",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Maidstone Museum, St Faiths Street, Maidstone, Kent, ME14 1LH, United Kingdom",
+   "town": "Maidstone",
+   "county": "Kent",
+   "postcode": "ME14 1LH",
+   "latitude": 51.27578,
+   "longitude": 0.51956,
+   "event_url": "https://museum.maidstone.gov.uk/event/the-dark-history-of-maidstone-walking-tour/",
+   "organisation": "Maidstone Museum",
+   "organisation_url": "https://museum.maidstone.gov.uk",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "calendar",
+   "source_url": "https://museum.maidstone.gov.uk/?post_type=tribe_events&ical=1&eventDisplay=list",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-94b512d6ebf9",
@@ -2497,7 +2700,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-8b94aa762587",
@@ -2584,7 +2787,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-b384a8a6d4d7",
@@ -2642,7 +2845,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-3a9d5b0ba8bd",
+   "title": "Is Folkestone the Birthplace of Television? John Logie Baird in Kent",
+   "event_type": "Talk",
+   "date": "2027-04-06",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Ben Barton",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Lyminge",
+   "county": "Kent",
+   "postcode": null,
+   "latitude": 51.12693,
+   "longitude": 1.0876,
+   "event_url": "https://www.lymingehistoricalsociety.co.uk/events/",
+   "organisation": "Lyminge Historical Society",
+   "organisation_url": "https://www.lymingehistoricalsociety.co.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://www.lymingehistoricalsociety.co.uk/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-22de6e3e9296",
@@ -2671,7 +2903,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-bc5fb03c4559",
@@ -2700,7 +2932,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-432e05b9f868",
@@ -2729,7 +2961,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-a97be95dcf0b",
@@ -2758,7 +2990,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-e983a8762b7e",
@@ -2787,7 +3019,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-c200581463b9",
@@ -2816,7 +3048,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-e12caf4d0d17",
@@ -2845,7 +3077,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-1e4c25108e7a",
+   "title": "Heritage Fair - 2027",
+   "event_type": "Talk",
+   "date": "2027-04-10",
+   "end_date": null,
+   "start_time": "10:00",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Maidstone Museum, St Faiths Street, Maidstone, Kent, ME14 1LH, United Kingdom",
+   "town": "Maidstone",
+   "county": "Kent",
+   "postcode": "ME14 1LH",
+   "latitude": 51.27578,
+   "longitude": 0.51956,
+   "event_url": "https://museum.maidstone.gov.uk/event/heritage-fair-2027/",
+   "organisation": "Maidstone Museum",
+   "organisation_url": "https://museum.maidstone.gov.uk",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "calendar",
+   "source_url": "https://museum.maidstone.gov.uk/?post_type=tribe_events&ical=1&eventDisplay=list",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-614f63970884",
@@ -2874,7 +3135,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-34dc312acc01",
@@ -2903,7 +3164,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-6edc9b10c24e",
@@ -2932,7 +3193,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-caaa68381346",
@@ -2961,7 +3222,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-4478b4f392d3",
@@ -2990,7 +3251,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-d8961d9ebff5",
+   "title": "Historic Graffiti in the Medieval Buildings of the Dartford area",
+   "event_type": "Talk",
+   "date": "2027-04-16",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Dartford",
+   "county": "Kent",
+   "postcode": null,
+   "latitude": 51.4561,
+   "longitude": 0.24675,
+   "event_url": "https://dartfordhistorical.org.uk/annual-programme/",
+   "organisation": "Dartford Historical and Antiquarian Society",
+   "organisation_url": "https://dartfordhistorical.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://dartfordhistorical.org.uk/annual-programme/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-a2453ccb87fb",
@@ -3019,7 +3309,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-8255dc74c85c",
@@ -3077,7 +3367,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-a3a45cb954b5",
+   "title": "Carriage Museum Tour",
+   "event_type": "Talk",
+   "date": "2027-04-17",
+   "end_date": null,
+   "start_time": "10:00",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Maidstone Carriage Museum, Tithe Barn, 16 Mill St, Maidstone, ME15 6XT",
+   "town": "Maidstone",
+   "county": "Kent",
+   "postcode": "ME15 6XT",
+   "latitude": 51.27223,
+   "longitude": 0.52072,
+   "event_url": "https://museum.maidstone.gov.uk/event/carriage-museum-tour/",
+   "organisation": "Maidstone Museum",
+   "organisation_url": "https://museum.maidstone.gov.uk",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "calendar",
+   "source_url": "https://museum.maidstone.gov.uk/?post_type=tribe_events&ical=1&eventDisplay=list",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-c39d9fbfecb7",
@@ -3103,10 +3422,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://www.leighhistorical.org.uk/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-26ac05b2d79e",
@@ -3138,6 +3457,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-bd17a97f9a54",
+   "title": "Tudors and Stuarts 2027",
+   "event_type": "Talk",
+   "date": "2027-04-30",
+   "end_date": "2027-05-02",
+   "start_time": "11:00",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "University of Kent at Canterbury, Canterbury, England, CT2 7NR, United Kingdom",
+   "town": "Blean",
+   "county": "Kent",
+   "postcode": "CT2 7NR",
+   "latitude": 51.29688,
+   "longitude": 1.06774,
+   "event_url": "https://www.kentarchaeology.org.uk/events/tudors-and-stuarts-2027?format=ical",
+   "organisation": "Kent Archaeological Society",
+   "organisation_url": "https://www.kentarchaeology.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "calendar",
+   "source_url": "https://www.kentarchaeology.org.uk/events/tudors-and-stuarts-2027?format=ical",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-9265b57ff527",
    "title": "Roy Porter from English Heritage tells the history of this local attraction",
    "event_type": "Talk",
@@ -3164,7 +3512,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-4d17fd4c3cfc",
+   "title": "The Archaeologies of King Cnut",
+   "event_type": "Talk",
+   "date": "2027-05-04",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Heidi Stoner",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Lyminge",
+   "county": "Kent",
+   "postcode": null,
+   "latitude": 51.12693,
+   "longitude": 1.0876,
+   "event_url": "https://www.lymingehistoricalsociety.co.uk/events/",
+   "organisation": "Lyminge Historical Society",
+   "organisation_url": "https://www.lymingehistoricalsociety.co.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://www.lymingehistoricalsociety.co.uk/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-08ded668abf9",
@@ -3193,7 +3570,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-64c18f81ebdb",
@@ -3222,7 +3599,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-8169261fb861",
@@ -3251,7 +3628,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-d1a88a468dd5",
@@ -3280,7 +3657,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-eea38d7a5c7f",
+   "title": "Family History & Genealogy Workshop",
+   "event_type": "Workshop",
+   "date": "2027-05-08",
+   "end_date": null,
+   "start_time": "11:00",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Maidstone Museum, St Faiths Street, Maidstone, Kent, ME14 1LH, United Kingdom",
+   "town": "Maidstone",
+   "county": "Kent",
+   "postcode": "ME14 1LH",
+   "latitude": 51.27578,
+   "longitude": 0.51956,
+   "event_url": "https://museum.maidstone.gov.uk/event/family-history-workshop/",
+   "organisation": "Maidstone Museum",
+   "organisation_url": "https://museum.maidstone.gov.uk",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "calendar",
+   "source_url": "https://museum.maidstone.gov.uk/?post_type=tribe_events&ical=1&eventDisplay=list",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-6a0ffce3dfb3",
@@ -3309,7 +3715,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-1876d485c01e",
@@ -3367,7 +3773,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-e2e0f15b2823",
@@ -3396,7 +3802,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-955b2e5f8973",
@@ -3425,7 +3831,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-f90477959ff8",
@@ -3512,7 +3918,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-e3241fbf43d0",
@@ -3541,7 +3947,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-a719c4aaba59",
@@ -3599,7 +4005,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-fb23001b754d",
+   "title": "An exhibition celebrating intercultural exchange through art on display",
+   "event_type": "Exhibition",
+   "date": "2027-05-16",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Funny Looking",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "The Beaney House",
+   "town": "Canterbury",
+   "county": "Kent",
+   "postcode": "CT1 2RA",
+   "latitude": 51.27963,
+   "longitude": 1.07923,
+   "event_url": "https://canterburymuseums.co.uk/whats-on/",
+   "organisation": "The Beaney House of Art & Knowledge",
+   "organisation_url": "https://canterburymuseums.co.uk/thebeaney/",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": null,
+   "source_type": "page",
+   "source_url": "https://canterburymuseums.co.uk/whats-on/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-a4e2a465e649",
@@ -3628,7 +4063,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-d0f70e26acc1",
+   "title": "Islands of the Medway Estuary",
+   "event_type": "Talk",
+   "date": "2027-05-21",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Dartford",
+   "county": "Kent",
+   "postcode": null,
+   "latitude": 51.4561,
+   "longitude": 0.24675,
+   "event_url": "https://dartfordhistorical.org.uk/annual-programme/",
+   "organisation": "Dartford Historical and Antiquarian Society",
+   "organisation_url": "https://dartfordhistorical.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://dartfordhistorical.org.uk/annual-programme/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-2d6adf6f6f92",
@@ -3657,7 +4121,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-6206349b2887",
@@ -3744,7 +4208,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-826a454e20e5",
@@ -3770,10 +4234,68 @@
    "checked": false,
    "confidence": "high",
    "notes": "location approximate",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://www.leighhistorical.org.uk/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-a1cfdb137fa2",
+   "title": "A major solo exhibition by artist Jason Wilsher-Mills. A touring exhibition organised by Wellcome... Read more",
+   "event_type": "Exhibition",
+   "date": "2027-05-30",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "The Beaney House of Art & Knowledge, 18 High Street, Canterbury",
+   "town": "Canterbury",
+   "county": "Kent",
+   "postcode": "CT1 2RA",
+   "latitude": 51.27963,
+   "longitude": 1.07923,
+   "event_url": "https://canterburymuseums.co.uk/whats-on/",
+   "organisation": "The Beaney House of Art & Knowledge",
+   "organisation_url": "https://canterburymuseums.co.uk/thebeaney/",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": null,
+   "source_type": "page",
+   "source_url": "https://canterburymuseums.co.uk/whats-on/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-dd8104edff9b",
+   "title": "The Creation and Legacy of Noggin the Nog",
+   "event_type": "Talk",
+   "date": "2027-06-01",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Simon Postgate",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Lyminge",
+   "county": "Kent",
+   "postcode": null,
+   "latitude": 51.12693,
+   "longitude": 1.0876,
+   "event_url": "https://www.lymingehistoricalsociety.co.uk/events/",
+   "organisation": "Lyminge Historical Society",
+   "organisation_url": "https://www.lymingehistoricalsociety.co.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://www.lymingehistoricalsociety.co.uk/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-d6413a92c33e",
@@ -3802,7 +4324,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-e754f9c2faa2",
@@ -3831,7 +4353,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-3c8eaca4a167",
@@ -3860,7 +4382,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-d3cb6b11fdd4",
@@ -3889,7 +4411,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-ab192da06c7d",
@@ -3918,7 +4440,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-1f6828a71799",
@@ -3947,7 +4469,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-874a469e6a2a",
@@ -3976,7 +4498,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-2f750b6ca8e7",
@@ -4005,7 +4527,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-17eeb43ddfce",
@@ -4034,7 +4556,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-108b4f5af211",
@@ -4048,11 +4570,11 @@
    "attendance": "in_person",
    "access": "Members only",
    "venue": "Guildhall, Rochester",
-   "town": "City",
+   "town": "Rochester",
    "county": "Kent",
-   "postcode": null,
-   "latitude": null,
-   "longitude": null,
+   "postcode": "ME1 1RF",
+   "latitude": 51.38711,
+   "longitude": 0.50515,
    "event_url": "https://city-of-rochester.org.uk/monthly-members-meetings/",
    "organisation": "City of Rochester Society",
    "organisation_url": "https://city-of-rochester.org.uk/",
@@ -4063,7 +4585,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-1abf268e6a07",
@@ -4089,10 +4611,10 @@
    "checked": false,
    "confidence": "high",
    "notes": "location approximate",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://www.leighhistorical.org.uk/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-bdcb52c9f132",
@@ -4121,7 +4643,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-3138df3bb435",
@@ -4150,7 +4672,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-413f8b45a53a",
@@ -4179,36 +4701,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-ad32fb230b9b",
-   "title": "2pm start",
-   "event_type": "Talk",
-   "date": "2027-07-20",
-   "end_date": null,
-   "start_time": "14:00",
-   "speaker": "Sir Paul Britton",
-   "description": null,
-   "attendance": "in_person",
-   "access": null,
-   "venue": null,
-   "town": "Plaxtol",
-   "county": "Kent",
-   "postcode": null,
-   "latitude": 51.25914,
-   "longitude": 0.30725,
-   "event_url": "https://plaxtollocalhistory.wordpress.com/talks-visits/",
-   "organisation": "Plaxtol Local History Group",
-   "organisation_url": "https://plaxtollocalhistory.wordpress.com/",
-   "region": "south",
-   "checked": false,
-   "confidence": "medium",
-   "notes": "year assumed; location approximate",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-0c486ac66627",
@@ -4237,7 +4730,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-e69ab182c650",
@@ -4266,7 +4759,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-8d7d55e67308",
@@ -4295,7 +4788,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-858a41f70c11",
@@ -4353,7 +4846,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-9b96bb679d98",
@@ -4382,7 +4875,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-fb40a13743fd",
+   "title": "The Progress of Queen Elizabeth I through Kent",
+   "event_type": "Talk",
+   "date": "2027-09-07",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Cressida Williams",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Lyminge",
+   "county": "Kent",
+   "postcode": null,
+   "latitude": 51.12693,
+   "longitude": 1.0876,
+   "event_url": "https://www.lymingehistoricalsociety.co.uk/events/",
+   "organisation": "Lyminge Historical Society",
+   "organisation_url": "https://www.lymingehistoricalsociety.co.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://www.lymingehistoricalsociety.co.uk/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-6f95a5e7d0e4",
@@ -4411,7 +4933,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-bdc5535f371f",
@@ -4440,7 +4962,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-382c2703a9f2",
@@ -4469,7 +4991,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-5c76b7228477",
@@ -4498,7 +5020,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-6b3dd543a86c",
@@ -4527,7 +5049,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-52b1f58b9099",
@@ -4556,7 +5078,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-11804de5e171",
@@ -4585,7 +5107,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-939665fbf616",
@@ -4614,7 +5136,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-936d5f263782",
@@ -4643,7 +5165,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-ea56309281e4",
@@ -4675,6 +5197,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-4c96651e25a5",
+   "title": "What’s odd about the Elham Valley? The geology of our local area",
+   "event_type": "Talk",
+   "date": "2027-10-05",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Andrew Coleman",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Lyminge",
+   "county": "Kent",
+   "postcode": null,
+   "latitude": 51.12693,
+   "longitude": 1.0876,
+   "event_url": "https://www.lymingehistoricalsociety.co.uk/events/",
+   "organisation": "Lyminge Historical Society",
+   "organisation_url": "https://www.lymingehistoricalsociety.co.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://www.lymingehistoricalsociety.co.uk/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-864db3615084",
    "title": "New light on medieval life at Scadbury Manor, Chislehurst",
    "event_type": "Talk",
@@ -4701,7 +5252,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-86af093b85ed",
@@ -4759,7 +5310,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-8c0402df835e",
@@ -4788,7 +5339,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-4e8eef3d8137",
@@ -4817,7 +5368,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-d48743f2d91f",
+   "title": "Firefighting in Kent",
+   "event_type": "Talk",
+   "date": "2027-10-15",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Smarden",
+   "county": "Kent",
+   "postcode": null,
+   "latitude": 51.14555,
+   "longitude": 0.68342,
+   "event_url": "https://smardenheritagecentre.synthasite.com/history-society-news.php",
+   "organisation": "Smarden Local History Society",
+   "organisation_url": "https://smardenheritagecentre.synthasite.com/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://smardenheritagecentre.synthasite.com/history-society-news.php",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-96f2ddb5ac8e",
@@ -4846,7 +5426,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-b8b4568dc554",
@@ -4875,7 +5455,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-50f9d04963fe",
@@ -4907,6 +5487,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-a349c9b7cde0",
+   "title": "The Elham Union Workhouse",
+   "event_type": "Talk",
+   "date": "2027-11-02",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "John Buss",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Lyminge",
+   "county": "Kent",
+   "postcode": null,
+   "latitude": 51.12693,
+   "longitude": 1.0876,
+   "event_url": "https://www.lymingehistoricalsociety.co.uk/events/",
+   "organisation": "Lyminge Historical Society",
+   "organisation_url": "https://www.lymingehistoricalsociety.co.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://www.lymingehistoricalsociety.co.uk/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
+  },
+  {
    "id": "ev-35c81a590117",
    "title": "The history of Biggin Hill Airfield",
    "event_type": "Talk",
@@ -4933,7 +5542,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-59c803352ce3",
@@ -4962,7 +5571,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-6a41ac429220",
@@ -4991,7 +5600,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-d5b934478004",
@@ -5020,7 +5629,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-48acdd96b7b2",
@@ -5078,7 +5687,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-9bb378c3bc83",
@@ -5107,7 +5716,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-c01dfa76dd50",
+   "title": "The lost Napoleonic Barracks at Hythe",
+   "event_type": "AGM",
+   "date": "2027-12-07",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Rob Baldwin",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Lyminge",
+   "county": "Kent",
+   "postcode": null,
+   "latitude": 51.12693,
+   "longitude": 1.0876,
+   "event_url": "https://www.lymingehistoricalsociety.co.uk/events/",
+   "organisation": "Lyminge Historical Society",
+   "organisation_url": "https://www.lymingehistoricalsociety.co.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://www.lymingehistoricalsociety.co.uk/events/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-7088c7776a76",
@@ -5136,7 +5774,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-1fc355cbd10a",
@@ -5194,7 +5832,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ev-e57a30615e86",
@@ -5223,7 +5861,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-15"
+  },
+  {
+   "id": "ev-909aa9788a39",
+   "title": "An exhibition exploring the history, making and the hidden stories of the Bayeux tapestry and it's... Read more",
+   "event_type": "Exhibition",
+   "date": "2028-01-09",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "The Beaney House of Art & Knowledge, 18 High Street, Canterbury",
+   "town": "Canterbury",
+   "county": "Kent",
+   "postcode": "CT1 2RA",
+   "latitude": 51.27963,
+   "longitude": 1.07923,
+   "event_url": "https://canterburymuseums.co.uk/whats-on/",
+   "organisation": "The Beaney House of Art & Knowledge",
+   "organisation_url": "https://canterburymuseums.co.uk/thebeaney/",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": null,
+   "source_type": "page",
+   "source_url": "https://canterburymuseums.co.uk/whats-on/",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15"
   }
  ]
 }
