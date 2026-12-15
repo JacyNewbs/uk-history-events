@@ -113,10 +113,10 @@ jobs:
       - name: Build the public files
         run: python -m ukhe build
 
-      - name: Reliability check of 50 random events (trial runs only)
+      - name: Reliability check of 100 random events (trial runs only)
         if: inputs.save_to == 'trial branch'
         run: |
-          python -m ukhe sample --region "$REGION" --n 50 | tee sample.txt
+          python -m ukhe sample --region "$REGION" --n 100 | tee sample.txt
           { echo '## Reliability check'; echo '```'; cat sample.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
           echo "----- sample_check.csv -----"; cat "data/$REGION/sample_check.csv"
 
