@@ -96,7 +96,7 @@ SOURCE_RANK = {"confirmed": 6,    # confirmed by the society itself
                "page": 1,         # read from the page by the text rules, <time> tags or a PDF
                "carried-over": 2} # carried over from OriginalScraper: often read by its AI, so treated as an AI reading
 METHOD_TO_SOURCE = {"ical": "calendar", "jsonld": "structured", "ai": "ai", "ai-pdf": "ai",
-                    "time-tag": "page", "text": "page", "pdf": "page", "submitted": "submitted",
+                    "time-tag": "page", "card": "page", "text": "page", "pdf": "page", "submitted": "submitted",
                     "confirmed": "confirmed"}
 REGION_NAME = ""   # set by run_region
 
@@ -1095,6 +1095,128 @@ def extract_time_tags(soup: BeautifulSoup, src: Source, page_url: str) -> list[E
 
 
 # --------------------------------------------------------------------------
+# Extraction method 3b – Next.js page data and repeated event cards
+# --------------------------------------------------------------------------
+# Some big sites build their events pages with Next.js and carry the events as JSON in a
+# <script id="__NEXT_DATA__"> block (the National Trust's property pages, for one). That is the site's own
+# data, as reliable as schema.org, so it counts as structured (method "jsonld").
+
+_NEXT_DATE_KEYS = ("fromDate", "startDate", "start_date", "startDateTime", "start", "date", "eventDate")
+_NEXT_END_KEYS = ("toDate", "endDate", "end_date", "finishDateTime", "end")
+
+
+def _next_items(obj) -> Iterable[list]:
+    """Lists of dicts that look like events: each has a title and a start date."""
+    if isinstance(obj, list):
+        evs = [x for x in obj if isinstance(x, dict) and isinstance(x.get("title") or x.get("name"), str)
+               and any(_iso_date(x.get(k)) for k in _NEXT_DATE_KEYS if isinstance(x.get(k), str))]
+        if len(evs) >= 2:
+            yield evs
+            return
+        for x in obj:
+            yield from _next_items(x)
+    elif isinstance(obj, dict):
+        for v in obj.values():
+            yield from _next_items(v)
+
+
+def extract_next_data(soup: BeautifulSoup, src: Source, page_url: str) -> list[Event]:
+    tag = soup.find("script", id="__NEXT_DATA__")
+    if not tag:
+        return []
+    try:
+        data = json.loads(tag.get_text())
+    except ValueError:
+        return []
+    out = []
+    for items in _next_items(data):
+        for x in items:
+            title = clean(x.get("title") or x.get("name") or "")
+            nxt = ((x.get("_embedded") or {}).get("nextOccurrence") or {}) if isinstance(x.get("_embedded"), dict) else {}
+            start = nxt.get("startDateTime") or next((x[k] for k in _NEXT_DATE_KEYS if isinstance(x.get(k), str)
+                                                       and _iso_date(x[k])), "")
+            d = _iso_date(start)
+            if not title or not d:
+                continue
+            end = next((_iso_date(x[k]) for k in _NEXT_END_KEYS if isinstance(x.get(k), str) and _iso_date(x[k])), None)
+            t = _iso_time(start) if "T" in str(start) else ""
+            if t in ("00:00", "01:00"):         # placeholders, not real start times
+                t = ""
+            link = x.get("webpage") or x.get("url") or x.get("webpagePath") or x.get("path") or ""
+            desc = clean(str(x.get("summary") or x.get("description") or ""))[:300]
+            out.append(Event(org=src, date=d, end_date=end if end and end > d else None, title=title, start_time=t,
+                             description=desc, event_type=guess_type(title + " " + desc, ""),
+                             url=urllib.parse.urljoin(page_url, link) if isinstance(link, str) and link else page_url,
+                             source_url=page_url, method="jsonld", confidence=3, uid=str(x.get("eventId") or x.get("id") or ""),
+                             context="Next.js page data: " + title[:120]))
+    return out
+
+
+# Museum and archive sites often list events as repeated "cards": a heading, a date and a short summary in one
+# box, sometimes with a category label (Talk, Tour, Exhibition). Read only when there are at least three cards
+# of the same shape, so a single dated heading in an article isn't taken for an event list.
+RE_CARD_CATEGORY = re.compile(r"\b(?:talks?|lectures?|tours?|walks?|visits?|conferences?|study days?|seminars?)\b", re.I)
+
+
+def extract_cards(soup: BeautifulSoup, src: Source, page_url: str) -> list[Event]:
+    found = []
+    for h in soup.find_all(["h2", "h3", "h4"]):
+        title = clean(h.get_text(" "))
+        if not title or len(title) > 130 or RE_BAD_TITLE.match(title):
+            continue
+        box = h
+        for _ in range(4):
+            box = box.parent
+            if box is None or box.name in ("body", "html", "main"):
+                box = None
+                break
+            if len(box.find_all(h.name)) > 1:      # reached the list itself, not one card
+                box = None
+                break
+            text = clean(box.get_text("\n"))
+            rest = text.replace(title, " ")
+            hits = find_dates(rest)
+            if hits:
+                hit = hits[0]
+                # '17 Nov 2026 – 18 Apr 2027': a run of dates across months is one event's start and end
+                if len(hits) > 1 and not hit.end_date and hits[1].date > hit.date and \
+                        re.fullmatch(r"\s*(?:–|—|-|to|until)\s*", rest[hit.end:hits[1].start], re.I):
+                    hit = DateHit(hit.start, hits[1].end, hit.date, hits[1].date, hit.had_year)
+                found.append((box, h, title, hit, text))
+                break
+    groups: dict = defaultdict(list)
+    for item in found:
+        box = item[0]
+        groups[(box.name, tuple((box.get("class") or [])[:1]))].append(item)
+    out = []
+    for items in groups.values():
+        if len(items) < 3:
+            continue
+        for box, h, title, hit, text in items:
+            cat_el, wrap = None, box
+            for _ in range(3):        # the label can sit beside the details, on the card's picture
+                cat_el = wrap.find(class_=re.compile(r"categor|tag|type|label|kicker|eyebrow", re.I))
+                if cat_el or wrap.parent is None or len(wrap.parent.find_all(h.name)) > 1:
+                    break
+                wrap = wrap.parent
+            category = clean(cat_el.get_text(" ")) if cat_el and len(cat_el.get_text(" ").split()) <= 4 else ""
+            a = h.find("a", href=True) or (h.find_parent("a", href=True)) or box.find("a", href=True)
+            p = box.find("p")
+            e = Event(org=src, date=hit.date, end_date=hit.end_date, title=title, start_time=parse_time(text),
+                      speaker=speaker_from(text), venue=venue_from(text), postcode=find_postcode(text),
+                      description=clean(p.get_text(" "))[:300] if p else "",
+                      event_type=guess_type(category or (title + " " + text[:200]), ""),
+                      mode=guess_mode(text, ""), access=guess_access(text, ""),
+                      url=urllib.parse.urljoin(page_url, a["href"]) if a else page_url, source_url=page_url,
+                      method="card", confidence=2, year_assumed=not hit.had_year,
+                      context=text[:200].replace("\n", " | "))
+            if category:
+                e.context = ("card category: " + category + " | " + e.context)[:240]
+            out.append(e)
+    return out
+
+
+# --------------------------------------------------------------------------
 # Extraction method 4 – plain text
 # --------------------------------------------------------------------------
 
@@ -1727,6 +1849,7 @@ def scrape_source(src: Source, fetcher: Fetcher) -> tuple[list[Event], list[str]
         soup = BeautifulSoup(html, "lxml")
         got: list[Event] = []
         got += extract_jsonld(soup, src, url)
+        got += extract_next_data(soup, src, url)
         for feed in find_ical_links(soup, url):
             if feed in visited:
                 continue
@@ -1747,6 +1870,12 @@ def scrape_source(src: Source, fetcher: Fetcher) -> tuple[list[Event], list[str]
         if not got:
             got += extract_time_tags(soup, src, url)
             structured = len(got) >= 2          # a page with several marked-up dates is reliable too
+        if not got:
+            # repeated event cards (heading, date and summary in one box): trusted only when at least three are
+            # forthcoming, otherwise they're probably news items and the page is read as usual
+            cards = [e for e in extract_cards(soup, src, url) if within_window(e.date, e.end_date)]
+            if len(cards) >= 3:
+                got, structured = cards, True
         # When the page publishes proper event data, trust it and skip plain reading,
         # which on such pages mostly picks up menus, filters and calendar widgets.
         if not structured and src.Read.lower() != "structured":
@@ -1782,7 +1911,7 @@ def scrape_source(src: Source, fetcher: Fetcher) -> tuple[list[Event], list[str]
     blocked = any("bot protection" in n for n in notes)
     src.how = how_published(found, used_browser, blocked, notes)
     sdays = {e.date for e in found if e.method in ("jsonld", "ical")}
-    found = [e for e in found if not (e.method in ("text", "pdf", "time-tag", "ai", "ai-pdf") and e.date in sdays)]
+    found = [e for e in found if not (e.method in ("text", "pdf", "time-tag", "card", "ai", "ai-pdf") and e.date in sdays)]
     if have_feed:      # the society's own calendar feed overrides what was read from its pages
         found = [e for e in found if e.method in ("ical", "jsonld")]
     found = dedupe(found)
@@ -1926,7 +2055,7 @@ RE_ORG_TITLE = re.compile(
     r"^(?!.*\b(?:of|at|to|around|tour|visit|behind|meets?|talk|by)\b)(?!.+\sthe\s)(?:[\w&'’.-]+ ){0,5}"
     r"(?:society|group|trust|association|club|branch|museum|centre|center|archive|ocs|ambulance|singers|"
     r"scout group|network)$", re.I)
-RULE_METHODS = ("text", "pdf", "time-tag")
+RULE_METHODS = ("text", "pdf", "time-tag", "card")
 RE_CHRISTMAS = re.compile(r"\b(?:christmas|xmas|carols?|festive|yule)\b", re.I)
 RE_RECURRING = re.compile(r"open days?|festival|\bfair\b|programme|program\b|calendar|diary|season|christmas|"
                           r"\bshow\b|week(?:end)?\b|trips?\b|talks\b", re.I)
@@ -1977,7 +2106,10 @@ def keep_event(e: Event) -> bool:
     # Museums, venues and archives list everything they do; from their pages keep only events whose own
     # title says talk / tour / history, unless the site published proper event data.
     # (The AI is told to make this choice itself, so its events are not filtered again.)
-    if src.Kind.lower() == "museum" and e.method not in ("jsonld", "ical", "ai", "ai-pdf") and not RE_HISTORY_TITLE.search(e.title):
+    # A card's own category label ("Talk", "Tours") counts as the title saying so.
+    card_cat = e.context.split(" | ", 1)[0] if e.method == "card" and e.context.startswith("card category:") else ""
+    if src.Kind.lower() == "museum" and e.method not in ("jsonld", "ical", "ai", "ai-pdf") and not RE_HISTORY_TITLE.search(e.title) \
+            and not RE_CARD_CATEGORY.search(card_cat):
         return False
     if src.Exclude and re.search(src.Exclude, e.title + " " + e.description, re.I):
         return False

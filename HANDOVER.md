@@ -181,4 +181,9 @@ OriginalScraper, in G:\SiteScraper, keeps running the website until this repo is
 - Bullets are taken off the start of titles.
 - A shorter old title matches a fuller new one on the same day ("Members Event" and "Members Event - Twelfth Night Social"), and an unchecked row takes the fuller title.
 - Sources: the two Alresford rows merged into one, the old Andover row removed, Alveston given Include "history". `G:\SiteScraper\sources.csv` updated to match.
-- Still to do: the five big sites above (need a look at their pages, a reader for each, or the AI back on), and a rule for stale carried-over rows.
+- Looked at the five big sites in the browser (30 December):
+  - Kingston Lacy (National Trust): the events are in the page's Next.js data (`__NEXT_DATA__`). New reader `extract_next_data` reads them as structured data, which should cover other National Trust properties too.
+  - Foundling Museum and National Army Museum: events are repeated "cards" (heading, date, summary, category label). New reader `extract_cards`, used when a page has no feed, schema.org data or time tags, and trusted only when at least three cards are forthcoming. A card's category ("Talks", "Tour") counts for the museum filter, so "Medals and Memory" (a NAM talk) is kept and the Foundling's concerts are not.
+  - Western Front Association, Southend branch: the branch `/events/` page now gives 404. Its three real upcoming talks are on the branch page, so Events_URL now points there. Home's 15 events for this branch look like other branches' talks.
+  - Institute of Historical Research: behind Cloudflare, and the event list is loaded afterwards from `/api/listing/26567` (JSON holding the cards' HTML). Not fixed. Needs a reader for that JSON, or the AI from a home connection.
+- Still to do: the IHR, and a rule for stale carried-over rows.
