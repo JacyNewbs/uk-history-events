@@ -23,7 +23,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:ev-e23f009399c4@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;VALUE=DATE:20260321
 DTEND;VALUE=DATE:20270302
 SUMMARY:Exhibition: The Last Blast – The Closure of Swindon Works
@@ -35,7 +35,7 @@ URL:https://www.steam-museum.org.uk/event/exhibition-the-last-blast-the-clo
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-7431b9455845@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;VALUE=DATE:20260502
 DTEND;VALUE=DATE:20270301
 SUMMARY:Exhibition: The General Strike
@@ -45,81 +45,20 @@ DESCRIPTION:Steam: Museum of the Great Western Railway\nIncluded with admis
 URL:https://www.steam-museum.org.uk/event/exhibition-the-general-strike/
 END:VEVENT
 BEGIN:VEVENT
-UID:ev-23d48396d748@uk-history-events
-DTSTAMP:20261214T005952Z
-DTSTART;TZID=Europe/London:20261214T103000
-DTEND;TZID=Europe/London:20261214T120000
-SUMMARY:The humanitarian response to the 2024 Tsunami (Roy Beavis)
-LOCATION:The Grove Building\, Mere\, Mere
-DESCRIPTION:Mere Historical Society\nCheck details on the organiser's page 
- before travelling.
-URL:https://merehistoricalsociety.org.uk/whats-on/
-GEO:51.09032;-2.26853
-END:VEVENT
-BEGIN:VEVENT
-UID:ev-80526e961d49@uk-history-events
-DTSTAMP:20261214T005952Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Christmas Entertainment
-LOCATION:Aldbourne
-DESCRIPTION:Aldbourne Heritage Group\nCheck details on the organiser's page
-  before travelling.
-URL:https://aldbourneheritage.org.uk/achg/meetings
-GEO:51.47884;-1.62098
-END:VEVENT
-BEGIN:VEVENT
-UID:ev-4ed16cd8b28f@uk-history-events
-DTSTAMP:20261214T005952Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Chippenham Tales: place-based stories uncovered in creating the Wil
- tshire Victoria County History\, Volume XX
-LOCATION:Chippenham
-DESCRIPTION:Chippenham Civic Society\nCheck details on the organiser's page
-  before travelling.
-URL:https://www.chippenhamcivicsociety.co.uk/next-society-meeting/
-GEO:51.45823;-2.11394
-END:VEVENT
-BEGIN:VEVENT
-UID:ev-a08ad50ebae9@uk-history-events
-DTSTAMP:20261214T005952Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Christmas Event at the Cause (Dr Louise Ryland-Epton)
-LOCATION:Chippenham
-DESCRIPTION:Chippenham Civic Society\nCheck details on the organiser's page
-  before travelling.
-URL:https://www.chippenhamcivicsociety.co.uk/social-programme/
-GEO:51.45823;-2.11394
-END:VEVENT
-BEGIN:VEVENT
-UID:ev-717985ee7666@uk-history-events
-DTSTAMP:20261214T005952Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Exploring Railway History
-LOCATION:Chiseldon
-DESCRIPTION:Chiseldon Local History Group\nCheck details on the organiser's
-  page before travelling.
-URL:https://www.chiseldonlhg.org.uk/copy-of-programme-2025
-GEO:51.5157;-1.73166
-END:VEVENT
-BEGIN:VEVENT
-UID:ev-357e24d5f574@uk-history-events
-DTSTAMP:20261214T005952Z
-DTSTART;TZID=Europe/London:20261223T180000
-DTEND;TZID=Europe/London:20261223T193000
-SUMMARY:An Old Fashioned Games Evening. Note
-LOCATION:Highworth
-DESCRIPTION:Highworth Historical Society\nCheck details on the organiser's 
- page before travelling.
-URL:http://highworthhistoricalsociety.org.uk/events/
-GEO:51.63056;-1.71201
+UID:ev-f4f49228ecd0@uk-history-events
+DTSTAMP:20261230T174705Z
+DTSTART;TZID=Europe/London:20270102T143000
+DTEND;TZID=Europe/London:20270102T160000
+SUMMARY:Behind the Scenes Tour: January
+LOCATION:Salisbury
+DESCRIPTION:Salisbury Museum\nCheck details on the organiser's page before 
+ travelling.
+URL:https://salisburymuseum.org.uk/whats-on/
+GEO:51.07037;-1.79643
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-b0c607b8da66@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270104T193000
 DTEND;TZID=Europe/London:20270104T210000
 SUMMARY:Members Social Evening
@@ -134,7 +73,7 @@ GEO:51.07006;-1.79199
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-2ab7146a701a@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Sir William Hamilton (Sidney Blackmore)
@@ -146,7 +85,7 @@ GEO:51.20492;-2.18119
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-e9df36e7dfa7@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270109T150000
 DTEND;TZID=Europe/London:20270109T163000
 SUMMARY:New Year Social
@@ -157,8 +96,20 @@ URL:https://www.purtonmuseumandhistoricalsociety.com/next-meeting-zoom
 GEO:51.58841;-1.86636
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-54ea618fc542@uk-history-events
+DTSTAMP:20261230T174705Z
+DTSTART;TZID=Europe/London:20270111T193000
+DTEND;TZID=Europe/London:20270111T210000
+SUMMARY:All enquiries please contact
+LOCATION:Tisbury\, SP3 6NH
+DESCRIPTION:Tisbury History Society\nCheck details on the organiser's page 
+ before travelling.
+URL:https://www.tisburyhistory.co.uk/talks-and-visits
+GEO:51.06159;-2.08199
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-77fd365ce46d@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270112T193000
 DTEND;TZID=Europe/London:20270112T210000
 SUMMARY:Shaftesbury Abbey (Deborah Jones)
@@ -170,7 +121,7 @@ GEO:51.09032;-2.26853
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-8ef619010cb2@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270112T193000
 DTEND;TZID=Europe/London:20270112T210000
 SUMMARY:New Year Social with Quiz
@@ -183,8 +134,20 @@ URL:http://www.trowbridgecivicsociety.org.uk/events.shtml
 GEO:51.32375;-2.18348
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-a2ac7b9565ab@uk-history-events
+DTSTAMP:20261230T174705Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270419
+SUMMARY:Anna Shuttlewood ‘Walkies’ Exhibition
+LOCATION:Salisbury
+DESCRIPTION:Salisbury Museum\nCheck details on the organiser's page before 
+ travelling.
+URL:https://salisburymuseum.org.uk/whats-on/
+GEO:51.07037;-1.79643
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-6665816ad877@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270117T160000
 DTEND;TZID=Europe/London:20270117T173000
 SUMMARY:West Country Dialect: Dead or Alive? (Tony Painter)
@@ -197,8 +160,33 @@ URL:https://www.brattonhistory.co.uk/programmes-Tony_Painter__West_Country_
 GEO:51.27068;-2.12255
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-df41a6b2a8bb@uk-history-events
+DTSTAMP:20261230T174705Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Strategists & Strategy
+LOCATION:Online
+DESCRIPTION:Chalke Valley History Festival\nCheck details on the organiser'
+ s page before travelling.
+URL:https://www.chalkefestival.com/chalke-talks-live/
+GEO:51.02591;-1.94335
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ae7ed0b53a38@uk-history-events
+DTSTAMP:20261230T174705Z
+DTSTART;TZID=Europe/London:20270119T190000
+DTEND;TZID=Europe/London:20270119T203000
+SUMMARY:From Wagons to Cars. – The story of both wagon and car repairers 
+ in Chippenham from 1850 to 1930 (Speaker Mike Stone)
+LOCATION:Chippenham
+DESCRIPTION:Chippenham Civic Society\nCheck details on the organiser's page
+  before travelling.
+URL:https://www.chippenhamcivicsociety.co.uk/social-programme/
+GEO:51.45823;-2.11394
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-ec10de17b3d1@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270120T193000
 DTEND;TZID=Europe/London:20270120T210000
 SUMMARY:Malmesbury 1831 to 1841 and onwards / The Missing Malmesbury Vicar 
@@ -212,7 +200,7 @@ GEO:51.58561;-2.10136
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-dcd408bf69f1@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270121T193000
 DTEND;TZID=Europe/London:20270121T210000
 SUMMARY:The Story of the Kennet And Avon Canal From Inception Up To Today (
@@ -227,7 +215,7 @@ GEO:51.42147;-1.72951
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-511e20f6937d@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:The Band of Brothers (Alan Heasman)
@@ -238,20 +226,8 @@ URL:https://aldbourneheritage.org.uk/achg/meetings
 GEO:51.47884;-1.62098
 END:VEVENT
 BEGIN:VEVENT
-UID:ev-9c3e462dc585@uk-history-events
-DTSTAMP:20261214T005952Z
-DTSTART;VALUE=DATE:20270125
-DTEND;VALUE=DATE:20270126
-SUMMARY:SCS Awards Evening (Event Date)
-LOCATION:Salisbury
-DESCRIPTION:Salisbury Civic Society\nCheck details on the organiser's page 
- before travelling.
-URL:https://www.salisburycivicsociety.org.uk/events/
-GEO:51.07037;-1.79643
-END:VEVENT
-BEGIN:VEVENT
 UID:ev-c282802468cf@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Vernacular Buildings in Wiltshire
@@ -262,7 +238,7 @@ URL:https://www.wiltshirebuildingsrecord.org.uk/coming-soon/
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-bf99be84fe10@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270125T103000
 DTEND;TZID=Europe/London:20270125T120000
 SUMMARY:Vernacular Buildings of Wiltshire – Wiltshire Buildings Record (D
@@ -275,7 +251,7 @@ GEO:51.09032;-2.26853
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-e1a6d753dc26@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270125T184500
 DTEND;TZID=Europe/London:20270125T201500
 SUMMARY:A Card to the Ladies (Tom Corbin)
@@ -286,8 +262,24 @@ URL:https://www.salisburycivicsociety.org.uk/events/
 GEO:51.07037;-1.79643
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-9c3e462dc585@uk-history-events
+DTSTAMP:20261230T174705Z
+DTSTART;TZID=Europe/London:20270125T184500
+DTEND;TZID=Europe/London:20270125T201500
+SUMMARY:SCS Awards Evening (Event Date)
+LOCATION:Salisbury
+DESCRIPTION:Salisbury Civic Society\nOur popular Awards Party and Presentat
+ ion of the 2026 Conservation Awards will be taking place at the Salisbury 
+ Arts Centre on Monday January 25th 2027\, from 6.45pm. Join us there for w
+ ine and light refreshments\, to meet fellow members and our guests and to 
+ celebrate the work of local architects\, bu\nCheck details on the organise
+ r's page before travelling.
+URL:https://www.salisburycivicsociety.org.uk/events/
+GEO:51.07037;-1.79643
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-c0ffce5ef6f0@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:RAF Brize Norton: 80 years of Flying Operations (Trevor Jackson)
@@ -299,7 +291,7 @@ GEO:51.63056;-1.71201
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-bb6c19acb484@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270206T110000
 DTEND;TZID=Europe/London:20270206T123000
 SUMMARY:Creation and History of the Bayeux Tapestry (Where We Meet)
@@ -311,7 +303,7 @@ GEO:51.45823;-2.11394
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-0b59dbd1f092@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270209T193000
 DTEND;TZID=Europe/London:20270209T210000
 SUMMARY:Meeting – topic to be announced (Julian Richards)
@@ -323,7 +315,7 @@ GEO:51.09032;-2.26853
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-7c7fc9aab9ca@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270210T193000
 DTEND;TZID=Europe/London:20270210T210000
 SUMMARY:Old Town Through The Centuries (Graham Carter)
@@ -336,8 +328,32 @@ URL:https://theswindonsociety.co.uk/Our-Programme.php
 GEO:51.54847;-1.78704
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-8681bf0a7d98@uk-history-events
+DTSTAMP:20261230T174705Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Unity & Loyalty (Wiltshire’s Military Past)
+LOCATION:Chippenham
+DESCRIPTION:Chippenham Civic Society\nCheck details on the organiser's page
+  before travelling.
+URL:https://www.chippenhamcivicsociety.co.uk/social-programme/
+GEO:51.45823;-2.11394
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-4c2fe79be003@uk-history-events
+DTSTAMP:20261230T174705Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Old Town Through
+LOCATION:Chiseldon
+DESCRIPTION:Chiseldon Local History Group\nCheck details on the organiser's
+  page before travelling.
+URL:https://www.chiseldonlhg.org.uk/copy-of-programme-2025
+GEO:51.5157;-1.73166
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-b92ffa911521@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Nicholas Shakespeare: That’s Where I Wanted to Go
@@ -355,7 +371,7 @@ GEO:51.06664;-1.79345
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-6f40783a6686@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270218T193000
 DTEND;TZID=Europe/London:20270218T210000
 SUMMARY:Devizes Assize Court – A new home for the Wiltshire Museum (David
@@ -369,7 +385,7 @@ GEO:51.42147;-1.72951
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-8d0576b3b825@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270221T160000
 DTEND;TZID=Europe/London:20270221T173000
 SUMMARY:Testaments in Stone: The Story of Wiltshire's Nonconformist Chapels
@@ -384,7 +400,7 @@ GEO:51.27068;-2.12255
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-10ed2681b2e2@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270222T103000
 DTEND;TZID=Europe/London:20270222T120000
 SUMMARY:History of Economy (Peter Landymore)
@@ -396,7 +412,7 @@ GEO:51.09032;-2.26853
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-809192041ab5@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
 SUMMARY:Much More than Merely Matchstick Men: The Profound Art of L. S. Low
@@ -413,7 +429,7 @@ GEO:51.06382;-1.8
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-a40442045c78@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:The Early Days of Ian Flemming and Bond (Dr Christopher Moran)
@@ -424,8 +440,20 @@ URL:http://highworthhistoricalsociety.org.uk/events/
 GEO:51.63056;-1.71201
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-16b9bd9fb9bc@uk-history-events
+DTSTAMP:20261230T174705Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Only way (David Gilks)
+LOCATION:Atworth
+DESCRIPTION:Atworth History Group\nCheck details on the organiser's page be
+ fore travelling.
+URL:https://atworthhistorygroup.netlify.app/
+GEO:51.39264;-2.19692
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-3199e9226705@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270301T193000
 DTEND;TZID=Europe/London:20270301T210000
 SUMMARY:Salisbury's bottled waters (Rod Poynting)
@@ -438,8 +466,50 @@ URL:http://www.swias.org/WINTER-MEETINGS.htm
 GEO:51.07006;-1.79199
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-24d382901ed4@uk-history-events
+DTSTAMP:20261230T174705Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:A Card to the Ladies’: Married Women Traders in Salisbury in the 
+ Long Eighteenth Century
+LOCATION:Salisbury
+DESCRIPTION:Salisbury Civic Society\nIt is a truth universally acknowledged
+  that women in the eighteenth and nineteenth centuries were supposed to st
+ ay at home and be ‘the angel of the hearth’. Reality however is very d
+ ifferent\, with women working\, trading and advertising their businesses i
+ n the local press. This talk\, celebrating Inte\nCheck details on the orga
+ niser's page before travelling.
+URL:https://www.salisburycivicsociety.org.uk/event/a-card-to-the-ladies-mar
+ ried-women-traders-in-salisbury-in-the-long-eighteenth-century/
+GEO:51.07037;-1.79643
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-aff25715d212@uk-history-events
+DTSTAMP:20261230T174705Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:The Life and Times of Edward Newall Tuck (Chris Dallimore)
+LOCATION:Chippenham
+DESCRIPTION:Chippenham Civic Society\nCheck details on the organiser's page
+  before travelling.
+URL:https://www.chippenhamcivicsociety.co.uk/social-programme/
+GEO:51.45823;-2.11394
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-eeb7c9fbfda8@uk-history-events
+DTSTAMP:20261230T174705Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:Upton Lovell Shaman a female bronze age metalworker
+LOCATION:Chiseldon
+DESCRIPTION:Chiseldon Local History Group\nCheck details on the organiser's
+  page before travelling.
+URL:https://www.chiseldonlhg.org.uk/copy-of-programme-2025
+GEO:51.5157;-1.73166
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-3ba3fcc1a4e3@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270317T193000
 DTEND;TZID=Europe/London:20270317T210000
 SUMMARY:AGM and Malmesbury's Lost Church - a presentation on recent St. Pau
@@ -453,7 +523,7 @@ GEO:51.58561;-2.10136
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-d581ed88b69f@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270318T193000
 DTEND;TZID=Europe/London:20270318T210000
 SUMMARY:Sir George Dowty and his part in the Aviation Industry (Martin Robi
@@ -467,7 +537,7 @@ GEO:51.42147;-1.72951
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-960cf99a8bd6@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270321T160000
 DTEND;TZID=Europe/London:20270321T173000
 SUMMARY:Durrington 68: A Neolithic Hall at Stonehenge (Luke Winter)
@@ -481,7 +551,7 @@ GEO:51.27068;-2.12255
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-27ab0eaaf994@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270323
 SUMMARY:A History of Thatching (Richard Metters)
@@ -493,10 +563,10 @@ GEO:51.47884;-1.62098
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-335b5441faa2@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270323T193000
 DTEND;TZID=Europe/London:20270323T210000
-SUMMARY:Trowbridge Civic Society - AGM and TALK
+SUMMARY:Trowbridge Civic Society - AGM and TALK (speaker to be announced)
 LOCATION:Paxcroft Mead Community Centre\, at 7.30 pm\, Trowbridge\, BA14 7G
  W
 DESCRIPTION:Trowbridge Civic Society\nSpeaker to be announced\nCheck detail
@@ -506,7 +576,7 @@ GEO:51.32375;-2.18348
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-e200af0082a7@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 SUMMARY:The Fortification and later Siege of St Michael’s Church\, Highwo
@@ -519,7 +589,7 @@ GEO:51.63056;-1.71201
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-11bb366898c4@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270325T140000
 DTEND;TZID=Europe/London:20270325T153000
 SUMMARY:Student vs Legionary! (Theo Evans)
@@ -531,7 +601,7 @@ GEO:51.07744;-1.77316
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-7d55d3f795c2@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:An Aldbourne Ghost Story (Recent Posts)
@@ -542,8 +612,20 @@ URL:https://aldbourneheritage.org.uk/achg/meetings
 GEO:51.47884;-1.62098
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-158e145bc327@uk-history-events
+DTSTAMP:20261230T174705Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:The rise of Wessex and the birth of England (Rob Cumming)
+LOCATION:Atworth
+DESCRIPTION:Atworth History Group\nCheck details on the organiser's page be
+ fore travelling.
+URL:https://atworthhistorygroup.netlify.app/
+GEO:51.39264;-2.19692
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-018a2ccbb0c9@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270405T193000
 DTEND;TZID=Europe/London:20270405T210000
 SUMMARY:Annual General Meeting followed by exciting videos and discussions
@@ -557,20 +639,24 @@ GEO:51.07006;-1.79199
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-73aeb6862e1f@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:Refurbishment of Salisbury Playhouse: Speaker Matt Watts (Event Dat
  e)
 LOCATION:Salisbury
-DESCRIPTION:Salisbury Civic Society\nCheck details on the organiser's page 
- before travelling.
+DESCRIPTION:Salisbury Civic Society\nMatt Watts is a director and co-founde
+ r of Reed Watts Architects. Specialising in theatres\, Reed Watts are curr
+ ently working on the refurbishment of Salisbury Playhouse as well as a num
+ ber of theatres around the UK including the London Palladium\, Birmingham 
+ Hippodrome and the Stephen Joseph Theatre\nCheck details on the organiser'
+ s page before travelling.
 URL:https://www.salisburycivicsociety.org.uk/events/
 GEO:51.07037;-1.79643
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-44be9db2e5da@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270414T193000
 DTEND;TZID=Europe/London:20270414T210000
 SUMMARY:Kingsdown: A Lost House\, Its Heraldry\, And The Landscape Past And
@@ -585,7 +671,7 @@ GEO:51.54847;-1.78704
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-c8893532eec7@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270415T193000
 DTEND;TZID=Europe/London:20270415T210000
 SUMMARY:Selections from the Vicars' Library of St Mary's Marlborough (Nick 
@@ -599,7 +685,7 @@ GEO:51.42147;-1.72951
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-72f5c6cbc783@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270418T170000
 DTEND;TZID=Europe/London:20270418T183000
 SUMMARY:The Battle of Ethandun and the Unexpected Creation of England (Amya
@@ -613,8 +699,21 @@ URL:https://www.brattonhistory.co.uk/programmes-Amyas_Godfrey_The_Battle_of
 GEO:51.27068;-2.12255
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-4eed779b8ae3@uk-history-events
+DTSTAMP:20261230T174705Z
+DTSTART;TZID=Europe/London:20270420T193000
+DTEND;TZID=Europe/London:20270420T210000
+SUMMARY:AGM followed by a Talk by our President Jack Konynenburg on current
+  Chippenham Project and their progress (Where We Meet)
+LOCATION:Chippenham\, SN15 1EG
+DESCRIPTION:Chippenham Civic Society\nCheck details on the organiser's page
+  before travelling.
+URL:https://www.chippenhamcivicsociety.co.uk/social-programme/
+GEO:51.46092;-2.1176
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-0f17d26c2e2e@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 SUMMARY:AGM followed by talk by Carolyn Kirby
@@ -626,7 +725,7 @@ GEO:51.34607;-1.70292
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-0ac09f7def8e@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270429
 SUMMARY:Fakes and Forgeries: case study in the investigation of Antiques (P
@@ -638,8 +737,20 @@ URL:http://highworthhistoricalsociety.org.uk/events/
 GEO:51.63056;-1.71201
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-ad917f6e65d8@uk-history-events
+DTSTAMP:20261230T174705Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+SUMMARY:Its beginnings\, life & recreation (David Birks)
+LOCATION:Atworth
+DESCRIPTION:Atworth History Group\nCheck details on the organiser's page be
+ fore travelling.
+URL:https://atworthhistorygroup.netlify.app/
+GEO:51.39264;-2.19692
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-4fe018e849c1@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270512T193000
 DTEND;TZID=Europe/London:20270512T210000
 SUMMARY:Mini Talks - Preceded by the AGM (Various Speakers)
@@ -652,7 +763,7 @@ GEO:51.54847;-1.78704
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-37edeac2e359@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270516T170000
 DTEND;TZID=Europe/London:20270516T183000
 SUMMARY:The Buildings Archaeologist: Discovering the Secrets of Britain's A
@@ -667,8 +778,20 @@ URL:https://www.brattonhistory.co.uk/programmes-James_Wright_The_Buildings_
 GEO:51.27068;-2.12255
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-762196c259ee@uk-history-events
+DTSTAMP:20261230T174705Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+SUMMARY:Saving the British Monarchy
+LOCATION:Chiseldon
+DESCRIPTION:Chiseldon Local History Group\nCheck details on the organiser's
+  page before travelling.
+URL:https://www.chiseldonlhg.org.uk/copy-of-programme-2025
+GEO:51.5157;-1.73166
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-2c3b9eaa7aad@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270520T193000
 DTEND;TZID=Europe/London:20270520T210000
 SUMMARY:The Invention of Leisurewear (Patrick Hickman-Robertson\, OBE)
@@ -682,7 +805,7 @@ GEO:51.42147;-1.72951
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-fae52f471705@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;VALUE=DATE:20270524
 DTEND;VALUE=DATE:20270525
 SUMMARY:AGM + Aldbourne’s link to Oswald Mosely (Pete West)
@@ -694,7 +817,7 @@ GEO:51.47884;-1.62098
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-9b8c48a265e0@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;VALUE=DATE:20270526
 DTEND;VALUE=DATE:20270527
 SUMMARY:The Women of Bletchley (Bill King)
@@ -706,7 +829,7 @@ GEO:51.63056;-1.71201
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-f52813e843bb@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;VALUE=DATE:20270603
 DTEND;VALUE=DATE:20270604
 SUMMARY:Wiltshire Family History Society Sessions
@@ -716,8 +839,21 @@ DESCRIPTION:Wiltshire Local History Network\nCheck details on the organiser
 URL:https://wshc.org.uk/events/
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-1a9cf4d53c98@uk-history-events
+DTSTAMP:20261230T174705Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270608
+SUMMARY:Further adventures of the Sir George Dowty Memorial Committee (Mart
+ in Robins)
+LOCATION:Atworth
+DESCRIPTION:Atworth History Group\nCheck details on the organiser's page be
+ fore travelling.
+URL:https://atworthhistorygroup.netlify.app/
+GEO:51.39264;-2.19692
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-3c02cb1d8ba1@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;VALUE=DATE:20270609
 DTEND;VALUE=DATE:20270610
 SUMMARY:Summer Outing (TBA)
@@ -729,19 +865,23 @@ GEO:51.56153;-1.78546
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-1946dc11b2f2@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270617
 SUMMARY:Salisbury Civic Society AGM (Event Date)
-LOCATION:Salisbury
-DESCRIPTION:Salisbury Civic Society\nCheck details on the organiser's page 
- before travelling.
+LOCATION:Salisbury\, SP1 2EY
+DESCRIPTION:Salisbury Civic Society\nThe Annual General Meeting of the Sali
+ sbury Civic Society. Our guest speaker will be the British artist and desi
+ gner Morag Myerscough RDI Morag’s Website known globally for creating in
+ stallations and immersive spatial public artworks that transform places an
+ d champion community and public interactio\nCheck details on the organiser
+ 's page before travelling.
 URL:https://www.salisburycivicsociety.org.uk/events/
 GEO:51.07037;-1.79643
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-a834280f7eb4@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;VALUE=DATE:20270621
 DTEND;VALUE=DATE:20270628
 SUMMARY:Chalke History Festival 2027
@@ -753,7 +893,7 @@ GEO:51.02591;-1.94335
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-940e59da57b7@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270623T193000
 DTEND;TZID=Europe/London:20270623T210000
 SUMMARY:Crop Circles of Wiltshire (Location of Monthly Lectures)
@@ -764,8 +904,21 @@ URL:http://highworthhistoricalsociety.org.uk/events/
 GEO:51.64032;-1.70966
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-c6e8bd318919@uk-history-events
+DTSTAMP:20261230T174705Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:A new publication : Celebrating Railway 200 on the Blackmore Vale. 
+ More details on local authors page (Rosalind Russell)
+LOCATION:Tisbury
+DESCRIPTION:Tisbury History Society\nCheck details on the organiser's page 
+ before travelling.
+URL:https://www.tisburyhistory.co.uk/blog
+GEO:51.06321;-2.08096
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-f14b65d9857b@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;VALUE=DATE:20270711
 DTEND;VALUE=DATE:20270712
 SUMMARY:All enquiries please contact
@@ -777,7 +930,7 @@ GEO:51.06321;-2.08096
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-5216302e0119@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;VALUE=DATE:20270721
 DTEND;VALUE=DATE:20270722
 SUMMARY:The Boy Slade: The Youngest Bomber Pilot
@@ -789,7 +942,7 @@ GEO:51.06321;-2.08096
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-c806abdc394c@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;VALUE=DATE:20270731
 DTEND;VALUE=DATE:20270801
 SUMMARY:William Morris
@@ -800,11 +953,48 @@ URL:https://www.tisburyhistory.co.uk/blog
 GEO:51.06321;-2.08096
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-12a31aaf50cf@uk-history-events
+DTSTAMP:20261230T174705Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:And the fascinating story of the Rev Geoffrey Studdert Kennedy MC (
+ Helen Meikle)
+LOCATION:Atworth
+DESCRIPTION:Atworth History Group\nCheck details on the organiser's page be
+ fore travelling.
+URL:https://atworthhistorygroup.netlify.app/
+GEO:51.39264;-2.19692
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-c01a6610e31d@uk-history-events
+DTSTAMP:20261230T174705Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270822
+SUMMARY:Visit to Local Studies
+LOCATION:Chiseldon
+DESCRIPTION:Chiseldon Local History Group\nCheck details on the organiser's
+  page before travelling.
+URL:https://www.chiseldonlhg.org.uk/copy-of-programme-2025
+GEO:51.5157;-1.73166
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-c6c43ced5bc2@uk-history-events
+DTSTAMP:20261230T174705Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270907
+SUMMARY:A new home for the Wiltshire Museum (Robert Arkell)
+LOCATION:Atworth
+DESCRIPTION:Atworth History Group\nCheck details on the organiser's page be
+ fore travelling.
+URL:https://atworthhistorygroup.netlify.app/
+GEO:51.39264;-2.19692
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-6c3e8b3fdef2@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270916T193000
 DTEND;TZID=Europe/London:20270916T210000
-SUMMARY:Fowler\, Lancaster and The Country House Style
+SUMMARY:Fowler\, Lancaster and The Country House Style (John Benson)
 LOCATION:Marlborough
 DESCRIPTION:Marlborough History Society\nCheck details on the organiser's p
  age before travelling.
@@ -813,7 +1003,7 @@ GEO:51.42147;-1.72951
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-c96c0bad90a1@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270919T170000
 DTEND;TZID=Europe/London:20270919T183000
 SUMMARY:Moonrakers\, Magic and Mead: Contemporary Paganism in Wiltshire's S
@@ -828,7 +1018,7 @@ GEO:51.27068;-2.12255
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-9003f01b7bbb@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;VALUE=DATE:20270927
 DTEND;VALUE=DATE:20270928
 SUMMARY:Band of Brothers 25th Anniversary Conference
@@ -839,8 +1029,20 @@ URL:https://aldbourneheritage.org.uk/achg/meetings
 GEO:51.47884;-1.62098
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-8ce8bf2259c0@uk-history-events
+DTSTAMP:20261230T174705Z
+DTSTART;VALUE=DATE:20271004
+DTEND;VALUE=DATE:20271005
+SUMMARY:Un/Common people (Claire Slack)
+LOCATION:Atworth
+DESCRIPTION:Atworth History Group\nCheck details on the organiser's page be
+ fore travelling.
+URL:https://atworthhistorygroup.netlify.app/
+GEO:51.39264;-2.19692
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-7351e2116143@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20271017T160000
 DTEND;TZID=Europe/London:20271017T173000
 SUMMARY:The Mystery of Littlestoke: The Origins\, People and Abandonment of
@@ -856,20 +1058,44 @@ GEO:51.27068;-2.12255
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-73b794482664@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20271021T193000
 DTEND;TZID=Europe/London:20271021T210000
 SUMMARY:Ten Days That Shook The World: the Russian Revolution of October 19
- 17
-LOCATION:Marlborough
+ 17 (David Du Croz)
+LOCATION:Marlborough College\, Marlborough
 DESCRIPTION:Marlborough History Society\nCheck details on the organiser's p
  age before travelling.
 URL:https://www.marlboroughhistorysociety.co.uk/whats-on/
 GEO:51.42147;-1.72951
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-e278112c696d@uk-history-events
+DTSTAMP:20261230T174705Z
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271026
+SUMMARY:The Battle of Aldbourne Down (John Dymond)
+LOCATION:Aldbourne
+DESCRIPTION:Aldbourne Heritage Group\nCheck details on the organiser's page
+  before travelling.
+URL:https://aldbourneheritage.org.uk/achg/meetings
+GEO:51.47884;-1.62098
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-75ed9e29bf94@uk-history-events
+DTSTAMP:20261230T174705Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:Folk culture in Wessex (Nick Baxter)
+LOCATION:Atworth
+DESCRIPTION:Atworth History Group\nCheck details on the organiser's page be
+ fore travelling.
+URL:https://atworthhistorygroup.netlify.app/
+GEO:51.39264;-2.19692
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-9f0539d92abc@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20271121T160000
 DTEND;TZID=Europe/London:20271121T173000
 SUMMARY:Institutions Behind the Gates: The Many Lives of Erlestoke (Susanna
@@ -884,7 +1110,7 @@ GEO:51.27068;-2.12255
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-d3e4349d7076@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20271126T193000
 DTEND;TZID=Europe/London:20271126T210000
 SUMMARY:Last Orders! A History of Westbury’s hostelries (Related Posts)
@@ -894,5 +1120,17 @@ DESCRIPTION:Westbury Heritage Society\nCheck details on the organiser's pag
 URL:https://westburyheritagesociety.org.uk/the-westbury-quakers-talk-by-sal
  ly-hendry/
 GEO:51.26082;-2.18358
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-e811f43bac3d@uk-history-events
+DTSTAMP:20261230T174705Z
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271207
+SUMMARY:AGM & Party (Past Events)
+LOCATION:Atworth
+DESCRIPTION:Atworth History Group\nCheck details on the organiser's page be
+ fore travelling.
+URL:https://atworthhistorygroup.netlify.app/
+GEO:51.39264;-2.19692
 END:VEVENT
 END:VCALENDAR

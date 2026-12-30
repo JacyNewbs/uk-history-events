@@ -1,4 +1,6 @@
 {
+ "20147": null,
+ "20166": null,
  "AL1 1BY": {
   "district": "St Albans",
   "lat": 51.74987,
@@ -171,6 +173,12 @@
   "district": "Dorset",
   "lat": 50.61161,
   "lon": -1.95925,
+  "town": "Swanage"
+ },
+ "BH19 1DD": {
+  "district": "Dorset",
+  "lat": 50.60936,
+  "lon": -1.95696,
   "town": "Swanage"
  },
  "BH19 3HA": {
@@ -672,6 +680,12 @@
   "lon": 1.08779,
   "town": "Lyminge"
  },
+ "CT2 7NR": {
+  "district": "Canterbury",
+  "lat": 51.29688,
+  "lon": 1.06774,
+  "town": "Blean Forest"
+ },
  "CT2 7NZ": {
   "district": "Canterbury",
   "lat": 51.29851,
@@ -1009,6 +1023,12 @@
   "lon": -0.10251,
   "town": "Clerkenwell"
  },
+ "EC1M 6AN": {
+  "district": "Islington",
+  "lat": 51.52194,
+  "lon": -0.10071,
+  "town": "Bunhill"
+ },
  "EC1M 6EL": {
   "district": "Islington",
   "lat": 51.5199,
@@ -1069,6 +1089,18 @@
   "lon": -0.08612,
   "town": "Town"
  },
+ "EN2 6AX": {
+  "district": "Enfield",
+  "lat": 51.65214,
+  "lon": -0.08543,
+  "town": "Town"
+ },
+ "EN2 6DS": {
+  "district": "Enfield",
+  "lat": 51.64984,
+  "lon": -0.0807,
+  "town": "Town"
+ },
  "EN2 9HA": {
   "district": "Enfield",
   "lat": 51.66979,
@@ -1104,6 +1136,12 @@
   "lat": 50.72221,
   "lon": -3.53057,
   "town": "St David's"
+ },
+ "EX1 1SR": {
+  "district": "Exeter",
+  "lat": 50.72324,
+  "lon": -3.52077,
+  "town": "Newtown and St Leonard's"
  },
  "EX10 8LY": {
   "district": "East Devon",
@@ -1248,6 +1286,18 @@
   "lat": 50.70996,
   "lon": -3.45613,
   "town": "Clyst St. Mary"
+ },
+ "EX5 3LE": {
+  "district": "East Devon",
+  "lat": 50.79137,
+  "lon": -3.4536,
+  "town": "Broad Clyst"
+ },
+ "EX5 5AX": {
+  "district": "Mid Devon",
+  "lat": 50.77959,
+  "lon": -3.59171,
+  "town": "Newton St. Cyres"
  },
  "EX5 5JS": {
   "district": "Mid Devon",
@@ -1417,6 +1467,12 @@
   "lon": -2.22493,
   "town": "Nailsworth"
  },
+ "GL6 0LZ": {
+  "district": "Stroud",
+  "lat": 51.69839,
+  "lon": -2.22462,
+  "town": "Nailsworth"
+ },
  "GL7 1RA": {
   "district": "Cotswold",
   "lat": 51.71507,
@@ -1445,6 +1501,12 @@
   "district": "Guildford",
   "lat": 51.2341,
   "lon": -0.57733,
+  "town": "St Nicolas"
+ },
+ "GU2 4HF": {
+  "district": "Guildford",
+  "lat": 51.22666,
+  "lon": -0.58287,
   "town": "St Nicolas"
  },
  "GU21 6ND": {
@@ -1813,6 +1875,12 @@
   "lon": 0.52234,
   "town": "Penenden Heath"
  },
+ "ME15 6XT": {
+  "district": "Maidstone",
+  "lat": 51.27223,
+  "lon": 0.52072,
+  "town": "High Street"
+ },
  "ME16 9JU": {
   "district": "Maidstone",
   "lat": 51.26798,
@@ -1932,6 +2000,12 @@
   "lat": 51.59687,
   "lon": -0.19623,
   "town": "Finchley Church End"
+ },
+ "N6 5HG": {
+  "district": "Camden",
+  "lat": 51.5693,
+  "lon": -0.14335,
+  "town": "Highgate"
  },
  "N6 6BS": {
   "district": "Camden",
@@ -2815,6 +2889,12 @@
   "lon": -0.08823,
   "town": "London Bridge & West Bermondsey"
  },
+ "SE10 8RZ": {
+  "district": "Greenwich",
+  "lat": 51.47686,
+  "lon": -0.00885,
+  "town": "Greenwich Park"
+ },
  "SE11 4TH": {
   "district": "Lambeth",
   "lat": 51.49228,
@@ -3007,6 +3087,18 @@
   "lon": -1.32381,
   "town": "Kings Worthy"
  },
+ "SO21 3EW": {
+  "district": "Winchester",
+  "lat": 51.12016,
+  "lon": -1.33541,
+  "town": "South Wonston"
+ },
+ "SO23 7PJ": {
+  "district": "Winchester",
+  "lat": 51.10098,
+  "lon": -1.2999,
+  "town": "Kings Worthy"
+ },
  "SO23 8RY": {
   "district": "Winchester",
   "lat": 51.06435,
@@ -3126,6 +3218,12 @@
   "lat": 51.06664,
   "lon": -1.79345,
   "town": "Salisbury"
+ },
+ "SP3 6NH": {
+  "district": "Wiltshire",
+  "lat": 51.06159,
+  "lon": -2.08199,
+  "town": "Tisbury"
  },
  "SP5 5DP": {
   "district": "Wiltshire",
@@ -3332,6 +3430,12 @@
   "town": "Langport"
  },
  "TA11 7NB": {
+  "district": "Somerset",
+  "lat": 51.05407,
+  "lon": -2.72875,
+  "town": "Somerton"
+ },
+ "TA117NB": {
   "district": "Somerset",
   "lat": 51.05407,
   "lon": -2.72875,
@@ -3716,6 +3820,12 @@
   "lon": -0.33342,
   "town": "South Twickenham"
  },
+ "TW11 0AB": {
+  "district": "Richmond upon Thames",
+  "lat": 51.42476,
+  "lon": -0.3345,
+  "town": "Teddington"
+ },
  "TW11 8PS": {
   "district": "Richmond upon Thames",
   "lat": 51.42647,
@@ -3836,6 +3946,12 @@
   "lat": 51.5052,
   "lon": -0.18802,
   "town": "Campden"
+ },
+ "WC1A 2NJ": {
+  "district": "",
+  "lat": 51.5189,
+  "lon": -0.12397,
+  "town": ""
  },
  "WC1A 2TH": {
   "district": "Camden",
@@ -4021,6 +4137,12 @@
   "lon": -1.47919,
   "town": "Andover"
  },
+ "place:Appledore|Devon": {
+  "district": "Torridge",
+  "lat": 51.053,
+  "lon": -4.19152,
+  "town": "Appledore"
+ },
  "place:Arreton|Isle of Wight": {
   "district": "",
   "lat": 50.67307,
@@ -4175,6 +4297,12 @@
   "town": "Bitton"
  },
  "place:Blandford|Dorset": null,
+ "place:Blean Forest|Kent": {
+  "district": "Canterbury",
+  "lat": 51.30663,
+  "lon": 1.04325,
+  "town": "Blean"
+ },
  "place:Bletchingley|Surrey": {
   "district": "Tandridge",
   "lat": 51.24064,
@@ -4307,6 +4435,7 @@
   "lon": -1.94223,
   "town": "Broad Chalke"
  },
+ "place:Broad Clyst|Devon": null,
  "place:Bromley Borough|Kent": {
   "district": "Bromley",
   "lat": 51.40375,
@@ -5219,6 +5348,7 @@
   "town": "Hill Head"
  },
  "place:Historic Ryde|Isle of Wight": null,
+ "place:Historic Wimborne|Dorset": null,
  "place:Holborn & Covent Garden|Greater London": {
   "district": "City and County of the City of London",
   "lat": 51.51702,
@@ -5609,6 +5739,12 @@
   "lon": -5.5676,
   "town": "Madron"
  },
+ "place:Maidenhead|Berkshire": {
+  "district": "",
+  "lat": 51.52275,
+  "lon": -0.72021,
+  "town": "Maidenhead"
+ },
  "place:Maldens|Surrey": null,
  "place:Maldon|Essex": {
   "district": "Maldon",
@@ -5665,6 +5801,12 @@
   "lat": 51.82247,
   "lon": -0.66615,
   "town": "Marsworth"
+ },
+ "place:Martock|Somerset": {
+  "district": "",
+  "lat": 50.97057,
+  "lon": -2.76612,
+  "town": "Martock"
  },
  "place:Mayfield|Sussex": {
   "district": "Wealden",
@@ -5795,6 +5937,12 @@
   "lon": -3.59002,
   "town": "Newton St Cyres"
  },
+ "place:Newton St. Cyres|Devon": {
+  "district": "Mid Devon",
+  "lat": 50.77197,
+  "lon": -3.59002,
+  "town": "Newton St Cyres"
+ },
  "place:Newtown and St Leonard's|Devon": null,
  "place:North Curry|Somerset": {
   "district": "",
@@ -5851,6 +5999,12 @@
   "lat": 50.75114,
   "lon": -3.27911,
   "town": "Ottery St Mary"
+ },
+ "place:Outwood|Surrey": {
+  "district": "Tandridge",
+  "lat": 51.19376,
+  "lon": -0.11097,
+  "town": "Outwood"
  },
  "place:Oxford|Oxfordshire": {
   "district": "Oxford",
@@ -6356,6 +6510,7 @@
  "place:St Katharine's & Wapping|Greater London": null,
  "place:St Mary's|Greater London": null,
  "place:St Michael|Hampshire": null,
+ "place:St Nicolas|Surrey": null,
  "place:St Paul's|Gloucestershire": {
   "district": "Cheltenham",
   "lat": 51.90726,
@@ -6390,6 +6545,12 @@
   "lat": 51.78868,
   "lon": 0.00856,
   "town": "Stanstead Abbotts"
+ },
+ "place:Starcross|Devon": {
+  "district": "Teignbridge",
+  "lat": 50.62671,
+  "lon": -3.4474,
+  "town": "Starcross"
  },
  "place:Steam:|Wiltshire": null,
  "place:Steyning|Sussex": {
@@ -6493,6 +6654,12 @@
   "lon": -3.10818,
   "town": "Taunton"
  },
+ "place:Tavistock|Devon": {
+  "district": "West Devon",
+  "lat": 50.55014,
+  "lon": -4.14483,
+  "town": "Tavistock"
+ },
  "place:Teign Valley|Devon": null,
  "place:Teignbridge|Devon": null,
  "place:Teign|Devon": null,
@@ -6585,6 +6752,12 @@
   "district": "Winchester",
   "lat": 51.01856,
   "lon": -1.31528,
+  "town": "Twyford"
+ },
+ "place:Twyford|Berkshire": {
+  "district": "",
+  "lat": 51.47748,
+  "lon": -0.86687,
   "town": "Twyford"
  },
  "place:Tywardreath and Par|Cornwall": {

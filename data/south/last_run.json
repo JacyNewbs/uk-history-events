@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-30",
+ "sources": 980,
+ "events_found": 1659,
+ "new": 623,
+ "updated": 201,
+ "archived": 465,
+ "rows": 2857,
+ "minutes": 177.7,
+ "ai": "AI reading off",
+ "not_reached": 0,
+ "unreadable": 75,
+ "blocked_by_bot_check": 53,
+ "carried_over_set_aside": 27
+}

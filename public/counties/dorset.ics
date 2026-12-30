@@ -22,8 +22,20 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:ev-708ab3ff3a51@uk-history-events
+DTSTAMP:20261230T174705Z
+DTSTART;VALUE=DATE:20260220
+DTEND;VALUE=DATE:20270216
+SUMMARY:Spring Into Science
+LOCATION:Christchurch
+DESCRIPTION:Friends of the Red House Museum\nCheck details on the organiser
+ 's page before travelling.
+URL:https://hampshireculturaltrust.org.uk/event/spring-science
+GEO:50.73837;-1.78181
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-8001bef570ef@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20260613T200000
 DTEND;TZID=Europe/London:20260613T213000
 SUMMARY:In Search of Mary Anning: New Discoveries
@@ -35,21 +47,8 @@ URL:https://www.lymeregismuseum.co.uk/event/in-search-of-mary-anning-new-di
 GEO:50.72496;-2.93254
 END:VEVENT
 BEGIN:VEVENT
-UID:ev-76ca82642824@uk-history-events
-DTSTAMP:20261214T005952Z
-DTSTART;VALUE=DATE:20260623
-DTEND;VALUE=DATE:20261224
-SUMMARY:Lost Properties
-LOCATION:Bridport Museum\, 25 South Street\, Bridport\, Dorset\, DT6 3NR\, 
- Bridport\, DT6 3NR
-DESCRIPTION:Bridport Museum\nCheck details on the organiser's page before t
- ravelling.
-URL:https://www.bridportmuseum.co.uk/whats-on/view/?v=lost-properties
-GEO:50.73289;-2.75795
-END:VEVENT
-BEGIN:VEVENT
 UID:ev-d2ce3b98a300@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20260710T100000
 DTEND;TZID=Europe/London:20260710T113000
 SUMMARY:Life in Full Colour: The Art of Jason Wilsher-Mills
@@ -64,7 +63,7 @@ GEO:50.71893;-1.97983
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-181614dfceef@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20270124
 SUMMARY:Home: Gypsy and Traveller Lives in Dorset
@@ -77,7 +76,7 @@ GEO:50.79959;-1.98747
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-6615ac2e68f1@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;VALUE=DATE:20260908
 DTEND;VALUE=DATE:20270317
 SUMMARY:Dr Roberts: A Poor Man’s Friend
@@ -89,7 +88,7 @@ GEO:50.7112;-2.7645
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-792eb5316c50@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;VALUE=DATE:20260915
 DTEND;VALUE=DATE:20270317
 SUMMARY:Dr Roberts – A Poor Man's Friend
@@ -104,7 +103,7 @@ GEO:50.71042;-2.7614
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-25103b4e3fc9@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20260918T100000
 DTEND;TZID=Europe/London:20260918T113000
 SUMMARY:ART EXHIBITION ‘Wish You Were Here!’ (Caro Lester)
@@ -117,22 +116,21 @@ URL:https://www.lymeregismuseum.co.uk/event/art-exhibition-wish-you-were-he
 GEO:50.72496;-2.93254
 END:VEVENT
 BEGIN:VEVENT
-UID:ev-fa23687e63c6@uk-history-events
-DTSTAMP:20261214T005952Z
-DTSTART;TZID=Europe/London:20261001T193000
-DTEND;TZID=Europe/London:20261001T210000
-SUMMARY:Slow Art Exhibition
-LOCATION:Blandford Town Museum\, Beres Yard\, Blandford Forum\, Blandford F
- orum\, DT11 7HQ
-DESCRIPTION:Blandford Town Museum\nComing to Blandford Town Museum this aut
- umn! Bring a coffee (or your refreshing drink of choice) and take some tim
- e […]\nCheck details on the organiser's page before travelling.
-URL:https://blandfordtownmuseum.org.uk/event/slow-art-exhibition/
-GEO:50.85547;-2.16419
+UID:ev-c5b7e9035829@uk-history-events
+DTSTAMP:20261230T174705Z
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20270217
+SUMMARY:Ray Harryhausen: Myths in Motion
+LOCATION:Christchurch
+DESCRIPTION:Friends of the Red House Museum\nCheck details on the organiser
+ 's page before travelling.
+URL:https://hampshireculturaltrust.org.uk/event/ray-harryhausen-myths-motio
+ n
+GEO:50.73837;-1.78181
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-b873574b06df@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20270411
 SUMMARY:Bridport's Sea Dragon
@@ -146,7 +144,7 @@ GEO:50.73289;-2.75795
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-0e9b13a860a0@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20270412
 SUMMARY:Edo Women: Japanese Prints 1820–1900
@@ -158,8 +156,82 @@ URL:https://russellcotes.com/event/edo-women/
 GEO:50.71757;-1.87084
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-d4af38680832@uk-history-events
+DTSTAMP:20261230T174705Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20270104
+SUMMARY:Tony Scrace and Ann Mulhern Art Exhibition
+LOCATION:Christchurch
+DESCRIPTION:Friends of the Red House Museum\nCheck details on the organiser
+ 's page before travelling.
+URL:https://hampshireculturaltrust.org.uk/event/tony-scrace-and-ann-mulhern
+ -art-exhibition
+GEO:50.73837;-1.78181
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-8a3ade03416e@uk-history-events
+DTSTAMP:20261230T174705Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20270308
+SUMMARY:Wonders of the Night Exhibition
+LOCATION:Christchurch
+DESCRIPTION:Friends of the Red House Museum\nCheck details on the organiser
+ 's page before travelling.
+URL:https://hampshireculturaltrust.org.uk/event/wonders-night-exhibition
+GEO:50.73837;-1.78181
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-c054c8b4a818@uk-history-events
+DTSTAMP:20261230T174705Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20270104
+SUMMARY:The Time Traveller's Christmas
+LOCATION:Christchurch
+DESCRIPTION:Friends of the Red House Museum\nCheck details on the organiser
+ 's page before travelling.
+URL:https://hampshireculturaltrust.org.uk/event/time-travellers-christmas
+GEO:50.73837;-1.78181
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-60cb7662b676@uk-history-events
+DTSTAMP:20261230T174705Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20270111
+SUMMARY:Making A Mark Exhibition
+LOCATION:Christchurch
+DESCRIPTION:Friends of the Red House Museum\nCheck details on the organiser
+ 's page before travelling.
+URL:https://hampshireculturaltrust.org.uk/event/making-mark-exhibition
+GEO:50.73837;-1.78181
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-c3f2ca493e6c@uk-history-events
+DTSTAMP:20261230T174705Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20270215
+SUMMARY:Tricia Blakstad: Perspectives
+LOCATION:Christchurch
+DESCRIPTION:Friends of the Red House Museum\nCheck details on the organiser
+ 's page before travelling.
+URL:https://hampshireculturaltrust.org.uk/event/tricia-blakstad-perspective
+ s
+GEO:50.73837;-1.78181
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-99b77805d4e3@uk-history-events
+DTSTAMP:20261230T174705Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20270101
+SUMMARY:Festive Gnome Home Hunt
+LOCATION:Christchurch
+DESCRIPTION:Friends of the Red House Museum\nCheck details on the organiser
+ 's page before travelling.
+URL:https://hampshireculturaltrust.org.uk/event/festive-gnome-home-hunt
+GEO:50.73837;-1.78181
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-9c7bd8750c10@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20270125
 SUMMARY:Things Seen
@@ -169,172 +241,23 @@ DESCRIPTION:Red House Museum (Christchurch)\nCheck details on the organiser
 URL:https://www.hampshireculture.org.uk/event/things-seen
 END:VEVENT
 BEGIN:VEVENT
-UID:ev-ab5012f39c69@uk-history-events
-DTSTAMP:20261214T005952Z
-DTSTART;TZID=Europe/London:20261214T120000
-DTEND;TZID=Europe/London:20261214T133000
-SUMMARY:Christmas with King Henry VIII at Eltham Palace
-LOCATION:Eltham Palace and Gardens\, Portland Castle
-DESCRIPTION:Portland Castle (English Heritage)\nCheck details on the organi
- ser's page before travelling.
-URL:https://www.english-heritage.org.uk/members-area/members-events/
-END:VEVENT
-BEGIN:VEVENT
-UID:ev-aaf6b5dc4733@uk-history-events
-DTSTAMP:20261214T005952Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Museum of the Iron Age
-LOCATION:Christchurch
-DESCRIPTION:Friends of the Red House Museum\nCheck details on the organiser
- 's page before travelling.
-URL:https://hampshireculturaltrust.org.uk/events
-GEO:50.73837;-1.78181
-END:VEVENT
-BEGIN:VEVENT
-UID:ev-10ff3c395738@uk-history-events
-DTSTAMP:20261214T005952Z
-DTSTART;TZID=Europe/London:20261215T120000
-DTEND;TZID=Europe/London:20261215T133000
-SUMMARY:Victorian Christmas Tour
-LOCATION:Russell-Cotes Art Gallery & Museum\, East Cliff Promenade\, Bourne
- mouth\, Bournemouth\, BH1 3AA
-DESCRIPTION:Russell-Cotes Art Gallery & Museum
-URL:https://russellcotes.com/event/christmas-tours/
-GEO:50.71757;-1.87084
-END:VEVENT
-BEGIN:VEVENT
-UID:ev-165519a75cf8@uk-history-events
-DTSTAMP:20261214T005952Z
-DTSTART;TZID=Europe/London:20261215T140000
-DTEND;TZID=Europe/London:20261215T153000
-SUMMARY:Domestic Technology: We Had One of Those! (Stephen Hoadley)
-LOCATION:Castleman Suite\, Allendale House\, Hanham Road\, Wimborne\, Wimbo
- rne\, BH21 1AS
-DESCRIPTION:East Dorset Heritage Trust\nA talk on how home life has changed
-  through household technology\, from the wireless and mangle to DIY televi
- sion. Tickets: £7.00
-URL:https://www.edht.org.uk/heritage-events/
-GEO:50.80138;-1.98652
-END:VEVENT
-BEGIN:VEVENT
-UID:ev-db4db8473734@uk-history-events
-DTSTAMP:20261214T005952Z
-DTSTART;TZID=Europe/London:20261216T140000
-DTEND;TZID=Europe/London:20261216T153000
-SUMMARY:Store Tour: Collections Discovery Centre (Family Activity)
-LOCATION:Dorset Museum\, Dorchester\, Dorchester\, DT1 1XA
-DESCRIPTION:Dorset Museum & Art Gallery\nJoin our Collections Team for an o
- pportunity to explore behind the scenes in the Museum’s Collections Disc
- overy Centre
-URL:https://www.dorsetmuseum.org/whats-on/
-GEO:50.71568;-2.43727
-END:VEVENT
-BEGIN:VEVENT
-UID:ev-64af97072062@uk-history-events
-DTSTAMP:20261214T005952Z
-DTSTART;TZID=Europe/London:20261218T110000
-DTEND;TZID=Europe/London:20261218T123000
-SUMMARY:Victorian Christmas Tour
-LOCATION:Russell-Cotes Art Gallery & Museum\, East Cliff Promenade\, Bourne
- mouth\, Bournemouth\, BH1 3AA
-DESCRIPTION:Russell-Cotes Art Gallery & Museum
-URL:https://russellcotes.com/event/christmas-tours/
-GEO:50.71757;-1.87084
-END:VEVENT
-BEGIN:VEVENT
-UID:ev-04d1965035fe@uk-history-events
-DTSTAMP:20261214T005952Z
-DTSTART;TZID=Europe/London:20261219T110000
-DTEND;TZID=Europe/London:20261219T123000
-SUMMARY:Castlerigg - A Beautiful Stone Circle at Solstice
-LOCATION:Castlerigg Stone Circle\, Portland Castle
-DESCRIPTION:Portland Castle (English Heritage)\nCheck details on the organi
- ser's page before travelling.
-URL:https://www.english-heritage.org.uk/members-area/members-events/
-END:VEVENT
-BEGIN:VEVENT
-UID:ev-c5e79351566b@uk-history-events
-DTSTAMP:20261214T005952Z
-DTSTART;TZID=Europe/London:20261220T140000
-DTEND;TZID=Europe/London:20261220T153000
-SUMMARY:Download Booking Form (Please book no later than
-LOCATION:Royal Motor Yacht Club\, Sandbanks\, Poole\, Sandbanks\, Poole\, B
- H13 7RE
-DESCRIPTION:Poole Maritime Trust\nCheck details on the organiser's page bef
- ore travelling.
-URL:https://www.poolemaritimetrust.org/programme/
-GEO:50.68744;-1.94642
-END:VEVENT
-BEGIN:VEVENT
-UID:ev-3442499fab41@uk-history-events
-DTSTAMP:20261214T005952Z
-DTSTART;TZID=Europe/London:20261222T110000
-DTEND;TZID=Europe/London:20261222T123000
-SUMMARY:Victorian Christmas Tour
-LOCATION:Russell-Cotes Art Gallery & Museum\, East Cliff Promenade\, Bourne
- mouth\, Bournemouth\, BH1 3AA
-DESCRIPTION:Russell-Cotes Art Gallery & Museum
-URL:https://russellcotes.com/event/christmas-tours/
-GEO:50.71757;-1.87084
-END:VEVENT
-BEGIN:VEVENT
-UID:ev-806341650a6a@uk-history-events
-DTSTAMP:20261214T005952Z
-DTSTART;TZID=Europe/London:20261222T140000
-DTEND;TZID=Europe/London:20261222T153000
-SUMMARY:Highlights Tour
-LOCATION:Dorset Museum & Art Gallery\, High West Street\, Dorchester\, Dorc
- hester\, DT1 1XA
-DESCRIPTION:Dorset Museum & Art Gallery\nHighlights Tours take you through 
- our world-class collections\, exploring the natural wonders\, archaeologic
- al treasures\, and cultural heritage that define Dorset\nCheck details on 
- the organiser's page before travelling.
-URL:https://www.dorsetmuseum.org/whats-on/highlights-tour-22-12-26/
-GEO:50.71568;-2.43727
-END:VEVENT
-BEGIN:VEVENT
-UID:ev-fbc315992111@uk-history-events
-DTSTAMP:20261214T005952Z
-DTSTART;TZID=Europe/London:20261222T153000
-DTEND;TZID=Europe/London:20261222T170000
-SUMMARY:Object Spotlight Talk: Dorset Smugglers
-LOCATION:Dorset Museum\, Dorchester\, DT1 1XA
-DESCRIPTION:Dorset Museum & Art Gallery\nCheck details on the organiser's p
- age before travelling.
-URL:https://www.dorsetmuseum.org/whats-on/
-GEO:50.71568;-2.43727
-END:VEVENT
-BEGIN:VEVENT
-UID:ev-dbe0702ec5b3@uk-history-events
-DTSTAMP:20261214T005952Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261223
-SUMMARY:Carols Round the Piano – a traditional Victorian delight. Enjoy t
- raditional Christmas Carols played
-LOCATION:Russell-Cotes Art Gallery & Museum\, East Cliff Promenade\, Bourne
- mouth\, Bournemouth\, BH1 3AA
-DESCRIPTION:Russell-Cotes Art Gallery & Museum\nCheck details on the organi
- ser's page before travelling.
-URL:https://russellcotes.com/whats-on/
-GEO:50.71757;-1.87084
-END:VEVENT
-BEGIN:VEVENT
-UID:ev-9fca38eeeb00@uk-history-events
-DTSTAMP:20261214T005952Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261223
-SUMMARY:Victorian Christmas Tours
-LOCATION:Russell-Cotes Art Gallery & Museum\, East Cliff Promenade\, Bourne
- mouth\, Bournemouth\, BH1 3AA
-DESCRIPTION:Russell-Cotes Art Gallery & Museum\nCheck details on the organi
- ser's page before travelling.
-URL:https://russellcotes.com/whats-on/
-GEO:50.71757;-1.87084
+UID:ev-da418932e359@uk-history-events
+DTSTAMP:20261230T174705Z
+DTSTART;TZID=Europe/London:20261230T103000
+DTEND;TZID=Europe/London:20261230T120000
+SUMMARY:A Starlit Christmas Ball
+LOCATION:Kingston
+DESCRIPTION:Kingston Lacy (National Trust)\nJoin us for a Christmas full of
+  starlight and sparkle. Visit the house and gardens decorated for a Christ
+ mas ball inspired by the winter's heavens and filled with plenty of festiv
+ e stardust\nCheck details on the organiser's page before travelling.
+URL:https://www.nationaltrust.org.uk/visit/dorset/kingston-lacy/events/109b
+ 2468-adb3-4989-a4ff-56dfeeb43c57
+GEO:50.61603;-2.06362
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-7c45d0a7dcac@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Dress up\, get creative with themed art\, play\, and handle real an
@@ -348,7 +271,7 @@ GEO:50.71568;-2.43727
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-4ab432cb3a1d@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Willis Museum and Sainsbury Gallery
@@ -360,7 +283,7 @@ GEO:50.73837;-1.78181
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-b8ae2413594f@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Flax Forward Exhibition
@@ -372,7 +295,7 @@ GEO:50.73364;-2.75836
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-744a1c92b863@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270105T143000
 DTEND;TZID=Europe/London:20270105T160000
 SUMMARY:Clergy & Criminal Violence in Later Mediaeval England & Wales (Prof
@@ -386,7 +309,7 @@ GEO:51.00544;-2.19693
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-21033a644f77@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270105T193000
 DTEND;TZID=Europe/London:20270105T210000
 SUMMARY:Evening Talk - Tuesday 5th January 2027 - "Pillar to Post" (Peter H
@@ -401,8 +324,21 @@ URL:https://www.historychristchurch.org.uk/event-details/evening-talk-tuesd
 GEO:50.73963;-1.7846
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-f2bbe47d77b7@uk-history-events
+DTSTAMP:20261230T174705Z
+DTSTART;TZID=Europe/London:20270105T193000
+DTEND;TZID=Europe/London:20270105T210000
+SUMMARY:Pillar to Post (Peter Hellawell)
+LOCATION:Christchurch Junior School\, Clarendon Road\, Christchurch\, Chris
+ tchurch\, BH23 2AA
+DESCRIPTION:Christchurch History Society\nCheck details on the organiser's 
+ page before travelling.
+URL:https://www.historychristchurch.org.uk/events-home
+GEO:50.73963;-1.7846
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-c4b2a16a508e@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270106T120000
 DTEND;TZID=Europe/London:20270106T133000
 SUMMARY:Poole Maritime New Year Luncheon – The Swash Channel Wreck (Tom C
@@ -420,7 +356,7 @@ GEO:50.68744;-1.94642
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-8b1b687e85b6@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270106T123000
 DTEND;TZID=Europe/London:20270106T140000
 SUMMARY:The Swash Channel Wreck (New Year Luncheon talk) (Dave Parham & Tho
@@ -435,7 +371,7 @@ GEO:50.68744;-1.94642
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-987f827b0f87@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270107T200000
 DTEND;TZID=Europe/London:20270107T213000
 SUMMARY:The First King of England: Æthelstan and the Birth of a Kingdom (P
@@ -448,7 +384,7 @@ GEO:50.94867;-2.51327
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-41f6e5ffbf97@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270108T143000
 DTEND;TZID=Europe/London:20270108T160000
 SUMMARY:History of Paper (Charlotte Nickels)
@@ -459,8 +395,23 @@ URL:https://www.bridporthistorysociety.org.uk/2026-programme
 GEO:50.7331;-2.75538
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-4b28f3aca21d@uk-history-events
+DTSTAMP:20261230T174705Z
+DTSTART;TZID=Europe/London:20270108T143000
+DTEND;TZID=Europe/London:20270108T160000
+SUMMARY:Local Marine Archaeology
+LOCATION:Mowlem Community Room\, The Mowlem Theatre\, Shore Road\, Swanage\
+ , Swanage\, BH19 1DD
+DESCRIPTION:The Purbeck Society\nTom Cousins from Bournemouth University wi
+ ll talk about his work including the Mortar (as in pestle) and Wreck recen
+ tly discovered.\nCheck details on the organiser's page before travelling.
+URL:https://purbecksociety.co.uk/event/purbeck-society-talk-local-marine-ar
+ chaeology/
+GEO:50.60936;-1.95696
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-5148c9f766be@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Inside the Chieftain Tank Tour
@@ -472,7 +423,7 @@ GEO:50.69514;-2.24339
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-16b62d0b3609@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Tricia Blakstad: Perspectives (City Space)
@@ -484,7 +435,7 @@ GEO:50.73837;-1.78181
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-a8abc987a88e@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:CPD1 25
@@ -494,8 +445,21 @@ DESCRIPTION:SPAB Dorset Group\nCheck details on the organiser's page before
 URL:https://www.spab.org.uk/whats-on
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-9680164c3064@uk-history-events
+DTSTAMP:20261230T174705Z
+DTSTART;TZID=Europe/London:20270112T143000
+DTEND;TZID=Europe/London:20270112T160000
+SUMMARY:Clergy & Criminal Violence in Later Mediaeval England & Wales
+LOCATION:Anna McDowell Garden Room\, Gold Hill Museum\, Gold Hill\, Shaftes
+ bury\, Shaftesbury\, SP7 8JW
+DESCRIPTION:Shaftesbury and District Historical Society\nCheck details on t
+ he organiser's page before travelling.
+URL:https://goldhillmuseum.org.uk/lectures-speakers/
+GEO:51.00544;-2.19693
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-2d67f09f003d@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270113T193000
 DTEND;TZID=Europe/London:20270113T210000
 SUMMARY:Re-discovering the lost medieval manor at Putton Lane\, Chickerel (
@@ -510,7 +474,7 @@ GEO:50.79808;-1.98141
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-f9c52ff15e79@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Living through multiple floods (Sue Cashmore)
@@ -522,8 +486,26 @@ URL:https://www.westbaydiscoverycentre.org.uk/exhibitions-events/
 GEO:50.71139;-2.7597
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-f0ebc25efb7a@uk-history-events
+DTSTAMP:20261230T174705Z
+DTSTART;TZID=Europe/London:20270114T140000
+DTEND;TZID=Europe/London:20270114T153000
+SUMMARY:Burke and Hare: The Edinburgh Body Snatchers – Talk by Nigel Will
+ iams
+LOCATION:Castleman Suite\, Allendale House\, Hanham Road\, Wimborne\, Wimbo
+ rne\, BH21 1AS
+DESCRIPTION:East Dorset Heritage Trust\nOn the fog-shrouded streets of 1820
+ s Edinburgh\, a gruesome trade flourished in the shadows: medical schools 
+ paid handsomely for human bodies\, and William Burke and William Hare saw 
+ opportunity in the dead – and then in the living. Driven by greed and th
+ e lucrative demand for bodies for medical resea\nCheck details on the orga
+ niser's page before travelling.
+URL:https://www.edht.org.uk/heritage-events/
+GEO:50.80099;-1.98487
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-1a768732f8a6@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270114T140000
 DTEND;TZID=Europe/London:20270114T153000
 SUMMARY:Phoenicians Before Columbus Expedition (Philip Beale)
@@ -535,8 +517,20 @@ URL:https://www.poolemaritimetrust.org/programme/
 GEO:50.68744;-1.94642
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-115f26a007a3@uk-history-events
+DTSTAMP:20261230T174705Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270214
+SUMMARY:Stepping Stones in Gosport
+LOCATION:Christchurch
+DESCRIPTION:Friends of the Red House Museum\nCheck details on the organiser
+ 's page before travelling.
+URL:https://hampshireculturaltrust.org.uk/event/stepping-stones-gosport
+GEO:50.73837;-1.78181
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-edcb804e456d@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270119T193000
 DTEND;TZID=Europe/London:20270119T210000
 SUMMARY:The Wimborne Cemetery (Chris Brown and Chris Mills)
@@ -550,7 +544,7 @@ GEO:50.80138;-1.98652
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-95be6188914a@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:A Purbeck Village: The Afflington Deserted Medieval Village (Chris 
@@ -565,8 +559,20 @@ URL:https://www.wareham-archaeology.com/meetings-2026-27/
 GEO:50.65402;-2.09862
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-3df40bc61cfa@uk-history-events
+DTSTAMP:20261230T174705Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Inside the Chieftain Tank Tour
+LOCATION:The Tank Museum Workshop\, Bovington\, Bovington\, BH20 6JG
+DESCRIPTION:The Tank Museum\nCheck details on the organiser's page before t
+ ravelling.
+URL:https://tankmuseum.org/events/inside-the-chieftain-tank-tour
+GEO:50.69514;-2.24339
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-1deed772a676@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270121T140000
 DTEND;TZID=Europe/London:20270121T153000
 SUMMARY:Why is Sherborne Famous in the History of Geology?
@@ -579,7 +585,7 @@ GEO:50.94567;-2.51614
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-058f42b90306@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270121T193000
 DTEND;TZID=Europe/London:20270121T210000
 SUMMARY:The History of Sandford and Holton Heath (Ben Buxton)
@@ -593,7 +599,7 @@ GEO:50.6094;-2.00349
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-e9eeda080fbc@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270121T200000
 DTEND;TZID=Europe/London:20270121T213000
 SUMMARY:Confessions of a Vellomaniac: exploring medieval manuscripts (Rober
@@ -606,7 +612,7 @@ GEO:50.94867;-2.51327
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-87878637ef32@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Dorset Group visit to Rose of Jericho Factory
@@ -621,7 +627,7 @@ URL:https://www.spab.org.uk/whats-on/dorset-group-visit-rose-jericho-factor
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-bcb00bfb20fa@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270122T183000
 DTEND;TZID=Europe/London:20270122T200000
 SUMMARY:New Year Quiz
@@ -634,7 +640,7 @@ GEO:50.85633;-2.16494
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-ac86034ce5e9@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270122T183000
 DTEND;TZID=Europe/London:20270122T200000
 SUMMARY:New Year Quiz
@@ -645,8 +651,40 @@ DESCRIPTION:Blandford and District Civic Society\nWe’re pleased to announ
 URL:https://blandfordtownmuseum.org.uk/event/new-year-quiz/
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-2bff39cbb1e0@uk-history-events
+DTSTAMP:20261230T174705Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270208
+SUMMARY:Early Morning Snowdrop Walks
+LOCATION:Kingston
+DESCRIPTION:Kingston Lacy (National Trust)\nBook your place on a guided sno
+ wdrop walk at Kingston Lacy and experience the tranquillity of the Fernery
+  and Formal Gardens before we open. To ensure the snowdrops will be at the
+ ir peak\, dates and tickets for this event will go on sale w/c 4 Jan 27\nC
+ heck details on the organiser's page before travelling.
+URL:https://www.nationaltrust.org.uk/visit/dorset/kingston-lacy/events/3199
+ 806b-5df4-4fd9-aa6f-3ab3370019e9
+GEO:50.61603;-2.06362
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-4b5940792f03@uk-history-events
+DTSTAMP:20261230T174705Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270208
+SUMMARY:First Light Photography
+LOCATION:Kingston
+DESCRIPTION:Kingston Lacy (National Trust)\nCapture the beauty of winter wi
+ th our First Light Photography sessions when snowdrops will be blooming. T
+ o ensure the snowdrops will be at their peak\, dates and tickets for this 
+ event will go on sale w/c 4 Jan 2027\nCheck details on the organiser's pag
+ e before travelling.
+URL:https://www.nationaltrust.org.uk/visit/dorset/kingston-lacy/events/7363
+ 7c22-1a20-4163-93c3-7e875d8282a4
+GEO:50.61603;-2.06362
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-88eccfafe50f@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270128T143000
 DTEND;TZID=Europe/London:20270128T160000
 SUMMARY:The Man Who Didn’t Succeed (David Beardsley)
@@ -660,7 +698,7 @@ GEO:50.71457;-2.44235
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-1d0821b2ecfa@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270128T193000
 DTEND;TZID=Europe/London:20270128T210000
 SUMMARY:2026-7 AGM & Party
@@ -672,7 +710,7 @@ GEO:50.81191;-2.47715
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-e9120ece7377@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270503
 SUMMARY:Mary Anning: Fossil Hunter
@@ -682,8 +720,24 @@ URL:https://www.dorsetmuseum.org/whats-on/mary-anning-fossil-hunter/
 GEO:50.71568;-2.43727
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-db2d7465cac8@uk-history-events
+DTSTAMP:20261230T174705Z
+DTSTART;TZID=Europe/London:20270130T100000
+DTEND;TZID=Europe/London:20270130T113000
+SUMMARY:Snowdrop Stencil Printing Workshop
+LOCATION:Kingston
+DESCRIPTION:Kingston Lacy (National Trust)\nLearn the fun decorative techni
+ que of stencil printing and create hand-printed greeting cards\, tags and 
+ a pencil case/make up pouch\, all inspired by Kingston Lacy's snowdrops an
+ d early spring flowers\nCheck details on the organiser's page before trave
+ lling.
+URL:https://www.nationaltrust.org.uk/visit/dorset/kingston-lacy/events/3054
+ 5dbf-a3fe-43ac-bcfc-818a36515356
+GEO:50.61603;-2.06362
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-4a1aa22b5ab5@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270202T143000
 DTEND;TZID=Europe/London:20270202T160000
 SUMMARY:Jutland 1916: the Mightiest Sea Battle (Dr Rodney Atwood)
@@ -697,7 +751,7 @@ GEO:51.00544;-2.19693
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-9e0494c0fec3@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270202T190000
 DTEND;TZID=Europe/London:20270202T203000
 SUMMARY:Lady Gwendolen Gascoyne-Cecil talk (Adrian King)
@@ -710,8 +764,46 @@ URL:https://e-voice.org.uk/cranbornelocalhistorysociety/news/
 GEO:50.91921;-1.91965
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-a1ca7df56786@uk-history-events
+DTSTAMP:20261230T174705Z
+DTSTART;TZID=Europe/London:20270202T193000
+DTEND;TZID=Europe/London:20270202T210000
+SUMMARY:Lawrence of Arabia in Dorset (Steve Roberts)
+LOCATION:Christchurch Junior School\, Clarendon Road\, Christchurch\, Chris
+ tchurch\, BH23 2AA
+DESCRIPTION:Christchurch History Society\nCheck details on the organiser's 
+ page before travelling.
+URL:https://www.historychristchurch.org.uk/events-home
+GEO:50.73963;-1.7846
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-ce0d996517e6@uk-history-events
+DTSTAMP:20261230T174705Z
+DTSTART;TZID=Europe/London:20270202T193000
+DTEND;TZID=Europe/London:20270202T210000
+SUMMARY:Whats on at the Christchurch History Society
+LOCATION:Christchurch Junior School\, Clarendon Road\, Christchurch\, Chris
+ tchurch\, BH23 2AA
+DESCRIPTION:Christchurch History Society\nCheck details on the organiser's 
+ page before travelling.
+URL:https://www.historychristchurch.org.uk/events-home
+GEO:50.73963;-1.7846
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d7d71da3f5db@uk-history-events
+DTSTAMP:20261230T174705Z
+DTSTART;TZID=Europe/London:20270203T193000
+DTEND;TZID=Europe/London:20270203T210000
+SUMMARY:Development Opportunities at Upper Woodsford
+LOCATION:Dorford Centre\, Bridport Road\, Dorchester\, Dorchester\, DT1
+DESCRIPTION:Dorchester Civic Society\nCheck details on the organiser's page
+  before travelling.
+URL:https://dorchestercivicsociety.org.uk/events/
+GEO:50.71532;-2.43813
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-dac2c9ca22b3@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270203T193000
 DTEND;TZID=Europe/London:20270203T210000
 SUMMARY:The Trees at Milton Abbey (Karen Mott and Lawrence)
@@ -724,7 +816,7 @@ GEO:50.81562;-2.27631
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-bf0364675ac5@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:0 Comments
@@ -736,7 +828,7 @@ GEO:50.79617;-2.70617
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-230e4764a561@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270204T200000
 DTEND;TZID=Europe/London:20270204T213000
 SUMMARY:The Royal and Russian Navies: Cooperation\, Competition and Confron
@@ -748,8 +840,25 @@ URL:https://www.sherbornehistoricalsociety.co.uk/talks/the-royal-and-russia
 GEO:50.94867;-2.51327
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-dc14a058fc7a@uk-history-events
+DTSTAMP:20261230T174705Z
+DTSTART;TZID=Europe/London:20270210T140000
+DTEND;TZID=Europe/London:20270210T153000
+SUMMARY:Pumps\, Pipes and Privies – Talk by Philip Browne
+LOCATION:Castleman Suite\, Allendale House\, Hanham Road\, Wimborne\, Wimbo
+ rne\, BH21 1AS
+DESCRIPTION:East Dorset Heritage Trust\nWith its polluted wells\, cesspools
+  and stinking privies\, Dorchester was an unhealthy place at the start of 
+ the 19th century. Yet\, even when faced with the threat of cholera\, not e
+ verybody welcomed the prospect of piped drinking water or flush toilets. I
+ n this talk\, Philip Browne will describe the ba\nCheck details on the org
+ aniser's page before travelling.
+URL:https://www.edht.org.uk/heritage-events/
+GEO:50.80099;-1.98487
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-a9715de5a117@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270212T143000
 DTEND;TZID=Europe/London:20270212T160000
 SUMMARY:The West Country and James II (Prof. William Gibson)
@@ -761,7 +870,7 @@ GEO:50.7331;-2.75538
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-a64876f21a48@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270213T143000
 DTEND;TZID=Europe/London:20270213T160000
 SUMMARY:(Title TBC) (James Scott)
@@ -774,7 +883,7 @@ GEO:50.80265;-2.0707
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-39e8eb6cdc09@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270213T143000
 DTEND;TZID=Europe/London:20270213T160000
 SUMMARY:David Hockney (James Scott)
@@ -787,7 +896,7 @@ GEO:50.80265;-2.0707
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-e6b3c8c1cb06@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Make a difference today
@@ -799,7 +908,7 @@ GEO:50.73837;-1.78181
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-24138ab9651d@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270214T110000
 DTEND;TZID=Europe/London:20270214T123000
 SUMMARY:The Storming of Bristol of 1643 Guided Walk
@@ -812,7 +921,7 @@ GEO:51.45386;-2.60328
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-1cccffd07f20@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Autumn termtime (Ancient Romans Vs Ancient Britons)
@@ -824,7 +933,7 @@ GEO:50.73837;-1.78181
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-6a709a0e46c6@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Every 2nd Sunday of the month
@@ -836,7 +945,7 @@ GEO:50.73837;-1.78181
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-704d1c4b1e64@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270216T110000
 DTEND;TZID=Europe/London:20270216T123000
 SUMMARY:The Battle of Great Torrington (1646)
@@ -849,7 +958,7 @@ GEO:50.95134;-4.14379
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-495d8d0cff1c@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270216T193000
 DTEND;TZID=Europe/London:20270216T210000
 SUMMARY:A Year at the Ancient Technology Centre (Robert Phillpot)
@@ -863,7 +972,7 @@ GEO:50.80138;-1.98652
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-c94418e94a04@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:WW1: artefacts and their stories from the European Theatre (Steve L
@@ -878,7 +987,7 @@ GEO:50.65402;-2.09862
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-2164084a753d@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270217T193000
 DTEND;TZID=Europe/London:20270217T210000
 SUMMARY:Fifty sherds of grey: making sense of pottery (Lorraine Mepham)
@@ -890,8 +999,21 @@ URL:https://dorset-archaeology.org.uk/meetings/
 GEO:50.79808;-1.98141
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-040972dd2d54@uk-history-events
+DTSTAMP:20261230T174705Z
+DTSTART;TZID=Europe/London:20270218T133000
+DTEND;TZID=Europe/London:20270218T150000
+SUMMARY:William Barnes and the Dorset Dialect
+LOCATION:Cerne Abbas Room\, United Church\, Charles Street\, Dorchester\, D
+ orchester\, DT1 1EE
+DESCRIPTION:William Barnes Society\nCheck details on the organiser's page b
+ efore travelling.
+URL:https://williambarnessociety.org.uk/events/
+GEO:50.71305;-2.43648
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-84dc05fb219f@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270218T140000
 DTEND;TZID=Europe/London:20270218T153000
 SUMMARY:How To Fly A Seaplane\, And Why Are They So Tricky! (Philip Brigsto
@@ -906,7 +1028,7 @@ GEO:50.68744;-1.94642
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-23b126357204@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270218T190000
 DTEND;TZID=Europe/London:20270218T203000
 SUMMARY:The Wessex Water Archives
@@ -918,10 +1040,10 @@ URL:https://www.ticketsource.com/dorset-archives-trust/the-wessex-water-arc
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-166c8f41fb33@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270218T193000
 DTEND;TZID=Europe/London:20270218T210000
-SUMMARY:Meeting – topic to be announced
+SUMMARY:Meeting – topic to be announced (Tom Cousins)
 LOCATION:Langton Matravers Village Hall\, Langton Matravers\, BH19 3HA
 DESCRIPTION:Langton Matravers Local History and Preservation Society\nTalk 
  begins at 7.30pm and doors open at 7.00pm. £3 Members\, £4 Guests. More 
@@ -932,7 +1054,7 @@ GEO:50.6094;-2.00349
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-e83c7ed3e2d5@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270218T200000
 DTEND;TZID=Europe/London:20270218T213000
 SUMMARY:Rulman Merswin and the Knights Hospitaller: God's House in Medieval
@@ -945,7 +1067,7 @@ GEO:50.94867;-2.51327
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-27a21fdf5354@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270222T090000
 DTEND;TZID=Europe/London:20270222T103000
 SUMMARY:Barnes Night: A Celebration of the Life and Work of William Barnes 
@@ -961,7 +1083,7 @@ GEO:50.71305;-2.43648
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-90ccf38b67fe@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270223T183000
 DTEND;TZID=Europe/London:20270223T200000
 SUMMARY:The Hinton Mosaic (Peter Guest)
@@ -973,8 +1095,25 @@ URL:https://www.gillinghammuseum.co.uk/events
 GEO:51.03697;-2.28726
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-264b9494e478@uk-history-events
+DTSTAMP:20261230T174705Z
+DTSTART;TZID=Europe/London:20270224T140000
+DTEND;TZID=Europe/London:20270224T153000
+SUMMARY:Lawrence of Arabia – Talk by Steve Roberts
+LOCATION:Castleman Suite\, Allendale House\, Hanham Road\, Wimborne\, Wimbo
+ rne\, BH21 1AS
+DESCRIPTION:East Dorset Heritage Trust\nJoin us for a fascinating journey t
+ hrough the extraordinary life and achievements of T.E. Lawrence—better k
+ nown as Lawrence of Arabia. Beyond his legendary wartime exploits\, we wil
+ l explore how he was brought to the big screen in the iconic 1962 film\, d
+ rawing compelling comparisons between Lawrence\nCheck details on the organ
+ iser's page before travelling.
+URL:https://www.edht.org.uk/heritage-events/
+GEO:50.80099;-1.98487
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-ee9bb70c91a7@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:A Ship\, A Gate and A Country Estate (Steven Richardson)
@@ -987,7 +1126,7 @@ GEO:50.71139;-2.7597
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-ee9b0bbe4793@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270225T143000
 DTEND;TZID=Europe/London:20270225T160000
 SUMMARY:Mapperton House (Pete Rand)
@@ -1001,7 +1140,7 @@ GEO:50.71457;-2.44235
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-8e1f4882cd13@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270225T193000
 DTEND;TZID=Europe/London:20270225T210000
 SUMMARY:Dorset Folklore and Traditions (Martin Maudsley)
@@ -1012,8 +1151,21 @@ URL:https://cerneabbashistory.org/newssearch-2/
 GEO:50.81191;-2.47715
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-171ba78878ca@uk-history-events
+DTSTAMP:20261230T174705Z
+DTSTART;TZID=Europe/London:20270228T150000
+DTEND;TZID=Europe/London:20270228T163000
+SUMMARY:Tea with William Barnes
+LOCATION:Cerne Abbas Room\, United Church\, Charles Street\, Dorchester\, D
+ orchester\, DT1 1EE
+DESCRIPTION:William Barnes Society\nCheck details on the organiser's page b
+ efore travelling.
+URL:https://williambarnessociety.org.uk/events/
+GEO:50.71305;-2.43648
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-fddc09695511@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:The Annual Parish or Town Meeting
@@ -1025,7 +1177,7 @@ GEO:50.89396;-2.5775
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-7eca59e5b0be@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270302T110000
 DTEND;TZID=Europe/London:20270302T123000
 SUMMARY:Neolithic Death and Ecology Tour at Stoney Littleton
@@ -1036,7 +1188,7 @@ URL:https://www.english-heritage.org.uk/members-area/members-events/
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-d0cbb20ab395@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270302T143000
 DTEND;TZID=Europe/London:20270302T160000
 SUMMARY:A Ship\, a Gate and a Country Estate (Steve Richardson)
@@ -1050,8 +1202,42 @@ URL:https://www.goldhillmuseum.org.uk/lectures-speakers
 GEO:51.00544;-2.19693
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-2c9cfff7c1b4@uk-history-events
+DTSTAMP:20261230T174705Z
+DTSTART;TZID=Europe/London:20270302T190000
+DTEND;TZID=Europe/London:20270302T203000
+SUMMARY:Policing Dorset – Talk by Sue Dodd
+LOCATION:Castleman Suite\, Allendale House\, Hanham Road\, Wimborne\, Wimbo
+ rne\, BH21 1AS
+DESCRIPTION:East Dorset Heritage Trust\nJoin us for a compelling talk with 
+ retired police officer Sue Dodd as she reflects on her remarkable 40-year 
+ career with Dorset Police and beyond. Spending most of her service within 
+ Major Crime\, Sue will share fascinating insights into the investigation o
+ f major complex crimes. She will also explor\nCheck details on the organis
+ er's page before travelling.
+URL:https://www.edht.org.uk/heritage-events/
+GEO:50.80099;-1.98487
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-d0459648f53f@uk-history-events
+DTSTAMP:20261230T174705Z
+DTSTART;TZID=Europe/London:20270302T190000
+DTEND;TZID=Europe/London:20270302T203000
+SUMMARY:tuesday 2nd MArch\, 2p m (Sue Dodd)
+LOCATION:Castleman Suite\, Allendale House\, Hanham Road\, Wimborne\, Wimbo
+ rne\, BH21 1AS
+DESCRIPTION:East Dorset Heritage Trust\nJoin us for a compelling talk with 
+ retired police officer Sue Dodd as she reflects on her remarkable 40-year 
+ career with Dorset Police and beyond. Spending most of her service within 
+ Major Crime\, Sue will share fascinating insights into the investigation o
+ f major complex crimes. She will also explor\nCheck details on the organis
+ er's page before travelling.
+URL:https://www.edht.org.uk/heritage-events/
+GEO:50.80099;-1.98487
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-b7a644f51dde@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270304T193000
 DTEND;TZID=Europe/London:20270304T210000
 SUMMARY:The Fascinating Follies of Dorset (Jonathon Holt)
@@ -1063,7 +1249,7 @@ GEO:50.81562;-2.27631
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-232d66d1014a@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270304T200000
 DTEND;TZID=Europe/London:20270304T213000
 SUMMARY:Artists of History: Churchill and de Gaulle (Professor Richard Vine
@@ -1075,8 +1261,23 @@ URL:https://www.sherbornehistoricalsociety.co.uk/talks/artists-of-history-c
 GEO:50.94867;-2.51327
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-53f23616307a@uk-history-events
+DTSTAMP:20261230T174705Z
+DTSTART;TZID=Europe/London:20270306T103000
+DTEND;TZID=Europe/London:20270306T120000
+SUMMARY:Introduction to Wood Engraving
+LOCATION:Kingston
+DESCRIPTION:Kingston Lacy (National Trust)\nDesign a unique print\, a perfe
+ ct gift for yourself or someone special. Robin Mackenzie will lead this wo
+ rkshop\, perfect for beginners or those looking to build on their existing
+  skills\nCheck details on the organiser's page before travelling.
+URL:https://www.nationaltrust.org.uk/visit/dorset/kingston-lacy/events/6548
+ 3427-f397-4fac-9739-853f766fe338
+GEO:50.61603;-2.06362
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-1c2bf5171258@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Gosport Museum and Art Gallery (Drawing Course)
@@ -1088,7 +1289,7 @@ GEO:50.73837;-1.78181
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-0adb6bfb0e36@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270310T193000
 DTEND;TZID=Europe/London:20270310T210000
 SUMMARY:AGM and lecture (Robert Heaton)
@@ -1101,7 +1302,7 @@ GEO:50.79848;-1.98222
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-f631c0fefe92@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270310T193000
 DTEND;TZID=Europe/London:20270310T210000
 SUMMARY:AGM and lecture: Exploring opportunities with GPR (Robert Heaton)
@@ -1115,8 +1316,25 @@ URL:https://dorset-archaeology.org.uk/meetings/
 GEO:50.79808;-1.98141
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-c74d45e533ce@uk-history-events
+DTSTAMP:20261230T174705Z
+DTSTART;TZID=Europe/London:20270311T140000
+DTEND;TZID=Europe/London:20270311T153000
+SUMMARY:Pillar to Post – Talk by Peter Hellawell
+LOCATION:Castleman Suite\, Allendale House\, Hanham Road\, Wimborne\, Wimbo
+ rne\, BH21 1AS
+DESCRIPTION:East Dorset Heritage Trust\nThe Post Box has a surprisingly ric
+ h history (with some quirky literary connections) and with evolving design
+ s which parallel Britian’s recent history. They are functional and every
+  day\, but they echo the development of our built environment\, the countr
+ y’s changing social norms\, tastes and even poli\nCheck details on the o
+ rganiser's page before travelling.
+URL:https://www.edht.org.uk/heritage-events/
+GEO:50.80099;-1.98487
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-3327349d68df@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270312T143000
 DTEND;TZID=Europe/London:20270312T160000
 SUMMARY:Bridport's Early Labour Movement (Prof. Karen Hunt)
@@ -1129,7 +1347,7 @@ GEO:50.7331;-2.75538
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-6804a6d4ea0e@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270313T143000
 DTEND;TZID=Europe/London:20270313T160000
 SUMMARY:David Hockney (Douglas Skeggs)
@@ -1142,7 +1360,7 @@ URL:https://www.mackrellcharity.org.uk/mackrell-lectures
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-0c1e169bbec9@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270316T193000
 DTEND;TZID=Europe/London:20270316T210000
 SUMMARY:A ramble through some of Dorset's hidden church gems (Keith Loveles
@@ -1156,7 +1374,7 @@ GEO:50.80138;-1.98652
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-3dbec40d969b@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 SUMMARY:The Miraculous Escape of Charles II (Chris Stevens)
@@ -1169,7 +1387,7 @@ GEO:50.71139;-2.7597
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-3dd8569a666e@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270318T140000
 DTEND;TZID=Europe/London:20270318T153000
 SUMMARY:Poole Quay Railway (Graham Sutton)
@@ -1182,10 +1400,10 @@ GEO:50.68744;-1.94642
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-9ac08f431871@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270318T193000
 DTEND;TZID=Europe/London:20270318T210000
-SUMMARY:Meeting – topic to be announced
+SUMMARY:Meeting – topic to be announced (Mary Sparks)
 LOCATION:Langton Matravers Village Hall\, Langton Matravers\, BH19 3HA
 DESCRIPTION:Langton Matravers Local History and Preservation Society\nTalk 
  begins at 7.30pm and doors open at 7.00pm. £3 Members\, £4 Guests. More 
@@ -1196,7 +1414,7 @@ GEO:50.6094;-2.00349
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-914766620794@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270318T200000
 DTEND;TZID=Europe/London:20270318T213000
 SUMMARY:Carthage: Epic History and Collective Memory (Dr Eve MacDonald)
@@ -1208,7 +1426,7 @@ GEO:50.94867;-2.51327
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-344ac38d98e0@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270320T090000
 DTEND;TZID=Europe/London:20270320T103000
 SUMMARY:A Dorset Spring through the Poetry of William Barnes
@@ -1222,7 +1440,7 @@ GEO:50.71305;-2.43648
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-cff42f5b189b@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270321T130000
 DTEND;TZID=Europe/London:20270321T143000
 SUMMARY:The Battle of Clyst St Mary Guided Walk (1549)
@@ -1234,7 +1452,7 @@ GEO:50.70996;-3.45613
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-7dec66b7db8b@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270325T193000
 DTEND;TZID=Europe/London:20270325T210000
 SUMMARY:Dorset Heroines (David Deacon)
@@ -1246,7 +1464,7 @@ GEO:50.81191;-2.47715
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-38ab9c793d81@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270325T193000
 DTEND;TZID=Europe/London:20270325T210000
 SUMMARY:Law in the Eighteenth Century (Chris Thomas)
@@ -1260,7 +1478,7 @@ GEO:50.71457;-2.44235
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-c8d72fe8fcab@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270329T113000
 DTEND;TZID=Europe/London:20270329T130000
 SUMMARY:Wiltshire's Forgotten Henge at Hatfield Earthworks
@@ -1271,7 +1489,7 @@ URL:https://www.english-heritage.org.uk/members-area/members-events/
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-c0f6fef11c6d@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270406T143000
 DTEND;TZID=Europe/London:20270406T160000
 SUMMARY:Plain Tales from the Records of the East India Company (Hedley Sutt
@@ -1286,7 +1504,7 @@ GEO:51.00544;-2.19693
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-e3234060f3ea@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270407T193000
 DTEND;TZID=Europe/London:20270407T210000
 SUMMARY:Census 1841–1921 (title TBC) (Pamela Phillips)
@@ -1298,8 +1516,25 @@ URL:https://miltonabbashistorygroup.com/
 GEO:50.81562;-2.27631
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-7a5a27cb92e3@uk-history-events
+DTSTAMP:20261230T174705Z
+DTSTART;TZID=Europe/London:20270408T140000
+DTEND;TZID=Europe/London:20270408T153000
+SUMMARY:Dorchester’s Secret Tunnels – Talk by Mark Chutter
+LOCATION:Castleman Suite\, Allendale House\, Hanham Road\, Wimborne\, Wimbo
+ rne\, BH21 1AS
+DESCRIPTION:East Dorset Heritage Trust\nCome and join the chairman of the T
+ homas Hardy Society for a talk regarding the ancient subterranean tunnels 
+ in Dorchester. Are these tunnels a result of the fire of 1613 that desecra
+ ted the county town or are these tunnels ancient in relation to Roman Durn
+ ovaria? We know that in 1685 Judge Jeffreys\nCheck details on the organise
+ r's page before travelling.
+URL:https://www.edht.org.uk/heritage-events/
+GEO:50.80099;-1.98487
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-3b42bd3309ee@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270409T143000
 DTEND;TZID=Europe/London:20270409T160000
 SUMMARY:The Falklands War — a Personal Story (Col (Rtd) Mike Pope)
@@ -1310,8 +1545,40 @@ URL:https://www.bridporthistorysociety.org.uk/2026-programme
 GEO:50.7331;-2.75538
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-4588fd5cf020@uk-history-events
+DTSTAMP:20261230T174705Z
+DTSTART;TZID=Europe/London:20270409T143000
+DTEND;TZID=Europe/London:20270409T160000
+SUMMARY:AGM followed by a talk (Culvin Milmer)
+LOCATION:Mowlem Community Room\, The Mowlem Theatre\, Shore Road\, Swanage\
+ , Swanage\, BH19 1DD
+DESCRIPTION:The Purbeck Society\nAGM followed by a talk – The History of 
+ the Tourist Information Centre: by Culvin Milmer.\nCheck details on the or
+ ganiser's page before travelling.
+URL:https://purbecksociety.co.uk/event/purbeck-society-talk-agm-followed-by
+ -a-talk/
+GEO:50.60936;-1.95696
+END:VEVENT
+BEGIN:VEVENT
+UID:ev-93065cb8bf0f@uk-history-events
+DTSTAMP:20261230T174705Z
+DTSTART;TZID=Europe/London:20270413T083000
+DTEND;TZID=Europe/London:20270413T100000
+SUMMARY:Coach Visit to Yarlington House\, Somerton and Muchelney Abbey
+LOCATION:Castleman Suite\, Allendale House\, Hanham Road\, Wimborne\, Wimbo
+ rne\, BH21 1AS
+DESCRIPTION:East Dorset Heritage Trust\nYarlington House\, near Wincanton\,
+  was built in 1782 in the heyday of Georgian architecture. Built of mellow
+  brick and stone facings\, it is a perfect example of the period both insi
+ de and out. Later additions have complimented the original building which 
+ is the home of Count and Countess Charles de S\nCheck details on the organ
+ iser's page before travelling.
+URL:https://www.edht.org.uk/heritage-events/
+GEO:50.80099;-1.98487
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-1e1e22beec18@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270414T110000
 DTEND;TZID=Europe/London:20270414T123000
 SUMMARY:Poole Maritime Trust AGM & Luncheon
@@ -1325,7 +1592,7 @@ GEO:50.68744;-1.94642
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-6031527bd0c3@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270414T193000
 DTEND;TZID=Europe/London:20270414T210000
 SUMMARY:Dorset & Dr Beeching (Colin Edwards)
@@ -1337,8 +1604,24 @@ URL:https://dorset-archaeology.org.uk/meetings/
 GEO:50.79808;-1.98141
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-303cfe7c3a7e@uk-history-events
+DTSTAMP:20261230T174705Z
+DTSTART;TZID=Europe/London:20270417T100000
+DTEND;TZID=Europe/London:20270417T113000
+SUMMARY:Blossom Stencil Printing Workshop
+LOCATION:Kingston
+DESCRIPTION:Kingston Lacy (National Trust)\nPerfect for beginners\, come an
+ d enjoy the relaxing art of stencil printing as you decorate your own coll
+ ection of beautiful handmade cards\, gift tags\, sketchbook\, and a useful
+  pencil case/makeup pouch\nCheck details on the organiser's page before tr
+ avelling.
+URL:https://www.nationaltrust.org.uk/visit/dorset/kingston-lacy/events/f7e7
+ cc4d-f92f-4150-bb50-6c72ab644eef
+GEO:50.61603;-2.06362
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-ede854218df7@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270420T183000
 DTEND;TZID=Europe/London:20270420T200000
 SUMMARY:Hospital Blues (Luke Mouland)
@@ -1351,7 +1634,7 @@ GEO:51.03697;-2.28726
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-16f75498f670@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270428T193000
 DTEND;TZID=Europe/London:20270428T210000
 SUMMARY:Visits to Martin Green’s Down Farm and museum
@@ -1364,7 +1647,7 @@ GEO:50.79848;-1.98222
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-40fec1641f64@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270430
 SUMMARY:Yetminster\, Ryme Intrinseca & Hamlet
@@ -1375,8 +1658,25 @@ URL:https://yetminsterparishes.gov.uk/copy-of-agendas-2020-2021/
 GEO:50.89396;-2.5775
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-d062e8ea7e81@uk-history-events
+DTSTAMP:20261230T174705Z
+DTSTART;TZID=Europe/London:20270429T140000
+DTEND;TZID=Europe/London:20270429T153000
+SUMMARY:Beauty and the Beasts – Talk by Jo Wimpenny
+LOCATION:Castleman Suite\, Allendale House\, Hanham Road\, Wimborne\, Wimbo
+ rne\, BH21 1AS
+DESCRIPTION:East Dorset Heritage Trust\nWasps. Snakes. Cockroaches. Sharks.
+  We fear them\, loathe them and often kill them without question. But what
+  if everything we think we know about these animals is wrong? In an age of
+  catastrophic biodiversity loss\, this talk is a celebration of nature’s
+  underdogs and a call to arms for greater coexi\nCheck details on the orga
+ niser's page before travelling.
+URL:https://www.edht.org.uk/heritage-events/
+GEO:50.80099;-1.98487
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-1096418a4e3a@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270429T193000
 DTEND;TZID=Europe/London:20270429T210000
 SUMMARY:Walter Ralegh at Sherborne (Anna Beer)
@@ -1388,7 +1688,7 @@ GEO:50.81191;-2.47715
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-882804c5764c@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270429T193000
 DTEND;TZID=Europe/London:20270429T210000
 SUMMARY:Sticks and Stones (Philip Browne)
@@ -1402,7 +1702,7 @@ GEO:50.71457;-2.44235
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-af3090bc4f93@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Flax Forward Exhibition
@@ -1414,8 +1714,24 @@ URL:https://www.bridportmuseum.co.uk/whats-on/view/?v=flax-forward
 GEO:50.73289;-2.75795
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-2d72ea57bbf2@uk-history-events
+DTSTAMP:20261230T174705Z
+DTSTART;TZID=Europe/London:20270501T103000
+DTEND;TZID=Europe/London:20270501T120000
+SUMMARY:Introduction to Reduction Linocut
+LOCATION:Kingston
+DESCRIPTION:Kingston Lacy (National Trust)\nDesign a unique print\, a perfe
+ ct gift for yourself or someone special. Robin Mackenzie will lead this wo
+ rkshop\, perfect for beginners looking to learn a new technique or for tho
+ se wishing to expand their knowledge of linocut printing\nCheck details on
+  the organiser's page before travelling.
+URL:https://www.nationaltrust.org.uk/visit/dorset/kingston-lacy/events/97aa
+ 3feb-345f-49d2-8efc-e2fab9ec593c
+GEO:50.61603;-2.06362
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-5790a7cb6b96@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270505T193000
 DTEND;TZID=Europe/London:20270505T210000
 SUMMARY:Hard Times and a Little Girl Dressed in Blue: Milton Abbas in the e
@@ -1428,8 +1744,20 @@ URL:https://miltonabbashistorygroup.com/
 GEO:50.81562;-2.27631
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-a2d1c0c153e6@uk-history-events
+DTSTAMP:20261230T174705Z
+DTSTART;TZID=Europe/London:20270512T143000
+DTEND;TZID=Europe/London:20270512T160000
+SUMMARY:Children’s memories of Studland (Pam White)
+DESCRIPTION:The Purbeck Society\nChildren’s memories of Studland: A talk 
+ and Walk with Pam White from Port Henry to Studland Church.\nCheck details
+  on the organiser's page before travelling.
+URL:https://purbecksociety.co.uk/event/purbeck-society-outing-childrens-mem
+ ories-of-studland/
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-4d2a30b18f37@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270512T193000
 DTEND;TZID=Europe/London:20270512T210000
 SUMMARY:Garson's Field Roman villa (David Roberts & Denise Wilding)
@@ -1442,7 +1770,7 @@ GEO:50.79848;-1.98222
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-8a791d03957a@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270512T193000
 DTEND;TZID=Europe/London:20270512T210000
 SUMMARY:Talk by David Roberts & Denise Wilding
@@ -1454,7 +1782,7 @@ GEO:50.79848;-1.98222
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-48558c8eb5f1@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270514T143000
 DTEND;TZID=Europe/London:20270514T160000
 SUMMARY:Uriah Haddock and other Hapless Bristol Bankrupts (Dr Robert Nantes
@@ -1467,7 +1795,7 @@ GEO:50.7331;-2.75538
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-21fbbbfce35a@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270518T183000
 DTEND;TZID=Europe/London:20270518T200000
 SUMMARY:Emily Read's Wedding Dress (Shirley Gear-Evans and Angela Baker)
@@ -1480,7 +1808,7 @@ GEO:51.03697;-2.28726
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-a34103da40d9@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270518T193000
 DTEND;TZID=Europe/London:20270518T210000
 SUMMARY:Annual General Meeting
@@ -1493,7 +1821,7 @@ GEO:50.80099;-1.98487
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-5b9840daaa93@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270522T193000
 DTEND;TZID=Europe/London:20270522T210000
 SUMMARY:Salisbury guided visits
@@ -1506,7 +1834,7 @@ GEO:50.79848;-1.98222
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-1d5c5d97393f@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270527T143000
 DTEND;TZID=Europe/London:20270527T160000
 SUMMARY:Sylvia Townsend Warner (Mark Chutter)
@@ -1520,7 +1848,7 @@ GEO:50.71457;-2.44235
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-914f56d09bea@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270527T193000
 DTEND;TZID=Europe/London:20270527T210000
 SUMMARY:Members’ Evening
@@ -1533,7 +1861,7 @@ GEO:50.81191;-2.47715
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-9e219e3f59a5@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270602T193000
 DTEND;TZID=Europe/London:20270602T210000
 SUMMARY:Milton Abbas in the 18th Century (Bryan Phillips)
@@ -1546,7 +1874,7 @@ GEO:50.81562;-2.27631
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-6bde463b0d18@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270611T143000
 DTEND;TZID=Europe/London:20270611T160000
 SUMMARY:Drax of Drax Hall: Researching the Landed Gentry in Britain and The
@@ -1559,7 +1887,7 @@ GEO:50.7331;-2.75538
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-9b7f3fb994c9@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270624T193000
 DTEND;TZID=Europe/London:20270624T210000
 SUMMARY:The History of Police in Dorset (Richard Hutley)
@@ -1571,7 +1899,7 @@ GEO:50.81191;-2.47715
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-70dedcd96437@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270707T193000
 DTEND;TZID=Europe/London:20270707T210000
 SUMMARY:The Blandford Forum Fire of 1731 (Colin Fletcher)
@@ -1584,7 +1912,7 @@ GEO:50.81562;-2.27631
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-7185aeef55bb@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270715T193000
 DTEND;TZID=Europe/London:20270715T210000
 SUMMARY:Year 5 of the planned Abbey excavations in Beauvoir Field\, Cerne A
@@ -1598,7 +1926,7 @@ GEO:50.81191;-2.47715
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-86560077534f@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270818T110000
 DTEND;TZID=Europe/London:20270818T123000
 SUMMARY:Date and time
@@ -1610,7 +1938,7 @@ GEO:50.95941;-2.37833
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-0fe768177a5c@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;VALUE=DATE:20270913
 DTEND;VALUE=DATE:20270914
 SUMMARY:Treasure- Lost and Found!
@@ -1622,7 +1950,7 @@ GEO:50.95941;-2.37833
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-b53d65704d66@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270921T183000
 DTEND;TZID=Europe/London:20270921T200000
 SUMMARY:The British Honours System (Ashley Jones)
@@ -1635,7 +1963,7 @@ GEO:51.03697;-2.28726
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-2ef36d790b7c@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;VALUE=DATE:20270923
 DTEND;VALUE=DATE:20270924
 SUMMARY:Red House Museum and Gardens
@@ -1648,7 +1976,7 @@ GEO:50.73837;-1.78181
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-6d121ad2f18f@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20270930T193000
 DTEND;TZID=Europe/London:20270930T210000
 SUMMARY:Water and Sewerage in C19th Dorchester (Philip Browne)
@@ -1660,7 +1988,7 @@ GEO:50.81191;-2.47715
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-a6bc6d095e14@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;VALUE=DATE:20271002
 DTEND;VALUE=DATE:20271003
 SUMMARY:Sleep amongst the tanks\, and enjoy living history\, tours\, food\,
@@ -1673,7 +2001,7 @@ GEO:50.69514;-2.24339
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-e809df40307a@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20271003T193000
 DTEND;TZID=Europe/London:20271003T210000
 SUMMARY:Uncovering Roman Wimborne
@@ -1684,8 +2012,19 @@ URL:https://dorset-archaeology.org.uk/edaswp/our-events/
 GEO:50.79848;-1.98222
 END:VEVENT
 BEGIN:VEVENT
+UID:ev-eda01be9a06f@uk-history-events
+DTSTAMP:20261230T174705Z
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271026
+SUMMARY:Uncovering Roman Wimborne
+LOCATION:Historic Wimborne
+DESCRIPTION:Historic Wimborne\nCheck details on the organiser's page before
+  travelling.
+URL:https://historicwimborne.org/#events
+END:VEVENT
+BEGIN:VEVENT
 UID:ev-01d92bfd22b4@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20271028T193000
 DTEND;TZID=Europe/London:20271028T210000
 SUMMARY:The Voyage of the Molly (Steve Richardson)
@@ -1697,7 +2036,7 @@ GEO:50.81191;-2.47715
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-8aabb7ed1db9@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20271116T183000
 DTEND;TZID=Europe/London:20271116T200000
 SUMMARY:HERALDRY (Stephen Slater)
@@ -1710,7 +2049,7 @@ GEO:51.03697;-2.28726
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-f40ef7eb7f2b@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20271125T193000
 DTEND;TZID=Europe/London:20271125T210000
 SUMMARY:Lost Dorset (David Burnett)
@@ -1722,7 +2061,7 @@ GEO:50.81191;-2.47715
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-1bb33872a346@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;VALUE=DATE:20271127
 DTEND;VALUE=DATE:20271128
 SUMMARY:Seeing Arabia Talk – George Thompson
@@ -1734,7 +2073,7 @@ GEO:50.686;-2.10989
 END:VEVENT
 BEGIN:VEVENT
 UID:ev-9c1da6082b1f@uk-history-events
-DTSTAMP:20261214T005952Z
+DTSTAMP:20261230T174705Z
 DTSTART;TZID=Europe/London:20280101T193000
 DTEND;TZID=Europe/London:20280101T210000
 SUMMARY:CHS AGM

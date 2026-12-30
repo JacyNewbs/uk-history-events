@@ -1,386 +1,38 @@
 {
- "generated": "2026-12-14T00:59:52+00:00",
+ "generated": "2026-12-30T17:47:05+00:00",
  "licence": "See LICENCE-DATA.md",
  "source": "Scraped from the organisations' own websites. Always check details on the organiser's page.",
  "county": "Surrey",
- "count": 223,
+ "count": 253,
  "events": [
   {
-   "id": "ev-d995eb393a8d",
-   "title": "Colour in Winter, Mary Jane Alexqander",
+   "id": "ev-1b74eb8bff60",
+   "title": "WALTON LOCAL HISTORY SOCIETY For Headley, Kingswood Tadworth & Walton",
    "event_type": "Talk",
-   "date": "2026-10-10",
-   "end_date": "2026-12-24",
-   "start_time": "10:00",
-   "speaker": null,
-   "description": null,
-   "attendance": "in_person",
-   "access": null,
-   "venue": null,
-   "town": "Camberley",
-   "county": "Surrey",
-   "postcode": null,
-   "latitude": 51.33936,
-   "longitude": -0.74377,
-   "event_url": "https://www.surreyheathmuseum.com/events-exhibitions-calendar/colour-in-winter-mary-jane-alexqander?format=ical",
-   "organisation": "Surrey Heath Museum",
-   "organisation_url": "https://www.surreyheath.gov.uk/leisure-sports-and-culture/surrey-heath-museum",
-   "region": "south",
-   "checked": false,
-   "confidence": "high",
-   "notes": "location approximate",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-36a7903773b8",
-   "title": "Christmas Shop",
-   "event_type": "Talk",
-   "date": "2026-11-03",
-   "end_date": "2026-12-24",
-   "start_time": "10:00",
-   "speaker": null,
-   "description": null,
-   "attendance": "in_person",
-   "access": null,
-   "venue": "109a High Street, Godalming, Surrey, United Kingdom",
-   "town": "Godalming",
-   "county": "Surrey",
-   "postcode": null,
-   "latitude": 51.18549,
-   "longitude": -0.61416,
-   "event_url": "https://www.godalmingmuseum.co.uk/whatson/christmas-shop?format=ical",
-   "organisation": "Friends of Godalming Museum",
-   "organisation_url": "https://godalmingmuseum.org.uk",
-   "region": "south",
-   "checked": false,
-   "confidence": "high",
-   "notes": "location approximate",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-dc6b0e4a8d2f",
-   "title": "Explore Advent through talks and conversation | Guildford Cathedral",
-   "event_type": "Talk",
-   "date": "2026-12-06",
-   "end_date": "2026-12-20",
+   "date": "2026-12-30",
+   "end_date": null,
    "start_time": null,
    "speaker": null,
-   "description": "Advent is a time to pause, reflect and prepare for Christmas. It is also an opportunity to explore some of the stories, symbols and traditions that",
-   "attendance": "in_person",
-   "access": null,
-   "venue": "Guildford Cathedral",
-   "town": "Guildford",
-   "county": "Surrey",
-   "postcode": null,
-   "latitude": 51.23945,
-   "longitude": -0.57591,
-   "event_url": "https://www.visitsurrey.com/event/explore-advent-through-talks-and-conversation-%7c-guildford-cathedral/300245101/",
-   "organisation": "Guildford Museum",
-   "organisation_url": "https://www.guildford.gov.uk/museum",
-   "region": "south",
-   "checked": false,
-   "confidence": "high",
-   "notes": "location approximate; time not given",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-6d8419d5c0c5",
-   "title": "Thames Delta Blues - talk by Gary Enstone",
-   "event_type": "Talk",
-   "date": "2026-12-14",
-   "end_date": null,
-   "start_time": "20:00",
-   "speaker": "Gary Enstone",
-   "description": null,
-   "attendance": "hybrid",
-   "access": null,
-   "venue": "Duke Street Church, Richmond",
-   "town": "Richmond",
-   "county": "Surrey",
-   "postcode": null,
-   "latitude": null,
-   "longitude": null,
-   "event_url": "https://www.richmondhistory.org.uk/wordpress/events/",
-   "organisation": "Richmond Local History Society",
-   "organisation_url": "https://www.richmondhistory.org.uk/",
-   "region": "south",
-   "checked": false,
-   "confidence": "high",
-   "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-6fbd4b612790",
-   "title": "Godalming Museum Carol Service 2026",
-   "event_type": "Talk",
-   "date": "2026-12-15",
-   "end_date": null,
-   "start_time": "18:00",
-   "speaker": null,
    "description": null,
    "attendance": "in_person",
    "access": null,
-   "venue": "109a High Street, Godalming, Surrey, United Kingdom",
-   "town": "Godalming",
+   "venue": "Station Approach Road",
+   "town": "Tadworth",
    "county": "Surrey",
-   "postcode": null,
-   "latitude": 51.18549,
-   "longitude": -0.61416,
-   "event_url": "https://www.godalmingmuseum.co.uk/whatson/godalming-museum-carol-service-2026?format=ical",
-   "organisation": "Friends of Godalming Museum",
-   "organisation_url": "https://godalmingmuseum.org.uk",
-   "region": "south",
-   "checked": false,
-   "confidence": "high",
-   "notes": "location approximate",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-21cc53c37cd7",
-   "title": "When History Meets Story: Facts & Fiction",
-   "event_type": "Talk",
-   "date": "2026-12-15",
-   "end_date": null,
-   "start_time": "20:00",
-   "speaker": "Andy Nairn",
-   "description": "Followed by the Christmas Party",
-   "attendance": "in_person",
-   "access": null,
-   "venue": "United Reformed Church, Bluehouse Lane, Oxted",
-   "town": "Oxted",
-   "county": "Surrey",
-   "postcode": "RH8 0AA",
-   "latitude": 51.26036,
-   "longitude": -0.00423,
-   "event_url": "https://www.oxteddisthistorysociety.com/programme-membership/2026-27",
-   "organisation": "Oxted and District History Society",
-   "organisation_url": "https://www.oxteddisthistorysociety.com/",
-   "region": "south",
-   "checked": false,
-   "confidence": "high",
-   "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-def71b71cb4e",
-   "title": "Open Meeting",
-   "event_type": "Talk",
-   "date": "2026-12-16",
-   "end_date": null,
-   "start_time": "20:00",
-   "speaker": null,
-   "description": "Open Meeting of Cobham Heritage, with updates on the Trust's work and local issues including planning and heritage. Members and non-members welcome",
-   "attendance": "in_person",
-   "access": null,
-   "venue": "Cobham Village Hall, Lushington Drive, Cobham, Surrey, KT11 2LU",
-   "town": "Cobham",
-   "county": "Surrey",
-   "postcode": "KT11 2LU",
-   "latitude": 51.331,
-   "longitude": -0.41284,
-   "event_url": "https://www.cobhamheritage.org.uk/about-us/cobham-heritage-open-meetings",
-   "organisation": "Cobham Conservation and Heritage Trust",
-   "organisation_url": "https://www.cobhamheritage.org.uk/",
-   "region": "south",
-   "checked": false,
-   "confidence": "high",
-   "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-1b029a006230",
-   "title": "Members Christmas Quiz Night",
-   "event_type": "Talk",
-   "date": "2026-12-17",
-   "end_date": null,
-   "start_time": "19:30",
-   "speaker": null,
-   "description": "Annual HLHS Quiz night with nibbles. Members only",
-   "attendance": "in_person",
-   "access": null,
-   "venue": "Hookwood Memorial Hall, Withey Meadows, Horley, RH6 0AZ",
-   "town": "Charlwood",
-   "county": "Surrey",
-   "postcode": "RH6 0AZ",
-   "latitude": 51.16653,
-   "longitude": -0.18487,
-   "event_url": "https://www.horleyhistory.org.uk/event/members-christmas-quiz-night/",
-   "organisation": "Horley Local History Society",
-   "organisation_url": "https://www.horleyhistory.org.uk/",
-   "region": "south",
-   "checked": false,
-   "confidence": "high",
-   "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-b795116b16de",
-   "title": "Byfleet Heritage meeting",
-   "event_type": "Talk",
-   "date": "2026-12-17",
-   "end_date": null,
-   "start_time": "20:15",
-   "speaker": null,
-   "description": null,
-   "attendance": "in_person",
-   "access": null,
-   "venue": null,
-   "town": "Byfleet",
-   "county": "Surrey",
-   "postcode": null,
-   "latitude": 51.3384,
-   "longitude": -0.47374,
-   "event_url": "https://www.byfleetheritage.org.uk/diary.htm",
-   "organisation": "Byfleet Heritage Society",
-   "organisation_url": "https://www.byfleetheritage.org.uk/",
+   "postcode": "KT20 5AH",
+   "latitude": 51.29042,
+   "longitude": -0.23599,
+   "event_url": "https://www.waltonandtadworthlhs.org.uk/events/today/",
+   "organisation": "Walton on the Hill & District Local History Society",
+   "organisation_url": "https://waltonandtadworthlhs.org.uk/",
    "region": "south",
    "checked": false,
    "confidence": "medium",
-   "notes": "year assumed; location approximate",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-61fdc97b8e29",
-   "title": "Category: Events",
-   "event_type": "Talk",
-   "date": "2026-12-18",
-   "end_date": null,
-   "start_time": null,
-   "speaker": "Primary Sidebar",
-   "description": null,
-   "attendance": "in_person",
-   "access": null,
-   "venue": null,
-   "town": "Weybridge",
-   "county": "Surrey",
-   "postcode": null,
-   "latitude": 51.37244,
-   "longitude": -0.45915,
-   "event_url": "https://www.weybridgesociety.org.uk/events/treble-clef-choir-christmas-carol-concert/",
-   "organisation": "Weybridge Society",
-   "organisation_url": "https://www.weybridgesociety.org.uk/",
-   "region": "south",
-   "checked": false,
-   "confidence": "low",
-   "notes": "location approximate; time not given",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-61b626e1baaa",
-   "title": "Tea & Talk At Two",
-   "event_type": "Talk",
-   "date": "2026-12-18",
-   "end_date": null,
-   "start_time": "14:00",
-   "speaker": null,
-   "description": null,
-   "attendance": "in_person",
-   "access": null,
-   "venue": null,
-   "town": "Chertsey",
-   "county": "Surrey",
-   "postcode": null,
-   "latitude": 51.39218,
-   "longitude": -0.50369,
-   "event_url": "https://chertseymuseum.org/events.html",
-   "organisation": "Chertsey Museum",
-   "organisation_url": "https://chertseymuseum.org/",
-   "region": "south",
-   "checked": false,
-   "confidence": "low",
-   "notes": "location approximate",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-a2204edc65a7",
-   "title": "Young Archaeologists' Club",
-   "event_type": "Talk",
-   "date": "2026-12-19",
-   "end_date": null,
-   "start_time": "11:00",
-   "speaker": null,
-   "description": "Hands-on history for 8-16 year-olds Every 3rd Saturday of the month. Join us for a morning or afternoon of fun learning all about the past. Booking Essential - for bookings on the day please call the museum on 01932 565 764 Young Archaeologists’ Club December: Christmas Party- Myths, Mysteries and…",
-   "attendance": "in_person",
-   "access": null,
-   "venue": "The Cedars, 33 Windsor St, Chertsey KT16 8AT, UK, The Cedars, 33 Windsor St, Chertsey KT16 8AT, UK",
-   "town": "Chertsey",
-   "county": "Surrey",
-   "postcode": "KT16 8AT",
-   "latitude": 51.3935,
-   "longitude": -0.5055,
-   "event_url": "https://www.zeffy.com/en-GB/ticketing/young-archaeologists-club",
-   "organisation": "Friends of Chertsey Museum",
-   "organisation_url": "https://chertseymuseum.org/friends",
-   "region": "south",
-   "checked": false,
-   "confidence": "high",
-   "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-dc65505a25e1",
-   "title": "Handmade in Farnham: Curator's Tour",
-   "event_type": "Talk",
-   "date": "2026-12-19",
-   "end_date": null,
-   "start_time": "11:00",
-   "speaker": null,
-   "description": null,
-   "attendance": "in_person",
-   "access": null,
-   "venue": null,
-   "town": "Farnham",
-   "county": "Surrey",
-   "postcode": null,
-   "latitude": 51.21498,
-   "longitude": -0.79895,
-   "event_url": "https://farnhammaltings.com/museum/whats-on",
-   "organisation": "Museum of Farnham",
-   "organisation_url": "https://farnhammaltings.com/museum/",
-   "region": "south",
-   "checked": false,
-   "confidence": "low",
-   "notes": "location approximate",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://www.waltonandtadworthlhs.org.uk/events/today/",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-cb7536237f1f",
@@ -438,7 +90,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
+  },
+  {
+   "id": "ev-7dd110379e63",
+   "title": "Open Fires to Air Fryers",
+   "event_type": "Talk",
+   "date": "2027-01-02",
+   "end_date": null,
+   "start_time": "10:00",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Ripley",
+   "county": "Surrey",
+   "postcode": "GU23 6AF",
+   "latitude": 51.29928,
+   "longitude": -0.49411,
+   "event_url": "https://www.sendandripleyhistorysociety.co.uk/events",
+   "organisation": "Send and Ripley History Society",
+   "organisation_url": "https://sendandripleyhistorysociety.co.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": null,
+   "source_type": "page",
+   "source_url": "https://www.sendandripleyhistorysociety.co.uk/events",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-2db872956843",
@@ -470,6 +151,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-901245f205e7",
+   "title": "A History of Woking",
+   "event_type": "Talk",
+   "date": "2027-01-04",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "online",
+   "access": null,
+   "venue": null,
+   "town": "Woking",
+   "county": "Surrey",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://wokinghistorysociety.weebly.com/",
+   "organisation": "Woking History Society",
+   "organisation_url": "https://wokinghistorysociety.weebly.com/",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": "time not given",
+   "source_type": "page",
+   "source_url": "https://wokinghistorysociety.weebly.com/",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
+  },
+  {
    "id": "ev-72b2385b708b",
    "title": "Surrey in the Great War",
    "event_type": "Talk",
@@ -499,6 +209,64 @@
    "last_seen": null
   },
   {
+   "id": "ev-de9dfc9561fc",
+   "title": "The Village with the Mill",
+   "event_type": "Talk",
+   "date": "2027-01-05",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Outwood",
+   "county": "Surrey",
+   "postcode": null,
+   "latitude": 51.19376,
+   "longitude": -0.11097,
+   "event_url": "https://www.outwood.org/meetings",
+   "organisation": "Outwood Local History Society",
+   "organisation_url": "https://www.outwood.org/page_1040",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://www.outwood.org/meetings",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "id": "ev-dfc6039eb341",
+   "title": "King George IV and Catholic Emancipation - The Religious Crisis of 1829",
+   "event_type": "Talk",
+   "date": "2027-01-05",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Dr. Nicholas Dixon",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Oxted",
+   "county": "Surrey",
+   "postcode": null,
+   "latitude": 51.25805,
+   "longitude": -0.0038,
+   "event_url": "https://www.oxteddisthistorysociety.com/",
+   "organisation": "Oxted and District History Society",
+   "organisation_url": "https://www.oxteddisthistorysociety.com/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://www.oxteddisthistorysociety.com/",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
+  },
+  {
    "id": "ev-87b7be11ad91",
    "title": "The Religious Crisis of 1829",
    "event_type": "Talk",
@@ -525,36 +293,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
-   "id": "ev-80cc42122749",
-   "title": "Save the date for this fascinating talk by local historian and author Stuart Hibberd",
+   "id": "ev-8a8c74f65b41",
+   "title": "Life, Death and Music’s greatest detective story",
    "event_type": "Talk",
    "date": "2027-01-05",
    "end_date": null,
    "start_time": null,
-   "speaker": null,
+   "speaker": "Orlando Pearson",
    "description": null,
    "attendance": "in_person",
    "access": null,
    "venue": null,
-   "town": "Streatham",
+   "town": "Surbiton",
    "county": "Surrey",
-   "postcode": "SW16 1HS",
-   "latitude": 51.42995,
-   "longitude": -0.13064,
-   "event_url": "https://www.streathamsociety.org.uk/news/crystal-palace-a-sporting-history",
-   "organisation": "Streatham Society",
-   "organisation_url": "https://streathamsociety.org.uk/",
+   "postcode": null,
+   "latitude": 51.3933,
+   "longitude": -0.2987,
+   "event_url": "https://surbitonhistoricalsociety.org/programme-2026-27/",
+   "organisation": "Surbiton and District Historical Society",
+   "organisation_url": "https://surbitonhistoricalsociety.org",
    "region": "south",
    "checked": false,
-   "confidence": "low",
-   "notes": "time not given",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://surbitonhistoricalsociety.org/programme-2026-27/",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-22da371db54e",
@@ -597,11 +365,11 @@
    "attendance": "in_person",
    "access": null,
    "venue": "Fordbridge Centre, Ashford",
-   "town": "Spelthorne",
+   "town": "Staines",
    "county": "Surrey",
-   "postcode": null,
-   "latitude": null,
-   "longitude": null,
+   "postcode": "TW18 4SD",
+   "latitude": 51.43321,
+   "longitude": -0.51282,
    "event_url": "https://www.spelthornemuseum.org/events-and-talks",
    "organisation": "Spelthorne Museum",
    "organisation_url": "https://www.spelthornemuseum.org/",
@@ -612,11 +380,11 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-2d0aebfad67c",
-   "title": "Local History Workshop",
+   "title": "Local History Workshops",
    "event_type": "Workshop / course",
    "date": "2027-01-08",
    "end_date": null,
@@ -641,7 +409,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-84ff923ccc45",
@@ -670,7 +438,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-fa664511bf6c",
@@ -699,7 +467,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-92b9a128c1e2",
@@ -757,7 +525,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-04db069c127d",
@@ -770,12 +538,12 @@
    "description": "This course follows on from Italian for Improvers. Participants will go beyond talking about personal events and branch out to describing cultural events and entertainment. You will learn how to understand the news and build vocabulary around film and book reviews. You will also read short…",
    "attendance": "in_person",
    "access": null,
-   "venue": "The Guildford Institute, Ward Street, Guildford, Surrey, GU1 4LH",
+   "venue": "The Guildford Institute, Ward Street, Guildford",
    "town": "Guildford",
    "county": "Surrey",
    "postcode": "GU1 4LH",
-   "latitude": 51.23739,
-   "longitude": -0.57215,
+   "latitude": 51.2373987,
+   "longitude": -0.5721749,
    "event_url": "https://www.guildford-institute.org.uk/event/moving-up-in-italian-term-2-gi-26-170/",
    "organisation": "Guildford Institute",
    "organisation_url": "https://guildford-institute.org.uk",
@@ -783,10 +551,39 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "structured",
+   "source_url": "https://www.guildford-institute.org.uk/events/",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "id": "ev-0aaffa9ec69a",
+   "title": "Coffee morning Gerald Smith",
+   "event_type": "Talk",
+   "date": "2027-01-13",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Molesey",
+   "county": "Surrey",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://moleseyhistorysociety.org/mlhs/events/",
+   "organisation": "Molesey Local History Society",
+   "organisation_url": "https://www.moleseyhistorysociety.org/mlhs/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; time not given",
+   "source_type": "page",
+   "source_url": "https://moleseyhistorysociety.org/mlhs/events/",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-2daccd76a284",
@@ -844,7 +641,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-5d758523303d",
@@ -870,10 +667,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://www.guildford-institute.org.uk/events/?ical=1",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-af3d2455ad22",
@@ -902,7 +699,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-db997634ebbd",
@@ -932,6 +729,35 @@
    "source_url": null,
    "first_seen": null,
    "last_seen": null
+  },
+  {
+   "id": "ev-9373c2d8dff7",
+   "title": "Unpacking Art: Colours of the Côte d’Azur (also online) – GI 26 157",
+   "event_type": "Talk",
+   "date": "2027-01-15",
+   "end_date": null,
+   "start_time": "15:00",
+   "speaker": null,
+   "description": "NEW DATE! Friday 15 January 2027 Beat the ‘January blues’ with splashes of dazzling azure and sapphire in this illustrated talk guiding you through the Royal Academy’s sparkling Painting the Riviera exhibition (ending 31 January). Discover art by Monet, Matisse, Braque and many others, all…",
+   "attendance": "in_person",
+   "access": null,
+   "venue": "The Guildford Institute, Ward Street, Guildford, Surrey, GU1 4LH",
+   "town": "Guildford",
+   "county": "Surrey",
+   "postcode": "GU1 4LH",
+   "latitude": 51.23739,
+   "longitude": -0.57215,
+   "event_url": "https://www.guildford-institute.org.uk/event/unpacking-art-colours-of-the-cote-dazur-also-online-gi-26-157/",
+   "organisation": "Guildford Institute",
+   "organisation_url": "https://guildford-institute.org.uk",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "calendar",
+   "source_url": "https://www.guildford-institute.org.uk/events/?ical=1",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-fa2983f435c4",
@@ -1047,7 +873,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-bc25801f19cb",
@@ -1076,7 +902,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-f52e079b2f90",
@@ -1102,10 +928,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://www.guildford-institute.org.uk/events/?ical=1",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-8bb85bed49d4",
@@ -1131,10 +957,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://www.guildford-institute.org.uk/events/?ical=1",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-26f35889cd47",
@@ -1247,10 +1073,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://www.guildford-institute.org.uk/events/?ical=1",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-1a9dac6c5519",
@@ -1279,7 +1105,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-0fb9021d17ef",
@@ -1363,10 +1189,68 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://www.sandersteadlhg.co.uk/meetings/sanderstead-postcards?format=ical",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "id": "ev-24158a8cdfdb",
+   "title": "The Romance and the Reality of 1940: Britain’s ‘Finest Hour’ - T415",
+   "event_type": "Talk",
+   "date": "2027-01-27",
+   "end_date": null,
+   "start_time": "15:00",
+   "speaker": null,
+   "description": "With a range of powerful human stories Phil has collected from the heroes of 1940, this lecture promises to entertain and surprise in equal measure. Containing many stirring stories of love, loss, heroism and sacrifice, along with some authentic ‘naughty’ jokes and songs from the period. But also…",
+   "attendance": "in_person",
+   "access": null,
+   "venue": "The Guildford Institute, Ward Street, Guildford, Surrey, GU1 4LH",
+   "town": "Guildford",
+   "county": "Surrey",
+   "postcode": "GU1 4LH",
+   "latitude": 51.23739,
+   "longitude": -0.57215,
+   "event_url": "https://www.guildford-institute.org.uk/event/the-romance-and-the-reality-of-1940-britains-finest-hour-t415/",
+   "organisation": "Guildford Institute",
+   "organisation_url": "https://guildford-institute.org.uk",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "calendar",
+   "source_url": "https://www.guildford-institute.org.uk/events/?ical=1",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "id": "ev-eb189448e0bb",
+   "title": "Return of Skiffle Man flyer JAN27 A4 v2Download",
+   "event_type": "Talk",
+   "date": "2027-01-28",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "High Street",
+   "town": "Egham",
+   "county": "Surrey",
+   "postcode": "TW20 9EX",
+   "latitude": 51.43215,
+   "longitude": -0.54686,
+   "event_url": "https://ebrhistsoc.wordpress.com/events/",
+   "organisation": "Egham-by-Runnymede Historical Society",
+   "organisation_url": "https://ebrhistsoc.wordpress.com/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; time not given",
+   "source_type": "page",
+   "source_url": "https://ebrhistsoc.wordpress.com/events/",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-e75832e957e4",
@@ -1399,13 +1283,13 @@
   },
   {
    "id": "ev-a2cf93b0afbc",
-   "title": "The Origin of Surnames, Placenames and Nicknames",
+   "title": "Unknown Sailor of a Forgotten Ship",
    "event_type": "Talk",
    "date": "2027-01-28",
    "end_date": null,
    "start_time": "19:30",
    "speaker": null,
-   "description": "Join us to hear member Michael Osborne get 2027 off to a flying start with a talk about the way in which familiar names have evolved over time. You never know….maybe he will talk about your surname!",
+   "description": "One of our most popular speakers, John Griffiths-Colby, returns to HLHS to tell us about Walter Stafford Colby came from a long line of Yarmouth fisherfolk and was drafted into the Royal Navy early in World War 2. More than 80 years on and 25 years since he passed away we can tell his story. Come…",
    "attendance": "in_person",
    "access": null,
    "venue": "Hookwood Memorial Hall, Withey Meadows, Horley, RH6 0AZ",
@@ -1414,17 +1298,17 @@
    "postcode": "RH6 0AZ",
    "latitude": 51.16653,
    "longitude": -0.18487,
-   "event_url": "https://www.horleyhistory.org.uk/event/the-origin-of-surnames-placenames-and-nicknames/",
+   "event_url": "https://www.horleyhistory.org.uk/event/unknown-sailor-of-a-forgotten-ship/",
    "organisation": "Horley Local History Society",
    "organisation_url": "https://www.horleyhistory.org.uk/",
    "region": "south",
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://www.horleyhistory.org.uk/events/?ical=1",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-a7264fada514",
@@ -1453,7 +1337,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-11347880fb81",
@@ -1511,7 +1395,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-7df5c12480c7",
@@ -1540,7 +1424,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-971b250343d1",
@@ -1601,6 +1485,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-0ced6f4b9b70",
+   "title": "George Silver & Shakespeare",
+   "event_type": "Talk",
+   "date": "2027-02-02",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Surbiton",
+   "county": "Surrey",
+   "postcode": null,
+   "latitude": 51.3933,
+   "longitude": -0.2987,
+   "event_url": "https://surbitonhistoricalsociety.org/programme-2026-27/",
+   "organisation": "Surbiton and District Historical Society",
+   "organisation_url": "https://surbitonhistoricalsociety.org",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://surbitonhistoricalsociety.org/programme-2026-27/",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
+  },
+  {
    "id": "ev-6308e3e32bed",
    "title": "George Silver and Shakespeare; The World of Elizabethan Swordsmanship",
    "event_type": "Talk",
@@ -1656,7 +1569,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-ed1a3a3df23f",
@@ -1685,7 +1598,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-ca828b9e842b",
@@ -1743,7 +1656,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-2c3e77d2d9e9",
@@ -1772,7 +1685,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-9727235dcc1f",
@@ -1830,7 +1743,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
+  },
+  {
+   "id": "ev-02849e90bcaa",
+   "title": "Stonehenge to computers",
+   "event_type": "Talk",
+   "date": "2027-02-06",
+   "end_date": null,
+   "start_time": "10:30",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Byfleet",
+   "county": "Surrey",
+   "postcode": null,
+   "latitude": 51.3384,
+   "longitude": -0.47374,
+   "event_url": "https://www.byfleetheritage.org.uk/diary.htm",
+   "organisation": "Byfleet Heritage Society",
+   "organisation_url": "https://www.byfleetheritage.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate",
+   "source_type": "page",
+   "source_url": "https://www.byfleetheritage.org.uk/diary.htm",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-460d6d93c933",
@@ -1859,7 +1801,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-795b41f23e85",
@@ -2004,7 +1946,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-01a5fe974ce4",
@@ -2033,7 +1975,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-10bfdc1f154d",
@@ -2062,7 +2004,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-e2786a565087",
@@ -2091,7 +2033,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-949ee83f089d",
@@ -2120,7 +2062,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-907c153e7835",
@@ -2178,7 +2120,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-1c60e0899e7e",
@@ -2327,7 +2269,7 @@
   },
   {
    "id": "ev-ad47878f2b64",
-   "title": "Sir Walter Raleighâ€™s Local Connections",
+   "title": "Sir Walter Raleigh’s Local Connections",
    "event_type": "Talk",
    "date": "2027-02-24",
    "end_date": null,
@@ -2349,10 +2291,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://www.sandersteadlhg.co.uk/meetings/walter-raleigh?format=ical",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-9bc3ed76116b",
@@ -2384,6 +2326,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-1a1593fcc047",
+   "title": "Albury Park and Mansion",
+   "event_type": "Talk",
+   "date": "2027-02-25",
+   "end_date": null,
+   "start_time": "14:30",
+   "speaker": "By Trevor Brook",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Guildford",
+   "county": "Surrey",
+   "postcode": "GU2 4HF",
+   "latitude": 51.22666,
+   "longitude": -0.58287,
+   "event_url": "https://alburyhistory.org.uk/",
+   "organisation": "Albury History Society",
+   "organisation_url": "https://alburyhistory.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed",
+   "source_type": "page",
+   "source_url": "https://alburyhistory.org.uk/",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
+  },
+  {
    "id": "ev-c2944827a84e",
    "title": "The Thames Tunnel: Eighth Wonder of the World!!!",
    "event_type": "Talk",
@@ -2410,7 +2381,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-93d306089082",
@@ -2436,39 +2407,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-465438bc20c3",
-   "title": "2026 Talk Programme",
-   "event_type": "Talk",
-   "date": "2027-02-26",
-   "end_date": null,
-   "start_time": null,
-   "speaker": "Sir Richard Burbidge",
-   "description": null,
-   "attendance": "in_person",
-   "access": null,
-   "venue": "High Street",
-   "town": "Egham",
-   "county": "Surrey",
-   "postcode": "TW20 9EX",
-   "latitude": 51.43215,
-   "longitude": -0.54686,
-   "event_url": "https://ebrhistsoc.wordpress.com/wp-content/uploads/2026/11/membership-leaflet-2026-2027a.pdf",
-   "organisation": "Egham-by-Runnymede Historical Society",
-   "organisation_url": "https://ebrhistsoc.wordpress.com/",
-   "region": "south",
-   "checked": false,
-   "confidence": "low",
-   "notes": "year assumed; time not given",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://www.horleyhistory.org.uk/events/?ical=1",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-3fc6770be9a1",
@@ -2526,7 +2468,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-a2351147aa6e",
@@ -2616,6 +2558,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-19b6021a6396",
+   "title": "Society AGM, followed by Pipe Line Under The Ocean (P.L.U.T.O.)",
+   "event_type": "AGM",
+   "date": "2027-03-02",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Trevor Strong",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Surbiton",
+   "county": "Surrey",
+   "postcode": null,
+   "latitude": 51.3933,
+   "longitude": -0.2987,
+   "event_url": "https://surbitonhistoricalsociety.org/programme-2026-27/",
+   "organisation": "Surbiton and District Historical Society",
+   "organisation_url": "https://surbitonhistoricalsociety.org",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://surbitonhistoricalsociety.org/programme-2026-27/",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
+  },
+  {
    "id": "ev-bd4c397feb75",
    "title": "RSG Zoom talk by Dr. Jessica Venner on Roman gardens (title to be confirmed)",
    "event_type": "Talk",
@@ -2642,7 +2613,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-99385f877af0",
@@ -2671,7 +2642,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-c2c904c4808d",
@@ -2700,7 +2671,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-23a24452da8c",
@@ -2729,7 +2700,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-13013e7da202",
@@ -2758,7 +2729,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-5ff0438d872f",
@@ -2787,7 +2758,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-ae5daae6c5a3",
@@ -2845,7 +2816,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-38eb55844225",
@@ -2874,7 +2845,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-1a1956800593",
@@ -2903,7 +2874,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-f9ca072389c3",
@@ -2935,6 +2906,64 @@
    "last_seen": null
   },
   {
+   "id": "ev-5447cbf23c7a",
+   "title": "Bill Tomlins will tell us something about Byfleet's famous poet",
+   "event_type": "Talk",
+   "date": "2027-03-11",
+   "end_date": null,
+   "start_time": "20:15",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Byfleet",
+   "county": "Surrey",
+   "postcode": null,
+   "latitude": 51.3384,
+   "longitude": -0.47374,
+   "event_url": "https://www.byfleetheritage.org.uk/diary.htm",
+   "organisation": "Byfleet Heritage Society",
+   "organisation_url": "https://www.byfleetheritage.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate",
+   "source_type": "page",
+   "source_url": "https://www.byfleetheritage.org.uk/diary.htm",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "id": "ev-8157e7dd32da",
+   "title": "Raving on Thames: the story of Eel Pie Island",
+   "event_type": "Talk",
+   "date": "2027-03-13",
+   "end_date": null,
+   "start_time": "14:30",
+   "speaker": "Andrew Humphreys",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Holy Trinity Church Hall, Claygate KT10",
+   "town": "Claygate",
+   "county": "Surrey",
+   "postcode": "KT10 0JP",
+   "latitude": 51.35854,
+   "longitude": -0.3388,
+   "event_url": "http://edlhs.co.uk/category/events/",
+   "organisation": "Esher District Local History Society",
+   "organisation_url": "https://edlhs.co.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": null,
+   "source_type": "page",
+   "source_url": "http://edlhs.co.uk/category/events/",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
+  },
+  {
    "id": "ev-05d082a1c0b7",
    "title": "An audience with Florence Nightingale",
    "event_type": "Talk",
@@ -2961,7 +2990,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-d5e927110690",
@@ -2990,7 +3019,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-f9e65e5797cb",
@@ -3019,7 +3048,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
+  },
+  {
+   "id": "ev-72b931c10656",
+   "title": "Siobhan Clarke Edward VI The Boy King",
+   "event_type": "Talk",
+   "date": "2027-03-17",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Molesey",
+   "county": "Surrey",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://moleseyhistorysociety.org/mlhs/events/",
+   "organisation": "Molesey Local History Society",
+   "organisation_url": "https://www.moleseyhistorysociety.org/mlhs/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; time not given",
+   "source_type": "page",
+   "source_url": "https://moleseyhistorysociety.org/mlhs/events/",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-1f2f7ff09ec5",
@@ -3135,7 +3193,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-92c77a465b77",
@@ -3164,7 +3222,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-fa06f9daf07d",
@@ -3193,11 +3251,11 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-ea7e5df4e501",
-   "title": "The space between, reinterpreting relief-patterns on Roman daub and tiles",
+   "title": "The space between, reinterpreting relief-patterns on Roman daub and tiles : Han Li, FSA (MOLA) A joint RSG/SA&H online lecture)",
    "event_type": "Talk",
    "date": "2027-03-22",
    "end_date": null,
@@ -3222,7 +3280,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
+  },
+  {
+   "id": "ev-a1d53307b171",
+   "title": "February:--------------------Wed 24th",
+   "event_type": "Talk",
+   "date": "2027-03-24",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Maldens",
+   "county": "Surrey",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://maldensandcoombeheritagesociety.weebly.com/dates-of-meetings.html",
+   "organisation": "Maldens and Coombe Heritage Society",
+   "organisation_url": "https://maldensandcoombeheritagesociety.weebly.com",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; time not given",
+   "source_type": "page",
+   "source_url": "https://maldensandcoombeheritagesociety.weebly.com/dates-of-meetings.html",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-544338d7753e",
@@ -3251,7 +3338,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-78fea6bcc9c7",
@@ -3280,7 +3367,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-e6760a2590d9",
@@ -3309,7 +3396,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-cc5a4d2fb5da",
@@ -3364,14 +3451,14 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://www.horleyhistory.org.uk/events/?ical=1",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-f333736622e4",
-   "title": "History of Tea (30 minute",
+   "title": "History of Tea",
    "event_type": "Talk",
    "date": "2027-03-26",
    "end_date": null,
@@ -3422,10 +3509,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://www.sandersteadlhg.co.uk/meetings/hga-gardner?format=ical",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-c62100d6e4f3",
@@ -3483,7 +3570,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-fc804c234e0c",
@@ -3492,7 +3579,7 @@
    "date": "2027-04-02",
    "end_date": null,
    "start_time": "14:30",
-   "speaker": null,
+   "speaker": "Slocum Studio",
    "description": null,
    "attendance": "in_person",
    "access": null,
@@ -3512,11 +3599,11 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-59e4525eadd7",
-   "title": "A History of Cadiz",
+   "title": "A History of Cadiz. A talk",
    "event_type": "Talk",
    "date": "2027-04-03",
    "end_date": null,
@@ -3541,7 +3628,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-a8aff40e1507",
@@ -3570,7 +3657,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-f2c8512a1b5e",
@@ -3631,33 +3718,33 @@
    "last_seen": null
   },
   {
-   "id": "ev-2140cb5e7d2e",
-   "title": "2PM TBC",
-   "event_type": "Visit / outing",
-   "date": "2027-04-07",
+   "id": "ev-6011154f4672",
+   "title": "Living next door to a screen goddess",
+   "event_type": "Talk",
+   "date": "2027-04-06",
    "end_date": null,
-   "start_time": "14:00",
-   "speaker": "Graham Dixon",
+   "start_time": null,
+   "speaker": "Margaret Lockwood",
    "description": null,
    "attendance": "in_person",
    "access": null,
    "venue": null,
-   "town": "Dorking",
+   "town": "Surbiton",
    "county": "Surrey",
    "postcode": null,
-   "latitude": 51.23284,
-   "longitude": -0.32986,
-   "event_url": "https://dlhg.org.uk/current-programme/",
-   "organisation": "Dorking Local History Group",
-   "organisation_url": "https://dlhg.org.uk/",
+   "latitude": 51.3933,
+   "longitude": -0.2987,
+   "event_url": "https://surbitonhistoricalsociety.org/programme-2026-27/",
+   "organisation": "Surbiton and District Historical Society",
+   "organisation_url": "https://surbitonhistoricalsociety.org",
    "region": "south",
    "checked": false,
    "confidence": "medium",
-   "notes": "year assumed; location approximate",
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://surbitonhistoricalsociety.org/programme-2026-27/",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-77c5bed065e2",
@@ -3686,7 +3773,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-f31a69d507ab",
@@ -3715,7 +3802,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-3ec141c466b5",
@@ -3744,7 +3831,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-7fcf78111d9a",
@@ -3831,7 +3918,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-0934c6e94705",
@@ -3873,7 +3960,7 @@
    "description": null,
    "attendance": "in_person",
    "access": null,
-   "venue": null,
+   "venue": "2 Rookstone Road",
    "town": "Mitcham",
    "county": "Surrey",
    "postcode": "SW17 9NQ",
@@ -3889,7 +3976,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-a2bf12ceb02a",
@@ -3947,7 +4034,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-ce85886e55bd",
@@ -4005,7 +4092,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-570768f1021a",
@@ -4034,7 +4121,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-0a9041ea251c",
@@ -4060,10 +4147,10 @@
    "checked": false,
    "confidence": "high",
    "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "source_type": "calendar",
+   "source_url": "https://www.horleyhistory.org.uk/events/?ical=1",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-6e91dc3cec82",
@@ -4072,7 +4159,7 @@
    "date": "2027-04-22",
    "end_date": null,
    "start_time": "20:15",
-   "speaker": null,
+   "speaker": "Nick Pollard",
    "description": null,
    "attendance": "in_person",
    "access": null,
@@ -4092,7 +4179,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-4bcf740c5997",
@@ -4150,11 +4237,40 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
+  },
+  {
+   "id": "ev-4359a35d7284",
+   "title": "Anna Keay The Restless Republic",
+   "event_type": "Visit / outing",
+   "date": "2027-04-27",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Molesey",
+   "county": "Surrey",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://moleseyhistorysociety.org/mlhs/events/",
+   "organisation": "Molesey Local History Society",
+   "organisation_url": "https://www.moleseyhistorysociety.org/mlhs/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; time not given",
+   "source_type": "page",
+   "source_url": "https://moleseyhistorysociety.org/mlhs/events/",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-4bc7a91d7731",
-   "title": "Brooklands in 100 Objects (Nigel",
+   "title": "Brooklands in 100 Objects",
    "event_type": "Talk",
    "date": "2027-04-30",
    "end_date": null,
@@ -4180,6 +4296,35 @@
    "source_url": null,
    "first_seen": null,
    "last_seen": null
+  },
+  {
+   "id": "ev-3222055cd1d6",
+   "title": "Exhibition: Country Living: Fashion in Georgian Farnham",
+   "event_type": "Exhibition",
+   "date": "2027-04-30",
+   "end_date": null,
+   "start_time": "10:00",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Farnham",
+   "county": "Surrey",
+   "postcode": null,
+   "latitude": 51.21498,
+   "longitude": -0.79895,
+   "event_url": "https://farnhammaltings.com/museum/whats-on",
+   "organisation": "Museum of Farnham",
+   "organisation_url": "https://farnhammaltings.com/museum/",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": "location approximate",
+   "source_type": "page",
+   "source_url": "https://farnhammaltings.com/museum/whats-on",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-01e009694971",
@@ -4237,7 +4382,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-fa1f96a799ac",
@@ -4266,7 +4411,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-acd3964de2aa",
@@ -4295,7 +4440,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-167d1b501200",
@@ -4324,7 +4469,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-691f554ef48a",
@@ -4353,7 +4498,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-1c5cc9fe124c",
@@ -4382,7 +4527,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-d0ef6aaaa5da",
@@ -4411,7 +4556,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-04e8d3a42dff",
@@ -4454,11 +4599,11 @@
    "attendance": "in_person",
    "access": "Members only",
    "venue": "Staines Methodist Church",
-   "town": "Spelthorne",
+   "town": "Staines",
    "county": "Surrey",
-   "postcode": null,
-   "latitude": null,
-   "longitude": null,
+   "postcode": "TW18 4SD",
+   "latitude": 51.43321,
+   "longitude": -0.51282,
    "event_url": "https://www.spelthornemuseum.org/events-and-talks",
    "organisation": "Spelthorne Museum",
    "organisation_url": "https://www.spelthornemuseum.org/",
@@ -4469,7 +4614,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-7fcfd7700fe1",
@@ -4527,7 +4672,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-19c2cacbbb9c",
@@ -4556,7 +4701,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-9bec3402d211",
@@ -4589,7 +4734,7 @@
   },
   {
    "id": "ev-8c151415178d",
-   "title": "Spring Friends' Meeting",
+   "title": "Spring Friends’ Meeting in the Village Hall",
    "event_type": "Talk",
    "date": "2027-05-18",
    "end_date": null,
@@ -4614,7 +4759,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
+  },
+  {
+   "id": "ev-579b729b8a28",
+   "title": "Castile spent their honeymoon there? Find out all this and more!",
+   "event_type": "Talk",
+   "date": "2027-05-20",
+   "end_date": null,
+   "start_time": "19:30",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Byfleet",
+   "county": "Surrey",
+   "postcode": null,
+   "latitude": 51.3384,
+   "longitude": -0.47374,
+   "event_url": "https://www.byfleetheritage.org.uk/diary.htm",
+   "organisation": "Byfleet Heritage Society",
+   "organisation_url": "https://www.byfleetheritage.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate",
+   "source_type": "page",
+   "source_url": "https://www.byfleetheritage.org.uk/diary.htm",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-851a92f645e4",
@@ -4643,7 +4817,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-c9a918d1daf8",
@@ -4675,6 +4849,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-b5f6030f7dc6",
+   "title": "The Origin of Surnames, Placenames and Nicknames",
+   "event_type": "Talk",
+   "date": "2027-05-27",
+   "end_date": null,
+   "start_time": "19:30",
+   "speaker": null,
+   "description": "Join us to hear member Michael Osborne get 2027 off to a flying start with a talk about the way in which familiar names have evolved over time. You never know….maybe he will talk about your surname!",
+   "attendance": "in_person",
+   "access": null,
+   "venue": "Hookwood Memorial Hall, Withey Meadows, Horley, RH6 0AZ",
+   "town": "Charlwood",
+   "county": "Surrey",
+   "postcode": "RH6 0AZ",
+   "latitude": 51.16653,
+   "longitude": -0.18487,
+   "event_url": "https://www.horleyhistory.org.uk/event/the-origin-of-surnames-placenames-and-nicknames/",
+   "organisation": "Horley Local History Society",
+   "organisation_url": "https://www.horleyhistory.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "high",
+   "notes": null,
+   "source_type": "calendar",
+   "source_url": "https://www.horleyhistory.org.uk/events/?ical=1",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
+  },
+  {
    "id": "ev-77f32d262672",
    "title": "The Great Cockrow Railway",
    "event_type": "Talk",
@@ -4702,6 +4905,35 @@
    "source_url": null,
    "first_seen": null,
    "last_seen": null
+  },
+  {
+   "id": "ev-197a3507bbc3",
+   "title": "Tracing Ancestors 1066-1837",
+   "event_type": "Talk",
+   "date": "2027-06-01",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Jonathan Oates",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Surbiton",
+   "county": "Surrey",
+   "postcode": null,
+   "latitude": 51.3933,
+   "longitude": -0.2987,
+   "event_url": "https://surbitonhistoricalsociety.org/programme-2026-27/",
+   "organisation": "Surbiton and District Historical Society",
+   "organisation_url": "https://surbitonhistoricalsociety.org",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://surbitonhistoricalsociety.org/programme-2026-27/",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-baa87d84f631",
@@ -4759,7 +4991,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-8f432114ace0",
@@ -4788,7 +5020,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-8b4d661f8b57",
@@ -4817,7 +5049,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-1e736ccd81e0",
@@ -4904,7 +5136,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
+  },
+  {
+   "id": "ev-df85c8746714",
+   "title": "Underground Tunnels and Holes in Surrey",
+   "event_type": "Visit / outing",
+   "date": "2027-06-10",
+   "end_date": null,
+   "start_time": "14:00",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Dorking",
+   "county": "Surrey",
+   "postcode": null,
+   "latitude": 51.23284,
+   "longitude": -0.32986,
+   "event_url": "https://dlhg.org.uk/dlhg-news/",
+   "organisation": "Dorking Local History Group",
+   "organisation_url": "https://dlhg.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate",
+   "source_type": "page",
+   "source_url": "https://dlhg.org.uk/dlhg-news/",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-e6cac1e571f8",
@@ -4962,7 +5223,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
+  },
+  {
+   "id": "ev-5326396ff874",
+   "title": "Ever wondered anything about our local",
+   "event_type": "Talk",
+   "date": "2027-06-17",
+   "end_date": null,
+   "start_time": "20:15",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Byfleet",
+   "county": "Surrey",
+   "postcode": null,
+   "latitude": 51.3384,
+   "longitude": -0.47374,
+   "event_url": "https://www.byfleetheritage.org.uk/diary.htm",
+   "organisation": "Byfleet Heritage Society",
+   "organisation_url": "https://www.byfleetheritage.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate",
+   "source_type": "page",
+   "source_url": "https://www.byfleetheritage.org.uk/diary.htm",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-8c55d7b457fd",
@@ -5049,7 +5339,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-995e650b0675",
@@ -5107,7 +5397,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-7afefd10097a",
@@ -5165,7 +5455,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-1c16dc941973",
@@ -5195,6 +5485,35 @@
    "source_url": null,
    "first_seen": null,
    "last_seen": null
+  },
+  {
+   "id": "ev-fd789e9f5cc9",
+   "title": "Railway Commuting in London and the South-East",
+   "event_type": "Talk",
+   "date": "2027-07-08",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Duncan Gager",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Molesey",
+   "county": "Surrey",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://moleseyhistorysociety.org/mlhs/events/",
+   "organisation": "Molesey Local History Society",
+   "organisation_url": "https://www.moleseyhistorysociety.org/mlhs/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; time not given",
+   "source_type": "page",
+   "source_url": "https://moleseyhistorysociety.org/mlhs/events/",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-42238a0e7388",
@@ -5252,7 +5571,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-3b8075733c26",
@@ -5281,7 +5600,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-6dd66f016933",
@@ -5310,7 +5629,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-e94525f618cf",
@@ -5368,7 +5687,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-d1ff84034ffc",
@@ -5426,7 +5745,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-662c08efaec1",
@@ -5484,7 +5803,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
+  },
+  {
+   "id": "ev-304db87569e5",
+   "title": "Inventions through the ages",
+   "event_type": "Talk",
+   "date": "2027-08-03",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Trevor Strong",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Surbiton",
+   "county": "Surrey",
+   "postcode": null,
+   "latitude": 51.3933,
+   "longitude": -0.2987,
+   "event_url": "https://surbitonhistoricalsociety.org/programme-2026-27/",
+   "organisation": "Surbiton and District Historical Society",
+   "organisation_url": "https://surbitonhistoricalsociety.org",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://surbitonhistoricalsociety.org/programme-2026-27/",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-ee6a4269d489",
@@ -5513,36 +5861,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
-  },
-  {
-   "id": "ev-40b490f5ed2f",
-   "title": "SIHG - Possible Talks for 2027-28",
-   "event_type": "Talk",
-   "date": "2027-09-01",
-   "end_date": null,
-   "start_time": "09:30",
-   "speaker": "Past Events",
-   "description": null,
-   "attendance": "in_person",
-   "access": null,
-   "venue": null,
-   "town": null,
-   "county": "Surrey",
-   "postcode": null,
-   "latitude": null,
-   "longitude": null,
-   "event_url": "https://www.surreyarchaeology.org.uk/content/sihg-possible-talks-for-2027-28",
-   "organisation": "Surrey Archaeological Society",
-   "organisation_url": "https://www.surreyarchaeology.org.uk/",
-   "region": "south",
-   "checked": false,
-   "confidence": "high",
-   "notes": null,
-   "source_type": "carried-over",
-   "source_url": null,
-   "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-805435d8db21",
@@ -5600,7 +5919,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-e7616a3a8d94",
@@ -5661,6 +5980,35 @@
    "last_seen": null
   },
   {
+   "id": "ev-85af170b2566",
+   "title": "Courts, Prisons, Crimes, Punishments & Debts in Kingston upon Thames, 13th-19th Century",
+   "event_type": "Talk",
+   "date": "2027-09-07",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "David Kennedy",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Surbiton",
+   "county": "Surrey",
+   "postcode": null,
+   "latitude": 51.3933,
+   "longitude": -0.2987,
+   "event_url": "https://surbitonhistoricalsociety.org/programme-2026-27/",
+   "organisation": "Surbiton and District Historical Society",
+   "organisation_url": "https://surbitonhistoricalsociety.org",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://surbitonhistoricalsociety.org/programme-2026-27/",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
+  },
+  {
    "id": "ev-f676cc2c4664",
    "title": "Roger Packham The Bourne Society",
    "event_type": "Talk",
@@ -5716,7 +6064,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-31413dfef0b6",
@@ -5746,6 +6094,35 @@
    "source_url": null,
    "first_seen": null,
    "last_seen": null
+  },
+  {
+   "id": "ev-8817a938c659",
+   "title": "CHANGE. Sadly Roger Clover cannot make the meeting to recount his",
+   "event_type": "Talk",
+   "date": "2027-09-11",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Byfleet",
+   "county": "Surrey",
+   "postcode": null,
+   "latitude": 51.3384,
+   "longitude": -0.47374,
+   "event_url": "https://www.byfleetheritage.org.uk/diary.htm",
+   "organisation": "Byfleet Heritage Society",
+   "organisation_url": "https://www.byfleetheritage.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://www.byfleetheritage.org.uk/diary.htm",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-e865c3dab466",
@@ -5803,7 +6180,65 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
+  },
+  {
+   "id": "ev-a0d9329450bd",
+   "title": "SIHG Zoom talk: title TBC",
+   "event_type": "Talk",
+   "date": "2027-09-14",
+   "end_date": null,
+   "start_time": "14:00",
+   "speaker": "SIHG Zoom",
+   "description": null,
+   "attendance": "online",
+   "access": null,
+   "venue": null,
+   "town": null,
+   "county": "Surrey",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://www.surreyarchaeology.org.uk/events/all/list",
+   "organisation": "Surrey Archaeological Society",
+   "organisation_url": "https://www.surreyarchaeology.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": null,
+   "source_type": "page",
+   "source_url": "https://www.surreyarchaeology.org.uk/events/all/list",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "id": "ev-9e9bb1e486f8",
+   "title": "VAD nurses",
+   "event_type": "Talk",
+   "date": "2027-09-15",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Molesey",
+   "county": "Surrey",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://moleseyhistorysociety.org/mlhs/events/",
+   "organisation": "Molesey Local History Society",
+   "organisation_url": "https://www.moleseyhistorysociety.org/mlhs/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; time not given",
+   "source_type": "page",
+   "source_url": "https://moleseyhistorysociety.org/mlhs/events/",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-37a178cc2d0f",
@@ -5832,7 +6267,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
+  },
+  {
+   "id": "ev-3f2da57cfca5",
+   "title": "SIHG Talk: Recovery and return to flight of a WW2 Spitfire by Andy Saunders (Leatherhead)",
+   "event_type": "Talk",
+   "date": "2027-09-30",
+   "end_date": null,
+   "start_time": "14:00",
+   "speaker": "Andy Saunders",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": null,
+   "county": "Surrey",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://www.surreyarchaeology.org.uk/events/all/list",
+   "organisation": "Surrey Archaeological Society",
+   "organisation_url": "https://www.surreyarchaeology.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": null,
+   "source_type": "page",
+   "source_url": "https://www.surreyarchaeology.org.uk/events/all/list",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-94b1bfcaafdc",
@@ -5861,7 +6325,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-70fe6d869295",
@@ -5890,7 +6354,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-e1b159dcf1e3",
@@ -5919,7 +6383,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-c709d4fc8c4a",
@@ -5957,7 +6421,7 @@
    "date": "2027-10-07",
    "end_date": null,
    "start_time": "20:15",
-   "speaker": null,
+   "speaker": "Byfleet Fire",
    "description": null,
    "attendance": "in_person",
    "access": null,
@@ -5977,7 +6441,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-d4ee496c84c5",
@@ -6035,7 +6499,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-bb05eec6a06b",
@@ -6068,7 +6532,7 @@
   },
   {
    "id": "ev-36c02c015b50",
-   "title": "Autumn Friends' Meeting",
+   "title": "Autumn Friends’ Meeting in the Village Hall",
    "event_type": "Talk",
    "date": "2027-10-12",
    "end_date": null,
@@ -6093,7 +6557,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
+  },
+  {
+   "id": "ev-21a6f8b2f4f8",
+   "title": "SIHG Zoom talk: title TBC",
+   "event_type": "Talk",
+   "date": "2027-10-14",
+   "end_date": null,
+   "start_time": "14:00",
+   "speaker": "SIHG Zoom",
+   "description": null,
+   "attendance": "online",
+   "access": null,
+   "venue": null,
+   "town": null,
+   "county": "Surrey",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://www.surreyarchaeology.org.uk/events/all/list",
+   "organisation": "Surrey Archaeological Society",
+   "organisation_url": "https://www.surreyarchaeology.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": null,
+   "source_type": "page",
+   "source_url": "https://www.surreyarchaeology.org.uk/events/all/list",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-0bfc131f3f44",
@@ -6122,7 +6615,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
+  },
+  {
+   "id": "ev-7466cd591489",
+   "title": "SIHG Live talk title TBC (LEATHERHEAD)",
+   "event_type": "Talk",
+   "date": "2027-10-28",
+   "end_date": null,
+   "start_time": "14:00",
+   "speaker": "SIHG Live",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": null,
+   "county": "Surrey",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://www.surreyarchaeology.org.uk/events/all/list",
+   "organisation": "Surrey Archaeological Society",
+   "organisation_url": "https://www.surreyarchaeology.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": null,
+   "source_type": "page",
+   "source_url": "https://www.surreyarchaeology.org.uk/events/all/list",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-987a3d68f974",
@@ -6151,7 +6673,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-16d6249fa8b6",
@@ -6212,6 +6734,93 @@
    "last_seen": null
   },
   {
+   "id": "ev-da4147fac54e",
+   "title": "Parry Thomas - Byfleet's",
+   "event_type": "Talk",
+   "date": "2027-11-06",
+   "end_date": null,
+   "start_time": "10:30",
+   "speaker": "Mike Forbes",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Byfleet",
+   "county": "Surrey",
+   "postcode": null,
+   "latitude": 51.3384,
+   "longitude": -0.47374,
+   "event_url": "https://www.byfleetheritage.org.uk/diary.htm",
+   "organisation": "Byfleet Heritage Society",
+   "organisation_url": "https://www.byfleetheritage.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate",
+   "source_type": "page",
+   "source_url": "https://www.byfleetheritage.org.uk/diary.htm",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "id": "ev-b466e7cb11ee",
+   "title": "Anderton Boat Lift - and it's Belgian Equivalents",
+   "event_type": "Talk",
+   "date": "2027-11-11",
+   "end_date": null,
+   "start_time": "19:30",
+   "speaker": "Alastair Clark",
+   "description": null,
+   "attendance": "online",
+   "access": null,
+   "venue": null,
+   "town": null,
+   "county": "Surrey",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://www.surreyarchaeology.org.uk/events/all/list",
+   "organisation": "Surrey Archaeological Society",
+   "organisation_url": "https://www.surreyarchaeology.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": null,
+   "source_type": "page",
+   "source_url": "https://www.surreyarchaeology.org.uk/events/all/list",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "id": "ev-7cd2d2a068ad",
+   "title": "TBC” by TBC",
+   "event_type": "Talk",
+   "date": "2027-11-15",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "online",
+   "access": null,
+   "venue": null,
+   "town": "Dorking",
+   "county": "Surrey",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://dlhg.org.uk/current-programme/",
+   "organisation": "Dorking Local History Group",
+   "organisation_url": "https://dlhg.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; time not given",
+   "source_type": "page",
+   "source_url": "https://dlhg.org.uk/current-programme/",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
+  },
+  {
    "id": "ev-93d9c9ae193a",
    "title": "Search for a subject, place, person or event",
    "event_type": "Talk",
@@ -6241,6 +6850,64 @@
    "last_seen": null
   },
   {
+   "id": "ev-02747df288cd",
+   "title": "Byfleet Oral History Group will tell us all about their latest",
+   "event_type": "Talk",
+   "date": "2027-11-18",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Byfleet",
+   "county": "Surrey",
+   "postcode": null,
+   "latitude": 51.3384,
+   "longitude": -0.47374,
+   "event_url": "https://www.byfleetheritage.org.uk/diary.htm",
+   "organisation": "Byfleet Heritage Society",
+   "organisation_url": "https://www.byfleetheritage.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://www.byfleetheritage.org.uk/diary.htm",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "id": "ev-2490999d1432",
+   "title": "Researched meeting",
+   "event_type": "Talk",
+   "date": "2027-11-18",
+   "end_date": null,
+   "start_time": null,
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Molesey",
+   "county": "Surrey",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://moleseyhistorysociety.org/mlhs/events/",
+   "organisation": "Molesey Local History Society",
+   "organisation_url": "https://www.moleseyhistorysociety.org/mlhs/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; time not given",
+   "source_type": "page",
+   "source_url": "https://moleseyhistorysociety.org/mlhs/events/",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
+  },
+  {
    "id": "ev-2ec5a400d12b",
    "title": "Byfleet Heritage meeting",
    "event_type": "Talk",
@@ -6267,7 +6934,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
+  },
+  {
+   "id": "ev-a96bba20c5b7",
+   "title": "A look at some Byfleet houses of times past",
+   "event_type": "Talk",
+   "date": "2027-11-20",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "Jeff Sechiari",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Byfleet",
+   "county": "Surrey",
+   "postcode": null,
+   "latitude": 51.3384,
+   "longitude": -0.47374,
+   "event_url": "https://www.byfleetheritage.org.uk/diary.htm",
+   "organisation": "Byfleet Heritage Society",
+   "organisation_url": "https://www.byfleetheritage.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://www.byfleetheritage.org.uk/diary.htm",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-8717ad17258e",
@@ -6325,7 +7021,94 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
+  },
+  {
+   "id": "ev-a2f405059fd0",
+   "title": "Women and the science of colour",
+   "event_type": "Talk",
+   "date": "2027-11-25",
+   "end_date": null,
+   "start_time": "14:00",
+   "speaker": "Emmeline Ledgerwood",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": null,
+   "county": "Surrey",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://www.surreyarchaeology.org.uk/events/all/list",
+   "organisation": "Surrey Archaeological Society",
+   "organisation_url": "https://www.surreyarchaeology.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": null,
+   "source_type": "page",
+   "source_url": "https://www.surreyarchaeology.org.uk/events/all/list",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "id": "ev-4df1aca05cd1",
+   "title": "October:---------------------Wed 27th",
+   "event_type": "Talk",
+   "date": "2027-11-27",
+   "end_date": null,
+   "start_time": "19:00",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Maldens",
+   "county": "Surrey",
+   "postcode": null,
+   "latitude": null,
+   "longitude": null,
+   "event_url": "https://maldensandcoombeheritagesociety.weebly.com/dates-of-meetings.html",
+   "organisation": "Maldens and Coombe Heritage Society",
+   "organisation_url": "https://maldensandcoombeheritagesociety.weebly.com",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": "year assumed",
+   "source_type": "page",
+   "source_url": "https://maldensandcoombeheritagesociety.weebly.com/dates-of-meetings.html",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "id": "ev-aadb950b704a",
+   "title": "Society will be there",
+   "event_type": "Talk",
+   "date": "2027-12-02",
+   "end_date": null,
+   "start_time": "20:15",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Byfleet",
+   "county": "Surrey",
+   "postcode": null,
+   "latitude": 51.3384,
+   "longitude": -0.47374,
+   "event_url": "https://www.byfleetheritage.org.uk/diary.htm",
+   "organisation": "Byfleet Heritage Society",
+   "organisation_url": "https://www.byfleetheritage.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate",
+   "source_type": "page",
+   "source_url": "https://www.byfleetheritage.org.uk/diary.htm",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-e837212600b7",
@@ -6354,7 +7137,36 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
+  },
+  {
+   "id": "ev-21ac9637a263",
+   "title": "Admiral Sir L G Heath and the British Navy’s fight against Slavery",
+   "event_type": "Talk",
+   "date": "2027-12-06",
+   "end_date": null,
+   "start_time": null,
+   "speaker": "JJ Heath-Caldwell",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Dorking",
+   "county": "Surrey",
+   "postcode": null,
+   "latitude": 51.23284,
+   "longitude": -0.32986,
+   "event_url": "https://dlhg.org.uk/current-programme/",
+   "organisation": "Dorking Local History Group",
+   "organisation_url": "https://dlhg.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate; time not given",
+   "source_type": "page",
+   "source_url": "https://dlhg.org.uk/current-programme/",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-8fb9f3b24bde",
@@ -6441,7 +7253,65 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
+  },
+  {
+   "id": "ev-584e31109e75",
+   "title": "Byfleet Heritage meeting",
+   "event_type": "Talk",
+   "date": "2027-12-16",
+   "end_date": null,
+   "start_time": "20:15",
+   "speaker": "Tony Paice",
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Byfleet",
+   "county": "Surrey",
+   "postcode": null,
+   "latitude": 51.3384,
+   "longitude": -0.47374,
+   "event_url": "https://www.byfleetheritage.org.uk/diary.htm",
+   "organisation": "Byfleet Heritage Society",
+   "organisation_url": "https://www.byfleetheritage.org.uk/",
+   "region": "south",
+   "checked": false,
+   "confidence": "medium",
+   "notes": "year assumed; location approximate",
+   "source_type": "page",
+   "source_url": "https://www.byfleetheritage.org.uk/diary.htm",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
+  },
+  {
+   "id": "ev-49b54dfa9fdc",
+   "title": "Exhibition: Country Living: Fashion in Georgian Farnham",
+   "event_type": "Exhibition",
+   "date": "2027-12-23",
+   "end_date": null,
+   "start_time": "16:00",
+   "speaker": null,
+   "description": null,
+   "attendance": "in_person",
+   "access": null,
+   "venue": null,
+   "town": "Farnham",
+   "county": "Surrey",
+   "postcode": null,
+   "latitude": 51.21498,
+   "longitude": -0.79895,
+   "event_url": "https://farnhammaltings.com/museum/whats-on",
+   "organisation": "Museum of Farnham",
+   "organisation_url": "https://farnhammaltings.com/museum/",
+   "region": "south",
+   "checked": false,
+   "confidence": "low",
+   "notes": "location approximate",
+   "source_type": "page",
+   "source_url": "https://farnhammaltings.com/museum/whats-on",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30"
   },
   {
    "id": "ev-989860858ac9",
@@ -6470,7 +7340,7 @@
    "source_type": "carried-over",
    "source_url": null,
    "first_seen": null,
-   "last_seen": null
+   "last_seen": "2026-12-30"
   }
  ]
 }
