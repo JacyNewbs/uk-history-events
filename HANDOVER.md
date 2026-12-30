@@ -180,5 +180,5 @@ OriginalScraper, in G:\SiteScraper, keeps running the website until this repo is
 - A sentence-like line under an event's title on the same page and day ("A visit to the ruins of…", "A special screening of…") becomes that event's description instead of a second event. Text and PDF readings only, never calendar feeds or two different start times.
 - Bullets are taken off the start of titles.
 - A shorter old title matches a fuller new one on the same day ("Members Event" and "Members Event - Twelfth Night Social"), and an unchecked row takes the fuller title.
-- Sources: the two Alresford rows merged into one, the old Andover row removed, Alveston given Include "history". The same change needs making in `G:\SiteScraper\sources.csv`.
+- Sources: the two Alresford rows merged into one, the old Andover row removed, Alveston given Include "history". `G:\SiteScraper\sources.csv` updated to match.
 - Still to do: the five big sites above (need a look at their pages, a reader for each, or the AI back on), and a rule for stale carried-over rows.
