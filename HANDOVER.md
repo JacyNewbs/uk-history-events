@@ -165,3 +165,20 @@ OriginalScraper, in G:\SiteScraper, keeps running the website until this repo is
 - PDFs: a link is no longer followed just because it mentions a year, and documents that aren't programmes are skipped (quiz, newsletter, minutes, agenda, accounts, reports, forms, membership, policies, maps, trails). PDFs named for a past year are skipped.
 - Title checks gathered into `title_problem`: junk patterns, too long, a recurring event (open days, programme, diary, Christmas, trips…) naming a recent past year, and a Christmas event dated outside November to January.
 - Carried-over rows (from OriginalScraper) are now judged too, a little more gently (no organisation-name rule, longer titles allowed, titles cut mid-bracket are trimmed rather than rejected). Failures stay in events.csv marked "Rejected (automatic, date): reason", off the map and out of the public files. Clearing the note brings a row back. On the fourth trial's data this sets aside about 30 rows (bin collections, booking forms, "Everyone Is Welcome at Our Meetings!", "2PM TBC", a Christmas reception dated June).
+
+## Fifth full trial and comparison with OriginalScraper, 30 December 2026
+
+- GitHub run (AI off, saved to `trial`): 981 sources in 2 hours 14 minutes, 7 blocked by bot checks, 37 unreadable. Home run of OriginalScraper (with AI) the same day.
+- Forthcoming events: GitHub 3,017, home 2,839. 2,295 society-and-date pairs appear in both. 378 societies match exactly, GitHub has more for 156 and fewer for 119. For the 254 societies home reads with AI, GitHub's rules found 1,323 events against home's 1,261.
+- 100-event check: 80 confirmed automatically. Some of the rest are calendar-feed events the checker can't match to a page.
+- Better on GitHub: calendar feeds (Devonshire Association 44 against 3), and junk titles dropped that home still shows ("Follow us on Facebook", "Black Bin Collection").
+- Worse on GitHub: 217 extra rows sharing a society and date (home 117). Mostly a carried-over OriginalScraper row beside a new reading with a different title (104), and blurb lines read as second events (Battersea Society). Alveston's what's-on page is the whole town's diary. Kingston Lacy (National Trust), Foundling Museum, National Army Museum, Institute of Historical Research and the Western Front Association's Southend branch gave nothing (home's AI reads them). Alresford couldn't be read.
+- Also noticed: carried-over rows are protected from removal by the text rules, so some stale OriginalScraper rows stay (Woking History Society: 12 on GitHub, 1 at home now).
+
+### Fixes after the fifth trial (branch `fixes-2026-12-30`)
+
+- A sentence-like line under an event's title on the same page and day ("A visit to the ruins of…", "A special screening of…") becomes that event's description instead of a second event. Text and PDF readings only, never calendar feeds or two different start times.
+- Bullets are taken off the start of titles.
+- A shorter old title matches a fuller new one on the same day ("Members Event" and "Members Event - Twelfth Night Social"), and an unchecked row takes the fuller title.
+- Sources: the two Alresford rows merged into one, the old Andover row removed, Alveston given Include "history". The same change needs making in `G:\SiteScraper\sources.csv`.
+- Still to do: the five big sites above (need a look at their pages, a reader for each, or the AI back on), and a rule for stale carried-over rows.

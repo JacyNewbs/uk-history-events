@@ -1425,12 +1425,35 @@ def _prefix_of(a: str, b: str) -> bool:
     return len(a) >= 8 and b.startswith(a)
 
 
+RE_BLURB = re.compile(r"^(?i:an?|join us|join|come and|enjoy|discover|explore)\s+[a-z]")    # next word in lower case: a sentence
+
+
+def is_blurb_of(blurb: "Event", main: "Event") -> bool:
+    """'Visit to the London Mithraeum' with 'A visit to the ruins of the Roman Temple of Mithras…' under it on the same
+    day of the same page: the second line is the event's description, not a second event. Text and PDF readings only."""
+    if blurb.method not in ("text", "pdf") or main.method not in ("text", "pdf") or blurb.url != main.url:
+        return False
+    if blurb.start_time and main.start_time and blurb.start_time != main.start_time:
+        return False
+    return bool(RE_BLURB.match(blurb.title)) and len(blurb.title.split()) >= 6 and len(blurb.title) > len(main.title)
+
+
 def dedupe(events: list[Event]) -> list[Event]:
     """Within one source: same day + similar title → keep the richest."""
     kept: list[Event] = []
     for e in sorted(events, key=lambda x: (-x.confidence, -len(x.speaker), -len(x.start_time))):
         dup = False
-        for k in kept:
+        for i, k in enumerate(kept):
+            if k.date == e.date and (is_blurb_of(e, k) or is_blurb_of(k, e)):
+                main, blurb = (k, e) if is_blurb_of(e, k) else (e, k)
+                if not main.description:
+                    main.description = blurb.title
+                for f in ("speaker", "start_time", "postcode", "venue", "end_date"):
+                    if not getattr(main, f) and getattr(blurb, f):
+                        setattr(main, f, getattr(blurb, f))
+                kept[i] = main
+                dup = True
+                break
             if k.date == e.date and (k.url == e.url and k.method == e.method == "jsonld" or
                                      difflib.SequenceMatcher(None, norm_title(k.title), norm_title(e.title)).ratio() > 0.6 or
                                      _prefix_of(norm_title(k.title), norm_title(e.title)) or
@@ -1804,6 +1827,7 @@ def how_published(found: list, used_browser: bool, blocked: bool, notes: list[st
 def polish(e: Event) -> Event:
     """Final tidying that applies whichever method found the event."""
     e.title = clean(e.title)
+    e.title = re.sub(r"^[•·▪●◦►▶*]+\s*", "", e.title)          # '• Alveston lights up' – a bullet from a list
     e.title = re.sub(r"\s*\((?:please note|note)[^)]*\)", "", e.title, flags=re.I).strip()
     e.title = e.title.strip("“”\"'‘’ ")
     # 'Purbeck Society Talk: “Local Marine Archaeology' – the society's name and the kind of event go; the type is kept
@@ -2410,6 +2434,8 @@ def match_existing(e: Event, existing: list[dict]) -> Optional[dict]:
             return r
         if difflib.SequenceMatcher(None, norm_title(r.get("Event_title", "")), norm_title(e.title)).ratio() > 0.6:
             return r
+        if _prefix_of(norm_title(r.get("Event_title", "")), norm_title(e.title)):    # 'Members Event' / 'Members Event - Twelfth Night Social'
+            return r
         if r.get("Start_time") and r.get("Start_time") == e.start_time:
             return r
     return None
@@ -2598,6 +2624,9 @@ def merge(found: list[Event], existing: list[dict], geo: Geocoder) -> tuple[list
                 r["Source_UID"] = e.uid
             cand = to_row(e, geo, 0)
             changed = False
+            old_t, new_t = norm_title(r.get("Event_title", "")), norm_title(cand.get("Event_title", ""))
+            if unreviewed(r) and len(new_t) > len(old_t) and _prefix_of(old_t, new_t) and len(cand["Event_title"]) <= 130:
+                r["Event_title"] = cand["Event_title"]; changed = True        # the fuller title of the same event
             for col in ("Start_time", "Speaker", "Postcode", "Venue_address", "Town", "County", "Event_URL", "End_date",
                         "Description", "Event_type", "Online_or_InPerson", "Access"):
                 if not r.get(col) and cand.get(col):
